@@ -242,72 +242,12 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
-  },
-  {
-    "b": "Northlane",
-    "t": "Anemoia",
-    "g": "heavy",
-    "fmt": "Album",
-    "lbl": "Alterportal",
-    "date": "29 Nov",
-    "isoDate": "2026-11-29",
-    "url": "https://alterportal.net/2026_albums/190938-northlane-anemoia-2026.html",
-    "d": "Стиль:",
-    "sources": [
-      {
-        "name": "Alterportal",
-        "url": "https://alterportal.net/2026_albums/190938-northlane-anemoia-2026.html"
-      }
-    ],
-    "alterportal": true,
-    "kind": "release",
-    "section": "alter"
-  },
-  {
-    "b": "Mirrors",
-    "t": "The Red Sky",
-    "g": "heavy",
-    "fmt": "Album",
-    "lbl": "Alterportal",
-    "date": "29 Nov",
-    "isoDate": "2026-11-29",
-    "url": "https://alterportal.net/2026_albums/190946-mirrors-the-red-sky-2026.html",
-    "d": "Стиль:",
-    "sources": [
-      {
-        "name": "Alterportal",
-        "url": "https://alterportal.net/2026_albums/190946-mirrors-the-red-sky-2026.html"
-      }
-    ],
-    "alterportal": true,
-    "kind": "release",
-    "section": "alter"
-  },
-  {
-    "b": "Adjacent to Nothing",
-    "t": "Valor Dies Alone",
-    "g": "heavy",
-    "fmt": "Album",
-    "lbl": "Alterportal",
-    "date": "29 Nov",
-    "isoDate": "2026-11-29",
-    "url": "https://alterportal.net/2026_albums/190948-adjacent-to-nothing-valor-dies-alone-2026.html",
-    "d": "Стиль:",
-    "sources": [
-      {
-        "name": "Alterportal",
-        "url": "https://alterportal.net/2026_albums/190948-adjacent-to-nothing-valor-dies-alone-2026.html"
-      }
-    ],
-    "alterportal": true,
-    "kind": "release",
-    "section": "alter"
   },
   {
     "title": "Beats Headphones Are Up to 50% Off for Cyber Monday",
@@ -335,86 +275,6 @@
     "section": "buzz"
   },
   {
-    "b": "Sink",
-    "t": "Is it Better Where You Are?",
-    "g": "core",
-    "fmt": "EP",
-    "lbl": "Alterportal",
-    "date": "29 Nov",
-    "isoDate": "2026-11-29",
-    "url": "https://alterportal.net/2026_albums/190975-sink-is-it-better-where-you-are-ep-2026.html",
-    "d": "Melodic Hardcore",
-    "sources": [
-      {
-        "name": "Alterportal",
-        "url": "https://alterportal.net/2026_albums/190975-sink-is-it-better-where-you-are-ep-2026.html"
-      }
-    ],
-    "alterportal": true,
-    "kind": "release",
-    "section": "alter"
-  },
-  {
-    "b": "Rain Paris",
-    "t": "Overexposed",
-    "g": "rock",
-    "fmt": "Single",
-    "lbl": "Alterportal",
-    "date": "29 Nov",
-    "isoDate": "2026-11-29",
-    "url": "https://alterportal.net/alternative/190977-rain-paris-overexposed-single-2026.html",
-    "d": "Alternative Metal / Female Vocal",
-    "sources": [
-      {
-        "name": "Alterportal",
-        "url": "https://alterportal.net/alternative/190977-rain-paris-overexposed-single-2026.html"
-      }
-    ],
-    "alterportal": true,
-    "kind": "release",
-    "section": "alter"
-  },
-  {
-    "b": "Notedead",
-    "t": "Stages of Grief",
-    "g": "core",
-    "fmt": "Album",
-    "lbl": "Alterportal",
-    "date": "29 Nov",
-    "isoDate": "2026-11-29",
-    "url": "https://alterportal.net/2026_albums/190976-notedead-stages-of-grief-2026.html",
-    "d": "Melodic Hardcore",
-    "sources": [
-      {
-        "name": "Alterportal",
-        "url": "https://alterportal.net/2026_albums/190976-notedead-stages-of-grief-2026.html"
-      }
-    ],
-    "alterportal": true,
-    "kind": "release",
-    "section": "alter"
-  },
-  {
-    "b": "Gang!",
-    "t": "Heist",
-    "g": "core",
-    "fmt": "EP",
-    "lbl": "Alterportal",
-    "date": "29 Nov",
-    "isoDate": "2026-11-29",
-    "url": "https://alterportal.net/2026_albums/190974-gang-heist-ep-2026.html",
-    "d": "Hardcore / Rapcore",
-    "sources": [
-      {
-        "name": "Alterportal",
-        "url": "https://alterportal.net/2026_albums/190974-gang-heist-ep-2026.html"
-      }
-    ],
-    "alterportal": true,
-    "kind": "release",
-    "section": "alter"
-  },
-  {
     "title": "DORO PESCH Prepares 40th-Anniversary Celebration for WARLOCK's Landmark 'Triumph And Agony' Album In 2027",
     "src": "Blabbermouth",
     "url": "https://blabbermouth.net/news/doro-pesch-prepares-40th-anniversary-celebration-for-warlocks-landmark-triumph-and-agony-album-in-2027",
@@ -432,10 +292,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -457,10 +317,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -482,10 +342,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -507,10 +367,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -543,7 +403,7 @@
     "title": "Gig Review : Eagles of Death Metal – ‘Death by Sexy’ 20th Anniversary, Limelight 1 Belfast - Metal Planet Music",
     "src": "Metal Planet Music",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWXFIVnhjT1ZhNXJTbWN6ekxlaTB3Y0I4MlF5V2c4TWZlT3h3RDA3bkxwUVRXTVQ5X05MMmlUS1NPdmg5ZG1hQlU1Y0dEVC1ydlBReU4yVHkxT0JadGZjY05udDhsSzlFRXVEMmtJUVZfZVFfb1JobEphS0RjSi1tU2tUR0RoS2lKdVU1VjRjSkpicWNnSFRDblVhZ1dnVlFNcXg4MzIwX25pczhkMkZZZGJWZ3ZuMkZIdU16UkpB?oc=5",
-    "timestamp": "2026-11-29T10:13:04+00:00",
+    "timestamp": "2026-11-29T10:13:05+00:00",
     "isoDate": "2026-11-29",
     "date": "29 Nov",
     "d": "Gig Review : Eagles of Death Metal – ‘Death by Sexy’ 20th Anniversary, Limelight 1 Belfast Metal Planet Music",
@@ -582,10 +442,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -1172,10 +1032,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -1272,10 +1132,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -1447,10 +1307,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -2037,10 +1897,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -2168,6 +2028,338 @@
     "star": false,
     "kind": "news",
     "section": "pt"
+  },
+  {
+    "b": "Nyxia Veil",
+    "t": "Love-Hate Sickness",
+    "g": "indus",
+    "fmt": "Single",
+    "lbl": "MusicBrainz",
+    "date": "29 Nov",
+    "isoDate": "2026-11-29",
+    "url": "https://musicbrainz.org/release-group/0147f8f1-9498-476e-b3f3-ad1dd1505d83",
+    "d": "industrial metal, gothic metal, alternative metal",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/0147f8f1-9498-476e-b3f3-ad1dd1505d83"
+      }
+    ],
+    "mbid": "0147f8f1-9498-476e-b3f3-ad1dd1505d83",
+    "star": false,
+    "kind": "release",
+    "section": "recent"
+  },
+  {
+    "b": "Man of Steel",
+    "t": "Promo Tape",
+    "g": "core",
+    "fmt": "Single",
+    "lbl": "MusicBrainz",
+    "date": "29 Nov",
+    "isoDate": "2026-11-29",
+    "url": "https://musicbrainz.org/release-group/988c7a5a-9f56-48e5-b885-e3372acc0413",
+    "d": "hardcore punk",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/988c7a5a-9f56-48e5-b885-e3372acc0413"
+      }
+    ],
+    "mbid": "988c7a5a-9f56-48e5-b885-e3372acc0413",
+    "star": false,
+    "kind": "release",
+    "section": "recent"
+  },
+  {
+    "title": "The Vile Maxim Release Hand-Drawn Animated Video for ‘Deadman’ - Muzic.NZ",
+    "src": "Muzic.NZ",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVDdFVTVRR2JwTkNYNWoxdk5iRDhTMG9DQlRQRlFYTkR3Q3Q1Rk5EM3NmRlY0MFZ4N3JwODJLdG12UXlIdTZGUmxmYW5IWjRBYXgxaGlNU2FYaDBDclJ2Q2FxOEhQRWh5UHVoWUJoQk05bUdwTklSNGxscW5jWEJfV3BKeUtRRUxmYmlTZ3h0WFI?oc=5",
+    "timestamp": "2026-11-29T22:04:04+00:00",
+    "isoDate": "2026-11-29",
+    "date": "29 Nov",
+    "d": "The Vile Maxim Release Hand-Drawn Animated Video for ‘Deadman’ Muzic.NZ",
+    "category": "core",
+    "sources": [
+      {
+        "name": "Muzic.NZ",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVDdFVTVRR2JwTkNYNWoxdk5iRDhTMG9DQlRQRlFYTkR3Q3Q1Rk5EM3NmRlY0MFZ4N3JwODJLdG12UXlIdTZGUmxmYW5IWjRBYXgxaGlNU2FYaDBDclJ2Q2FxOEhQRWh5UHVoWUJoQk05bUdwTklSNGxscW5jWEJfV3BKeUtRRUxmYmlTZ3h0WFI?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Lip Critic's Theft World delivers a cohesive electro-punk surge - Dosya Haber",
+    "src": "Dosya Haber",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNTljMHdsckc2d3dPODczYlkyT2tfb0VwYU85UURSUjlRQmRnMy04cDRpd08zVDVUWGJJSnZaOF95bjFzeEswU1d0M0JNZTMtemhIdUFfNFg2c3lXS1V4ZDhXSE56NkdvNFpkenlaZ1NScWxWdmpLTFhsWm1BT3dnQW1JM01GX1FEa2xCaEpZY3hZQk1PN0o2dnU2bVZaeUlKOXc2YURyV2pLZw?oc=5",
+    "timestamp": "2026-11-29T21:13:00+00:00",
+    "isoDate": "2026-11-29",
+    "date": "29 Nov",
+    "d": "Lip Critic's Theft World delivers a cohesive electro-punk surge Dosya Haber",
+    "category": "core",
+    "sources": [
+      {
+        "name": "Dosya Haber",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNTljMHdsckc2d3dPODczYlkyT2tfb0VwYU85UURSUjlRQmRnMy04cDRpd08zVDVUWGJJSnZaOF95bjFzeEswU1d0M0JNZTMtemhIdUFfNFg2c3lXS1V4ZDhXSE56NkdvNFpkenlaZ1NScWxWdmpLTFhsWm1BT3dnQW1JM01GX1FEa2xCaEpZY3hZQk1PN0o2dnU2bVZaeUlKOXc2YURyV2pLZw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk - The Verge",
+    "src": "The Verge",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNnVrUVJ3Zy1xZ0lkdWE5azdpeU9VNFBVN1BLUjBpalFZc2c0VXdiRGpKNjNNbzVEVW56eTBlUDBUem9jbmhqdG9uTGRZbmVJMnlxOHRmNUpmcE9fUFloUVBGVkZtWDU1WU15bG1laW1tTFd4aHUzdGVZRGFHQkZTTTdn?oc=5",
+    "timestamp": "2026-11-29T21:01:01+00:00",
+    "isoDate": "2026-11-29",
+    "date": "29 Nov",
+    "d": "Lip Critic’s Theft World is a thrilling blast of electro-punk The Verge",
+    "category": "core",
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNnVrUVJ3Zy1xZ0lkdWE5azdpeU9VNFBVN1BLUjBpalFZc2c0VXdiRGpKNjNNbzVEVW56eTBlUDBUem9jbmhqdG9uTGRZbmVJMnlxOHRmNUpmcE9fUFloUVBGVkZtWDU1WU15bG1laW1tTFd4aHUzdGVZRGFHQkZTTTdn?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "ANTHRAX Drummer CHARLIE BENANTE Details Debilitating Vertigo Scare, Recovery And Live Stamina Ahead Of 2027 Tour",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/anthrax-drummer-charlie-benante-details-debilitating-vertigo-scare-recovery-and-live-stamina-ahead-of-2027-tour",
+    "timestamp": "2026-11-29T21:00:12+00:00",
+    "isoDate": "2026-11-29",
+    "date": "29 Nov",
+    "d": "ANTHRAX and PANTERA drummer Charlie Benante has opened up about the sudden medical emergency that forced him to miss the final two shows of ANTHRAX's fall North American stadium run alongside IRON MAIDEN and MEGADETH, recounting a terrifying bout of severe vertigo that left him unable to walk straig...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/anthrax-drummer-charlie-benante-details-debilitating-vertigo-scare-recovery-and-live-stamina-ahead-of-2027-tour"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "MAYHEM Drummer JAN AXEL 'HELLHAMMER' BLOMBERG Reflects On Genre-Shaping Career And Pioneering Blast Beat Innovations",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/mayhem-drummer-jan-axel-hellhammer-blomberg-reflects-on-genre-shaping-career-and-pioneering-blast-beat-innovations",
+    "timestamp": "2026-11-29T20:14:51+00:00",
+    "isoDate": "2026-11-29",
+    "date": "29 Nov",
+    "d": "MAYHEM drummer Jan Axel \"Hellhammer\" Blomberg has offered an in-depth look at how necessity, mechanical experimentation, and pure instinct shaped his legendary drumming style — including his early development of alternating two-foot blast beats, non-crossover kit ergonomics, and high-tempo double-st...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/mayhem-drummer-jan-axel-hellhammer-blomberg-reflects-on-genre-shaping-career-and-pioneering-blast-beat-innovations"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Vulkan release new music video for ‘Death Clock’ - Distorted Sound Magazine -",
+    "src": "Distorted Sound Magazine -",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPejZ0bjd6cVVrRTZaTTZhS29pVW11dFhJT05NWDJrekt6YkRXVW51Nmt5SUttTmlsaUczYXZtd093V0V5eXpCanZ1UW43WFllUVYzYkhpQi03aFRjUEt6aFVhZDljbV9jLW9LTG4yRjVkdnJmam9Kb0VxSFJOTHViTmNJVQ?oc=5",
+    "timestamp": "2026-11-29T20:02:20+00:00",
+    "isoDate": "2026-11-29",
+    "date": "29 Nov",
+    "d": "Vulkan release new music video for ‘Death Clock’ Distorted Sound Magazine -",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Distorted Sound Magazine -",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPejZ0bjd6cVVrRTZaTTZhS29pVW11dFhJT05NWDJrekt6YkRXVW51Nmt5SUttTmlsaUczYXZtd093V0V5eXpCanZ1UW43WFllUVYzYkhpQi03aFRjUEt6aFVhZDljbV9jLW9LTG4yRjVkdnJmam9Kb0VxSFJOTHViTmNJVQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "b": "Northlane",
+    "t": "Anemoia",
+    "g": "heavy",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "28 Nov",
+    "isoDate": "2026-11-28",
+    "url": "https://alterportal.net/2026_albums/190938-northlane-anemoia-2026.html",
+    "d": "Стиль:",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/190938-northlane-anemoia-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "b": "Mirrors",
+    "t": "The Red Sky",
+    "g": "heavy",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "28 Nov",
+    "isoDate": "2026-11-28",
+    "url": "https://alterportal.net/2026_albums/190946-mirrors-the-red-sky-2026.html",
+    "d": "Стиль:",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/190946-mirrors-the-red-sky-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "b": "Adjacent to Nothing",
+    "t": "Valor Dies Alone",
+    "g": "heavy",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "28 Nov",
+    "isoDate": "2026-11-28",
+    "url": "https://alterportal.net/2026_albums/190948-adjacent-to-nothing-valor-dies-alone-2026.html",
+    "d": "Стиль:",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/190948-adjacent-to-nothing-valor-dies-alone-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "b": "Sink",
+    "t": "Is it Better Where You Are?",
+    "g": "core",
+    "fmt": "EP",
+    "lbl": "Alterportal",
+    "date": "28 Nov",
+    "isoDate": "2026-11-28",
+    "url": "https://alterportal.net/2026_albums/190975-sink-is-it-better-where-you-are-ep-2026.html",
+    "d": "Melodic Hardcore",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/190975-sink-is-it-better-where-you-are-ep-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "b": "Rain Paris",
+    "t": "Overexposed",
+    "g": "rock",
+    "fmt": "Single",
+    "lbl": "Alterportal",
+    "date": "28 Nov",
+    "isoDate": "2026-11-28",
+    "url": "https://alterportal.net/alternative/190977-rain-paris-overexposed-single-2026.html",
+    "d": "Alternative Metal / Female Vocal",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/alternative/190977-rain-paris-overexposed-single-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "b": "Notedead",
+    "t": "Stages of Grief",
+    "g": "core",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "28 Nov",
+    "isoDate": "2026-11-28",
+    "url": "https://alterportal.net/2026_albums/190976-notedead-stages-of-grief-2026.html",
+    "d": "Melodic Hardcore",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/190976-notedead-stages-of-grief-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "b": "Gang!",
+    "t": "Heist",
+    "g": "core",
+    "fmt": "EP",
+    "lbl": "Alterportal",
+    "date": "28 Nov",
+    "isoDate": "2026-11-28",
+    "url": "https://alterportal.net/2026_albums/190974-gang-heist-ep-2026.html",
+    "d": "Hardcore / Rapcore",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/190974-gang-heist-ep-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
   },
   {
     "b": "ShyScarf",
@@ -3479,7 +3671,7 @@
     "isoDate": "2026-11-28",
     "date": "28 Nov",
     "d": "Dizasterpiece Reimagines Smashing Pumpkins’ “Zero” And Signs With THC: Music/Virgin Music Group That Eric Alper",
-    "category": "metal",
+    "category": "core",
     "sources": [
       {
         "name": "That Eric Alper",
@@ -3491,10 +3683,10 @@
     "sourceCount": 1,
     "isBreaking": false,
     "isPT": false,
-    "isCore": false,
+    "isCore": true,
     "star": false,
     "kind": "news",
-    "section": "news"
+    "section": "core"
   },
   {
     "title": "Suicide Silence Guitarist Exits Band Mid-Tour - See Statement",
@@ -3639,10 +3831,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -4248,6 +4440,51 @@
       {
         "name": "ensaio.pt",
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KbmhWeVUzOUhhR1BId216aGdjTlVfVG54Y1pYZV9wSXNqQ2VVUWhzNDViSUltU3VLbnc0ZHZmRldDSWMwaUtlTjhGMzh5WVhOWnh6TWlGZDJxZEZpUUJmaFF6RHd4cS04aVBzQU1OZllHNDg3X2g0aU9Td09jdw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "b": "Beneath The Bleeding Sea",
+    "t": "Beneath The Bleeding Sea",
+    "g": "core",
+    "fmt": "EP",
+    "lbl": "Alterportal",
+    "date": "28 Nov",
+    "isoDate": "2026-11-28",
+    "url": "https://alterportal.net/2026_albums/190978-beneath-the-bleeding-sea-beneath-the-bleeding-sea-ep-2026.html",
+    "d": "Melodic Deathcore",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/190978-beneath-the-bleeding-sea-beneath-the-bleeding-sea-ep-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "title": "\"Viana – A Lenda dos Corações de Ouro\": Portugal fala a linguagem da Disney, mas reinventa a sua própria História - 24 Notícias",
+    "src": "24 Notícias",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWXNuRHphbHhUMWdXZFBZZjA0VmZ0UF9Gc1d1bGFMVkUtenB0anpWVXdnOGJWMkpFZ01nMEtINllmbEY1eU5uaGxIU1I3eTJtZ210VEdlRzh6SjQ5bDJOd1dfa2JPc2hnVmlybXBfUWZoZUZSR05YTVF1ZUdaaVdSUGFURVRyN0tCRG1BMFl4QjhjTW5IV0xnT21YT3FoTGl1MzJkam1HQlBRekhuNWhfemJ5ZGprUXEySk5ZRjFRcHBvZDc5MlNvVk5wMjVndFdVb2gwbWRjX1RJeUswUzBzYQ?oc=5",
+    "timestamp": "2026-11-28T11:51:35+00:00",
+    "isoDate": "2026-11-28",
+    "date": "28 Nov",
+    "d": "\"Viana – A Lenda dos Corações de Ouro\": Portugal fala a linguagem da Disney, mas reinventa a sua própria História 24 Notícias",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "24 Notícias",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWXNuRHphbHhUMWdXZFBZZjA0VmZ0UF9Gc1d1bGFMVkUtenB0anpWVXdnOGJWMkpFZ01nMEtINllmbEY1eU5uaGxIU1I3eTJtZ210VEdlRzh6SjQ5bDJOd1dfa2JPc2hnVmlybXBfUWZoZUZSR05YTVF1ZUdaaVdSUGFURVRyN0tCRG1BMFl4QjhjTW5IV0xnT21YT3FoTGl1MzJkam1HQlBRekhuNWhfemJ5ZGprUXEySk5ZRjFRcHBvZDc5MlNvVk5wMjVndFdVb2gwbWRjX1RJeUswUzBzYQ?oc=5"
       }
     ],
     "status": "official",
@@ -9726,6 +9963,106 @@
     "section": "pt"
   },
   {
+    "title": "10 Metal Bands That Completely Sold Out (And Their Fans Never Forgave Them) - Metal Shout",
+    "src": "Metal Shout",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tWVFCVV9OdGJUeGpCTlcxR3hzZ1BwbzZuVFo1cG5jcFFyYlhBa25veDNZNnNPSDU5TGlzTnI2Ym44eGpvbnJ0MXFkdkx6VDh5cXlLbzlCYUdCUlotYWdMMTJKa1g1UmxBQmZNcA?oc=5",
+    "timestamp": "2026-11-27T13:15:24+00:00",
+    "isoDate": "2026-11-27",
+    "date": "27 Nov",
+    "d": "10 Metal Bands That Completely Sold Out (And Their Fans Never Forgave Them) Metal Shout",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Shout",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tWVFCVV9OdGJUeGpCTlcxR3hzZ1BwbzZuVFo1cG5jcFFyYlhBa25veDNZNnNPSDU5TGlzTnI2Ym44eGpvbnJ0MXFkdkx6VDh5cXlLbzlCYUdCUlotYWdMMTJKa1g1UmxBQmZNcA?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Pit Me Baby One More Time - Volume One",
+    "src": "Volume One",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRFVRZ3UxT2todU9QeGNZRzU4cjBtSVB3WUxlci1LQTZ6T1E2ejdYbE5FcjZ1SVlBTjNIc3hlMGxmblVGTGxmUXhYMUdveVN4OHk3Skh1OW9GWFozUnM1ZzhqY00xVEdnYW1NQmRxZnNVbEtfaTlaSmxwS3ZRNWVSUmhlMUR5MDJhOUxVbzdIWFAzNnNqTHYtbEtuOGUzNzA?oc=5",
+    "timestamp": "2026-11-27T06:00:00+00:00",
+    "isoDate": "2026-11-27",
+    "date": "27 Nov",
+    "d": "Pit Me Baby One More Time Volume One",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Volume One",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRFVRZ3UxT2todU9QeGNZRzU4cjBtSVB3WUxlci1LQTZ6T1E2ejdYbE5FcjZ1SVlBTjNIc3hlMGxmblVGTGxmUXhYMUdveVN4OHk3Skh1OW9GWFozUnM1ZzhqY00xVEdnYW1NQmRxZnNVbEtfaTlaSmxwS3ZRNWVSUmhlMUR5MDJhOUxVbzdIWFAzNnNqTHYtbEtuOGUzNzA?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "“No Natal queria só...”: a nova música de Natal da RFM! - RFM",
+    "src": "RFM",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUUdVRXZJTUFCYzhCR24xcUtmbU9tYnl4UWVtTFNxYnNCWGJmeS1jc1ljT1VUOWgzZENIZXVmdmZPeklQLTBOQjBTbHBvT2VJcFlZSkl4RzkwT0Z0cTNBN2c3aW9yN21hU3BoX1RUOGJ6eU5HR1NJaF9EVHlmOTEzSzZPWFFaNU3SAYwBQVVfeXFMT2czZ2dYWVdoVmJzbVFfeVRzaGdGWkVvV0hTYkR1Mm45VEhBbjJKS281ekpUbmFNekpTa2l4SU9WX0xubndvRDFJMVdLVmlhdkRDb2I3cTN2TWtXaDdaVFVJOVJJdTh5UFFwQnh6R3prNHpWcXNsaUsyWmQ4dkZPVkxsT1BZdHBjNnFWZUI?oc=5",
+    "timestamp": "2026-11-27T07:19:00+00:00",
+    "isoDate": "2026-11-27",
+    "date": "27 Nov",
+    "d": "“No Natal queria só...”: a nova música de Natal da RFM! RFM",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "RFM",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUUdVRXZJTUFCYzhCR24xcUtmbU9tYnl4UWVtTFNxYnNCWGJmeS1jc1ljT1VUOWgzZENIZXVmdmZPeklQLTBOQjBTbHBvT2VJcFlZSkl4RzkwT0Z0cTNBN2c3aW9yN21hU3BoX1RUOGJ6eU5HR1NJaF9EVHlmOTEzSzZPWFFaNU3SAYwBQVVfeXFMT2czZ2dYWVdoVmJzbVFfeVRzaGdGWkVvV0hTYkR1Mm45VEhBbjJKS281ekpUbmFNekpTa2l4SU9WX0xubndvRDFJMVdLVmlhdkRDb2I3cTN2TWtXaDdaVFVJOVJJdTh5UFFwQnh6R3prNHpWcXNsaUsyWmQ4dkZPVkxsT1BZdHBjNnFWZUI?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Programa das festas para Dezembro em Lisboa - Time Out Lisboa",
+    "src": "Time Out Lisboa",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2RpQUhvOFZxV2M2N1phaG1QWU5Bbmc0bWRBdF90bW5qQzk2UDhFMUNNUnd5azM3RUlKRjZKR0k0MVY1MWh1Zm1kZWJRYXJSMkx3WTZCVTZvNkpuaWRsOEVEYkx5dnFsWUFxd2ZjdFpGd0didTBCTjVoRXQ2VXJEWHc3UQ?oc=5",
+    "timestamp": "2026-11-27T00:00:00+00:00",
+    "isoDate": "2026-11-27",
+    "date": "27 Nov",
+    "d": "Programa das festas para Dezembro em Lisboa Time Out Lisboa",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Time Out Lisboa",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2RpQUhvOFZxV2M2N1phaG1QWU5Bbmc0bWRBdF90bW5qQzk2UDhFMUNNUnd5azM3RUlKRjZKR0k0MVY1MWh1Zm1kZWJRYXJSMkx3WTZCVTZvNkpuaWRsOEVEYkx5dnFsWUFxd2ZjdFpGd0didTBCTjVoRXQ2VXJEWHc3UQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
     "title": "Live Gallery: Punk Rock Solidarity as Rise Against and Dropkick Murphys Take Over John Cain Arena 26.11.2026 - Backseat Mafia",
     "src": "Backseat Mafia",
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSTAwRnd1QmFPUl82WTMwNlQ0LWs4RjJieC1hUVpld1NYNmRFNWM2LUJjbkpTdE5tN0JpeGRZTGNuNWRLbzFZYVl1QmEtRWVzWnVLcFlZdWF2SGxQMVpDSEg1b3VHQ3o2ODNBeGt3S0NlMUNweWF2T3lvT2FJdXlnbVo4eE1RODdodlNFaDZhN2E5QlFhd2NXR0FHRXNhOTR1RkRqRXE1YUh4Q0EzQW5kODFDa0NrQlNGdGptb1VYUTY3ZmRCRGI4eDdsbVhNeFVnVHlSYQ?oc=5",
@@ -13219,6 +13556,27 @@
     "star": false,
     "kind": "news",
     "section": "buzz"
+  },
+  {
+    "b": "Nyxia Veil",
+    "t": "Phoenix-Vow",
+    "g": "indus",
+    "fmt": "Single",
+    "lbl": "MusicBrainz",
+    "date": "26 Nov",
+    "isoDate": "2026-11-26",
+    "url": "https://musicbrainz.org/release-group/6913ef33-eb2c-4888-bf58-9d6eac1aaa7e",
+    "d": "industrial metal, gothic metal, alternative metal",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/6913ef33-eb2c-4888-bf58-9d6eac1aaa7e"
+      }
+    ],
+    "mbid": "6913ef33-eb2c-4888-bf58-9d6eac1aaa7e",
+    "star": false,
+    "kind": "release",
+    "section": "recent"
   },
   {
     "title": "Ariana Grande is reportedly thinking about marriage with Ricky Alvarez - Music Mundial",
@@ -18406,6 +18764,31 @@
     "section": "pt"
   },
   {
+    "title": "Salvador Sobral vai atuar no festival de música latina La Linea em Londres - Correio da Manhã",
+    "src": "Correio da Manhã",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOWEtdnVTbHlNYzNJb19jWDl6UkNESHh2eklwdUFnbE5fVkpiSTFRYnJ2bklDVmVMQm5ZWVZVNVJBVDM0MDh6TDBvUF9nM1JtOEoxQW5lRGJGTFFfR1hKRjZ2a0lMTGhNcUFBRUJKQkRVN0ZpNkYxNUVVc19ST0xhOUFTRkpiOWIzMExtbVpNbmVLWFlJZ2N4aXJJYXI3Z0dxNkVidWozV040RGRxbGtvVGhMaEbSAa8BQVVfeXFMTmNDQVRWalFHbnNwdktEVnRDN1dXaGlpQ1FKN3BZRFJiMUtTcF9XZHRtbldHVzVvNU1RS1VuYXBpWnFFZnVqa0tsc2dxeGtveTVUMzN6SzhueFdDdURndnI3a1BnNkF3M0c1ZGstZ1VCMmQwS3FacVFqMkJRQlFBdGxlYmdvVEgtVjN4dDBrZFpGNWJkS2NnaEowZUdaME1BVFM1a0Zfd0kwQzZ1QkFZUQ?oc=5",
+    "timestamp": "2026-11-25T12:04:00+00:00",
+    "isoDate": "2026-11-25",
+    "date": "25 Nov",
+    "d": "Salvador Sobral vai atuar no festival de música latina La Linea em Londres Correio da Manhã",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Correio da Manhã",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOWEtdnVTbHlNYzNJb19jWDl6UkNESHh2eklwdUFnbE5fVkpiSTFRYnJ2bklDVmVMQm5ZWVZVNVJBVDM0MDh6TDBvUF9nM1JtOEoxQW5lRGJGTFFfR1hKRjZ2a0lMTGhNcUFBRUJKQkRVN0ZpNkYxNUVVc19ST0xhOUFTRkpiOWIzMExtbVpNbmVLWFlJZ2N4aXJJYXI3Z0dxNkVidWozV040RGRxbGtvVGhMaEbSAa8BQVVfeXFMTmNDQVRWalFHbnNwdktEVnRDN1dXaGlpQ1FKN3BZRFJiMUtTcF9XZHRtbldHVzVvNU1RS1VuYXBpWnFFZnVqa0tsc2dxeGtveTVUMzN6SzhueFdDdURndnI3a1BnNkF3M0c1ZGstZ1VCMmQwS3FacVFqMkJRQlFBdGxlYmdvVEgtVjN4dDBrZFpGNWJkS2NnaEowZUdaME1BVFM1a0Zfd0kwQzZ1QkFZUQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
     "title": "The 25 most unforgettable punk rock characters - Yardbarker",
     "src": "Yardbarker",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOXzBNeF94elZiT2dCbVdnVWFYaEtTTmdNa0NvMXdRN0wwR0w2V1hCZUdPZUVXZ3BGaUpMZDJQNmxDWFNyNG1vMlhyem5penNsSjR4dlllVkl6OXRSOC05dzFaXzFnX1dkV0JWR0RGel9iLVBrNlFZSWNMMFFaTmMwNFhuTmFIODJrbFNYamY4eEtCbGJ4SEVZM2d4M0J0Y3BI?oc=5",
@@ -19073,13 +19456,13 @@
     "section": "news"
   },
   {
-    "title": "Tree: '90s Boston Hardcore Veterans Return With Missing In America Album (PREMIERE) - No Echo",
+    "title": "Tree: '90s Boston Hardcore Veterans Return With 'Missing In America' Album (PREMIERE) - No Echo",
     "src": "No Echo",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90SzNmOTUwV0ZLU3d3OTVqdDJlc25HLUxURk1tY3M1dEFvbEF2a1RkRjNzN0EzV0ZOclgtMVVqbUVSVXhqa0kydWNzYUxPTEgtc2xfY05Kb0tQMzZ5WTNveVhwV1V6TF8wRFllcW5R?oc=5",
-    "timestamp": "2026-11-24T14:01:43+00:00",
+    "timestamp": "2026-11-24T14:00:00+00:00",
     "isoDate": "2026-11-24",
     "date": "24 Nov",
-    "d": "Tree: '90s Boston Hardcore Veterans Return With Missing In America Album (PREMIERE) No Echo",
+    "d": "Tree: '90s Boston Hardcore Veterans Return With 'Missing In America' Album (PREMIERE) No Echo",
     "category": "core",
     "sources": [
       {
@@ -25475,6 +25858,27 @@
     "section": "news"
   },
   {
+    "b": "Týr",
+    "t": "Týr",
+    "g": "folk",
+    "fmt": "Album",
+    "lbl": "MusicBrainz",
+    "date": "24 Nov",
+    "isoDate": "2026-11-24",
+    "url": "https://musicbrainz.org/release-group/d645c374-7b84-4a56-b0e7-b18b7e92583e",
+    "d": "folk metal",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/d645c374-7b84-4a56-b0e7-b18b7e92583e"
+      }
+    ],
+    "mbid": "d645c374-7b84-4a56-b0e7-b18b7e92583e",
+    "star": false,
+    "kind": "release",
+    "section": "recent"
+  },
+  {
     "title": "Step First Are a Step Ahead of the Rest - The Harvard Crimson",
     "src": "The Harvard Crimson",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jWjRzMWNjRnRLM2VXc3FYSktTakpRZjI3MFZoR1NxZEVYSXVBaXFyQWN6aFhJa0hNSlREV2p0a2thd2FYV3V5dUdTOW4tamhKUUdoSVRPcHNCOTJzaTZmSFh0Tm1FM3p4Q3VSX3BhQjNqX2NFbUphWmRWUTY?oc=5",
@@ -31318,6 +31722,56 @@
       {
         "name": "The Portugal News",
         "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVWE3S0RtMVE0U2dDZmVRcjdMb0owTnJLcHhCamZ1QVBYTjJUaWFwUHd4WDV4aFNoNkRna2E3ZDVMMHAxVVpKbFlXc0hmTVVkNUo0OVNJRHpCOG5rb3JiU1VUckpicnQ4aDNLUHQyY2lwMHdibFdHQWRIZGU4NURJSTdpQ3hpOWZZWFAwYlpnR1pMSDY2QjhjRmRaWmRHdzZDclRRYUlleTNWeWJPZHMxdU9YNGpnYjlUaXhZM25Nd3hxZlFJX0NrSGloY0U1U1NSbFNJSndqaGlPZmRVSi15UUlicndVZHdwbjlr?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Dino d’Santiago vence mais um prémio nos EUA e quer unir países lusófonos pela música - Forbes Portugal",
+    "src": "Forbes Portugal",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUUtvczFvQUxEd2NHNm9vZlhodzZuVUdIUEVnTGYtYjhhSTM1VHZycG5naVgzRW1pdlN2aGZpQklNdl8xa0ZGZlA4d3ZNZlA1bFNJRjR1Qnk0T09Ncm1rZVJ4UW5jN0QwWXVkVk1vSlRzRnhQMUxqY3VEYW1jbFF0eWFfS1ZuM0tVbzJ4aTBTOWlRVE5kMnhZMm91TmtEcmpaNVdyRkZZcUZ0TlAxcDZN?oc=5",
+    "timestamp": "2026-11-23T15:16:44+00:00",
+    "isoDate": "2026-11-23",
+    "date": "23 Nov",
+    "d": "Dino d’Santiago vence mais um prémio nos EUA e quer unir países lusófonos pela música Forbes Portugal",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Forbes Portugal",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUUtvczFvQUxEd2NHNm9vZlhodzZuVUdIUEVnTGYtYjhhSTM1VHZycG5naVgzRW1pdlN2aGZpQklNdl8xa0ZGZlA4d3ZNZlA1bFNJRjR1Qnk0T09Ncm1rZVJ4UW5jN0QwWXVkVk1vSlRzRnhQMUxqY3VEYW1jbFF0eWFfS1ZuM0tVbzJ4aTBTOWlRVE5kMnhZMm91TmtEcmpaNVdyRkZZcUZ0TlAxcDZN?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Trio galego encerra quinta temporada de Música no Forte - The Portugal News",
+    "src": "The Portugal News",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSjFpaWlIakNuRkN1Z21LektrY1hDa1c1QzdhRTcxRnBmLW1BbmhxalJ5UDJKb0R2X1FxYkRoQXA1Y0RHZzRVdllia2ViRnQ4bXp1ejVHZWYtQnNGMEttZzhMVGIzZFlPOUstZnlacFZXSEdkOGl4STh0MDhNZ1FOX25xWERtUlloVkZDbGJuSGFGTlQzNldlNHRaeEI2VHFGMTQ1RjhkVWlha2l5dVBneDFidmw1SktSZGc?oc=5",
+    "timestamp": "2026-11-23T09:01:19+00:00",
+    "isoDate": "2026-11-23",
+    "date": "23 Nov",
+    "d": "Trio galego encerra quinta temporada de Música no Forte The Portugal News",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "The Portugal News",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSjFpaWlIakNuRkN1Z21LektrY1hDa1c1QzdhRTcxRnBmLW1BbmhxalJ5UDJKb0R2X1FxYkRoQXA1Y0RHZzRVdllia2ViRnQ4bXp1ejVHZWYtQnNGMEttZzhMVGIzZFlPOUstZnlacFZXSEdkOGl4STh0MDhNZ1FOX25xWERtUlloVkZDbGJuSGFGTlQzNldlNHRaeEI2VHFGMTQ1RjhkVWlha2l5dVBneDFidmw1SktSZGc?oc=5"
       }
     ],
     "status": "official",
@@ -44668,6 +45122,27 @@
       }
     ],
     "mbid": "9a0deac2-de8d-42cf-a220-ca24d7d4aa19",
+    "star": false,
+    "kind": "release",
+    "section": "recent"
+  },
+  {
+    "b": "Withdrawal Season",
+    "t": "wyoming in november",
+    "g": "punk",
+    "fmt": "Single",
+    "lbl": "MusicBrainz",
+    "date": "20 Nov",
+    "isoDate": "2026-11-20",
+    "url": "https://musicbrainz.org/release-group/db99d6a6-283e-42ec-a66e-4c0d902bc20e",
+    "d": "singer-songwriter, emo, indie folk, folk punk, nostalgia",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/db99d6a6-283e-42ec-a66e-4c0d902bc20e"
+      }
+    ],
+    "mbid": "db99d6a6-283e-42ec-a66e-4c0d902bc20e",
     "star": false,
     "kind": "release",
     "section": "recent"
