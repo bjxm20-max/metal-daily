@@ -138,10 +138,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -174,7 +174,7 @@
     "title": "Concert Review: Blue October Foiled 20th Anniversary Tour at The Pavilion at Toyota Music Factory - Rock DNA Magazine",
     "src": "Rock DNA Magazine",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMnIzLXAtaGZIamN0ampJczZ4emhZVGl5X1M1NkQ5aUNMYm9CM01lX3lhYUdYcEowRHBsMUNKX3VPR2RoX01GMU9zUndCY3ZjSzNVVlo2ZmdpLVdSZnF2bTNzamJnM0gxd1Z5YXJwc0lab285c3ZKYWhSM29oblZGdm5tV2d6TUk?oc=5",
-    "timestamp": "2026-11-30T00:33:35+00:00",
+    "timestamp": "2026-11-30T00:35:37+00:00",
     "isoDate": "2026-11-30",
     "date": "30 Nov",
     "d": "Concert Review: Blue October Foiled 20th Anniversary Tour at The Pavilion at Toyota Music Factory Rock DNA Magazine",
@@ -188,6 +188,81 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Album Review : Blacktop Mojo – Discount Fireworks - Metal Planet Music",
+    "src": "Metal Planet Music",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdUJER3lraEdjVjRjNU81a2ZHdkJBTDdrRm81eHNjVXVrX2prejVnNS05b3I2Z296aWxfZnIySi1SdlM4Y0RqZ0cxTHpXYjlmdmJUdGlrZ1dWX1VVbDdYTUxhOEh2Y1pmRlpsSW5aOWJIU2lKcjM4aXlmWm9wLTcyWkxxRExLaUZqOTQ0?oc=5",
+    "timestamp": "2026-11-30T10:44:15+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Album Review : Blacktop Mojo – Discount Fireworks Metal Planet Music",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Planet Music",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdUJER3lraEdjVjRjNU81a2ZHdkJBTDdrRm81eHNjVXVrX2prejVnNS05b3I2Z296aWxfZnIySi1SdlM4Y0RqZ0cxTHpXYjlmdmJUdGlrZ1dWX1VVbDdYTUxhOEh2Y1pmRlpsSW5aOWJIU2lKcjM4aXlmWm9wLTcyWkxxRExLaUZqOTQ0?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "18 of the Biggest Emo Hits Ever from When We Were Young Festival Artists - SiriusXM",
+    "src": "SiriusXM",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90YWtIaFBoSlg5RmdrSkVNTEdyU3JxTWcxR21jRkZ4U09uUjhSdGtweWE0WklHdEV1Z1BYTnpTcUp0UmxWdzFGMDJMUXJWSmNPREdBOA?oc=5",
+    "timestamp": "2026-11-30T18:00:36+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "18 of the Biggest Emo Hits Ever from When We Were Young Festival Artists SiriusXM",
+    "category": "core",
+    "sources": [
+      {
+        "name": "SiriusXM",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90YWtIaFBoSlg5RmdrSkVNTEdyU3JxTWcxR21jRkZ4U09uUjhSdGtweWE0WklHdEV1Z1BYTnpTcUp0UmxWdzFGMDJMUXJWSmNPREdBOA?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "The Apple Watch Series 12 Is $100 Off for Cyber Monday",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/11/apple-watch-series-12-black-friday-amazon-deal/",
+    "timestamp": "2026-11-30T14:49:26+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "The new flagship features faster Siri AI alongside more frequent and accurate measurement of health metrics. The Apple Watch Series 12 Is $100 Off for Cyber Monday Eddie Fu",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/11/apple-watch-series-12-black-friday-amazon-deal/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
     "isBreaking": true,
     "isPT": false,
     "isCore": false,
@@ -196,18 +271,133 @@
     "section": "buzz"
   },
   {
-    "title": "Album Review : Blacktop Mojo – Discount Fireworks - Metal Planet Music",
-    "src": "Metal Planet Music",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdUJER3lraEdjVjRjNU81a2ZHdkJBTDdrRm81eHNjVXVrX2prejVnNS05b3I2Z296aWxfZnIySi1SdlM4Y0RqZ0cxTHpXYjlmdmJUdGlrZ1dWX1VVbDdYTUxhOEh2Y1pmRlpsSW5aOWJIU2lKcjM4aXlmWm9wLTcyWkxxRExLaUZqOTQ0?oc=5",
-    "timestamp": "2026-11-29T18:45:13+00:00",
-    "isoDate": "2026-11-29",
-    "date": "29 Nov",
-    "d": "Album Review : Blacktop Mojo – Discount Fireworks Metal Planet Music",
+    "title": "Best Cyber Monday 2026 iPad Deals on Amazon",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/11/best-black-friday-ipad-deals-2026/",
+    "timestamp": "2026-11-30T14:32:22+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "The best deals are on the base iPad, iPad Air, iPad mini, and 11-inch iPad Pro. Best Cyber Monday 2026 iPad Deals on Amazon Eddie Fu",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/11/best-black-friday-ipad-deals-2026/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Beats Headphones Are Up to 50% Off for Cyber Monday",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/11/beats-headphones-black-friday-deals-2026/",
+    "timestamp": "2026-11-30T14:50:46+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "The Beats Studio Pro and Beats Solo 4 are both available for half price. Beats Headphones Are Up to 50% Off for Cyber Monday Eddie Fu",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/11/beats-headphones-black-friday-deals-2026/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Journey closes farewell tour in S.F., but fans are ready for more: ‘We’ll see them at the Sphere’ - San Francisco Chronicle",
+    "src": "San Francisco Chronicle",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS0NxMm5JeVR3QnhtUlJhc3BsakROSXl6TktDSmRBbmdudDJSVlRZSGtkNE5mTk5GRGUxRE9ISUhSaTVQY1FaelJCVGs4R05lYnB4RVp2UkpueDhGOGVKY0s0ZGN5Vi15N19OYjkwNk5LUWx5WDZWZ0p2WERCelNUdWZIY1lMVVZwXy1nS3AybEF4UE1yQkdoV2QyS3Jta25EZkE?oc=5",
+    "timestamp": "2026-11-30T03:06:18+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Journey closes farewell tour in S.F., but fans are ready for more: ‘We’ll see them at the Sphere’ San Francisco Chronicle",
+    "category": "general",
+    "sources": [
+      {
+        "name": "San Francisco Chronicle",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS0NxMm5JeVR3QnhtUlJhc3BsakROSXl6TktDSmRBbmdudDJSVlRZSGtkNE5mTk5GRGUxRE9ISUhSaTVQY1FaelJCVGs4R05lYnB4RVp2UkpueDhGOGVKY0s0ZGN5Vi15N19OYjkwNk5LUWx5WDZWZ0p2WERCelNUdWZIY1lMVVZwXy1nS3AybEF4UE1yQkdoV2QyS3Jta25EZkE?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "b": "One Last Story, Contrast.",
+    "t": "Emergency Exit",
+    "g": "rock",
+    "fmt": "Single",
+    "lbl": "Alterportal",
+    "date": "30 Nov",
+    "isoDate": "2026-11-30",
+    "url": "https://alterportal.net/alternative/190980-one-last-story-contrast-emergency-exit-single-2026.html",
+    "d": "Modern Metal / Alternative Metal / Female & Male Vocal",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/alternative/190980-one-last-story-contrast-emergency-exit-single-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "b": "Infant Annihilator",
+    "t": "The Somnial Plunge into Cyclic Ebullition",
+    "g": "heavy",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "30 Nov",
+    "isoDate": "2026-11-30",
+    "url": "https://alterportal.net/2026_albums/190979-infant-annihilator-the-somnial-plunge-into-cyclic-ebullition-2026.html",
+    "d": "Стиль:",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/190979-infant-annihilator-the-somnial-plunge-into-cyclic-ebullition-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "title": "96 Bitter Beings To Celebrate 25 Years Of CKY’s “Infiltrate-Destroy-Rebuild” With U.S. & UK Shows",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/11/30/news/96-bitter-beings-to-celebrate-25-years-of-ckys-infiltrate-destroy-rebuild-with-u-s-uk-shows/",
+    "timestamp": "2026-11-30T18:35:09+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "The group are fronted by ex-CKY vocalist/guitarist Deron Miller. The post 96 Bitter Beings To Celebrate 25 Years Of CKY’s “Infiltrate-Destroy-Rebuild” With U.S. & UK Shows appeared first on Theprp.com .",
     "category": "metal",
     "sources": [
       {
-        "name": "Metal Planet Music",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdUJER3lraEdjVjRjNU81a2ZHdkJBTDdrRm81eHNjVXVrX2prejVnNS05b3I2Z296aWxfZnIySi1SdlM4Y0RqZ0cxTHpXYjlmdmJUdGlrZ1dWX1VVbDdYTUxhOEh2Y1pmRlpsSW5aOWJIU2lKcjM4aXlmWm9wLTcyWkxxRExLaUZqOTQ0?oc=5"
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/11/30/news/96-bitter-beings-to-celebrate-25-years-of-ckys-infiltrate-destroy-rebuild-with-u-s-uk-shows/"
       }
     ],
     "status": "official",
@@ -221,18 +411,897 @@
     "section": "news"
   },
   {
-    "title": "18 of the Biggest Emo Hits Ever from When We Were Young Festival Artists - SiriusXM",
-    "src": "SiriusXM",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90YWtIaFBoSlg5RmdrSkVNTEdyU3JxTWcxR21jRkZ4U09uUjhSdGtweWE0WklHdEV1Z1BYTnpTcUp0UmxWdzFGMDJMUXJWSmNPREdBOA?oc=5",
-    "timestamp": "2026-11-29T08:36:18+00:00",
-    "isoDate": "2026-11-29",
-    "date": "29 Nov",
-    "d": "18 of the Biggest Emo Hits Ever from When We Were Young Festival Artists SiriusXM",
+    "title": "Escape The Fate, The Word Alive, Eyes Set To Kill, The Haunt & Renesans North American Tour Announced",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/11/30/news/escape-the-fate-the-word-alive-eyes-set-to-kill-the-haunt-renesans-north-american-tour-announced/",
+    "timestamp": "2026-11-30T18:07:14+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Another last goodbye. The post Escape The Fate, The Word Alive, Eyes Set To Kill, The Haunt & Renesans North American Tour Announced appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/11/30/news/escape-the-fate-the-word-alive-eyes-set-to-kill-the-haunt-renesans-north-american-tour-announced/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Canadian Metal Powerhouse Wake Returns To Europe For 2027 Tour With New Music On The Way - That Eric Alper",
+    "src": "That Eric Alper",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVFMwRVBUMThVLTcyUjMwbmNfcEJMdDRJZzBDeTI2Y0hoaF9hN3ZHTncwV0tmVDB0Mks0bUNQOTJaZTlYNzFjd0RxRGlIS01ZSUREYkFtVE1ubkdUZnBVZGNlOHJ1Z3hDWGY0eFdRLXFkWExMVHZiZkpEUGJKTzF2ZGQ3aGRrb0MxYmRkNHIyamlPRjZ4SjFFcmJNendZY0otZlJYYTlTWGt1RC02ZmhDQURnZFJqdWpqWGVnTUV1T2VvZ2tPaXUtMWpn?oc=5",
+    "timestamp": "2026-11-30T17:53:57+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Canadian Metal Powerhouse Wake Returns To Europe For 2027 Tour With New Music On The Way That Eric Alper",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "That Eric Alper",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVFMwRVBUMThVLTcyUjMwbmNfcEJMdDRJZzBDeTI2Y0hoaF9hN3ZHTncwV0tmVDB0Mks0bUNQOTJaZTlYNzFjd0RxRGlIS01ZSUREYkFtVE1ubkdUZnBVZGNlOHJ1Z3hDWGY0eFdRLXFkWExMVHZiZkpEUGJKTzF2ZGQ3aGRrb0MxYmRkNHIyamlPRjZ4SjFFcmJNendZY0otZlJYYTlTWGt1RC02ZmhDQURnZFJqdWpqWGVnTUV1T2VvZ2tPaXUtMWpn?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "NAPALM DEATH Frontman MARK 'BARNEY' GREENWAY Slams Artificial Intelligence And Shares Advice for Young Hardcore and Grindcore Bands",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/napalm-death-frontman-mark-barney-greenway-slams-artificial-intelligence-and-shares-advice-for-young-hardcore-and-grindcore-bands",
+    "timestamp": "2026-11-30T17:49:13+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "NAPALM DEATH vocalist Mark \"Barney\" Greenway has voiced sharp skepticism toward artificial intelligence — warning that the technology threatens to sideline and erode human creativity — while offering grounded advice for younger hardcore and grindcore musicians navigating today's extreme music underg...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/napalm-death-frontman-mark-barney-greenway-slams-artificial-intelligence-and-shares-advice-for-young-hardcore-and-grindcore-bands"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Polyphia Release “CAN YOU FEEL IT” Live Video",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/11/30/news/polyphia-release-can-you-feel-it-live-video/",
+    "timestamp": "2026-11-30T17:43:48+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Filmed last night in Warsaw. The post Polyphia Release “CAN YOU FEEL IT” Live Video appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/11/30/news/polyphia-release-can-you-feel-it-live-video/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Face Yourself Seek Extras For New Music Video Shoot",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/11/30/news/face-yourself-seek-extras-for-new-music-video-shoot/",
+    "timestamp": "2026-11-30T17:22:39+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Taking place in New Jersey this weekend. The post Face Yourself Seek Extras For New Music Video Shoot appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/11/30/news/face-yourself-seek-extras-for-new-music-video-shoot/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "The 25 Best Metal Albums of 2026",
+    "src": "Metal Injection",
+    "url": "https://metalinjection.net/lists/best-metal-albums-2026",
+    "timestamp": "2026-11-30T17:13:27+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "What were the best metal albums of 2026? With the year coming to a close, we're looking back at the best albums released from January to now. This year, the […] The post The 25 Best Metal Albums of 2026 appeared first on Metal Injection .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://metalinjection.net/lists/best-metal-albums-2026"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "The Overlooked '80s Rock Band That Helped Pave The Way For Alternative Rock - Grunge",
+    "src": "Grunge",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObzNfOTFScmgtSDNaOHRKTExHdjdqaGFTNS02aWRkdUJySUpocUxheFFfOWg1RmRZQnhRYTI1RWs0MXhPQWlMajZCVXVsMlIxS1VseVFYcGQxSWVsbDE4bC1uYVFsTUFVWERDLUM1SEFxVXNERFhaVTBuZDREQ1RaQWpmT3NKRUtweGc?oc=5",
+    "timestamp": "2026-11-30T17:07:00+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "The Overlooked '80s Rock Band That Helped Pave The Way For Alternative Rock Grunge",
     "category": "core",
     "sources": [
       {
-        "name": "SiriusXM",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90YWtIaFBoSlg5RmdrSkVNTEdyU3JxTWcxR21jRkZ4U09uUjhSdGtweWE0WklHdEV1Z1BYTnpTcUp0UmxWdzFGMDJMUXJWSmNPREdBOA?oc=5"
+        "name": "Grunge",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObzNfOTFScmgtSDNaOHRKTExHdjdqaGFTNS02aWRkdUJySUpocUxheFFfOWg1RmRZQnhRYTI1RWs0MXhPQWlMajZCVXVsMlIxS1VseVFYcGQxSWVsbDE4bC1uYVFsTUFVWERDLUM1SEFxVXNERFhaVTBuZDREQ1RaQWpmT3NKRUtweGc?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Japanese Hardcore: The History, the Legends, and the Bands You Need to Know - No Echo",
+    "src": "No Echo",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kSmlSaTlxa0hGbkZDOFh6d0x3TjlnQUtYRG1xOHFXUU9jX01rY29xMkFxTTlIcDNEcWRXWVVja3FzQzRLRV9MZHdKanZ1a0kwRllEYkdhR0VFOTV2U3V2TWNFWHd5TGF2?oc=5",
+    "timestamp": "2026-11-30T16:58:02+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Japanese Hardcore: The History, the Legends, and the Bands You Need to Know No Echo",
+    "category": "core",
+    "sources": [
+      {
+        "name": "No Echo",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kSmlSaTlxa0hGbkZDOFh6d0x3TjlnQUtYRG1xOHFXUU9jX01rY29xMkFxTTlIcDNEcWRXWVVja3FzQzRLRV9MZHdKanZ1a0kwRllEYkdhR0VFOTV2U3V2TWNFWHd5TGF2?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Grand Theft Auto VI Soundtrack Makes History as First Video Game Album to Hit No. 1 on the Billboard 200",
+    "src": "Metal Injection",
+    "url": "https://metalinjection.net/news/grand-theft-auto-vi-soundtrack-makes-history-as-first-video-game-album-to-hit-no-1-on-the-billboard-200",
+    "timestamp": "2026-11-30T16:57:24+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "It may be easier to list off records that GTA VI hasn't broken. The post Grand Theft Auto VI Soundtrack Makes History as First Video Game Album to Hit No. 1 on the Billboard 200 appeared first on Metal Injection .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://metalinjection.net/news/grand-theft-auto-vi-soundtrack-makes-history-as-first-video-game-album-to-hit-no-1-on-the-billboard-200"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "medium",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Dry Kill Logic Announce Spring 2027 Midwestern Headlining Shows",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/11/30/news/dry-kill-logic-announce-spring-2027-midwestern-headlining-shows/",
+    "timestamp": "2026-11-30T16:52:45+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "A pair of dates with a tease for their new album plans. The post Dry Kill Logic Announce Spring 2027 Midwestern Headlining Shows appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/11/30/news/dry-kill-logic-announce-spring-2027-midwestern-headlining-shows/"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "medium",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Sumerian Records' Ash Avildsen Announces Anti-AI Music and Video Platform Coming 2027",
+    "src": "Metal Injection",
+    "url": "https://metalinjection.net/news/sumerian-records-ash-avildsen-announces-anti-ai-music-and-video-platform-coming-2027",
+    "timestamp": "2026-11-30T16:50:09+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "\"A place where the mantra is: NEVER SELL OUT.\" The post Sumerian Records' Ash Avildsen Announces Anti-AI Music and Video Platform Coming 2027 appeared first on Metal Injection .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://metalinjection.net/news/sumerian-records-ash-avildsen-announces-anti-ai-music-and-video-platform-coming-2027"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Ex-NIGHTWISH Bassist/Vocalist MARKO HIETALA Explains Why Finnish Metal Thrives, Reveals Plans For New Solo And TAROT Music",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/ex-nightwish-bassist-vocalist-marko-hietala-explains-why-finnish-metal-thrives-reveals-plans-for-new-solo-and-tarot-music",
+    "timestamp": "2026-11-30T16:46:10+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Former NIGHTWISH bassist and vocalist Marko Hietala has weighed in on the cultural and musical ingredients behind Finland's outsized heavy metal success, spotlighted newer Finnish acts that have caught his ear, and revealed plans to hit the studio in 2027 with both his solo group and his pioneering...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/ex-nightwish-bassist-vocalist-marko-hietala-explains-why-finnish-metal-thrives-reveals-plans-for-new-solo-and-tarot-music"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Nekrogoblikon’s 20th Anniversary Tour To Hit The UK & Ireland With Battlesnake & Guttural Slug Opening",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/11/30/news/nekrogoblikons-20th-anniversary-tour-to-hit-the-uk-ireland-with-battlesnake-guttural-slug-opening/",
+    "timestamp": "2026-11-30T16:42:10+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Launching in May. The post Nekrogoblikon’s 20th Anniversary Tour To Hit The UK & Ireland With Battlesnake & Guttural Slug Opening appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/11/30/news/nekrogoblikons-20th-anniversary-tour-to-hit-the-uk-ireland-with-battlesnake-guttural-slug-opening/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "The Smashing Pumpkins To Bring Their ‘The Rats In A Cage Tour’ To Europe And The UK In 2027",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/11/30/news/the-smashing-pumpkins-to-bring-their-the-rats-in-a-cage-tour-to-europe-and-the-uk-in-2027/",
+    "timestamp": "2026-11-30T16:30:48+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Celebrating \"Mellon Collie And The Infinite Sadness\" and more. The post The Smashing Pumpkins To Bring Their ‘The Rats In A Cage Tour’ To Europe And The UK In 2027 appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/11/30/news/the-smashing-pumpkins-to-bring-their-the-rats-in-a-cage-tour-to-europe-and-the-uk-in-2027/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Thy Art Is Murder Cancel 2027 European/UK Tour In Order To Focus On Their New Album",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/11/30/news/thy-art-is-murder-cancel-2027-european-uk-tour-in-order-to-focus-on-their-new-album/",
+    "timestamp": "2026-11-30T16:18:41+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "That trek had been booked for February. The post Thy Art Is Murder Cancel 2027 European/UK Tour In Order To Focus On Their New Album appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/11/30/news/thy-art-is-murder-cancel-2027-european-uk-tour-in-order-to-focus-on-their-new-album/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Sumerian Records Founder Ash Avildsen Reveals His New Anti-AI Music & Video Platform",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/11/30/news/sumerian-records-founder-ash-avildsen-reveals-his-new-anti-ai-music-video-platform/",
+    "timestamp": "2026-11-30T16:04:48+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "\"A music company that exploits tech. Not a tech company that exploits music.\" The post Sumerian Records Founder Ash Avildsen Reveals His New Anti-AI Music & Video Platform appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/11/30/news/sumerian-records-founder-ash-avildsen-reveals-his-new-anti-ai-music-video-platform/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Album Review: Crossed Out – 1990 – 1993 - New Noise Magazine",
+    "src": "New Noise Magazine",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LaWZRZXFWWS0yTTc1Q2VILUNYanlvZGg4Y3AzX2RRaGpvd0tZS3dvX2hPSDJWZ205S1QxcmRrRXJmS3hhdEloZjlkRHljQ3NZYm9XUm5rT21ZUXRhaHJYOG5TcHNaV0djZEttaksxTnZ6MXNSMlVCck1CZWI?oc=5",
+    "timestamp": "2026-11-30T16:00:53+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Album Review: Crossed Out – 1990 – 1993 New Noise Magazine",
+    "category": "core",
+    "sources": [
+      {
+        "name": "New Noise Magazine",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LaWZRZXFWWS0yTTc1Q2VILUNYanlvZGg4Y3AzX2RRaGpvd0tZS3dvX2hPSDJWZ205S1QxcmRrRXJmS3hhdEloZjlkRHljQ3NZYm9XUm5rT21ZUXRhaHJYOG5TcHNaV0djZEttaksxTnZ6MXNSMlVCck1CZWI?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "EPICA Celebrates 25 Years With Limited-Edition Vinyl Box Set 'Evolution'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/epica-celebrates-25-years-with-limited-edition-vinyl-box-set-evolution",
+    "timestamp": "2026-11-30T15:46:15+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Twenty-five years ago, Dutch symphonic metal titans EPICA embarked on a pioneering musical journey, steadily redefining the boundaries of heavy music. To honor a quarter-century of relentless artistry and international acclaim, the band is proud to announce \"Evolution\" — a deluxe 25th-anniversary vi...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/epica-celebrates-25-years-with-limited-edition-vinyl-box-set-evolution"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "See Pro-Shot Video Of SAVATAGE's Performance At 2026 ALCATRAZ Metal Festival",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/see-pro-shot-video-of-savatages-performance-at-2026-alcatraz-metal-festival",
+    "timestamp": "2026-11-30T15:21:51+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Progressive metal legends SAVATAGE performed at the Alcatraz metal festival in Kortrijk, Belgium, for the first time on Friday, August 7, 2026. Professionally filmed video of the band's concert can be seen below. Featured songs: 00:00 Intro 00:39 Dead Winter Dead 05:00 Jesus Saves 09:18 Hall Of The...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/see-pro-shot-video-of-savatages-performance-at-2026-alcatraz-metal-festival"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Suicide Silence Address Chris Garza's Departure: \"He Will Always Be a Brother to Us\"",
+    "src": "Metal Injection",
+    "url": "https://metalinjection.net/news/suicide-silence-address-chris-garzas-departure-he-will-always-be-a-brother-to-us",
+    "timestamp": "2026-11-30T15:02:45+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Suicide Silence say they don't have a larger update on the future of the band after the news broke of Garza's departure. The post Suicide Silence Address Chris Garza's Departure: \"He Will Always Be a Brother to Us\" appeared first on Metal Injection .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://metalinjection.net/news/suicide-silence-address-chris-garzas-departure-he-will-always-be-a-brother-to-us"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "DANGEROUS TOYS Singer JASON MCMASTER Once Again Rejects Claim That Grunge Killed 1980s Hard Rock",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/dangerous-toys-singer-jason-mcmaster-once-again-rejects-claim-that-grunge-killed-1980s-hard-rock",
+    "timestamp": "2026-11-30T14:55:16+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "DANGEROUS TOYS frontman Jason McMaster has once again pushed back against the long-standing narrative that Seattle's grunge explosion single-handedly wiped out late-1980s hard rock and glam metal — arguing instead that oversaturation and a wave of subpar bands caused the scene to implode from within...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/dangerous-toys-singer-jason-mcmaster-once-again-rejects-claim-that-grunge-killed-1980s-hard-rock"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Moshpit Mondays: New punk and metal to start the week (30 Nov 2026) - A Journal of Musical ThIngs",
+    "src": "A Journal of Musical ThIngs",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWXFFQVBPWHlpblU0Zk0wUExxOHRTREdkeGIxVmNwa0VCY0ZkNldrWGlKRmVGUzFjOHhaUGp6cGRYSEtQRlVibEFCSHJQMVVGVks5MEt2anFHMmd0bkVYU0RjTDJCMWIya3NKZWQyQVdIVTVTM0M5ek55UW9wTUo4aTBsSW9DMGl3REJnWE1FTkhlLU93Ty0zMWpGcGlqWGhjZk9ka3pXVnU?oc=5",
+    "timestamp": "2026-11-30T14:51:23+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Moshpit Mondays: New punk and metal to start the week (30 Nov 2026) A Journal of Musical ThIngs",
+    "category": "core",
+    "sources": [
+      {
+        "name": "A Journal of Musical ThIngs",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWXFFQVBPWHlpblU0Zk0wUExxOHRTREdkeGIxVmNwa0VCY0ZkNldrWGlKRmVGUzFjOHhaUGp6cGRYSEtQRlVibEFCSHJQMVVGVks5MEt2anFHMmd0bkVYU0RjTDJCMWIya3NKZWQyQVdIVTVTM0M5ek55UW9wTUo4aTBsSW9DMGl3REJnWE1FTkhlLU93Ty0zMWpGcGlqWGhjZk9ka3pXVnU?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Nordic Metal: The Bands That Put Norway, Sweden and Finland on the Map - DolphinsTalk",
+    "src": "DolphinsTalk",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb0k3RXF2VVBPbkgzM0wweGstZWx3aUFmaml6YXRaLUxpZ3MzREFpVUx1RWJmRjJYeXhTXzNNRDF0NS16cTl5NVA3cGNXMEM3enl4Umo5TGFkRDZRaGdveGx0NXV6X1pxYTh2QkhtMWFwMW9UWnlrVDF3bWxDblBmZ2FEUU9iMm5CVERDWDEzNDZQN19qakNqOEJHNGJuVEZycnNocQ?oc=5",
+    "timestamp": "2026-11-30T14:43:09+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Nordic Metal: The Bands That Put Norway, Sweden and Finland on the Map DolphinsTalk",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "DolphinsTalk",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb0k3RXF2VVBPbkgzM0wweGstZWx3aUFmaml6YXRaLUxpZ3MzREFpVUx1RWJmRjJYeXhTXzNNRDF0NS16cTl5NVA3cGNXMEM3enl4Umo5TGFkRDZRaGdveGx0NXV6X1pxYTh2QkhtMWFwMW9UWnlrVDF3bWxDblBmZ2FEUU9iMm5CVERDWDEzNDZQN19qakNqOEJHNGJuVEZycnNocQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Watch: INFECTIOUS GROOVES, Featuring ROBERT TRUJILLO And MIKE MUIR, Celebrates 35th Anniversary Of Debut Album With Los Angeles Concert",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/watch-infectious-grooves-featuring-robert-trujillo-and-mike-muir-celebrates-35th-anniversary-of-debut-album-with-los-angeles-concert",
+    "timestamp": "2026-11-30T14:17:57+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "INFECTIOUS GROOVES, the long-running outfit formed more than three decades ago by now-METALLICA bassist Robert Trujillo alongside Robert's then-SUICIDAL TENDENCIES bandmate Mike Muir, celebrated the 35th anniversary of its debut album, \"The Plague That Makes Your Booty Move... It's The Infectious Gr...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/watch-infectious-grooves-featuring-robert-trujillo-and-mike-muir-celebrates-35th-anniversary-of-debut-album-with-los-angeles-concert"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Ann Wilson Cancels Remaining 2026 Concerts After Serious Injury",
+    "src": "Loudwire",
+    "url": "https://loudwire.com/ann-wilson-cancels-concerts-broken-femur/",
+    "timestamp": "2026-11-30T14:00:08+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "It's the latest health setback for the Heart singer. Continue reading…",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://loudwire.com/ann-wilson-cancels-concerts-broken-femur/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Thy Art Is Murder cancel European tour in 2027 - Chaoszine",
+    "src": "Chaoszine",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Na3F3VklaYWtQaDJnWDhueVJvd3VRbkdhSFpUTi14b29GQy0tNGpxVE9lR3ZGbzY2N0oxUkhuMUduR3NGbkRnWU1lakJtSkJzSjFjNzltWXEtVzdVUEE0U21NNllhd2xGWjZDOFctWXBXdXExeHRCNA?oc=5",
+    "timestamp": "2026-11-30T13:34:41+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Thy Art Is Murder cancel European tour in 2027 Chaoszine",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Chaoszine",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Na3F3VklaYWtQaDJnWDhueVJvd3VRbkdhSFpUTi14b29GQy0tNGpxVE9lR3ZGbzY2N0oxUkhuMUduR3NGbkRnWU1lakJtSkJzSjFjNzltWXEtVzdVUEE0U21NNllhd2xGWjZDOFctWXBXdXExeHRCNA?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Little Angels announce Summer 2027 festival dates - Metal Planet Music",
+    "src": "Metal Planet Music",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNlJMMWxNdEQ4amMwajNSdG8wdTd1N2J0MEFSNHNwUUtlQWFJUEctN055Ni0yaUJBd1dXUHVNQXVNck9wUWd5ZlBIZ0VsekU2V3hScHB4ZkpZUThDcUtRVUpUa1VkYjNKMzQwWEhIR3Q1aDdJczFLWkhxXzNNNWpOWXhRUDJ6OVluWGJHcnoyczg?oc=5",
+    "timestamp": "2026-11-30T13:23:28+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Little Angels announce Summer 2027 festival dates Metal Planet Music",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Planet Music",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNlJMMWxNdEQ4amMwajNSdG8wdTd1N2J0MEFSNHNwUUtlQWFJUEctN055Ni0yaUJBd1dXUHVNQXVNck9wUWd5ZlBIZ0VsekU2V3hScHB4ZkpZUThDcUtRVUpUa1VkYjNKMzQwWEhIR3Q1aDdJczFLWkhxXzNNNWpOWXhRUDJ6OVluWGJHcnoyczg?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "The Best Album by 25 Huge Prog Rock Bands",
+    "src": "Loudwire",
+    "url": "https://loudwire.com/best-album-huge-prog-rock-bands/",
+    "timestamp": "2026-11-30T13:15:43+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Over two dozen masterpieces from the masters of prog rock! Continue reading…",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://loudwire.com/best-album-huge-prog-rock-bands/"
+      },
+      {
+        "name": "Loudwire",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZR2d4OU5Rc1d4QXZnSnVhMWVUZ2FYWmtzVV9NUzhCUW9laWcyODhlWEpmMmV5MUk2bTRjUWpZdVJkbmFyNnJBdmVlNEIwVWZGaUZfcHZxX0VubU5CaldvLVNqWQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "YNGWIE MALMSTEEN Rips His Former Singer MATS LEVÉN: 'He Stalks My Career For 30 Years Because He's Got No Hits On His Own'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/yngwie-malmsteen-rips-his-former-singer-mats-leven-he-stalks-my-career-for-30-years-because-hes-got-no-hits-on-his-own",
+    "timestamp": "2026-11-30T13:00:58+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Neoclassical guitar icon Yngwie Malmsteen has unleashed a blistering rebuttal to former vocalist Mats Levén after the Swedish singer claimed in a recent podcast interview that he wrote roughly \"a third\" of Malmsteen's 1997 studio album \"Facing The Animal\" without receiving official credit. Asked by...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/yngwie-malmsteen-rips-his-former-singer-mats-leven-he-stalks-my-career-for-30-years-because-hes-got-no-hits-on-his-own"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "The video games that proud metalheads appreciate - Metal Planet Music",
+    "src": "Metal Planet Music",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLU92Tk5EcFJKdER1Tkl3eldqQl9rSW9fUmZLeWNkcjRBOGQyb0d4Wkh3aVkxbHJJMFZRakJLQm04eE5UNkQ2aVZRdEdFNkpKN2FVYUEyOVNIc1hHQ0kwTlpjMkliVV9DYWxUZDM2ZDZmWkY2Q1E0b2Y0dTJuR2JtdW5Vdjl3Mm1BaW1odUg2dw?oc=5",
+    "timestamp": "2026-11-30T12:31:26+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "The video games that proud metalheads appreciate Metal Planet Music",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Planet Music",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLU92Tk5EcFJKdER1Tkl3eldqQl9rSW9fUmZLeWNkcjRBOGQyb0d4Wkh3aVkxbHJJMFZRakJLQm04eE5UNkQ2aVZRdEdFNkpKN2FVYUEyOVNIc1hHQ0kwTlpjMkliVV9DYWxUZDM2ZDZmWkY2Q1E0b2Y0dTJuR2JtdW5Vdjl3Mm1BaW1odUg2dw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "THE SMASHING PUMPKINS Announce European Leg Of 'The Rats In A Cage Tour' For May-June 2027",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/the-smashing-pumpkins-announce-european-leg-of-the-rats-in-a-cage-tour-for-may-june-2027",
+    "timestamp": "2026-11-30T12:28:57+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Grammy Award-winning rock band THE SMASHING PUMPKINS have announced the European leg of \"The Rats In A Cage Tour\", one of their most ambitious live shows yet, kicking off in May 2027 and running through June 2027. \"The Rats In A Cage Tour\" will feature the band playing two distinct sets during each...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/the-smashing-pumpkins-announce-european-leg-of-the-rats-in-a-cage-tour-for-may-june-2027"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Who (or what?) is Angine de Poitrine, one of this year's hottest concerts? - Star Tribune",
+    "src": "Star Tribune",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOWUxeFNYSFBnT3ExdXhxUjV3NEZaaGhkYnZ1OEpMekM3bFBYLXNGZmZzdDExbGZtWVZzdkQzU0JNYk9OLXo1dld1em1GblUtU25aOGJUWkptQUI1ZTl5RzlWd2RhWlJFRFZMd3VSMklPVjFWUFI4N1lrS0l2eG9lalpWZVhMNURlRV8tRm4tclJGVTBKNk1QOUpOTmZoN0w3d01zeF90NG5XU2g5REVVZUpDNzBMb1dob3IwM2RKZWxmTnd2?oc=5",
+    "timestamp": "2026-11-30T12:00:00+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Who (or what?) is Angine de Poitrine, one of this year's hottest concerts? Star Tribune",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Star Tribune",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOWUxeFNYSFBnT3ExdXhxUjV3NEZaaGhkYnZ1OEpMekM3bFBYLXNGZmZzdDExbGZtWVZzdkQzU0JNYk9OLXo1dld1em1GblUtU25aOGJUWkptQUI1ZTl5RzlWd2RhWlJFRFZMd3VSMklPVjFWUFI4N1lrS0l2eG9lalpWZVhMNURlRV8tRm4tclJGVTBKNk1QOUpOTmZoN0w3d01zeF90NG5XU2g5REVVZUpDNzBMb1dob3IwM2RKZWxmTnd2?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Scarborough Rocks 2027 Festival: Little Angels, Terrorvision And Wolfsbane On 29 August - All Music Magazine UK",
+    "src": "All Music Magazine UK",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd21LbVREOGJvamVOOWszZGQ0ZVgybWQ2elFQSnNhZk1XaTRGbVdfcUZhb0daTjNEWGFTM3o2OXFKZDljVnJSOGdzc1NHLWVrV242a0hid1VEaU05T1h0RnBaaWpyNTFvdHdYeHF0UTNtbEpibWxfV3R3RWd5dEZ1VXd1SldxSU1ycW1UQzlvdVZ3Vzc2TC1xOHNxenNjZWhkWU5PYTJjanhnUlRrdWlLSGpnYVcxRHRYOEJMd0JONDZlOU0?oc=5",
+    "timestamp": "2026-11-30T09:02:26+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Scarborough Rocks 2027 Festival: Little Angels, Terrorvision And Wolfsbane On 29 August All Music Magazine UK",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "All Music Magazine UK",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd21LbVREOGJvamVOOWszZGQ0ZVgybWQ2elFQSnNhZk1XaTRGbVdfcUZhb0daTjNEWGFTM3o2OXFKZDljVnJSOGdzc1NHLWVrV242a0hid1VEaU05T1h0RnBaaWpyNTFvdHdYeHF0UTNtbEpibWxfV3R3RWd5dEZ1VXd1SldxSU1ycW1UQzlvdVZ3Vzc2TC1xOHNxenNjZWhkWU5PYTJjanhnUlRrdWlLSGpnYVcxRHRYOEJMd0JONDZlOU0?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Matt Heafy Recalls Trivium Being Bullied By Ozzfest Crew After Refusing To Egg Iron Maiden - Metal Addicts",
+    "src": "Metal Addicts",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT2J6ZUdpOG1ZUlR3d3Vsc0hXSHFaZUNnemhLY2tETDdqeEdJMldNMjZUTEJucnJBLWtsaWdMalZPaVExdUlzRjhpdHYtcnI2c0RqRTJoVlZraEdCREcyUlhOS1Z3bVNfX2NWZ08xS3VfdVozRU4zVkR1VkFZUEVHOHJzdzhXMGxhcFI4TUJSQm1hRnpWbDBwNTdWSGcwekVza2lCV3NBN0RKRER1eldJU3Q2UlV6VGc?oc=5",
+    "timestamp": "2026-11-30T08:40:26+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Matt Heafy Recalls Trivium Being Bullied By Ozzfest Crew After Refusing To Egg Iron Maiden Metal Addicts",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Addicts",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT2J6ZUdpOG1ZUlR3d3Vsc0hXSHFaZUNnemhLY2tETDdqeEdJMldNMjZUTEJucnJBLWtsaWdMalZPaVExdUlzRjhpdHYtcnI2c0RqRTJoVlZraEdCREcyUlhOS1Z3bVNfX2NWZ08xS3VfdVozRU4zVkR1VkFZUEVHOHJzdzhXMGxhcFI4TUJSQm1hRnpWbDBwNTdWSGcwekVza2lCV3NBN0RKRER1eldJU3Q2UlV6VGc?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "HEART Legend ANN WILSON Cancels Australian Shows After Breaking Femur",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/heart-legend-ann-wilson-cancels-australian-shows-after-breaking-femur",
+    "timestamp": "2026-11-30T06:38:49+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Rock And Roll Hall Of Fame legend and HEART frontwoman Ann Wilson has canceled her remaining Australian concert appearances after breaking her femur in Sydney on Monday, November 30. The injury — for which the 76-year-old vocalist is currently receiving immediate medical care — forced the abrupt can...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/heart-legend-ann-wilson-cancels-australian-shows-after-breaking-femur"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Negative Approach announces 2027 European tour dates - KarloBag.eu",
+    "src": "KarloBag.eu",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSkl0QWFEU0NtNnZBZHA0RWJSa1NXWVlMdmJSZUlLVFltSGdIQjlyMmM1TkRoMGdQdnVtRlBhVnExZHZHQmk0TEItekNTZXpONDNyMkRLVUNnZFFRb2Z0bE9FenRRY2FvZlFwZGhFR2JwRURKcXV6aEFFTm1TUm5ZUVEya2RKSzB1UFJSZHFrazZKX1dUUmVKWjQydkdlM0RSV3AtOTFZWXpJaU9ia0FyZDBYa3NKZw?oc=5",
+    "timestamp": "2026-11-30T05:41:36+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Negative Approach announces 2027 European tour dates KarloBag.eu",
+    "category": "core",
+    "sources": [
+      {
+        "name": "KarloBag.eu",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSkl0QWFEU0NtNnZBZHA0RWJSa1NXWVlMdmJSZUlLVFltSGdIQjlyMmM1TkRoMGdQdnVtRlBhVnExZHZHQmk0TEItekNTZXpONDNyMkRLVUNnZFFRb2Z0bE9FenRRY2FvZlFwZGhFR2JwRURKcXV6aEFFTm1TUm5ZUVEya2RKSzB1UFJSZHFrazZKX1dUUmVKWjQydkdlM0RSV3AtOTFZWXpJaU9ia0FyZDBYa3NKZw?oc=5"
       }
     ],
     "status": "official",
@@ -246,18 +1315,1193 @@
     "section": "core"
   },
   {
-    "title": "The Apple Watch Series 12 Is $100 Off for Cyber Monday",
+    "title": "Woman Jon Bon Jovi Saved From Jumping Off A Bridge Reveals What He Said To Her",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2523370/woman-jon-bon-jovi-saved-from-jumping-off-a-bridge-reveals-what-he-said-to-her/news/",
+    "timestamp": "2026-11-30T18:40:59+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "The post Woman Jon Bon Jovi Saved From Jumping Off A Bridge Reveals What He Said To Her appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2523370/woman-jon-bon-jovi-saved-from-jumping-off-a-bridge-reveals-what-he-said-to-her/news/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Roger Waters Says “Zionist” Eagles Manager Blocked His Sphere Residency",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2523367/roger-waters-says-zionist-eagles-manager-blocked-his-sphere-residency/news/",
+    "timestamp": "2026-11-30T18:33:14+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "The post Roger Waters Says “Zionist” Eagles Manager Blocked His Sphere Residency appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2523367/roger-waters-says-zionist-eagles-manager-blocked-his-sphere-residency/news/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Mike Love’s Cause of Death Due to Cardiac Arrest",
     "src": "Consequence",
-    "url": "https://consequence.net/2026/11/apple-watch-series-12-black-friday-amazon-deal/",
-    "timestamp": "2026-11-29T15:02:26+00:00",
-    "isoDate": "2026-11-29",
-    "date": "29 Nov",
-    "d": "The new flagship features faster Siri AI alongside more frequent and accurate measurement of health metrics. The Apple Watch Series 12 Is $100 Off for Cyber Monday Eddie Fu",
+    "url": "https://consequence.net/2026/11/mike-loves-cause-of-death-due-to-cardiac-arrest/",
+    "timestamp": "2026-11-30T18:20:21+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "The Beach Boys' co-founding member died of cardiac arrest. Mike Love’s Cause of Death Due to Cardiac Arrest Alex Young",
     "category": "general",
     "sources": [
       {
         "name": "Consequence",
-        "url": "https://consequence.net/2026/11/apple-watch-series-12-black-friday-amazon-deal/"
+        "url": "https://consequence.net/2026/11/mike-loves-cause-of-death-due-to-cardiac-arrest/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Rumor Is Making Its Mark On More Than 100 Miami Art Week Events - Complex",
+    "src": "Complex",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xWVRjTjVjVy1NZllYYW14S3FSTGQ2ejBJdERCRUhFTDhheU1hb2s2anNCdXM0a0FxV1ZZcWVYUTFNU0NRTWtTcF9IVWxtR0hJSTY2bTlzeFpSWjBKOFk3ZlF1U2Q3dFRPN3FkaGhpeS0tQQ?oc=5",
+    "timestamp": "2026-11-30T18:20:12+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Rumor Is Making Its Mark On More Than 100 Miami Art Week Events Complex",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Complex",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xWVRjTjVjVy1NZllYYW14S3FSTGQ2ejBJdERCRUhFTDhheU1hb2s2anNCdXM0a0FxV1ZZcWVYUTFNU0NRTWtTcF9IVWxtR0hJSTY2bTlzeFpSWjBKOFk3ZlF1U2Q3dFRPN3FkaGhpeS0tQQ?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Mining Metal: Architect of Seth, Assumption, Calvary, Daemogog, Disembody, Ergot, Golgothan Remains, Pharoah Overlord, Veins Like Vines",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/11/mining-metal-november-2026/",
+    "timestamp": "2026-11-30T18:00:15+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Highlighting standout underground metal releases each month. Mining Metal: Architect of Seth, Assumption, Calvary, Daemogog, Disembody, Ergot, Golgothan Remains, Pharoah Overlord, Veins Like Vines Langdon Hickman and Colin Dempsey",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/11/mining-metal-november-2026/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "LEGO’s Cyber Monday Sale Will Let You Build the Best Christmas Decorations for Up to 30% Off",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/11/lego-cyber-monday-christmas-decorations/",
+    "timestamp": "2026-11-30T17:50:34+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Buddy the Elf, Up-Scaled Santa and Mrs. Claus, and even the Gingerbread AT-AT Walker are all on sale today only. LEGO’s Cyber Monday Sale Will Let You Build the Best Christmas Decorations for Up to 30% Off Ben Kaye",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/11/lego-cyber-monday-christmas-decorations/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Angie Martinez Shares Explosive Tupac Interview Shelved 30 Years Ago",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2523319/angie-martinez-shares-explosive-tupac-interview-shelved-30-years-ago/news/",
+    "timestamp": "2026-11-30T17:49:24+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "The post Angie Martinez Shares Explosive Tupac Interview Shelved 30 Years Ago appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2523319/angie-martinez-shares-explosive-tupac-interview-shelved-30-years-ago/news/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Cardi B Confirms Plans for Another Tour & New Music in 2027: ‘You Guys Been Asking for It’ - Billboard",
+    "src": "Billboard",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQODJycHM3aVo4RDBEdVBjTTZ2ald5eHIwV2ExaWJGam5mNVdrNVpaVlQ0d19uLXRuT3RmbG9xOGI1LWxKOUVsVktfemtIRXRmcGlVLTJtdE5BQzN1NnhIMWZNdDdadFNtX3U2MmJqWEVRcVRtck51cVJ3ZWh1M0xzNWNjSFVXNXdXYWc?oc=5",
+    "timestamp": "2026-11-30T17:45:46+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Cardi B Confirms Plans for Another Tour & New Music in 2027: ‘You Guys Been Asking for It’ Billboard",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Billboard",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQODJycHM3aVo4RDBEdVBjTTZ2ald5eHIwV2ExaWJGam5mNVdrNVpaVlQ0d19uLXRuT3RmbG9xOGI1LWxKOUVsVktfemtIRXRmcGlVLTJtdE5BQzN1NnhIMWZNdDdadFNtX3U2MmJqWEVRcVRtck51cVJ3ZWh1M0xzNWNjSFVXNXdXYWc?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Maynard James Keenan Inducted Into Mason County Sports Hall of Fame",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/11/maynard-james-keenan-mason-county-sports-hall-of-fame/",
+    "timestamp": "2026-11-30T17:35:30+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "His induction comes as part in the 1979 Mason County Central wrestling team coached by his father Mike Keenan. Maynard James Keenan Inducted Into Mason County Sports Hall of Fame Langdon Hickman",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/11/maynard-james-keenan-mason-county-sports-hall-of-fame/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "On The Girl Of Your Dreams, Ashe Finds Herself In Fantasy",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2523237/on-the-girl-of-your-dreams-ashe-finds-herself-in-fantasy/columns/chained-to-the-rhythm/",
+    "timestamp": "2026-11-30T17:23:50+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "As long as there is access to older music, there will be artists who make vintage-repro versions of it. And one specific subset seems to fascinate each generation anew: artists who recreate the starstruck, moon-eyed love songs of the good old days, but with the lyrics given a spit-shine of arch irony and scrubbed of an",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2523237/on-the-girl-of-your-dreams-ashe-finds-herself-in-fantasy/columns/chained-to-the-rhythm/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Ryan Gosling Is Definitely Doing Star Wars Shit in Star Wars: Starfighter Trailer: Watch",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/11/star-wars-starfighter-trailer-ryan-gosling/",
+    "timestamp": "2026-11-30T17:15:14+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Shawn Levy's new Star Wars film flies into theaters on May 28th, 2027. Ryan Gosling Is Definitely Doing Star Wars Shit in Star Wars: Starfighter Trailer: Watch Liz Shannon Miller",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/11/star-wars-starfighter-trailer-ryan-gosling/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Chuquimamani-Condori Shares New Song “Sartayaña Salay”",
+    "src": "Pitchfork",
+    "url": "https://pitchfork.com/story/chuquimamani-condori-shares-new-song-sartayana-salay/",
+    "timestamp": "2026-11-30T17:10:50+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Pitchfork",
+        "url": "https://pitchfork.com/story/chuquimamani-condori-shares-new-song-sartayana-salay/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Avenged Sevenfold Announce 2027 Latin American Tour Featuring Several Live Debuts",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/11/avenged-sevenfold-announce-2027-latin-america-tour/",
+    "timestamp": "2026-11-30T17:04:59+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "The five newly announced concerts complement the band's upcoming appearances at Estéreo Picnic and Tecate Pa'l Norte. Avenged Sevenfold Announce 2027 Latin American Tour Featuring Several Live Debuts Pedro Camacho",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/11/avenged-sevenfold-announce-2027-latin-america-tour/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Founding Guitarist Chris Garza Exits Suicide Silence",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/11/founding-guitarist-chris-garza-exits-suicide-silence/",
+    "timestamp": "2026-11-30T17:03:40+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Garza was the sole remaining original member of the band and had spent 24 years with the deathcore pioneers. Founding Guitarist Chris Garza Exits Suicide Silence Langdon Hickman",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/11/founding-guitarist-chris-garza-exits-suicide-silence/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Ariana Grande Announces Eternal Sunshine Live Album",
+    "src": "Pitchfork",
+    "url": "https://pitchfork.com/story/ariana-grande-announces-eternal-sunshine-tour-album/",
+    "timestamp": "2026-11-30T16:58:39+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Pitchfork",
+        "url": "https://pitchfork.com/story/ariana-grande-announces-eternal-sunshine-tour-album/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Loose Leash Announce Debut Album Year One: Hear “Hidden Hand”",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2523300/loose-leash-announce-debut-album-year-one-hear-hidden-hand/music/",
+    "timestamp": "2026-11-30T16:54:22+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "The post Loose Leash Announce Debut Album <em>Year One</em>: Hear “Hidden Hand” appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2523300/loose-leash-announce-debut-album-year-one-hear-hidden-hand/music/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Ye & Bianca Censori Reportedly Plan To Renew Their Vows - 102.7 KIIS-FM",
+    "src": "102.7 KIIS-FM",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRkpDMWFtdEM0WmpxakJmaU5rbHo2Z01Hc0hteUthQkktUmxaMWg4WlBLaERrUEt1dmY1aTBsbjRnZ2Z6RmE2RkVaSUhpcWNMZmRKeGxVSDBOV2FOeF9iM3M3OWYzX2VFTzZwR1NVRzZlTnBXMUhPenhKRWNwX2FmZDNMdFBTOEF1dHBmVEEtSXhfUDc1Z2RSR0hpQWlJd0lo?oc=5",
+    "timestamp": "2026-11-30T16:47:00+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Ye & Bianca Censori Reportedly Plan To Renew Their Vows 102.7 KIIS-FM",
+    "category": "general",
+    "sources": [
+      {
+        "name": "102.7 KIIS-FM",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRkpDMWFtdEM0WmpxakJmaU5rbHo2Z01Hc0hteUthQkktUmxaMWg4WlBLaERrUEt1dmY1aTBsbjRnZ2Z6RmE2RkVaSUhpcWNMZmRKeGxVSDBOV2FOeF9iM3M3OWYzX2VFTzZwR1NVRzZlTnBXMUhPenhKRWNwX2FmZDNMdFBTOEF1dHBmVEEtSXhfUDc1Z2RSR0hpQWlJd0lo?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Lancey Foux Confirms Massive International Tour - Clash Magazine",
+    "src": "Clash Magazine",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY2wyc1dVd0tYMVB3WVVRQWhrcVZmU1BVX0cyV0dXX1l6NjJrd2pDazRidklMOHh4WFJVZ3pvNmtqY3JyWFFkQ1RHYmtOZm1jUzh4TlZXbmxkTnQxVWJYWHFLQWM0Q2p2QXlqSWdHYjVWM2syLWtQQk9YbHY0NDJNUHlKVWRQczQ?oc=5",
+    "timestamp": "2026-11-30T16:44:56+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Lancey Foux Confirms Massive International Tour Clash Magazine",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Clash Magazine",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY2wyc1dVd0tYMVB3WVVRQWhrcVZmU1BVX0cyV0dXX1l6NjJrd2pDazRidklMOHh4WFJVZ3pvNmtqY3JyWFFkQ1RHYmtOZm1jUzh4TlZXbmxkTnQxVWJYWHFLQWM0Q2p2QXlqSWdHYjVWM2syLWtQQk9YbHY0NDJNUHlKVWRQczQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Julia Jacklin Covers Lankum At Other Voices Dingle 2026",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2523240/julia-jacklin-covers-lankum-at-other-voices-dingle-2026/news/",
+    "timestamp": "2026-11-30T16:26:34+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "The post Julia Jacklin Covers Lankum At Other Voices Dingle 2026 appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2523240/julia-jacklin-covers-lankum-at-other-voices-dingle-2026/news/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Avengers: Doomsday Reveals Apparent MF DOOM Tribute",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2523287/avengers-doomsday-reveals-apparent-mf-doom-tribute/news/",
+    "timestamp": "2026-11-30T16:22:30+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "The post <em>Avengers: Doomsday</em> Reveals Apparent MF DOOM Tribute appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2523287/avengers-doomsday-reveals-apparent-mf-doom-tribute/news/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Fontaines D.C. cap off 2026 ‘Dopamine Chamber’ arena tour at The O2 in London",
+    "src": "NME",
+    "url": "https://www.nme.com/news/music/fontaines-d-c-london-o2-arena-photos-footage-setlist-3977308",
+    "timestamp": "2026-11-30T16:14:50+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "See photos, footage and more from the epic show – which also included a sing-along of 'Happy Birthday' to Grian Chatten's mum The post Fontaines D.C. cap off 2026 ‘Dopamine Chamber’ arena tour at The O2 in London appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/music/fontaines-d-c-london-o2-arena-photos-footage-setlist-3977308"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "The Pogues’ icon Shane MacGowan remembered on third anniversary of death: “A magnificent human being, with a heart that reached out to the lost”",
+    "src": "NME",
+    "url": "https://www.nme.com/news/music/the-pogues-shane-macgowan-remembered-third-anniversary-of-death-a-magnificent-human-being-3977314",
+    "timestamp": "2026-11-30T16:12:27+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "“Words can sound so hollow, Shane’s words never did and never will” The post The Pogues’ icon Shane MacGowan remembered on third anniversary of death: “A magnificent human being, with a heart that reached out to the lost” appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/music/the-pogues-shane-macgowan-remembered-third-anniversary-of-death-a-magnificent-human-being-3977314"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Peter Hook Expands Latin American Tour Celebrating Joy Division with Argentina and Chile Shows",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/11/peter-hook-latin-america-tour-chile-argentina/",
+    "timestamp": "2026-11-30T15:54:39+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "The founding bassist and his newest band will revisit the two albums that helped define post-punk: Unknown Pleasures and Closer. Peter Hook Expands Latin American Tour Celebrating Joy Division with Argentina and Chile Shows Pedro Camacho",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/11/peter-hook-latin-america-tour-chile-argentina/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Roger Waters Claims David Gilmour Has “Never Written Anything in His Life”",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/11/roger-waters-david-gilmour-never-written-anything/",
+    "timestamp": "2026-11-30T15:48:08+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Waters also downplayed Gilmour's iconic guitar solo on \"Comfortably Numb.\" Roger Waters Claims David Gilmour Has “Never Written Anything in His Life” Spencer Kaufman",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/11/roger-waters-david-gilmour-never-written-anything/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Rihanna Speaks For The First Time About Shooting At Her House",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2523239/rihanna-speaks-for-the-first-time-about-shooting-at-her-house/news/",
+    "timestamp": "2026-11-30T15:34:36+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "The post Rihanna Speaks For The First Time About Shooting At Her House appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2523239/rihanna-speaks-for-the-first-time-about-shooting-at-her-house/news/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Harry Styles Concertgoer Plummets From Balcony While Posing For Photos",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2523248/harry-styles-concertgoer-plummets-from-balcony-while-posing-for-photos/news/",
+    "timestamp": "2026-11-30T15:29:48+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "The post Harry Styles Concertgoer Plummets From Balcony While Posing For Photos appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2523248/harry-styles-concertgoer-plummets-from-balcony-while-posing-for-photos/news/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Melodic Music Monday: November 30 - MELODIC Magazine",
+    "src": "MELODIC Magazine",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaG9MTHFuUXJhZDFUM0hkbVgtaHl5SmtlVWkyYTd0OERucXhWeUxrb0hGRVA3UzVLMzUtTzB3YWdWekRMUVR0N2g3bzQ4U25yZ2FhX0VvMHV6bkprN296SHhlTGRkWnRrNFZHUGFxZWN1NG5qU2lZaDJGN0JvaXBiZUZwbmVYLVdLN0xxeVVXSQ?oc=5",
+    "timestamp": "2026-11-30T15:14:39+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Melodic Music Monday: November 30 MELODIC Magazine",
+    "category": "general",
+    "sources": [
+      {
+        "name": "MELODIC Magazine",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaG9MTHFuUXJhZDFUM0hkbVgtaHl5SmtlVWkyYTd0OERucXhWeUxrb0hGRVA3UzVLMzUtTzB3YWdWekRMUVR0N2g3bzQ4U25yZ2FhX0VvMHV6bkprN296SHhlTGRkWnRrNFZHUGFxZWN1NG5qU2lZaDJGN0JvaXBiZUZwbmVYLVdLN0xxeVVXSQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Twenty One Pilots to release live concert album on December 11 - MELODIC Magazine",
+    "src": "MELODIC Magazine",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeFRpYjR0b0o3dGhiemhZVlJlUFN1VWFRQWRQakEtOWhlRmdYWml4cURNdDhMazZqc0pzaW5lT2hXTW83bzVnc3NXLUhUbzAxS3FmNVIwSDlydFRqUl9reHBodS1HenBudVVDSmx0M1lNODE1SWs1aW9UODRHR25BeVFGVGZSSXRmc2cxd1ctOHNwMEZGTjFfbGhCaGdyYVpXZkl0RmhwTEhMbVgzRlUyUndqMHViUQ?oc=5",
+    "timestamp": "2026-11-30T15:14:39+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Twenty One Pilots to release live concert album on December 11 MELODIC Magazine",
+    "category": "general",
+    "sources": [
+      {
+        "name": "MELODIC Magazine",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeFRpYjR0b0o3dGhiemhZVlJlUFN1VWFRQWRQakEtOWhlRmdYWml4cURNdDhMazZqc0pzaW5lT2hXTW83bzVnc3NXLUhUbzAxS3FmNVIwSDlydFRqUl9reHBodS1HenBudVVDSmx0M1lNODE1SWs1aW9UODRHR25BeVFGVGZSSXRmc2cxd1ctOHNwMEZGTjFfbGhCaGdyYVpXZkl0RmhwTEhMbVgzRlUyUndqMHViUQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Be Thankful for This Marching Band Absolutely Nailing Sufjan Stevens’ “Chicago” at Macy’s Thanksgiving Day Parade",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/11/sufjan-stevens-chicago-marching-band-watch/",
+    "timestamp": "2026-11-30T15:00:39+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "If your fridge is full of leftovers, this is the perfect antidote to tryptophan. Be Thankful for This Marching Band Absolutely Nailing Sufjan Stevens’ “Chicago” at Macy’s Thanksgiving Day Parade Wren Graves",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/11/sufjan-stevens-chicago-marching-band-watch/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "GTA VI Becomes First Game Soundtrack To Top Album Chart",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2523231/gta-vi-becomes-first-game-soundtrack-to-top-album-chart/news/",
+    "timestamp": "2026-11-30T14:59:00+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "The post <em>GTA VI</em> Becomes First Game Soundtrack To Top Album Chart appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2523231/gta-vi-becomes-first-game-soundtrack-to-top-album-chart/news/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Heart’s Ann Wilson Breaks Her Leg in Australia, Cancels Shows",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/11/heart-ann-wilson-breaks-leg-cancels-shows/",
+    "timestamp": "2026-11-30T14:50:04+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "The legendary vocalist broke her femur while on tour Down Under Heart’s Ann Wilson Breaks Her Leg in Australia, Cancels Shows Spencer Kaufman",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/11/heart-ann-wilson-breaks-leg-cancels-shows/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "VIDEO INTERVIEW: John Berry Bringing 30th Anniversary Christmas Tour to Rockmart Dec. 16 - Coosa Valley News",
+    "src": "Coosa Valley News",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTldlOVNjN3dqS0puOWZIRTNTeHlaWnFyZ01teDYwM25taDJZelgxUjhYWGpXYkxmd25QMktXUF9qNHcxVzJJdVNBak0yRlhkNnRXMFJ5RlctZVFIRE1Ec3dZS3V5ZkotQk1GYWhWSlhvb244ZzRiRWNqSjRnb3NRM1ZoNEp4c0M0T2VjNzFVZmo2dmZ1akd4NVdhRnB5TVpwUElpVVo5QjVyaV9rU3VJMjMydw?oc=5",
+    "timestamp": "2026-11-30T14:46:21+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "VIDEO INTERVIEW: John Berry Bringing 30th Anniversary Christmas Tour to Rockmart Dec. 16 Coosa Valley News",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Coosa Valley News",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTldlOVNjN3dqS0puOWZIRTNTeHlaWnFyZ01teDYwM25taDJZelgxUjhYWGpXYkxmd25QMktXUF9qNHcxVzJJdVNBak0yRlhkNnRXMFJ5RlctZVFIRE1Ec3dZS3V5ZkotQk1GYWhWSlhvb244ZzRiRWNqSjRnb3NRM1ZoNEp4c0M0T2VjNzFVZmo2dmZ1akd4NVdhRnB5TVpwUElpVVo5QjVyaV9rU3VJMjMydw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Queens of the Stone Age Expand 2027 South American Tour with Colombia and Brazil Shows",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/11/queens-of-the-stone-age-colombia-brasil-2027/",
+    "timestamp": "2026-11-30T14:39:26+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "The new dates expand a South American itinerary previously centered on festival appearances. Queens of the Stone Age Expand 2027 South American Tour with Colombia and Brazil Shows Pedro Camacho",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/11/queens-of-the-stone-age-colombia-brasil-2027/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Artificial Brain Are Human, All Too Human",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2522270/artificial-brain-are-human-all-too-human/columns/breaking-the-oath/",
+    "timestamp": "2026-11-30T14:38:35+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Artificial Brain put out their first demo in 2011, less than a year after the artificial intelligence research lab DeepMind began operations in the UK, five years before Sam Altman and Elon Musk founded OpenAI, and a full decade before Dario Amodei split with OpenAI to launch Anthropic. Back then, the notion of an actu",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2522270/artificial-brain-are-human-all-too-human/columns/breaking-the-oath/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "This Day in Music History: Nov. 30, From ‘The Wall’ to ‘Thriller’ - RiverBender.com",
+    "src": "RiverBender.com",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTjdPeG0xQmUyd2JPRHJvNE1jRkZHWUNqdXZDeGZ4dU9hSjU2RER6YXl5WHc4QjVENHVMX2FxeGwyWUlRaTR2YnRJWV8wV3JBdThMT0pJSkZDYzAxSFdhUGlreEdBcGhoanJsbFoyWXY5Z19SQkU1YzNuczdOM0hRWm1jdlJTWjIxZllEMnBZVm5MNGdtdmtDa25HOWh3bjRvR2xOTG03RmgwRUdLMGc?oc=5",
+    "timestamp": "2026-11-30T14:31:49+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "This Day in Music History: Nov. 30, From ‘The Wall’ to ‘Thriller’ RiverBender.com",
+    "category": "general",
+    "sources": [
+      {
+        "name": "RiverBender.com",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTjdPeG0xQmUyd2JPRHJvNE1jRkZHWUNqdXZDeGZ4dU9hSjU2RER6YXl5WHc4QjVENHVMX2FxeGwyWUlRaTR2YnRJWV8wV3JBdThMT0pJSkZDYzAxSFdhUGlreEdBcGhoanJsbFoyWXY5Z19SQkU1YzNuczdOM0hRWm1jdlJTWjIxZllEMnBZVm5MNGdtdmtDa25HOWh3bjRvR2xOTG03RmgwRUdLMGc?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "The Alternative Number Ones: Semisonic’s “Closing Time”",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2520401/the-alternative-number-ones-semisonics-closing-time/columns/the-alternative-number-ones/",
+    "timestamp": "2026-11-30T14:05:21+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "In The Alternative Number Ones, I’m reviewing every #1 single in the history of the Billboard Modern Rock Tracks/Alternative Songs, starting with the moment that the chart launched in 1988. This column is a companion piece to The Number Ones . The column is now biweekly, alternating with The Number Ones on Mondays. Wha",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2520401/the-alternative-number-ones-semisonics-closing-time/columns/the-alternative-number-ones/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Smashing Pumpkins announce huge ‘Rats In A Cage’ 2027 UK European tour celebrating ‘Mellon Collie And The Infinite Sadness’",
+    "src": "NME",
+    "url": "https://www.nme.com/news/music/smashing-pumpkins-announce-huge-rats-in-a-cage-2027-uk-european-tour-celebrating-mellon-collie-and-the-infinite-sadness-3977301",
+    "timestamp": "2026-11-30T13:46:32+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "\"Finally the stars have aligned, and exactly on the terms I'd set” The post Smashing Pumpkins announce huge ‘Rats In A Cage’ 2027 UK European tour celebrating ‘Mellon Collie And The Infinite Sadness’ appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/music/smashing-pumpkins-announce-huge-rats-in-a-cage-2027-uk-european-tour-celebrating-mellon-collie-and-the-infinite-sadness-3977301"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Woman hospitalised after falling from balcony while posing for photo at Harry Styles gig",
+    "src": "NME",
+    "url": "https://www.nme.com/news/music/woman-hospitalised-after-falling-from-balcony-while-posing-for-photo-at-harry-styles-gig-3977298",
+    "timestamp": "2026-11-30T13:41:53+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "One person at the show claimed that people were “nearly vomiting and collapsing from what they witnessed” The post Woman hospitalised after falling from balcony while posing for photo at Harry Styles gig appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/music/woman-hospitalised-after-falling-from-balcony-while-posing-for-photo-at-harry-styles-gig-3977298"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Cardi B Doubles Down on New Music and a Tour in 2027 - The Source Magazine",
+    "src": "The Source Magazine",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSHN1WFF5SG10RGRIaENpdXZHRk5yS1g4RlFMOG1YU0plYUVISmFLMzlhYUk3WEkzZ1UyUUdTTk1jS2VqNGNFUHJDcU9aaFhqQXVYT3ZydG50OHJlaXR4VXZxUnJfQi1keHY3Z1ZKbXdTc0ExOURxcU9ubjBzb0VWa21xbkpraTZ2LU5uTmxNQQ?oc=5",
+    "timestamp": "2026-11-30T12:50:27+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Cardi B Doubles Down on New Music and a Tour in 2027 The Source Magazine",
+    "category": "general",
+    "sources": [
+      {
+        "name": "The Source Magazine",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSHN1WFF5SG10RGRIaENpdXZHRk5yS1g4RlFMOG1YU0plYUVISmFLMzlhYUk3WEkzZ1UyUUdTTk1jS2VqNGNFUHJDcU9aaFhqQXVYT3ZydG50OHJlaXR4VXZxUnJfQi1keHY3Z1ZKbXdTc0ExOURxcU9ubjBzb0VWa21xbkpraTZ2LU5uTmxNQQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Carly Rae Jepsen reacts to ‘GTA 6’ “plot twist” ‘Run Away With Me’ revival",
+    "src": "NME",
+    "url": "https://www.nme.com/news/gaming-news/carly-rae-jepsen-run-away-with-me-grand-theft-auto-6-revival-interview-3977295",
+    "timestamp": "2026-11-30T12:25:37+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "The song has reached a new peak in the UK Top 40 following its needle drop in the game The post Carly Rae Jepsen reacts to ‘GTA 6’ “plot twist” ‘Run Away With Me’ revival appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/gaming-news/carly-rae-jepsen-run-away-with-me-grand-theft-auto-6-revival-interview-3977295"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Kelly Osbourne speaks out on “cruel” backlash to weight loss, and how relationship with former Slipknot member Sid Wilson “wasn’t healthy”",
+    "src": "NME",
+    "url": "https://www.nme.com/news/music/kelly-osbourne-speaks-out-on-cruel-backlash-to-weight-loss-and-how-relationship-with-former-slipknot-member-sid-wilson-wasnt-healthy-3977291",
+    "timestamp": "2026-11-30T12:12:55+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "“I’ve never been treated so cruelly in my life,” she said, adding that the comments came “at a time when I was dead inside” The post Kelly Osbourne speaks out on “cruel” backlash to weight loss, and how relationship with former Slipknot member Sid Wilson “wasn’t healthy” appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/music/kelly-osbourne-speaks-out-on-cruel-backlash-to-weight-loss-and-how-relationship-with-former-slipknot-member-sid-wilson-wasnt-healthy-3977291"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Stonebwoy, Dr. Louisa Reportedly Expecting Third Child - DailyGuide Network",
+    "src": "DailyGuide Network",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYUQtc0Jqbko2VGtQNXQ3VXFRZ1ltTFRBTVdONjJsUU5URTNXcVJESmNmS1o3dnNRMVNQRnRhTXBYa1BCUzhOTG04alR0dkJrTW12NXdiNXU4djMwdWVLRTVKUEJIanVLN2VEckQxUjk0REhDYjJIZVdGWnF2TjZra2JVb01PNXhHc0RJ?oc=5",
+    "timestamp": "2026-11-30T12:08:17+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Stonebwoy, Dr. Louisa Reportedly Expecting Third Child DailyGuide Network",
+    "category": "general",
+    "sources": [
+      {
+        "name": "DailyGuide Network",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYUQtc0Jqbko2VGtQNXQ3VXFRZ1ltTFRBTVdONjJsUU5URTNXcVJESmNmS1o3dnNRMVNQRnRhTXBYa1BCUzhOTG04alR0dkJrTW12NXdiNXU4djMwdWVLRTVKUEJIanVLN2VEckQxUjk0REhDYjJIZVdGWnF2TjZra2JVb01PNXhHc0RJ?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "‘Hollow Knight: Silksong’ is getting a free expansion and physical release",
+    "src": "NME",
+    "url": "https://www.nme.com/news/gaming-news/hollow-knight-silksong-physical-release-sea-sorrow-expansion-dlc-3977288",
+    "timestamp": "2026-11-30T11:45:42+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "‘Sea Of Sorrow’ is out December 11 The post ‘Hollow Knight: Silksong’ is getting a free expansion and physical release appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/gaming-news/hollow-knight-silksong-physical-release-sea-sorrow-expansion-dlc-3977288"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Simon Pegg and Edgar Wright are working on a fourth ‘Cornetto’ film together",
+    "src": "NME",
+    "url": "https://www.nme.com/news/film/simon-pegg-edgar-wright-cornetto-film-sequel-nick-frost-3977277",
+    "timestamp": "2026-11-30T11:13:02+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "“It’s in the very, very early stages” The post Simon Pegg and Edgar Wright are working on a fourth ‘Cornetto’ film together appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/film/simon-pegg-edgar-wright-cornetto-film-sequel-nick-frost-3977277"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "BBC Sound Of 2027 longlist revealed",
+    "src": "NME",
+    "url": "https://www.nme.com/news/music/bbc-sound-of-2027-longlist-revealed-3977276",
+    "timestamp": "2026-11-30T11:11:54+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "“All of these artists deserve to be heard,” said Jack Saunders, and the winner will be announced in early January The post BBC Sound Of 2027 longlist revealed appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/music/bbc-sound-of-2027-longlist-revealed-3977276"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Britney Spears Reportedly Reunites With Family In Louisiana For Thanksgiving - 106.7 Lite FM",
+    "src": "106.7 Lite FM",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRWROU01kMjR2MTc4RTVYY0E5bE1ENHVMU21LdWpNd05fR1YydTRNcWZ2VjBYcXV5cUxvZXhwUi1wSTU0MDlhb3g4UU80anVKODAyRzNCY0std1lRTmZnWTdkNGw2dEFGT3RGcERUTkNLLVBZamMxNzNXTGtKTjNoczNuMGdsbEdQMEVCbmF3Y2ZDUWZtcTNjaDctQzAtaVVWUGNIUzVpSlBfUXEtOUM0RGlNUjlXUFRYRGpESVBTMA?oc=5",
+    "timestamp": "2026-11-30T11:09:00+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Britney Spears Reportedly Reunites With Family In Louisiana For Thanksgiving 106.7 Lite FM",
+    "category": "general",
+    "sources": [
+      {
+        "name": "106.7 Lite FM",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRWROU01kMjR2MTc4RTVYY0E5bE1ENHVMU21LdWpNd05fR1YydTRNcWZ2VjBYcXV5cUxvZXhwUi1wSTU0MDlhb3g4UU80anVKODAyRzNCY0std1lRTmZnWTdkNGw2dEFGT3RGcERUTkNLLVBZamMxNzNXTGtKTjNoczNuMGdsbEdQMEVCbmF3Y2ZDUWZtcTNjaDctQzAtaVVWUGNIUzVpSlBfUXEtOUM0RGlNUjlXUFRYRGpESVBTMA?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "The Mars Volta release its first live album in 21 years - UConn Daily Campus",
+    "src": "UConn Daily Campus",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON2tGSENMTEN5Y1lmZ2xHclZNb0lad3BlV3ZNU25ReWQtNVBZTGNJeHZfcGl1YVExUlVBMWJUQXJoQzFoaWxyOGZtWTZDVjA0TnhaT3h1aXFxMU9GMGI1Nm1CVmJ1YUJOeFFjU3Zhb1JPYXRKbkc2Z1o2TkxQaDdzREJKcmNtSVZPN2FwUWl5NmNCZDk3aVE?oc=5",
+    "timestamp": "2026-11-30T11:00:00+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "The Mars Volta release its first live album in 21 years UConn Daily Campus",
+    "category": "general",
+    "sources": [
+      {
+        "name": "UConn Daily Campus",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON2tGSENMTEN5Y1lmZ2xHclZNb0lad3BlV3ZNU25ReWQtNVBZTGNJeHZfcGl1YVExUlVBMWJUQXJoQzFoaWxyOGZtWTZDVjA0TnhaT3h1aXFxMU9GMGI1Nm1CVmJ1YUJOeFFjU3Zhb1JPYXRKbkc2Z1o2TkxQaDdzREJKcmNtSVZPN2FwUWl5NmNCZDk3aVE?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "‘The Lord Of The Rings: The Two Towers’ 25th anniversary concert screening announced",
+    "src": "NME",
+    "url": "https://www.nme.com/news/film/lord-of-the-rings-two-towers-25th-anniversary-concert-screening-tickets-3977270",
+    "timestamp": "2026-11-30T10:19:41+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Heading to The O2 in London in 2027 The post ‘The Lord Of The Rings: The Two Towers’ 25th anniversary concert screening announced appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/film/lord-of-the-rings-two-towers-25th-anniversary-concert-screening-tickets-3977270"
       }
     ],
     "status": "official",
@@ -269,6 +2513,571 @@
     "star": false,
     "kind": "news",
     "section": "buzz"
+  },
+  {
+    "title": "CHARM OF FINCHES RELEASE TITLE TRACK SINGLE “SOME FICTIONAL PLACE” - https://rocknloadmag.com/",
+    "src": "https://rocknloadmag.com/",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUXphc1kzNEdsQWx4ZWZxTkJyMXBURE4tbVFjaEFiYk5fQUxzRlNXdWItTlFWcDZNMlhNNmZQSDl5VmI0aDB6UVYyM0NZOTdDanhINXliVUlUaGpHLVZKQWZLME40ZnlVS2lsRVdMeTlfR1cxMTdKaHFOVW03eHJiZjQ4blZyS1VkRXAzeXVjT0IzeE92?oc=5",
+    "timestamp": "2026-11-30T09:02:46+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "CHARM OF FINCHES RELEASE TITLE TRACK SINGLE “SOME FICTIONAL PLACE” https://rocknloadmag.com/",
+    "category": "general",
+    "sources": [
+      {
+        "name": "https://rocknloadmag.com/",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUXphc1kzNEdsQWx4ZWZxTkJyMXBURE4tbVFjaEFiYk5fQUxzRlNXdWItTlFWcDZNMlhNNmZQSDl5VmI0aDB6UVYyM0NZOTdDanhINXliVUlUaGpHLVZKQWZLME40ZnlVS2lsRVdMeTlfR1cxMTdKaHFOVW03eHJiZjQ4blZyS1VkRXAzeXVjT0IzeE92?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "X & Stacy release debut album ‘Command & Coordination’ - SIDE-LINE",
+    "src": "SIDE-LINE",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Bb05XZzRvSVYzUF9yZE9NRXVCRXpBeGZnM2xCSFhrRXRETnN2Q3NPcGc2VjNDNzVqWlYzQVo0dFI2MnNTS255RzFxRXdQUjZPLWJUYmtTNFRQOWlWcDQ0WmVOcVFEdFFnXzFJ?oc=5",
+    "timestamp": "2026-11-30T08:19:07+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "X & Stacy release debut album ‘Command & Coordination’ SIDE-LINE",
+    "category": "general",
+    "sources": [
+      {
+        "name": "SIDE-LINE",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Bb05XZzRvSVYzUF9yZE9NRXVCRXpBeGZnM2xCSFhrRXRETnN2Q3NPcGc2VjNDNzVqWlYzQVo0dFI2MnNTS255RzFxRXdQUjZPLWJUYmtTNFRQOWlWcDQ0WmVOcVFEdFFnXzFJ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Tonight Alive Announce Final Australian Tour - Rolling Stone Australia",
+    "src": "Rolling Stone Australia",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc2plWVdreXJib3d1cWFfSU5Sc0JhdXhHeGNvZ0FubDNlWnpLUzd1ZEtib1lKdWRYZ3hla0lwUmNMRnd0akRTS1NzOVpLaUl4M2ZNZ1V3TUtkVXdXR3ZjX0gtS05yZEZoOGRuN1hDQmo5cFdvWEh3NnNCYktFdjZIZ0FiRWNzajF5T1U2bDVMeTY?oc=5",
+    "timestamp": "2026-11-30T07:00:34+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Tonight Alive Announce Final Australian Tour Rolling Stone Australia",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Rolling Stone Australia",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc2plWVdreXJib3d1cWFfSU5Sc0JhdXhHeGNvZ0FubDNlWnpLUzd1ZEtib1lKdWRYZ3hla0lwUmNMRnd0akRTS1NzOVpLaUl4M2ZNZ1V3TUtkVXdXR3ZjX0gtS05yZEZoOGRuN1hDQmo5cFdvWEh3NnNCYktFdjZIZ0FiRWNzajF5T1U2bDVMeTY?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Cardi B Announces Plans to Release New Music and Tour in 2027: 'You Guys Been Asking for It' - Complex",
+    "src": "Complex",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vN3BKT042SjhYV3lrNmtNWXh3NC1hYUFYMnNxaWs5bDluOFdGUmhhcUlNTXhkSHp2bjBsd0x5ZHJlTzRNay1RcG5YUmJJQ2VveUtYMG9hTzNYYnQtOTh0THdtRHNWUFlDZXVMeGlHYm9Ud255SG10d0dwMA?oc=5",
+    "timestamp": "2026-11-30T05:02:35+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Cardi B Announces Plans to Release New Music and Tour in 2027: 'You Guys Been Asking for It' Complex",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Complex",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vN3BKT042SjhYV3lrNmtNWXh3NC1hYUFYMnNxaWs5bDluOFdGUmhhcUlNTXhkSHp2bjBsd0x5ZHJlTzRNay1RcG5YUmJJQ2VveUtYMG9hTzNYYnQtOTh0THdtRHNWUFlDZXVMeGlHYm9Ud255SG10d0dwMA?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "GTA 6 reportedly gets a launch-day photo mode. The poses are another matter - Digg",
+    "src": "Digg",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5TbEM3RHN1bDE3cW1vWERxdG5HUjRQaXhJWXh2SnNjTVVlbFIzdmNOQWRkOW5TZ2dFTWFCNDVna2UwZkR2Ymc4?oc=5",
+    "timestamp": "2026-11-30T04:54:39+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "GTA 6 reportedly gets a launch-day photo mode. The poses are another matter Digg",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Digg",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5TbEM3RHN1bDE3cW1vWERxdG5HUjRQaXhJWXh2SnNjTVVlbFIzdmNOQWRkOW5TZ2dFTWFCNDVna2UwZkR2Ymc4?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "OPINION: Snoh Aalegra Shows Us Why the Music Industry Needs More Albums - Howard University News Service",
+    "src": "Howard University News Service",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLVp5ZkRyT2swQ0dDQUxROG5VOWRUU3Y4OTg1TGgxcDR5cWo3WW00RzR3NE9ydllDM3NNZ3V6ai1QWjZVd3FuRU5yVUEyTmQxUUZ5UzhjNDJ1X0VnZGRfNk91a29ZVWxrMTRFeU9fcXJFSlVWdTVFYWlNUHNLUV92M2haYkFzMXBBNGc2WUt5bnR4bUZBSGlYNDRRMkptUzJQb1NKM0dfQ1dObG9PMEE?oc=5",
+    "timestamp": "2026-11-30T03:31:56+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "OPINION: Snoh Aalegra Shows Us Why the Music Industry Needs More Albums Howard University News Service",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Howard University News Service",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLVp5ZkRyT2swQ0dDQUxROG5VOWRUU3Y4OTg1TGgxcDR5cWo3WW00RzR3NE9ydllDM3NNZ3V6ai1QWjZVd3FuRU5yVUEyTmQxUUZ5UzhjNDJ1X0VnZGRfNk91a29ZVWxrMTRFeU9fcXJFSlVWdTVFYWlNUHNLUV92M2haYkFzMXBBNGc2WUt5bnR4bUZBSGlYNDRRMkptUzJQb1NKM0dfQ1dObG9PMEE?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Musician turns album release party into benefit for Reading shelter during Homeless Youth Awareness Month - WFMZ.com",
+    "src": "WFMZ.com",
+    "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQTmhtRzdLQ21IMm9faUpkY0h4eW5RY21Kc3poZDdnc1pVSm1aWW1NS1NCbmw1WHA5NzRVb1RROGljVzFmeDRpdEc4bkgwY2szUXNXUS1yVWNXd3FVdmFvZm1PbkhDblBXbnA3OU5VYy15Vk5ua3VVU2ZlR0hxTllBVDZoU2lmMXdHbzFjZkplNlRfU3k2QWphcVpZbF9ET1VleGV4X1pSZlRoRE9aTERPOTBRNHVOQkZFVWh3Mko1X2lkTmJrWTJib0x3cjJXM292VW9JMVRBWk1Wa09Kd3VZaVNMZDJNcnIydi1jWlVVTGZLb3ZmYXBPM3FmUFAtUHNwUnZIb1Y5NXgxM1JjU09oaVVfbDNKTzdJbmVuNEtfTG03U0I2TDl2aVZ0TVNiZw?oc=5",
+    "timestamp": "2026-11-30T03:30:00+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Musician turns album release party into benefit for Reading shelter during Homeless Youth Awareness Month WFMZ.com",
+    "category": "general",
+    "sources": [
+      {
+        "name": "WFMZ.com",
+        "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQTmhtRzdLQ21IMm9faUpkY0h4eW5RY21Kc3poZDdnc1pVSm1aWW1NS1NCbmw1WHA5NzRVb1RROGljVzFmeDRpdEc4bkgwY2szUXNXUS1yVWNXd3FVdmFvZm1PbkhDblBXbnA3OU5VYy15Vk5ua3VVU2ZlR0hxTllBVDZoU2lmMXdHbzFjZkplNlRfU3k2QWphcVpZbF9ET1VleGV4X1pSZlRoRE9aTERPOTBRNHVOQkZFVWh3Mko1X2lkTmJrWTJib0x3cjJXM292VW9JMVRBWk1Wa09Kd3VZaVNMZDJNcnIydi1jWlVVTGZLb3ZmYXBPM3FmUFAtUHNwUnZIb1Y5NXgxM1JjU09oaVVfbDNKTzdJbmVuNEtfTG03U0I2TDl2aVZ0TVNiZw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Sete projetos portugueses na Semana Internacional de Música de São Paulo - Notícias ao Minuto",
+    "src": "Notícias ao Minuto",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX1d1T091ZG1CbFl5MXRUQXdVNk1BNU1xN3JoVEFObWgyN3d5QXd6czFPT0I3Vml4bnRRa1BjamFDTm5ZTzZWVUZLSXdZNWhmNWpJb2MxNjFNd3B0NjNaRGpGdHVocjBxbm84d0FYVWE2MXV4VUxZSmVXNmxOeTQ4SW9nQWVUWHFLb0psdFo4X2VBek1jd2VjQThqRkRsYU8xY1JBWXQxSnFVVVR4N1Nfb0pscExMOWduX3JyUnZ3?oc=5",
+    "timestamp": "2026-11-30T17:54:00+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Sete projetos portugueses na Semana Internacional de Música de São Paulo Notícias ao Minuto",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Notícias ao Minuto",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX1d1T091ZG1CbFl5MXRUQXdVNk1BNU1xN3JoVEFObWgyN3d5QXd6czFPT0I3Vml4bnRRa1BjamFDTm5ZTzZWVUZLSXdZNWhmNWpJb2MxNjFNd3B0NjNaRGpGdHVocjBxbm84d0FYVWE2MXV4VUxZSmVXNmxOeTQ4SW9nQWVUWHFLb0psdFo4X2VBek1jd2VjQThqRkRsYU8xY1JBWXQxSnFVVVR4N1Nfb0pscExMOWduX3JyUnZ3?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Violetista portuguesa Teresa Macedo Ferreira atua na Embaixada em Paris - BOM DIA - Portugal no Mundo",
+    "src": "BOM DIA - Portugal no Mundo",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMVd6QzFIZ0JCQU5TVWNfQXpsNkd6SDdOLUUxcEsxT2k5VWxabVA2OGpzZ0hOT3BDa21jU3BQVHZMeXh6NlRVQ1NRR1RJajNFQndSR3p0Z0VtWlhZNThIU0hWa0J1SERkV3IxLXNWY25MSW1tTEZ4ZVJCVXhvMTJNVTM5YnNRa21NbXhZbEcyU2gzX3F2?oc=5",
+    "timestamp": "2026-11-30T17:03:17+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Violetista portuguesa Teresa Macedo Ferreira atua na Embaixada em Paris BOM DIA - Portugal no Mundo",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "BOM DIA - Portugal no Mundo",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMVd6QzFIZ0JCQU5TVWNfQXpsNkd6SDdOLUUxcEsxT2k5VWxabVA2OGpzZ0hOT3BDa21jU3BQVHZMeXh6NlRVQ1NRR1RJajNFQndSR3p0Z0VtWlhZNThIU0hWa0J1SERkV3IxLXNWY25MSW1tTEZ4ZVJCVXhvMTJNVTM5YnNRa21NbXhZbEcyU2gzX3F2?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "‘Assim sim, é o nosso Natal’: campanha da Nos estreia hoje com Dino d’Santiago, Rui Reininho e Bárbara Bandeira - Meios & Publicidade",
+    "src": "Meios & Publicidade",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSGRKSmpjeTNzNDhpRnVSMWtYLVRuR3R2Y3JvYm1ObXVYY2JQNTR3WG53Zm9nRXp2eS1odEg4TTBoSVBVbFlQUmFfN00tU1FyeGs4ZGdtMzVuRWpSWHBBQ0dVQ2dCOXFFQnpUVlpXcHFRT29ua3ZWb2pKWU9SdlRTbjFIZGVUV2NGaDlwVUtaLVBlR04teEdDQnU3S0o4MWpOdDBkdDgtdkZOYzYwX3pQQTFMdlJBMndYeUlNOWdYVXpMWnJNMVlzenJsRndXWGt0LTA1bmJMc0tCOGFodkE?oc=5",
+    "timestamp": "2026-11-30T16:30:23+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "‘Assim sim, é o nosso Natal’: campanha da Nos estreia hoje com Dino d’Santiago, Rui Reininho e Bárbara Bandeira Meios & Publicidade",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Meios & Publicidade",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSGRKSmpjeTNzNDhpRnVSMWtYLVRuR3R2Y3JvYm1ObXVYY2JQNTR3WG53Zm9nRXp2eS1odEg4TTBoSVBVbFlQUmFfN00tU1FyeGs4ZGdtMzVuRWpSWHBBQ0dVQ2dCOXFFQnpUVlpXcHFRT29ua3ZWb2pKWU9SdlRTbjFIZGVUV2NGaDlwVUtaLVBlR04teEdDQnU3S0o4MWpOdDBkdDgtdkZOYzYwX3pQQTFMdlJBMndYeUlNOWdYVXpMWnJNMVlzenJsRndXWGt0LTA1bmJMc0tCOGFodkE?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Matias Damásio recorda infância difícil em Angola: “Fui para as ruas escamar peixe, lavar carros” - Infocul",
+    "src": "Infocul",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdEh2QkE4NDhuUE1PeW5XMTkzOFlxVGFaS1M4RTRFZDNTMm8wVndJU1VfQ2lQUmh3ZWxOVEt1VEczN2RLV0UxcDBkVnk1ZnptRmFqM09aM1Y0dDBfczg4VEpGYzMybjh1LUZHaUQ5cjdiSURJZm5MVGNwZE1kUDJZRGpXZ0ZuQjdxRkxHQ1k4a3BqWTJQOTNqRWhKVHN6Z2NEN19tajBwVEh4dTVvM1A3Z0psbw?oc=5",
+    "timestamp": "2026-11-30T15:37:41+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Matias Damásio recorda infância difícil em Angola: “Fui para as ruas escamar peixe, lavar carros” Infocul",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Infocul",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdEh2QkE4NDhuUE1PeW5XMTkzOFlxVGFaS1M4RTRFZDNTMm8wVndJU1VfQ2lQUmh3ZWxOVEt1VEczN2RLV0UxcDBkVnk1ZnptRmFqM09aM1Y0dDBfczg4VEpGYzMybjh1LUZHaUQ5cjdiSURJZm5MVGNwZE1kUDJZRGpXZ0ZuQjdxRkxHQ1k4a3BqWTJQOTNqRWhKVHN6Z2NEN19tajBwVEh4dTVvM1A3Z0psbw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Centenário de John Coltrane e Miles Davis - Agenda Cultural de Lisboa",
+    "src": "Agenda Cultural de Lisboa",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xNFNXUzcyS0Q2ZF8zQ3JjZFpEcHFlMW11UTZ6ZEllMmpoaTJqOUM4TjBUUmo3NnJKTnFCVmlja1g4U1hPVEs1QS01bHVNTWFMZk1jNFRsaGtqVFVHdGhhZHBCVHdxTUZRZGh1OVRVT3E?oc=5",
+    "timestamp": "2026-11-30T14:38:22+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Centenário de John Coltrane e Miles Davis Agenda Cultural de Lisboa",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Agenda Cultural de Lisboa",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xNFNXUzcyS0Q2ZF8zQ3JjZFpEcHFlMW11UTZ6ZEllMmpoaTJqOUM4TjBUUmo3NnJKTnFCVmlja1g4U1hPVEs1QS01bHVNTWFMZk1jNFRsaGtqVFVHdGhhZHBCVHdxTUZRZGh1OVRVT3E?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "O recordista Plutonio anuncia segunda data no Estádio José Alvalade - Rimas e Batidas",
+    "src": "Rimas e Batidas",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZDllWHlkRXhvN1VWd3JMM2owM3hZNzBBMHZJRmQ4YlRJcTExb2N3ZnJWaUFYYlI1U25EUEVfeUJENHRjZ3VoNUpOdE13aVplSGFEaEhaMzBHZW5UTVB6c3duQzBhLTJxMFZZYzFJZFl2QktfWmgwN09DTnoxZ3FQNms4dG5xNjRsRzFpMHkyNElRTEpwdzBQUTJHcTNEdw?oc=5",
+    "timestamp": "2026-11-30T12:43:45+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "O recordista Plutonio anuncia segunda data no Estádio José Alvalade Rimas e Batidas",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Rimas e Batidas",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZDllWHlkRXhvN1VWd3JMM2owM3hZNzBBMHZJRmQ4YlRJcTExb2N3ZnJWaUFYYlI1U25EUEVfeUJENHRjZ3VoNUpOdE13aVplSGFEaEhaMzBHZW5UTVB6c3duQzBhLTJxMFZZYzFJZFl2QktfWmgwN09DTnoxZ3FQNms4dG5xNjRsRzFpMHkyNElRTEpwdzBQUTJHcTNEdw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Lour Apresenta «mensagem :(», Um Retrato Do Desamor Na Era Digital - ensaio.pt",
+    "src": "ensaio.pt",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRTlTMlBZMTRpVWprWHBhQ01UNVU2U2I0UllsMHRkYXVFYXY0OTdQV3pRTWpqczFuc09GMFJ6Wk92Ukt0eTBCeE0yZlRob1dkazhyWTFQWUJSR0s4QUVjd2VfcllEb2lVNHl1LXktMmdlQmNaMURRQlhXZEZSZ0FOejRGSU03UQ?oc=5",
+    "timestamp": "2026-11-30T11:19:30+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Lour Apresenta «mensagem :(», Um Retrato Do Desamor Na Era Digital ensaio.pt",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "ensaio.pt",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRTlTMlBZMTRpVWprWHBhQ01UNVU2U2I0UllsMHRkYXVFYXY0OTdQV3pRTWpqczFuc09GMFJ6Wk92Ukt0eTBCeE0yZlRob1dkazhyWTFQWUJSR0s4QUVjd2VfcllEb2lVNHl1LXktMmdlQmNaMURRQlhXZEZSZ0FOejRGSU03UQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Slow J no Passeio Marítimo de Algés a 24 de julho - Rádio Comercial",
+    "src": "Rádio Comercial",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOREx2ZHQzNnVXczF5dVN1WlNfcnQ1YW5nX3VfZU1XNDBzNXhBQUNsSFdJTHhJLUdWcU44VEJja2xENFFHdVgtMmNZMG9Lb01ya3RxdnRjUC1ZYXMybzFITDQwTHlRMzlYX3pfeFd0NWlqekVmOTNJMDlCdzlwNXhMcE5fc0c1NW8wUXJF?oc=5",
+    "timestamp": "2026-11-30T09:59:21+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Slow J no Passeio Marítimo de Algés a 24 de julho Rádio Comercial",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Rádio Comercial",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOREx2ZHQzNnVXczF5dVN1WlNfcnQ1YW5nX3VfZU1XNDBzNXhBQUNsSFdJTHhJLUdWcU44VEJja2xENFFHdVgtMmNZMG9Lb01ya3RxdnRjUC1ZYXMybzFITDQwTHlRMzlYX3pfeFd0NWlqekVmOTNJMDlCdzlwNXhMcE5fc0c1NW8wUXJF?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "O jornal do Brasil em Portugal - DN Brasil",
+    "src": "DN Brasil",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa0c1SjZfVEhia1NuS1dfLWt2RmFmeHc3LUxCUjlEVXRrM1Y3aGZnbmRPMzNhNlltNTlKWUNXSEQwSkJiUzVMNWg5VXl2N3FqLTItdlhVVEFFWUdHNU1QNTdrS295RnZWREFNSkliUEJSYmlHeDk1eFM0el9ZT0JpMGhVS1h5VFFwY29IbnMwaGlZZlUtTE1WaVdndWc0aTh3eXA5NnVJdk0waG5YdmNfeE1ocFctQQ?oc=5",
+    "timestamp": "2026-11-30T08:00:00+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "O jornal do Brasil em Portugal DN Brasil",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "DN Brasil",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa0c1SjZfVEhia1NuS1dfLWt2RmFmeHc3LUxCUjlEVXRrM1Y3aGZnbmRPMzNhNlltNTlKWUNXSEQwSkJiUzVMNWg5VXl2N3FqLTItdlhVVEFFWUdHNU1QNTdrS295RnZWREFNSkliUEJSYmlHeDk1eFM0el9ZT0JpMGhVS1h5VFFwY29IbnMwaGlZZlUtTE1WaVdndWc0aTh3eXA5NnVJdk0waG5YdmNfeE1ocFctQQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Revelação da música portuguesa, Ana Lua Caiano mostra as várias maneiras de se dançar a morte - O GLOBO",
+    "src": "O GLOBO",
+    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNeldPaTBoT1lfb3EzelQxUDJxN19IQ25acUI5eTl2OG9RMThaOFNid3h1cm5TRUdtQjJoblhDNWFBdkloYjNXdWVFeXVjdmRKM014RnZpQlJDQjVtY2EtQlo5TUx1Q1g5ZGl5WWktZnRnSFVRMjNwSzl0c1RmTnlmUzlsYnpCMEpxLVdqOURReHowX1JycHctMDZabklKUkpTbXNaYlRKdm11azB6eVh5NmpMRnE5ZFNGMU9TTndjM2xIOFlfTWk4YklqMmV3QVdxd2ZtMFVMUE1ZUTc1ZU1KS2NZUUhyWlVKS1I5MXdXYzZTWFFuT3Q3d0ZNVjHSAfwBQVVfeXFMTXpXT2kwaE9ZX29xM3pUMVAycTdfSENuWnFCOXk5djhvUTE4WjhTYnd4dXJuU0VHbUIyaG5YQzVhQXZJaGIzV3VlRXl1Y3ZkSjNNeEZ2aUJSQ0I1bWNhLUJaOU1MdUNYOWRpeVlpLWZ0Z0hVUTIzcEs5dHNUZk55ZlM5bGJ6QjBKcS1XajlEUXh6MF9ScnB3LTA2Wm5JSlJKU21zWmJUSnZtdWswenlYeTZqTEZxOWRTRjFPU053YzNsSDhZX01pOGJJajJld0FXcXdmbTBVTFBNWVE3NWVNSktjWVFIclpVSktSOTF3V2M2U1hRbk90N3dGTVYx?oc=5",
+    "timestamp": "2026-11-30T07:00:01+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Revelação da música portuguesa, Ana Lua Caiano mostra as várias maneiras de se dançar a morte O GLOBO",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "O GLOBO",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNeldPaTBoT1lfb3EzelQxUDJxN19IQ25acUI5eTl2OG9RMThaOFNid3h1cm5TRUdtQjJoblhDNWFBdkloYjNXdWVFeXVjdmRKM014RnZpQlJDQjVtY2EtQlo5TUx1Q1g5ZGl5WWktZnRnSFVRMjNwSzl0c1RmTnlmUzlsYnpCMEpxLVdqOURReHowX1JycHctMDZabklKUkpTbXNaYlRKdm11azB6eVh5NmpMRnE5ZFNGMU9TTndjM2xIOFlfTWk4YklqMmV3QVdxd2ZtMFVMUE1ZUTc1ZU1KS2NZUUhyWlVKS1I5MXdXYzZTWFFuT3Q3d0ZNVjHSAfwBQVVfeXFMTXpXT2kwaE9ZX29xM3pUMVAycTdfSENuWnFCOXk5djhvUTE4WjhTYnd4dXJuU0VHbUIyaG5YQzVhQXZJaGIzV3VlRXl1Y3ZkSjNNeEZ2aUJSQ0I1bWNhLUJaOU1MdUNYOWRpeVlpLWZ0Z0hVUTIzcEs5dHNUZk55ZlM5bGJ6QjBKcS1XajlEUXh6MF9ScnB3LTA2Wm5JSlJKU21zWmJUSnZtdWswenlYeTZqTEZxOWRTRjFPU053YzNsSDhZX01pOGJJajJld0FXcXdmbTBVTFBNWVE3NWVNSktjWVFIclpVSktSOTF3V2M2U1hRbk90N3dGTVYx?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Slow J anuncia concerto no Passeio Marítimo de Algés",
+    "src": "Arte Sonora",
+    "url": "https://artesonora.pt/slow-j-anuncia-concerto-no-passeio-maritimo-de-alges/",
+    "timestamp": "2026-11-30T04:14:44+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "%featured_image% Slow J prepara-se para escrever uma nova página na história da música portuguesa a 24 de julho de 2027. Slow J será o primeiro artista português a solo a realizar um concerto em nome próprio no Passeio Marítimo de Algés, num espetáculo que marcará também a apresentação do seu próximo álbum. Palco de al",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Arte Sonora",
+        "url": "https://artesonora.pt/slow-j-anuncia-concerto-no-passeio-maritimo-de-alges/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Plutonio anuncia segunda data no Estádio José Alvalade após esgotar concerto histórico - Glam Magazine",
+    "src": "Glam Magazine",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLUNHU05FSHV0RDgyQ1RGQkRocmR2SFpPbXJRdzdJZ2dtOXFuS2dYQlozSlRHXzAweWIyVmlqazZQUVBST1hJcnZQUFVLT0dMSDJycFFPNjhsYkt4dzlfaGZlWEJYY0RoM1FvYnYtUlNJbV9aVEE0TFRjeEVFeVFkcXJKM0dqY1puRU9TZXNxMEtUOEloVkh4VkRTZy04SDJXWnRwWmN4c3dvdzFLamRUdUNR?oc=5",
+    "timestamp": "2026-11-30T03:15:46+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Plutonio anuncia segunda data no Estádio José Alvalade após esgotar concerto histórico Glam Magazine",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Glam Magazine",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLUNHU05FSHV0RDgyQ1RGQkRocmR2SFpPbXJRdzdJZ2dtOXFuS2dYQlozSlRHXzAweWIyVmlqazZQUVBST1hJcnZQUFVLT0dMSDJycFFPNjhsYkt4dzlfaGZlWEJYY0RoM1FvYnYtUlNJbV9aVEE0TFRjeEVFeVFkcXJKM0dqY1puRU9TZXNxMEtUOEloVkh4VkRTZy04SDJXWnRwWmN4c3dvdzFLamRUdUNR?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "b": "Wolves in the Throne Room",
+    "t": "Estuary Review",
+    "src": "Angry Metal Guy",
+    "date": "30 Nov",
+    "isoDate": "2026-11-30",
+    "timestamp": "2026-11-30T17:57:13+00:00",
+    "url": "https://www.angrymetalguy.com/wolves-in-the-throne-room-estuary-review/",
+    "d": "\"Oops... I did it again. Wolves in the Throne Room was primed for October's Filter feature, but as I wrote about Estuary , the Olympia, Washington outfit's eighth album, enough testimony accumulated that I couldn't deny it deserved more. And so it is that, lik",
+    "score": "",
+    "cat": "metal",
+    "releaseKey": "wolves in the throne room|estuary review",
+    "kind": "review",
+    "section": "rev"
+  },
+  {
+    "b": "Ezra Brooks",
+    "t": "Tales from the Ezra Brooks Cycle Review",
+    "src": "Angry Metal Guy",
+    "date": "30 Nov",
+    "isoDate": "2026-11-30",
+    "timestamp": "2026-11-30T12:07:09+00:00",
+    "url": "https://www.angrymetalguy.com/ezra-brooks-tales-from-the-ezra-brooks-cycle-review/",
+    "d": "\"Everyone loves a tortured artist, but how about an enamored artist? Someone with unrelenting zest for their subject? Love of nerd stuff? Ezra Brooks, the solo side-project from Smoulder guitarist S. Vincent, fits this mold. Ezra Brooks is as much a worldbuild",
+    "score": "",
+    "cat": "metal",
+    "releaseKey": "ezra brooks|tales from the ezra brooks cycle review",
+    "kind": "review",
+    "section": "rev"
+  },
+  {
+    "b": "Pitchfork",
+    "t": "you made me / skin on linen",
+    "src": "Pitchfork",
+    "date": "30 Nov",
+    "isoDate": "2026-11-30",
+    "timestamp": "2026-11-30T05:03:00+00:00",
+    "url": "https://pitchfork.com/reviews/albums/piss-you-made-me-skin-on-linen/",
+    "d": "",
+    "score": "",
+    "cat": "general",
+    "releaseKey": "pitchfork|you made me skin on linen",
+    "kind": "review",
+    "section": "rev"
+  },
+  {
+    "b": "Pitchfork",
+    "t": "Bad Blade",
+    "src": "Pitchfork",
+    "date": "30 Nov",
+    "isoDate": "2026-11-30",
+    "timestamp": "2026-11-30T05:02:00+00:00",
+    "url": "https://pitchfork.com/reviews/albums/real-bad-man-fly-anakin-bad-blade/",
+    "d": "",
+    "score": "",
+    "cat": "general",
+    "releaseKey": "pitchfork|bad blade",
+    "kind": "review",
+    "section": "rev"
+  },
+  {
+    "b": "Pitchfork",
+    "t": "Animative",
+    "src": "Pitchfork",
+    "date": "30 Nov",
+    "isoDate": "2026-11-30",
+    "timestamp": "2026-11-30T05:01:00+00:00",
+    "url": "https://pitchfork.com/reviews/albums/josh-johnson-animative/",
+    "d": "",
+    "score": "",
+    "cat": "general",
+    "releaseKey": "pitchfork|animative",
+    "kind": "review",
+    "section": "rev"
+  },
+  {
+    "b": "Pitchfork",
+    "t": "Apiformes",
+    "src": "Pitchfork",
+    "date": "30 Nov",
+    "isoDate": "2026-11-30",
+    "timestamp": "2026-11-30T05:00:00+00:00",
+    "url": "https://pitchfork.com/reviews/albums/polygonia-simon-popp-apiformes/",
+    "d": "",
+    "score": "",
+    "cat": "general",
+    "releaseKey": "pitchfork|apiformes",
+    "kind": "review",
+    "section": "rev"
   },
   {
     "title": "Best Cyber Monday Bluetooth Speaker Deals: Save on Bose, JBL, and Beats",
@@ -283,31 +3092,6 @@
       {
         "name": "Consequence",
         "url": "https://consequence.net/2026/11/best-black-friday-bluetooth-speaker-deals-2026/"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": false,
-    "isPT": false,
-    "isCore": false,
-    "star": false,
-    "kind": "news",
-    "section": "buzz"
-  },
-  {
-    "title": "Best Cyber Monday 2026 iPad Deals on Amazon",
-    "src": "Consequence",
-    "url": "https://consequence.net/2026/11/best-black-friday-ipad-deals-2026/",
-    "timestamp": "2026-11-29T15:11:22+00:00",
-    "isoDate": "2026-11-29",
-    "date": "29 Nov",
-    "d": "The best deals are on the base iPad, iPad Air, iPad mini, and 11-inch iPad Pro. Best Cyber Monday 2026 iPad Deals on Amazon Eddie Fu",
-    "category": "general",
-    "sources": [
-      {
-        "name": "Consequence",
-        "url": "https://consequence.net/2026/11/best-black-friday-ipad-deals-2026/"
       }
     ],
     "status": "official",
@@ -344,31 +3128,6 @@
     "star": false,
     "kind": "news",
     "section": "news"
-  },
-  {
-    "title": "Beats Headphones Are Up to 50% Off for Cyber Monday",
-    "src": "Consequence",
-    "url": "https://consequence.net/2026/11/beats-headphones-black-friday-deals-2026/",
-    "timestamp": "2026-11-29T15:20:46+00:00",
-    "isoDate": "2026-11-29",
-    "date": "29 Nov",
-    "d": "The Beats Studio Pro and Beats Solo 4 are both available for half price. Beats Headphones Are Up to 50% Off for Cyber Monday Eddie Fu",
-    "category": "general",
-    "sources": [
-      {
-        "name": "Consequence",
-        "url": "https://consequence.net/2026/11/beats-headphones-black-friday-deals-2026/"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": false,
-    "isPT": false,
-    "isCore": false,
-    "star": false,
-    "kind": "news",
-    "section": "buzz"
   },
   {
     "title": "DORO PESCH Prepares 40th-Anniversary Celebration for WARLOCK's Landmark 'Triumph And Agony' Album In 2027",
@@ -621,13 +3380,13 @@
     "section": "buzz"
   },
   {
-    "title": "Subtronics Drops Trail Mix, a Surprise 8-Track EP Released Early After a Leak - stupidDOPE",
+    "title": "Subtronics - 'Trail Mix EP' Full EP Stream - stupidDOPE",
     "src": "stupidDOPE",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaUQ4c0Jyekp2ZlZZbF9lTzBWQUFfcFZnQU9XVEM2THFmU0NtZDZraDh4c05UUDd2Z1ItSnpNekdZVVBqUkdTS1JWTU82SDVVNzNISVpyY1dFTDQwTjJLVFU1VmYtdlQxZ1ctbzdkNC1td0lYSzZUUFRjYlB1YnhRX1FNYWxiZF9sYzBUZ1ltOExqOFJ1ZzdFYndRM0YtM0NmN2h4Y3piX0wyNTUx?oc=5",
     "timestamp": "2026-11-29T13:06:53+00:00",
     "isoDate": "2026-11-29",
     "date": "29 Nov",
-    "d": "Subtronics Drops Trail Mix, a Surprise 8-Track EP Released Early After a Leak stupidDOPE",
+    "d": "Subtronics - 'Trail Mix EP' Full EP Stream stupidDOPE",
     "category": "general",
     "sources": [
       {
@@ -635,13 +3394,13 @@
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaUQ4c0Jyekp2ZlZZbF9lTzBWQUFfcFZnQU9XVEM2THFmU0NtZDZraDh4c05UUDd2Z1ItSnpNekdZVVBqUkdTS1JWTU82SDVVNzNISVpyY1dFTDQwTjJLVFU1VmYtdlQxZ1ctbzdkNC1td0lYSzZUUFRjYlB1YnhRX1FNYWxiZF9sYzBUZ1ltOExqOFJ1ZzdFYndRM0YtM0NmN2h4Y3piX0wyNTUx?oc=5"
       }
     ],
-    "status": "rumor",
-    "confidence": "low",
+    "status": "official",
+    "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -1503,10 +4262,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -1678,10 +4437,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -1689,7 +4448,7 @@
     "title": "Angel Du$t Break Hardcore Boundaries with an Electrifying London EartH Performance [Show Review] - V13 Media",
     "src": "V13 Media",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbDU0Z1FxUXo5VFZXRHZWbEJkdm5LR1NwLXlwRUpwUzN3dTRVS1lyLVhDVmlza2JjUHpsX1g4YlNKZmdCVkdrbHZiX3ZEbHg0cjdmaW5GNGM1RmMyb0Z2WDJzYTU3LXFFUUJyT3lITk1WU05peXdZbUJTbFVGaEM2NDl5emwxYTBoX0psazZFNVR0NEF2X3UwZ2JSdWdFczR4WUhoa2l6ZHlXV3BzUDBQWGNQeFFFWEJ0bkZr?oc=5",
-    "timestamp": "2026-11-29T19:41:15+00:00",
+    "timestamp": "2026-11-29T19:49:37+00:00",
     "isoDate": "2026-11-29",
     "date": "29 Nov",
     "d": "Angel Du$t Break Hardcore Boundaries with an Electrifying London EartH Performance [Show Review] V13 Media",
@@ -1703,10 +4462,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -1728,10 +4487,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -1753,10 +4512,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -1778,10 +4537,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -1803,10 +4562,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -1878,10 +4637,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -1903,10 +4662,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -2093,10 +4852,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -2185,10 +4944,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -2210,10 +4969,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -2235,10 +4994,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -2260,10 +5019,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -2285,10 +5044,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -2310,10 +5069,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -2458,31 +5217,6 @@
     "section": "alter"
   },
   {
-    "title": "Interview: Konami Legend Miki Higashino on Choosing Family over Music & Why It's Finally Time to Make a Comeback - Time Extension",
-    "src": "Time Extension",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMHhmUHdIeHpXY2NKZFpEbW9lRV83Mk5UZkFRX0JVYjh3N2hRSWR4Z08wRUNZM3k3SXo3UTlXNFR4UThzSmxfY0UweWZzeEMtRkR6WTFGOTBibUd2QWpyQnFwZVFoTFVTaEx1OTBEWVNmdkpuQkJ1Q0ZUeTV4ZF9UaGdram45TTZ1Z3pTNi1rdEJZMXVQOW15VklPRWRWV1BkdTNKcUVnWWNvU3doMHE3eGZVcmJvaTdUaFlIb2dWQlRrb0JEd2p1emFBeVVNTmdpQ3lGWUgyOUdSUGljRGs3YU9QLUhmUQ?oc=5",
-    "timestamp": "2026-11-29T16:31:05+00:00",
-    "isoDate": "2026-11-29",
-    "date": "29 Nov",
-    "d": "Interview: Konami Legend Miki Higashino on Choosing Family over Music & Why It's Finally Time to Make a Comeback Time Extension",
-    "category": "general",
-    "sources": [
-      {
-        "name": "Time Extension",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMHhmUHdIeHpXY2NKZFpEbW9lRV83Mk5UZkFRX0JVYjh3N2hRSWR4Z08wRUNZM3k3SXo3UTlXNFR4UThzSmxfY0UweWZzeEMtRkR6WTFGOTBibUd2QWpyQnFwZVFoTFVTaEx1OTBEWVNmdkpuQkJ1Q0ZUeTV4ZF9UaGdram45TTZ1Z3pTNi1rdEJZMXVQOW15VklPRWRWV1BkdTNKcUVnWWNvU3doMHE3eGZVcmJvaTdUaFlIb2dWQlRrb0JEd2p1emFBeVVNTmdpQ3lGWUgyOUdSUGljRGs3YU9QLUhmUQ?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": false,
-    "isPT": false,
-    "isCore": false,
-    "star": false,
-    "kind": "news",
-    "section": "buzz"
-  },
-  {
     "b": "Beneath The Bleeding Sea",
     "t": "Beneath The Bleeding Sea",
     "g": "core",
@@ -2520,10 +5254,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -2545,10 +5279,10 @@
     "status": "rumor",
     "confidence": "low",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -2556,7 +5290,7 @@
     "title": "Girls Aloud reportedly reuniting for 25th anniversary UK tour with Cheryl on board - Tyla",
     "src": "Tyla",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYXpXRkxuNlc5MUQxbUdLREdXVThSUTJCejVqYlVyQVJFalUtV0pQN3ZMWV9rb3lXOUstV0UyeEZ5SnhWMGtVR2NVUGotakF1dXRyOTlUTmNWQlotbFItdVJQSjBoc25HUDBlbV9oajNCQ1NObmNIY1dpZEhRSG04c0JyUGVDWnd2WVNaenVQdUVkT195bXFMTzhWYV9VaGZLb3Y3NVRXVGJmeXRpX3hN?oc=5",
-    "timestamp": "2026-11-29T23:06:41+00:00",
+    "timestamp": "2026-11-29T23:58:01+00:00",
     "isoDate": "2026-11-29",
     "date": "29 Nov",
     "d": "Girls Aloud reportedly reuniting for 25th anniversary UK tour with Cheryl on board Tyla",
@@ -2570,35 +5304,10 @@
     "status": "rumor",
     "confidence": "low",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
-    "kind": "news",
-    "section": "buzz"
-  },
-  {
-    "title": "Journey closes farewell tour in S.F., but fans are ready for more: ‘We’ll see them at the Sphere’ - San Francisco Chronicle",
-    "src": "San Francisco Chronicle",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS0NxMm5JeVR3QnhtUlJhc3BsakROSXl6TktDSmRBbmdudDJSVlRZSGtkNE5mTk5GRGUxRE9ISUhSaTVQY1FaelJCVGs4R05lYnB4RVp2UkpueDhGOGVKY0s0ZGN5Vi15N19OYjkwNk5LUWx5WDZWZ0p2WERCelNUdWZIY1lMVVZwXy1nS3AybEF4UE1yQkdoV2QyS3Jta25EZkE?oc=5",
-    "timestamp": "2026-11-29T22:29:05+00:00",
-    "isoDate": "2026-11-29",
-    "date": "29 Nov",
-    "d": "Journey closes farewell tour in S.F., but fans are ready for more: ‘We’ll see them at the Sphere’ San Francisco Chronicle",
-    "category": "general",
-    "sources": [
-      {
-        "name": "San Francisco Chronicle",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS0NxMm5JeVR3QnhtUlJhc3BsakROSXl6TktDSmRBbmdudDJSVlRZSGtkNE5mTk5GRGUxRE9ISUhSaTVQY1FaelJCVGs4R05lYnB4RVp2UkpueDhGOGVKY0s0ZGN5Vi15N19OYjkwNk5LUWx5WDZWZ0p2WERCelNUdWZIY1lMVVZwXy1nS3AybEF4UE1yQkdoV2QyS3Jta25EZkE?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": true,
-    "isPT": false,
-    "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -2624,6 +5333,181 @@
     "isPT": false,
     "isCore": false,
     "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Former Buzzcocks Drummer Phil Barker Dies Aged 61 - Blunt Magazine",
+    "src": "Blunt Magazine",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUF9NTUQ2WVRmNzVCWWd1X25UWjQzVVJiQ0xfSzlQQ2ZaeDBiWVgtTnZMbU9CNDh4WlN5bkxtb2VXOEhfRjlad2VEQVRqNS1sWDdPZ1hBVVl3aXNIUkkyaUFvTzJud216b3V3T3M5WnBWNWJlbGJLeHBWR09iSkZMY0doWHNTQQ?oc=5",
+    "timestamp": "2026-11-29T22:44:02+00:00",
+    "isoDate": "2026-11-29",
+    "date": "29 Nov",
+    "d": "Former Buzzcocks Drummer Phil Barker Dies Aged 61 Blunt Magazine",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blunt Magazine",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUF9NTUQ2WVRmNzVCWWd1X25UWjQzVVJiQ0xfSzlQQ2ZaeDBiWVgtTnZMbU9CNDh4WlN5bkxtb2VXOEhfRjlad2VEQVRqNS1sWDdPZ1hBVVl3aXNIUkkyaUFvTzJud216b3V3T3M5WnBWNWJlbGJLeHBWR09iSkZMY0doWHNTQQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "The \"Wonka Test\" of Being a Great Opening Act in Country Music - Country Central",
+    "src": "Country Central",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWHM4andEOUw0U28xWUNjZ0VnaDYzOHZQYUZ1eW4zR0QtZTdFVTBDdzNVY2N4VTVzNzVQTHBZcUlPTU9ld2E5aEFjZjFCRlJfM3VvUk1iX0hKelB1Si1GZWExc2pjVGNyR2d4ZUE4MWgtbnphZVhuWFlVVC1CdzE2V3Fvd29SWF9takE?oc=5",
+    "timestamp": "2026-11-29T22:55:48+00:00",
+    "isoDate": "2026-11-29",
+    "date": "29 Nov",
+    "d": "The \"Wonka Test\" of Being a Great Opening Act in Country Music Country Central",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Country Central",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWHM4andEOUw0U28xWUNjZ0VnaDYzOHZQYUZ1eW4zR0QtZTdFVTBDdzNVY2N4VTVzNzVQTHBZcUlPTU9ld2E5aEFjZjFCRlJfM3VvUk1iX0hKelB1Si1GZWExc2pjVGNyR2d4ZUE4MWgtbnphZVhuWFlVVC1CdzE2V3Fvd29SWF9takE?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Roger Waters Goes Even More Scorched-Earth on David Gilmour: ‘He Finds It Hard to Write His Own F—ing Name’ and ‘Every 6-Year-Old’ Learns the ‘Not That Hard’ Solo From ‘Comfortably Numb’ - Variety",
+    "src": "Variety",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZEg3U3QwSnFES0sxanVkWFNWYVc3Tk5NOWR2WmlXWHNwMTJSRFZGcUUzN04tSUZmYWZZWnd5M1haOUR6Q3Q1LUp4NkoxS1cwVmx4Zl9PTkVEWm9iRzFpUUhEYkZHeVhPTHRvdksxNERmd2FwMkwxcmFmdkgzTWR0S1VEMzJYNzZ3M095NzJRcmozcUZoSU1vVFMzbUFiaWRXczQ0S0tnMmxsWUE?oc=5",
+    "timestamp": "2026-11-29T21:30:00+00:00",
+    "isoDate": "2026-11-29",
+    "date": "29 Nov",
+    "d": "Roger Waters Goes Even More Scorched-Earth on David Gilmour: ‘He Finds It Hard to Write His Own F—ing Name’ and ‘Every 6-Year-Old’ Learns the ‘Not That Hard’ Solo From ‘Comfortably Numb’ Variety",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Variety",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZEg3U3QwSnFES0sxanVkWFNWYVc3Tk5NOWR2WmlXWHNwMTJSRFZGcUUzN04tSUZmYWZZWnd5M1haOUR6Q3Q1LUp4NkoxS1cwVmx4Zl9PTkVEWm9iRzFpUUhEYkZHeVhPTHRvdksxNERmd2FwMkwxcmFmdkgzTWR0S1VEMzJYNzZ3M095NzJRcmozcUZoSU1vVFMzbUFiaWRXczQ0S0tnMmxsWUE?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Review: Classic rock icons disappoint during lackluster homecoming show - The Mercury News",
+    "src": "The Mercury News",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMVRsbXVmYVg3Wk03UWhqOGhCeldSSDhmVU1vcDhpWDZkM01KbGEyWHRla3hRUlN0UWtNcFlNOTllV3ZES0FnSUNTd29ocVZnSmM0U1BjWGlTVUNSYXdUdk95dFhpNXE4eG1QSjgzLS1LLXF0aU44SC1CcFQ5YUt2TWgwUXZ1THd0QlFxSl80WEVXbElSZ0RjWXJ3?oc=5",
+    "timestamp": "2026-11-29T18:29:34+00:00",
+    "isoDate": "2026-11-29",
+    "date": "29 Nov",
+    "d": "Review: Classic rock icons disappoint during lackluster homecoming show The Mercury News",
+    "category": "general",
+    "sources": [
+      {
+        "name": "The Mercury News",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMVRsbXVmYVg3Wk03UWhqOGhCeldSSDhmVU1vcDhpWDZkM01KbGEyWHRla3hRUlN0UWtNcFlNOTllV3ZES0FnSUNTd29ocVZnSmM0U1BjWGlTVUNSYXdUdk95dFhpNXE4eG1QSjgzLS1LLXF0aU44SC1CcFQ5YUt2TWgwUXZ1THd0QlFxSl80WEVXbElSZ0RjWXJ3?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Tyketto – Close To The Sun Tour // Live Review // The Empire Music Hall // Belfast - https://rocknloadmag.com/",
+    "src": "https://rocknloadmag.com/",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONENNcjdMcmdtTUtYX2pOMlhXX0dITkJzak5QVHdSREhfYVJMMlpfbWNWaUNKOVNGUFZEZUFxN3R3Ry1OQmZCRVVyengzVmNSZW43MjB1Y0dJMUNuOWtRY3N4el9GanlMX1FiaVdoOVROTzV3QU9PUzI0LUQ0Z0p3T1FzTFU5WGhNYWVJOEZsNE1CWDdfNU9sS2xUTDlsUQ?oc=5",
+    "timestamp": "2026-11-29T13:05:31+00:00",
+    "isoDate": "2026-11-29",
+    "date": "29 Nov",
+    "d": "Tyketto – Close To The Sun Tour // Live Review // The Empire Music Hall // Belfast https://rocknloadmag.com/",
+    "category": "general",
+    "sources": [
+      {
+        "name": "https://rocknloadmag.com/",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONENNcjdMcmdtTUtYX2pOMlhXX0dITkJzak5QVHdSREhfYVJMMlpfbWNWaUNKOVNGUFZEZUFxN3R3Ry1OQmZCRVVyengzVmNSZW43MjB1Y0dJMUNuOWtRY3N4el9GanlMX1FiaVdoOVROTzV3QU9PUzI0LUQ0Z0p3T1FzTFU5WGhNYWVJOEZsNE1CWDdfNU9sS2xUTDlsUQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Diogo Madre Deus, director da LeYa: “A ameaça maior é a morte do autor” - Público",
+    "src": "Público",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRklpS3lXbU1CZ2VDYnRZcXRjSXczWGloVWNnTlU3MldDOVNmeXpDU3dnRURUU1BrbGUzSVdFdWdGZ05EamNEcmh1WnJUd0V4VjVqYzd0YW5fMjU4REtmRWt5UlVsWEhBTUl3Z29ndEZhajIyTmUtc1ZPdnlRcTNhRE9UaFctWF9uTFJKejBfMnEwSEpuQjRweWFEMzRCZWVQWTRtT2RIX2lvdGxNNzdQSjRyODhTWWdSR0FyN3lCVS0?oc=5",
+    "timestamp": "2026-11-29T07:00:00+00:00",
+    "isoDate": "2026-11-29",
+    "date": "29 Nov",
+    "d": "Diogo Madre Deus, director da LeYa: “A ameaça maior é a morte do autor” Público",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Público",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRklpS3lXbU1CZ2VDYnRZcXRjSXczWGloVWNnTlU3MldDOVNmeXpDU3dnRURUU1BrbGUzSVdFdWdGZ05EamNEcmh1WnJUd0V4VjVqYzd0YW5fMjU4REtmRWt5UlVsWEhBTUl3Z29ndEZhajIyTmUtc1ZPdnlRcTNhRE9UaFctWF9uTFJKejBfMnEwSEpuQjRweWFEMzRCZWVQWTRtT2RIX2lvdGxNNzdQSjRyODhTWWdSR0FyN3lCVS0?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Interview: Konami Legend Miki Higashino on Choosing Family over Music & Why It's Finally Time to Make a Comeback - Time Extension",
+    "src": "Time Extension",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMHhmUHdIeHpXY2NKZFpEbW9lRV83Mk5UZkFRX0JVYjh3N2hRSWR4Z08wRUNZM3k3SXo3UTlXNFR4UThzSmxfY0UweWZzeEMtRkR6WTFGOTBibUd2QWpyQnFwZVFoTFVTaEx1OTBEWVNmdkpuQkJ1Q0ZUeTV4ZF9UaGdram45TTZ1Z3pTNi1rdEJZMXVQOW15VklPRWRWV1BkdTNKcUVnWWNvU3doMHE3eGZVcmJvaTdUaFlIb2dWQlRrb0JEd2p1emFBeVVNTmdpQ3lGWUgyOUdSUGljRGs3YU9QLUhmUQ?oc=5",
+    "timestamp": "2026-11-28T16:00:00+00:00",
+    "isoDate": "2026-11-28",
+    "date": "28 Nov",
+    "d": "Interview: Konami Legend Miki Higashino on Choosing Family over Music & Why It's Finally Time to Make a Comeback Time Extension",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Time Extension",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMHhmUHdIeHpXY2NKZFpEbW9lRV83Mk5UZkFRX0JVYjh3N2hRSWR4Z08wRUNZM3k3SXo3UTlXNFR4UThzSmxfY0UweWZzeEMtRkR6WTFGOTBibUd2QWpyQnFwZVFoTFVTaEx1OTBEWVNmdkpuQkJ1Q0ZUeTV4ZF9UaGdram45TTZ1Z3pTNi1rdEJZMXVQOW15VklPRWRWV1BkdTNKcUVnWWNvU3doMHE3eGZVcmJvaTdUaFlIb2dWQlRrb0JEd2p1emFBeVVNTmdpQ3lGWUgyOUdSUGljRGs3YU9QLUhmUQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -3912,7 +6796,7 @@
     "isoDate": "2026-11-28",
     "date": "28 Nov",
     "d": "Dizasterpiece Reimagines Smashing Pumpkins’ “Zero” And Signs With THC: Music/Virgin Music Group That Eric Alper",
-    "category": "metal",
+    "category": "core",
     "sources": [
       {
         "name": "That Eric Alper",
@@ -3924,10 +6808,10 @@
     "sourceCount": 1,
     "isBreaking": false,
     "isPT": false,
-    "isCore": false,
+    "isCore": true,
     "star": false,
     "kind": "news",
-    "section": "news"
+    "section": "core"
   },
   {
     "title": "Suicide Silence Guitarist Exits Band Mid-Tour - See Statement",
@@ -4602,10 +7486,6 @@
       {
         "name": "The Korea Times",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcE1lYXJjQ0hxZHY0WU1SUDJsajhjYnhXQnVRNkx3eFNKdW15MjA3SEg3dXV3Rzc1dFhnUkFkdy1vQ1NCYWx6blJySXAwUWJZeGZfZEdOcTkzN0hoZFdveHd4aFpmcU81Mm1OMl9vdVFHYXB3STVaYnJvYUpOeFdEUnNoWkpxcGl5M05lOU5BeEFXd1FmYXM5MHR4SFBPR0VwMmQwZmlPTG1SV01qaFRvZ2VtWEbSAbQBQVVfeXFMT3BNZWFyY0NIcWR2NFlNUlAybGo4Y2J4V0J1UTZMd3hTSnVteTIwN0hIN3V1d0c3NXRYZ1JBZHctb0NTQmFsem5ScklwMFFiWXhmX2RHTnE5MzdIaGRXb3h3eGhaZnFPNTJtTjJfb3VRR2Fwd0k1WmJyb2FKTnhXRFJzaFpKcXBpeTNOZTlOQXhBV3dRZmFzOTB0eEhQT0dFcDJkMGZpT0xtUldNamhUb2dlbVhG?oc=5"
-      },
-      {
-        "name": "The Korea Times",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYmZFeVFXd2xpMnhiaU94WktGeDUzbWlZNVlKN2NHXzlKS3hrM0RFcFVQZEd0YUdVWXFaRWhpb1RKSFg4Sk1sNXAzSllMb01fMDJBdmtoRXFIVFVFaTNkY3pHcEFfN2xNcmV0cnNNMEptSnZVR3c3eFNmTFZFemc1ckVPQ3NHTEVnNnAzUi16V3lsMlZNS25KeTJncklnSEF1MVdsblVHaTVYZVRHdnNn0gG0AUFVX3lxTE9wTWVhcmNDSHFkdjRZTVJQMmxqOGNieFdCdVE2THd4U0p1bXkyMDdISDd1dXdHNzV0WGdSQWR3LW9DU0JhbHpuUnJJcDBRYll4Zl9kR05xOTM3SGhkV294d3hoWmZxTzUybU4yX291UUdhcHdJNVpicm9hSk54V0RSc2haSnFwaXkzTmU5TkF4QVd3UWZhczkwdHhIUE9HRXAyZDBmaU9MbVJXTWpoVG9nZW1YRg?oc=5"
       }
     ],
     "status": "official",
@@ -4731,6 +7611,31 @@
       {
         "name": "NiT New in Town",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM1E3dmtVWkFveEhXcEhaZWRqbDdYNkN3YjN2eEc2WEtIRXhaeGxrWE9mQlkxV2J6djVFQjUtb3p4cGNMWnpQOV8tVGZrQjI1dVhMcExOT3BXVl95U2lIWFdGQ0V1Y0Y2YWFEMEgzMzBhN0JVZ3E3YS1ib2hlR2ZnS1B6bkFPZFVmTUJEZDcyaFp6bVcyeENGdm9QUnFjYTNpcUFLektHTkZJX1lzcWJBWjRwN0otZGhD?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "O sul-coreano estreado por Paulo Bento: Song já vai dando música ao Nacional - zerozero.pt",
+    "src": "zerozero.pt",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVVhjOS1oQUVGOThiZjBKbmdUNXNVOXRiZnpYeGkteFBEU2ZybWdDdmEyQWVTenpJcjh4SllwOU1PZk5mUVI4YUMzeFlFZnJ6SjZEdXhia1FxNmZONVlwNG5JdmdHWlpyR3VTNkxFN3I3M0ZQZFdRUTAxOVVwVFB1NnB3Q1FzVDdJU09ObDNNUFl0ZTVzNDBVQVhremZrZ2JMTFcwRjZraUJvUE1rOUxLRkduV3dtNEE?oc=5",
+    "timestamp": "2026-11-28T21:06:00+00:00",
+    "isoDate": "2026-11-28",
+    "date": "28 Nov",
+    "d": "O sul-coreano estreado por Paulo Bento: Song já vai dando música ao Nacional zerozero.pt",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "zerozero.pt",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVVhjOS1oQUVGOThiZjBKbmdUNXNVOXRiZnpYeGkteFBEU2ZybWdDdmEyQWVTenpJcjh4SllwOU1PZk5mUVI4YUMzeFlFZnJ6SjZEdXhia1FxNmZONVlwNG5JdmdHWlpyR3VTNkxFN3I3M0ZQZFdRUTAxOVVwVFB1NnB3Q1FzVDdJU09ObDNNUFl0ZTVzNDBVQVhremZrZ2JMTFcwRjZraUJvUE1rOUxLRkduV3dtNEE?oc=5"
       }
     ],
     "status": "official",
@@ -5154,19 +8059,15 @@
       {
         "name": "Loudwire",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xS09LdGNPMzVydmdubUU0RFhpckphQ1QweFFjRVhKRTBOYTdRNTkxMDM4OHBCUDRJa1lMNzRvdmQtTlQ0ak1LUUpldUVDcTlXc3kxTUE0dm5BNVdNTHNPeU1FNjVhOS1wbW1SNnRIbDNWM2MxNGc?oc=5"
-      },
-      {
-        "name": "FMX 94.5",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yUHF0bGhCeWFjYUQ1RWNOaHg4S0R1NjhTaXF3bTd1Sm9uMW9KN00xMm1pZ1Nia3dSTTcxWmRkSmRxbVpsTzJZZklHSDdPTlh2SFpRc3FEOGlXNmFYSVN0UGtJQ2tWVWVzckY1OGhVUW1QRGNGWkoydGNnOUJXdw?oc=5"
       }
     ],
     "status": "official",
     "confidence": "confirmed",
-    "sourceCount": 2,
+    "sourceCount": 1,
     "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -10309,6 +13210,81 @@
     "section": "pt"
   },
   {
+    "title": "The New Rock + Metal Albums Out This Week",
+    "src": "Loudwire",
+    "url": "https://loudwire.com/2026-hard-rock-metal-album-release-calendar/",
+    "timestamp": "2026-11-27T05:01:48+00:00",
+    "isoDate": "2026-11-27",
+    "date": "27 Nov",
+    "d": "See all the new releases coming each week of 2026. Continue reading…",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://loudwire.com/2026-hard-rock-metal-album-release-calendar/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Weak Tyrant Share New Single and Video \"Island\" - Thoughts Words Action",
+    "src": "Thoughts Words Action",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtS3ExTU9USlVDZ1l6UUN5Sk5uRTdZdjZWWXRVZklWZG5QMlRTRk9pMmNnRTZWTEpwLUZ0R0hqb0U1UWlfLXRQeVJuQVRSeDc5U21UVVhMR0dGdWhJdDlBN3FFLWdmWVdrQXk4akwxRVMxTFdudlZ3Y01mQTnSAYIBQVVfeXFMT0pWV2FteGluZ1ZIOUxkQWM4d2N3bVdRNm5qWW5nWVJWb3k1ZU5GWlhMaDlBTWxoMGtkaHpxMjVlalBFdXJKTEJadlFoVURuNEdDZkI0eTVDVVRlVG9EU1A5WDBkRzNBczJySFoyakt1Nmp2NlktcGttaWRwSk1mM3Fpdw?oc=5",
+    "timestamp": "2026-11-27T09:53:10+00:00",
+    "isoDate": "2026-11-27",
+    "date": "27 Nov",
+    "d": "Weak Tyrant Share New Single and Video \"Island\" Thoughts Words Action",
+    "category": "core",
+    "sources": [
+      {
+        "name": "Thoughts Words Action",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtS3ExTU9USlVDZ1l6UUN5Sk5uRTdZdjZWWXRVZklWZG5QMlRTRk9pMmNnRTZWTEpwLUZ0R0hqb0U1UWlfLXRQeVJuQVRSeDc5U21UVVhMR0dGdWhJdDlBN3FFLWdmWVdrQXk4akwxRVMxTFdudlZ3Y01mQTnSAYIBQVVfeXFMT0pWV2FteGluZ1ZIOUxkQWM4d2N3bVdRNm5qWW5nWVJWb3k1ZU5GWlhMaDlBTWxoMGtkaHpxMjVlalBFdXJKTEJadlFoVURuNEdDZkI0eTVDVVRlVG9EU1A5WDBkRzNBczJySFoyakt1Nmp2NlktcGttaWRwSk1mM3Fpdw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Estoril Folk Fest chega à terceira edição a celebrar o canto polifónico em Portugal - Público",
+    "src": "Público",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZWEwZl92bi05V2FwZzVZbE1kLVU5S1FnQzR4SG1JTGwtQkdvWDQ4Zll4cnh3ZjFkMi1SRGFkNkZTNFNmVEhEZjRwc3ZrbHk1TDBTNFQzTGYwZ2t1ck5IZncwV29lSnBJWGJ5ZEtHRFRHc3dqNm1jekFvN0pZdk53cE1TUDY1WnlHcFkzQ0Z0RHhCTUFDSjlYaElkVkdsU0dNUEFhUEtiZnRETjdvUGhLY2VJWmxfcGdNOHd3bDZhcUJlWEhZMUJDLUhXYlR6ejFEN1F0LVlBeEtibktNVTgwTW5UMjN4YzU0MGJnV3doNDZndXRwTFRhcU9ITVFvUWFV?oc=5",
+    "timestamp": "2026-11-27T19:09:48+00:00",
+    "isoDate": "2026-11-27",
+    "date": "27 Nov",
+    "d": "Estoril Folk Fest chega à terceira edição a celebrar o canto polifónico em Portugal Público",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Público",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZWEwZl92bi05V2FwZzVZbE1kLVU5S1FnQzR4SG1JTGwtQkdvWDQ4Zll4cnh3ZjFkMi1SRGFkNkZTNFNmVEhEZjRwc3ZrbHk1TDBTNFQzTGYwZ2t1ck5IZncwV29lSnBJWGJ5ZEtHRFRHc3dqNm1jekFvN0pZdk53cE1TUDY1WnlHcFkzQ0Z0RHhCTUFDSjlYaElkVkdsU0dNUEFhUEtiZnRETjdvUGhLY2VJWmxfcGdNOHd3bDZhcUJlWEhZMUJDLUhXYlR6ejFEN1F0LVlBeEtibktNVTgwTW5UMjN4YzU0MGJnV3doNDZndXRwTFRhcU9ITVFvUWFV?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
     "title": "Live Gallery: Punk Rock Solidarity as Rise Against and Dropkick Murphys Take Over John Cain Arena 26.11.2026 - Backseat Mafia",
     "src": "Backseat Mafia",
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSTAwRnd1QmFPUl82WTMwNlQ0LWs4RjJieC1hUVpld1NYNmRFNWM2LUJjbkpTdE5tN0JpeGRZTGNuNWRLbzFZYVl1QmEtRWVzWnVLcFlZdWF2SGxQMVpDSEg1b3VHQ3o2ODNBeGt3S0NlMUNweWF2T3lvT2FJdXlnbVo4eE1RODdodlNFaDZhN2E5QlFhd2NXR0FHRXNhOTR1RkRqRXE1YUh4Q0EzQW5kODFDa0NrQlNGdGptb1VYUTY3ZmRCRGI4eDdsbVhNeFVnVHlSYQ?oc=5",
@@ -13823,6 +16799,31 @@
     "star": false,
     "kind": "release",
     "section": "recent"
+  },
+  {
+    "title": "Quinta, sexta, sábado ou domingo? Já sabes em que dia vais ao Primavera Sound Porto 2027? - Porto Secreto",
+    "src": "Porto Secreto",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aODJDb20tSzk5YmJ6aUFHWHJSUjk3bG03X0VYam9tSXpvUW1PX0JFTmwtX2diWjRWRlBnb1VNZ05rcXZmTGxhVzlDNDJnQk9xZ2hLaGhLeHAteWhLaUhmYUhkR194ZHhDY2N5cA?oc=5",
+    "timestamp": "2026-11-26T12:33:07+00:00",
+    "isoDate": "2026-11-26",
+    "date": "26 Nov",
+    "d": "Quinta, sexta, sábado ou domingo? Já sabes em que dia vais ao Primavera Sound Porto 2027? Porto Secreto",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Porto Secreto",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aODJDb20tSzk5YmJ6aUFHWHJSUjk3bG03X0VYam9tSXpvUW1PX0JFTmwtX2diWjRWRlBnb1VNZ05rcXZmTGxhVzlDNDJnQk9xZ2hLaGhLeHAteWhLaUhmYUhkR194ZHhDY2N5cA?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
   },
   {
     "title": "Ariana Grande is reportedly thinking about marriage with Ricky Alvarez - Music Mundial",
@@ -19058,6 +22059,31 @@
     "star": false,
     "kind": "news",
     "section": "pt"
+  },
+  {
+    "title": "REVERB: White mothers, punk rock, Fountain Square’s DIY music scene - Mirror Indy",
+    "src": "Mirror Indy",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMT2hhVnRjZWh4QUNIZ3FBU3F2azNWNEg5RXlfc1BucmJvdE5yZGxFNU5DLURYTWZtVWhCQnNVS1N3QTh5bGtHV29fbWlCZXlBS1dVUF9pblJxbHAybU9lRlJFTURoOFh2Y0pYMkIwa19RTFU1U0ZGcHUwU3Y?oc=5",
+    "timestamp": "2026-11-25T18:17:43+00:00",
+    "isoDate": "2026-11-25",
+    "date": "25 Nov",
+    "d": "REVERB: White mothers, punk rock, Fountain Square’s DIY music scene Mirror Indy",
+    "category": "core",
+    "sources": [
+      {
+        "name": "Mirror Indy",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMT2hhVnRjZWh4QUNIZ3FBU3F2azNWNEg5RXlfc1BucmJvdE5yZGxFNU5DLURYTWZtVWhCQnNVS1N3QTh5bGtHV29fbWlCZXlBS1dVUF9pblJxbHAybU9lRlJFTURoOFh2Y0pYMkIwa19RTFU1U0ZGcHUwU3Y?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
   },
   {
     "title": "The 25 most unforgettable punk rock characters - Yardbarker",
@@ -32081,6 +35107,56 @@
     "section": "pt"
   },
   {
+    "title": "Filho de Roger Waters traz a Portugal um espetáculo em homenagem aos Pink Floyd. Saiba quanto custam os bilhetes - SAPO",
+    "src": "SAPO",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZVd1b2pyVExxaFNaN0k1NHpJNnVPM1FkckpwQ2JwNFpMQjQ2bWxRMC0wa3VBVHY3bERfeEdScndneXFLdXMya1NjYzdpSUxWQ0RiSER1U09peEJvRWtXZi1SaTFOZExPQ3UwQ2kxNXQ5WVFOMDhpOFRuLW1aaDFCcnN4aUFCdGpLbG9lWmhFdWdMTG9ucUt3eENEaGVJTVZzdUtZb0tRR0owYVdPbnpLamd0b0pvbVh0cWVxMHBoS1dvTGdzbHAySGpTYVlvZjdhaVZ3czA4MUY4RGxTOVRJeEJLdTlUcjBxdHN1RQ?oc=5",
+    "timestamp": "2026-11-23T21:17:00+00:00",
+    "isoDate": "2026-11-23",
+    "date": "23 Nov",
+    "d": "Filho de Roger Waters traz a Portugal um espetáculo em homenagem aos Pink Floyd. Saiba quanto custam os bilhetes SAPO",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "SAPO",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZVd1b2pyVExxaFNaN0k1NHpJNnVPM1FkckpwQ2JwNFpMQjQ2bWxRMC0wa3VBVHY3bERfeEdScndneXFLdXMya1NjYzdpSUxWQ0RiSER1U09peEJvRWtXZi1SaTFOZExPQ3UwQ2kxNXQ5WVFOMDhpOFRuLW1aaDFCcnN4aUFCdGpLbG9lWmhFdWdMTG9ucUt3eENEaGVJTVZzdUtZb0tRR0owYVdPbnpLamd0b0pvbVh0cWVxMHBoS1dvTGdzbHAySGpTYVlvZjdhaVZ3czA4MUY4RGxTOVRJeEJLdTlUcjBxdHN1RQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Um tipo diferente de luxo em Albufeira - The Portugal News",
+    "src": "The Portugal News",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSmVzN2xBWUFZZDdfOVU5TWwtazlmOEVGVUtnVDNoZ0o5WnJYX1BNQTB1UjR6ZXJMWUozQnpkVmdoaGJldGg0MjZiSktUQmNaVjNpYnJmVy1QR0JqNldINkFkbnROeVlMMHEtSnFXTjR6SXRIeVdTS0RHVG1ISGNHQUNGdkFzVVNPUEdzS3p2ZXZDSWpQYmx3Vld5YzRBZ2xXbnZj?oc=5",
+    "timestamp": "2026-11-23T20:06:19+00:00",
+    "isoDate": "2026-11-23",
+    "date": "23 Nov",
+    "d": "Um tipo diferente de luxo em Albufeira The Portugal News",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "The Portugal News",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSmVzN2xBWUFZZDdfOVU5TWwtazlmOEVGVUtnVDNoZ0o5WnJYX1BNQTB1UjR6ZXJMWUozQnpkVmdoaGJldGg0MjZiSktUQmNaVjNpYnJmVy1QR0JqNldINkFkbnROeVlMMHEtSnFXTjR6SXRIeVdTS0RHVG1ISGNHQUNGdkFzVVNPUEdzS3p2ZXZDSWpQYmx3Vld5YzRBZ2xXbnZj?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
     "title": "See DOWN's Entire Performance At 'The Great Nola Trendkill' Festival",
     "src": "Blabbermouth",
     "url": "https://blabbermouth.net/news/see-downs-entire-performance-at-the-great-nola-trendkill-festival",
@@ -38166,35 +41242,6 @@
     "star": false,
     "kind": "news",
     "section": "buzz"
-  },
-  {
-    "title": "The New Rock + Metal Albums Out This Week",
-    "src": "Loudwire",
-    "url": "https://loudwire.com/2026-hard-rock-metal-album-release-calendar/",
-    "timestamp": "2026-11-20T05:01:48+00:00",
-    "isoDate": "2026-11-20",
-    "date": "20 Nov",
-    "d": "See all the new releases coming each week of 2026. Continue reading…",
-    "category": "metal",
-    "sources": [
-      {
-        "name": "Loudwire",
-        "url": "https://loudwire.com/2026-hard-rock-metal-album-release-calendar/"
-      },
-      {
-        "name": "Loudwire",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nTUp5MUNLYUxYdTdBNzBoMmt3ajZFcjhxSXl3MGJsWU1ra1U0UEoxa2pacEE4bGp1NHJtMkZmUFVUa2xteHZEbDlqZWpsTkx6bXhtLVVSTENISkZULWFrZnpzYS0zLUZXbXZqMy1RVVE3VlE?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": false,
-    "isPT": false,
-    "isCore": false,
-    "star": false,
-    "kind": "news",
-    "section": "news"
   },
   {
     "b": "Night Rider",
