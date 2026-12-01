@@ -213,10 +213,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -403,7 +403,7 @@
     "isoDate": "2026-11-30",
     "date": "30 Nov",
     "d": "Canadian Metal Powerhouse Wake Returns To Europe For 2027 Tour With New Music On The Way That Eric Alper",
-    "category": "general",
+    "category": "metal",
     "sources": [
       {
         "name": "That Eric Alper",
@@ -418,7 +418,7 @@
     "isCore": false,
     "star": false,
     "kind": "news",
-    "section": "buzz"
+    "section": "news"
   },
   {
     "title": "NAPALM DEATH Frontman MARK 'BARNEY' GREENWAY Slams Artificial Intelligence And Shares Advice For Young Hardcore And Grindcore Bands",
@@ -538,10 +538,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -1178,7 +1178,7 @@
     "title": "Scarborough Rocks 2027 Festival: Little Angels, Terrorvision And Wolfsbane On 29 August - All Music Magazine UK",
     "src": "All Music Magazine UK",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd21LbVREOGJvamVOOWszZGQ0ZVgybWQ2elFQSnNhZk1XaTRGbVdfcUZhb0daTjNEWGFTM3o2OXFKZDljVnJSOGdzc1NHLWVrV242a0hid1VEaU05T1h0RnBaaWpyNTFvdHdYeHF0UTNtbEpibWxfV3R3RWd5dEZ1VXd1SldxSU1ycW1UQzlvdVZ3Vzc2TC1xOHNxenNjZWhkWU5PYTJjanhnUlRrdWlLSGpnYVcxRHRYOEJMd0JONDZlOU0?oc=5",
-    "timestamp": "2026-11-30T09:02:26+00:00",
+    "timestamp": "2026-11-30T09:02:27+00:00",
     "isoDate": "2026-11-30",
     "date": "30 Nov",
     "d": "Scarborough Rocks 2027 Festival: Little Angels, Terrorvision And Wolfsbane On 29 August All Music Magazine UK",
@@ -1587,15 +1587,19 @@
       {
         "name": "Consequence",
         "url": "https://consequence.net/2026/11/avenged-sevenfold-announce-2027-latin-america-tour/"
+      },
+      {
+        "name": "Consequence of Sound",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaHp1YVBTaGt4N244WjQ1Q19HSUdxM2NaaUt5bmkydUtJVHFWYlRiRThaLTBxd2pxZ291cmtnRFdUd3RBelRGWWladjI0NUFjZjd5Sm83eXBTdWlReEJIQlhZNU9QdmwyNGtoZGM4SElfcFhVbWdWUllrNFdyeUNNV3lOMVV1bTNqQ2xj?oc=5"
       }
     ],
     "status": "official",
     "confidence": "confirmed",
-    "sourceCount": 1,
+    "sourceCount": 2,
     "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": false,
+    "star": true,
     "kind": "news",
     "section": "buzz"
   },
@@ -1637,6 +1641,10 @@
       {
         "name": "Pitchfork",
         "url": "https://pitchfork.com/story/ariana-grande-announces-eternal-sunshine-tour-album/"
+      },
+      {
+        "name": "Pitchfork",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY28zNkhONC0tTW5rTDhCVVRsS1ZsREVldmFRakdOVm0weXJFSU1obW5HUWdpNVBneGFXUFJEeThmVE91amFITDZsUHh4N0dDX25iLW1NdU40c3U5VHphRDFoTDdib3RWcmVfZTFyd0hoQW51bUp1NEpfZURiTWI4U0tpMlZRaEk?oc=5"
       }
     ],
     "status": "official",
@@ -1778,7 +1786,7 @@
     "title": "Fontaines D.C. cap off 2026 ‘Dopamine Chamber’ arena tour at The O2 in London",
     "src": "NME",
     "url": "https://www.nme.com/news/music/fontaines-d-c-london-o2-arena-photos-footage-setlist-3977308",
-    "timestamp": "2026-11-30T21:24:35+00:00",
+    "timestamp": "2026-11-30T16:14:50+00:00",
     "isoDate": "2026-11-30",
     "date": "30 Nov",
     "d": "See photos, footage and more from the epic show – which also included a sing-along of 'Happy Birthday' to Grian Chatten's mum The post Fontaines D.C. cap off 2026 ‘Dopamine Chamber’ arena tour at The O2 in London appeared first on NME .",
@@ -1787,10 +1795,6 @@
       {
         "name": "NME",
         "url": "https://www.nme.com/news/music/fontaines-d-c-london-o2-arena-photos-footage-setlist-3977308"
-      },
-      {
-        "name": "NME",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVEYtRml6cG9scWotRmRLRGtWQ1g1bUItbDNGUnFrZHk0bWtoNHplNHRBbGlmcVBGNDhHMFRNb2l2bUhxbUVqQTdPQy1ENjBSTDBjbWlnbVB0QkZRZ2o5eUdVbFBmVlIybi13SldWYnZsUTh4UE5VTDJoNHJpTU5nNzFsdWZFcXZTVmdpSEpDNFdOSXJNWEE?oc=5"
       }
     ],
     "status": "official",
@@ -1946,10 +1950,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -2071,10 +2075,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -2146,10 +2150,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -2450,10 +2454,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -3610,10 +3614,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -3635,10 +3639,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -5035,10 +5039,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -5236,10 +5240,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -5569,35 +5573,6 @@
     "section": "pt"
   },
   {
-    "title": "Founding Guitarist of Pioneering Metal Band Quits Mid-Tour After 24 Years: 'The Book Closes With a Sad Ending' - VICE",
-    "src": "VICE",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdm95Y2pFazFhNEJkNXAyRTRWWXdHVER4bklPR2FESXlBWks5U3dmclVMZnQtd3Z1ZUJsTy1VTk9jZlFJMkNmVUFiN1hvVUZjNUhESUMwZW1TTU5LT3hrdWh6eWxmLV9BSnBfYk8tTUJyTkY0UVNpQmJQSlRiX0lqSm5zTkxTZ2MxRjFaZHJfQU5XZTNCTGlmZlZTSnBKM0NZTndmZm5IcE1XVmhtVjJDbnV3enB0cFdCNWZzVVJrRW1hazJOMUJkcmNiRmV3bnY2bHc4RzRiNA?oc=5",
-    "timestamp": "2026-11-30T04:18:09+00:00",
-    "isoDate": "2026-11-30",
-    "date": "30 Nov",
-    "d": "Founding Guitarist of Pioneering Metal Band Quits Mid-Tour After 24 Years: 'The Book Closes With a Sad Ending' VICE",
-    "category": "metal",
-    "sources": [
-      {
-        "name": "VICE",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdm95Y2pFazFhNEJkNXAyRTRWWXdHVER4bklPR2FESXlBWks5U3dmclVMZnQtd3Z1ZUJsTy1VTk9jZlFJMkNmVUFiN1hvVUZjNUhESUMwZW1TTU5LT3hrdWh6eWxmLV9BSnBfYk8tTUJyTkY0UVNpQmJQSlRiX0lqSm5zTkxTZ2MxRjFaZHJfQU5XZTNCTGlmZlZTSnBKM0NZTndmZm5IcE1XVmhtVjJDbnV3enB0cFdCNWZzVVJrRW1hazJOMUJkcmNiRmV3bnY2bHc4RzRiNA?oc=5"
-      },
-      {
-        "name": "NewsBreak: Local News & Alerts",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOUZTcWtfMHdycmN3dGRhUk5sV09VSWpRdzJVN2l0U1JjdDJfWDZQNENvcllpMDZOMlVJUkZPV3M1alk0VVBzVnRhMFF4cGItTnJqOVhkMXdtTnowTU51Y0lsVk9ZR29yQy12NXJwcm8wR19kaXQzNmNMZWVsYi15UEgtWVdySERKX1g2TGttb0hPcVBxRGdWdEIwbkpNbVJKYzNTT01GNkhORmNEZnRpYm9ZRldiMzNDNEZuenBpRFJsUWZQczBIODY3TVc5eUdwQ25SOVlmOGdRRHpra01GTGdsTGZELTJKa1BRcjYwUE4?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 2,
-    "isBreaking": false,
-    "isPT": false,
-    "isCore": false,
-    "star": true,
-    "kind": "news",
-    "section": "news"
-  },
-  {
     "title": "Resolve Releases Neon Tides Single - Wisevoter",
     "src": "Wisevoter",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUzREVWhUdnVoVFlsY1NVRjlrYnM4LThxSFI1bkRGczhpcVBwSkVPOVVHR3ZwNXBremRMNE04LWpvVzZ2dzhBQ19yNTV2RDhhTFVrYjBrUVlxTTlKakxNZDVoS3JpN2ljd3NfNGJnY2V0TklHaFhkTC1QRi1RVE1DSFpic2dWcWhwR2ZZ?oc=5",
@@ -5665,10 +5640,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -5796,6 +5771,256 @@
     "star": false,
     "kind": "news",
     "section": "pt"
+  },
+  {
+    "title": "Alien Weaponry & Fork to Headline Hammerfest 2027 - Muzic.NZ",
+    "src": "Muzic.NZ",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13Qmt4bXpLVG9Za1lYRFNTS0tRd2tVamVLY1ZxenJsZ01RalhMeGhhYjhkMTNjcDE2Q0U2WW5qTDNlVlRfdUJsanhENnE3c0pPX1kzYXBVeVBWbXJKdkxnbWt3WkZvMlAyWHc2VEJMRnJRZlVTeURzZFdHdDFMcXM?oc=5",
+    "timestamp": "2026-11-30T23:28:43+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Alien Weaponry & Fork to Headline Hammerfest 2027 Muzic.NZ",
+    "category": "core",
+    "sources": [
+      {
+        "name": "Muzic.NZ",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13Qmt4bXpLVG9Za1lYRFNTS0tRd2tVamVLY1ZxenJsZ01RalhMeGhhYjhkMTNjcDE2Q0U2WW5qTDNlVlRfdUJsanhENnE3c0pPX1kzYXBVeVBWbXJKdkxnbWt3WkZvMlAyWHc2VEJMRnJRZlVTeURzZFdHdDFMcXM?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Japanese Streetwear Is Forever Obsessed With Crust Punk - Highsnobiety",
+    "src": "Highsnobiety",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92Z3lob05tcXRMUkhydHVtSU5SelhERWdKS1FuVTBfTXY1R2VMek9RNjFYV3pNX2tFd1lFbWJaelJvd3E4QlNGbTJxQmtGZGJQZDVJQmtBa09yQV8wVE4yZTJn?oc=5",
+    "timestamp": "2026-11-30T23:13:29+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Japanese Streetwear Is Forever Obsessed With Crust Punk Highsnobiety",
+    "category": "core",
+    "sources": [
+      {
+        "name": "Highsnobiety",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92Z3lob05tcXRMUkhydHVtSU5SelhERWdKS1FuVTBfTXY1R2VMek9RNjFYV3pNX2tFd1lFbWJaelJvd3E4QlNGbTJxQmtGZGJQZDVJQmtBa09yQV8wVE4yZTJn?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "HEARTS APART’s punk rock survival guide to Christmas and dysfunctional family dinners - IDIOTEQ.com",
+    "src": "IDIOTEQ.com",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3ppOVgya19QOTNlcF8yWUhKWnpsMmhYZG5oRWw1YlE0YjRuQW1zVmx3SzZtS2JpUkRRZTFkdEdlcnFmYkxvX3p4bm1zSGtHLWZiekFnNXRoSHNzb1hFVzgzanBLSlI3dHBSNzY0ZVBvS2x5ZWF3TV80ZUNrSDRLWl8xTFZ0Y1RGMGRFOXk4WkMyWDFfdjV2UzZVUndiOGs1clhDcHFkWQ?oc=5",
+    "timestamp": "2026-11-30T22:11:39+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "HEARTS APART’s punk rock survival guide to Christmas and dysfunctional family dinners IDIOTEQ.com",
+    "category": "core",
+    "sources": [
+      {
+        "name": "IDIOTEQ.com",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3ppOVgya19QOTNlcF8yWUhKWnpsMmhYZG5oRWw1YlE0YjRuQW1zVmx3SzZtS2JpUkRRZTFkdEdlcnFmYkxvX3p4bm1zSGtHLWZiekFnNXRoSHNzb1hFVzgzanBLSlI3dHBSNzY0ZVBvS2x5ZWF3TV80ZUNrSDRLWl8xTFZ0Y1RGMGRFOXk4WkMyWDFfdjV2UzZVUndiOGs1clhDcHFkWQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Master P Announces Cash Money and No Limit West Coast Tour Dates - Complex",
+    "src": "Complex",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNTlIOC1Fcy1raUFFNkZiMjhZQ3liOHVUcl9MTHROTmduSUs0aXEtVUM0MkVBRG1iWm1BbmgzM3BjR2w1M2NkdmZBN291cGdraFNnWmJEb2JndlJtRlI4NmFyUzRhOXh4d2hVczVXV3oyZEl0cnpNdWhMVUR5RU1STnBiNWNMWUFlMUdWZGFOWlU?oc=5",
+    "timestamp": "2026-11-30T22:44:35+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Master P Announces Cash Money and No Limit West Coast Tour Dates Complex",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Complex",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNTlIOC1Fcy1raUFFNkZiMjhZQ3liOHVUcl9MTHROTmduSUs0aXEtVUM0MkVBRG1iWm1BbmgzM3BjR2w1M2NkdmZBN291cGdraFNnWmJEb2JndlJtRlI4NmFyUzRhOXh4d2hVczVXV3oyZEl0cnpNdWhMVUR5RU1STnBiNWNMWUFlMUdWZGFOWlU?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Ariana Grande to drop 'the eternal sunshine tour live' album - The Fader",
+    "src": "The Fader",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObkJpS1QyMFVmZHF4bEV4ZHl4WmFORnByU0s4aDYxUlRWaVpGbVdDbTZSMnNONGduejhQeUE1MGo3VVNZLTlRRmNWWnBKWVlyU3FQUmtrN3pDVnUyS2RMTi1aZTZEWWRjbFhRX2g1UVlDR3NKYVowMldKTXBxYnZaZ2dLWk1JNTczSWswRmtKcU5paEl0azBfTnJOX3A?oc=5",
+    "timestamp": "2026-11-30T22:25:18+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Ariana Grande to drop 'the eternal sunshine tour live' album The Fader",
+    "category": "general",
+    "sources": [
+      {
+        "name": "The Fader",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObkJpS1QyMFVmZHF4bEV4ZHl4WmFORnByU0s4aDYxUlRWaVpGbVdDbTZSMnNONGduejhQeUE1MGo3VVNZLTlRRmNWWnBKWVlyU3FQUmtrN3pDVnUyS2RMTi1aZTZEWWRjbFhRX2g1UVlDR3NKYVowMldKTXBxYnZaZ2dLWk1JNTczSWswRmtKcU5paEl0azBfTnJOX3A?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "KC and the Sunshine Band bring 'Get Down Tonight' World Tour 2027 to Planet Hollywood - KSNV",
+    "src": "KSNV",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeF9YVGlMWWZSVi1tVVJzODFwYmFRZGx4bE1XbjFxa2dVWjBnYmliSXQwTnlYekhRRFoyLWVTUTBFSmVVTnN1bHJPdDBGMTB2TTB2OGt1aDFiLTFseXdaSFZOa2pIZ3ItY0ZwWGM0UUVZWHA5WmdEazY3UkgwOTNmLU9FT2hFbGxhNnprckpXdmJqMTlCQTJaZEdTRUpuVTBFWm1qSmJMek1iS3NVNkRMVWpLV0c?oc=5",
+    "timestamp": "2026-11-30T19:27:10+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "KC and the Sunshine Band bring 'Get Down Tonight' World Tour 2027 to Planet Hollywood KSNV",
+    "category": "general",
+    "sources": [
+      {
+        "name": "KSNV",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeF9YVGlMWWZSVi1tVVJzODFwYmFRZGx4bE1XbjFxa2dVWjBnYmliSXQwTnlYekhRRFoyLWVTUTBFSmVVTnN1bHJPdDBGMTB2TTB2OGt1aDFiLTFseXdaSFZOa2pIZ3ItY0ZwWGM0UUVZWHA5WmdEazY3UkgwOTNmLU9FT2hFbGxhNnprckpXdmJqMTlCQTJaZEdTRUpuVTBFWm1qSmJMek1iS3NVNkRMVWpLV0c?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Twenty One Pilots to release live concert album on Dec. 11 - MELODIC Magazine",
+    "src": "MELODIC Magazine",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNkZCOEtJSWN2QkFYa0toRlpPclFlSDdEQjkySWsyVlVlWnVoRmJIMlFLMndkcERlNmdjOEY1WEdpbGdabTROX19hWTNWZE50bnQ2dm5UVTQyeDVIRk9NeUF3LTF4ZTh2dzFBaWRnbmg5cE1kdzRXSF82WTJvNXhFSGZaMG45aTdvSDh5ZkJoR29Yb3doRW5tMXRWaw?oc=5",
+    "timestamp": "2026-11-30T19:07:40+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Twenty One Pilots to release live concert album on Dec. 11 MELODIC Magazine",
+    "category": "general",
+    "sources": [
+      {
+        "name": "MELODIC Magazine",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNkZCOEtJSWN2QkFYa0toRlpPclFlSDdEQjkySWsyVlVlWnVoRmJIMlFLMndkcERlNmdjOEY1WEdpbGdabTROX19hWTNWZE50bnQ2dm5UVTQyeDVIRk9NeUF3LTF4ZTh2dzFBaWRnbmg5cE1kdzRXSF82WTJvNXhFSGZaMG45aTdvSDh5ZkJoR29Yb3doRW5tMXRWaw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Miley Cyrus reportedly considers acting career as she weighs her next move - Mag the weekly",
+    "src": "Mag the weekly",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb2JETXJ5Yms5dmhtQURLejJIUzQzZmdPeFpMb3FKX0N3TW1pUjcyaFBRUDVpV3BCY0szT2h6NEtWSl84VVZHNnRyS0JndHU3QlhOM29zQmYzT1dhUm50bnFFR1VLdl83M2p0UHdUc1VXTlE3aHhXMnBTMkRJaFVzQVN4QXJCYVl1RlBqRkI3SGNtQklfRkg4YnBVYl9SR1g0QmlzQU4yeDVHQk9NQzVudXJB?oc=5",
+    "timestamp": "2026-11-30T14:00:02+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Miley Cyrus reportedly considers acting career as she weighs her next move Mag the weekly",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Mag the weekly",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb2JETXJ5Yms5dmhtQURLejJIUzQzZmdPeFpMb3FKX0N3TW1pUjcyaFBRUDVpV3BCY0szT2h6NEtWSl84VVZHNnRyS0JndHU3QlhOM29zQmYzT1dhUm50bnFFR1VLdl83M2p0UHdUc1VXTlE3aHhXMnBTMkRJaFVzQVN4QXJCYVl1RlBqRkI3SGNtQklfRkg4YnBVYl9SR1g0QmlzQU4yeDVHQk9NQzVudXJB?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Sete projetos portugueses na Semana Internacional de Música de São Paulo - BOM DIA - Portugal no Mundo",
+    "src": "BOM DIA - Portugal no Mundo",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWWRSeGdFdFYtN0VVcGsyTzdodXJNanlRWE5YYkVoZm5xQzVjVThaQWFxRWlheG5CMVRTR3pOd05QOXFBa3RuUE1UWG5ZVEs2eHQwZVplUG5FQkpVdUp5T0F5ZnNpc2dMQXNiSXUxUnVGN2lXZzdPQWlPSjVzMFg0dkZTaFRiV1lnam91ak1pcy1KcklfaEE?oc=5",
+    "timestamp": "2026-11-30T20:02:42+00:00",
+    "isoDate": "2026-11-30",
+    "date": "30 Nov",
+    "d": "Sete projetos portugueses na Semana Internacional de Música de São Paulo BOM DIA - Portugal no Mundo",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "BOM DIA - Portugal no Mundo",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWWRSeGdFdFYtN0VVcGsyTzdodXJNanlRWE5YYkVoZm5xQzVjVThaQWFxRWlheG5CMVRTR3pOd05QOXFBa3RuUE1UWG5ZVEs2eHQwZVplUG5FQkpVdUp5T0F5ZnNpc2dMQXNiSXUxUnVGN2lXZzdPQWlPSjVzMFg0dkZTaFRiV1lnam91ak1pcy1KcklfaEE?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Founding Guitarist of Pioneering Metal Band Quits Mid-Tour After 24 Years: 'The Book Closes With a Sad Ending' - VICE",
+    "src": "VICE",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdm95Y2pFazFhNEJkNXAyRTRWWXdHVER4bklPR2FESXlBWks5U3dmclVMZnQtd3Z1ZUJsTy1VTk9jZlFJMkNmVUFiN1hvVUZjNUhESUMwZW1TTU5LT3hrdWh6eWxmLV9BSnBfYk8tTUJyTkY0UVNpQmJQSlRiX0lqSm5zTkxTZ2MxRjFaZHJfQU5XZTNCTGlmZlZTSnBKM0NZTndmZm5IcE1XVmhtVjJDbnV3enB0cFdCNWZzVVJrRW1hazJOMUJkcmNiRmV3bnY2bHc4RzRiNA?oc=5",
+    "timestamp": "2026-11-29T18:02:02+00:00",
+    "isoDate": "2026-11-29",
+    "date": "29 Nov",
+    "d": "Founding Guitarist of Pioneering Metal Band Quits Mid-Tour After 24 Years: 'The Book Closes With a Sad Ending' VICE",
+    "category": "general",
+    "sources": [
+      {
+        "name": "VICE",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdm95Y2pFazFhNEJkNXAyRTRWWXdHVER4bklPR2FESXlBWks5U3dmclVMZnQtd3Z1ZUJsTy1VTk9jZlFJMkNmVUFiN1hvVUZjNUhESUMwZW1TTU5LT3hrdWh6eWxmLV9BSnBfYk8tTUJyTkY0UVNpQmJQSlRiX0lqSm5zTkxTZ2MxRjFaZHJfQU5XZTNCTGlmZlZTSnBKM0NZTndmZm5IcE1XVmhtVjJDbnV3enB0cFdCNWZzVVJrRW1hazJOMUJkcmNiRmV3bnY2bHc4RzRiNA?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
   },
   {
     "title": "Best Cyber Monday Bluetooth Speaker Deals: Save on Bose, JBL, and Beats",
@@ -8284,6 +8509,56 @@
     "section": "pt"
   },
   {
+    "title": "Artist Spotlight: Walter the Rapper and Drew the Alchemist on New Album, Forever in the Circle - Disarray Magazine",
+    "src": "Disarray Magazine",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV3d6UlI0b1p0M2dUZkctQTI1ZGJYekdyOXA1M2hJNzFPUzVqR3piWTNyelNhREhWcXBpY2RRQVVCaHdrWGNpZXdPMWVkekZlWXRId0tSeUpOMzN4dDBhV0dsWUZsS1k1LXNSTEtwenV6eWs1QUtoQl9oY2N6Sk0tcWVaTERzZkYwV0dZS0I1TFhFcUZxR2FyOGJpbGgxamF0bTRHT2trWGxRaWZ0Z1hDNExkOGtOM0pCVWx2NXpyUkFYVWFk?oc=5",
+    "timestamp": "2026-11-29T17:20:21+00:00",
+    "isoDate": "2026-11-29",
+    "date": "29 Nov",
+    "d": "Artist Spotlight: Walter the Rapper and Drew the Alchemist on New Album, Forever in the Circle Disarray Magazine",
+    "category": "core",
+    "sources": [
+      {
+        "name": "Disarray Magazine",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV3d6UlI0b1p0M2dUZkctQTI1ZGJYekdyOXA1M2hJNzFPUzVqR3piWTNyelNhREhWcXBpY2RRQVVCaHdrWGNpZXdPMWVkekZlWXRId0tSeUpOMzN4dDBhV0dsWUZsS1k1LXNSTEtwenV6eWs1QUtoQl9oY2N6Sk0tcWVaTERzZkYwV0dZS0I1TFhFcUZxR2FyOGJpbGgxamF0bTRHT2trWGxRaWZ0Z1hDNExkOGtOM0pCVWx2NXpyUkFYVWFk?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "KIDPUNK release new music video for ‘nowhere left’ - Distorted Sound Magazine -",
+    "src": "Distorted Sound Magazine -",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTEotY3d1OURvMm5aSXhTTkxWRVNNdWZIdURuUTFDQWUwcEhLeTVFbE5zTVRZb2JRVzU3UEJpVDR1ZDNrcE5DMjZlQ3hLODBKaEo4SDdaSnEwYWtpM085MHkyT3BCSlZBWGg2a2dWRU5MZnh6Z2RNaTQzY0ttZldPX0ZiWDQxZw?oc=5",
+    "timestamp": "2026-11-29T09:21:45+00:00",
+    "isoDate": "2026-11-29",
+    "date": "29 Nov",
+    "d": "KIDPUNK release new music video for ‘nowhere left’ Distorted Sound Magazine -",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Distorted Sound Magazine -",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTEotY3d1OURvMm5aSXhTTkxWRVNNdWZIdURuUTFDQWUwcEhLeTVFbE5zTVRZb2JRVzU3UEJpVDR1ZDNrcE5DMjZlQ3hLODBKaEo4SDdaSnEwYWtpM085MHkyT3BCSlZBWGg2a2dWRU5MZnh6Z2RNaTQzY0ttZldPX0ZiWDQxZw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
     "title": "Interview: Konami Legend Miki Higashino on Choosing Family over Music & Why It's Finally Time to Make a Comeback - Time Extension",
     "src": "Time Extension",
     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMHhmUHdIeHpXY2NKZFpEbW9lRV83Mk5UZkFRX0JVYjh3N2hRSWR4Z08wRUNZM3k3SXo3UTlXNFR4UThzSmxfY0UweWZzeEMtRkR6WTFGOTBibUd2QWpyQnFwZVFoTFVTaEx1OTBEWVNmdkpuQkJ1Q0ZUeTV4ZF9UaGdram45TTZ1Z3pTNi1rdEJZMXVQOW15VklPRWRWV1BkdTNKcUVnWWNvU3doMHE3eGZVcmJvaTdUaFlIb2dWQlRrb0JEd2p1emFBeVVNTmdpQ3lGWUgyOUdSUGljRGs3YU9QLUhmUQ?oc=5",
@@ -9593,7 +9868,7 @@
     "isoDate": "2026-11-28",
     "date": "28 Nov",
     "d": "Dizasterpiece Reimagines Smashing Pumpkins’ “Zero” And Signs With THC: Music/Virgin Music Group That Eric Alper",
-    "category": "metal",
+    "category": "core",
     "sources": [
       {
         "name": "That Eric Alper",
@@ -9605,10 +9880,10 @@
     "sourceCount": 1,
     "isBreaking": false,
     "isPT": false,
-    "isCore": false,
+    "isCore": true,
     "star": false,
     "kind": "news",
-    "section": "news"
+    "section": "core"
   },
   {
     "title": "Suicide Silence Guitarist Exits Band Mid-Tour - See Statement",
@@ -10931,19 +11206,15 @@
       {
         "name": "Loudwire",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xS09LdGNPMzVydmdubUU0RFhpckphQ1QweFFjRVhKRTBOYTdRNTkxMDM4OHBCUDRJa1lMNzRvdmQtTlQ0ak1LUUpldUVDcTlXc3kxTUE0dm5BNVdNTHNPeU1FNjVhOS1wbW1SNnRIbDNWM2MxNGc?oc=5"
-      },
-      {
-        "name": "FMX 94.5",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yUHF0bGhCeWFjYUQ1RWNOaHg4S0R1NjhTaXF3bTd1Sm9uMW9KN00xMm1pZ1Nia3dSTTcxWmRkSmRxbVpsTzJZZklHSDdPTlh2SFpRc3FEOGlXNmFYSVN0UGtJQ2tWVWVzckY1OGhVUW1QRGNGWkoydGNnOUJXdw?oc=5"
       }
     ],
     "status": "official",
     "confidence": "confirmed",
-    "sourceCount": 2,
+    "sourceCount": 1,
     "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -25033,6 +25304,27 @@
     "section": "core"
   },
   {
+    "b": "Cataratas en Siberia",
+    "t": "Nubes",
+    "g": "rock",
+    "fmt": "Single",
+    "lbl": "MusicBrainz",
+    "date": "25 Nov",
+    "isoDate": "2026-11-25",
+    "url": "https://musicbrainz.org/release-group/77e60c27-7cf3-4ba0-87a1-cf98ea14d804",
+    "d": "post-rock",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/77e60c27-7cf3-4ba0-87a1-cf98ea14d804"
+      }
+    ],
+    "mbid": "77e60c27-7cf3-4ba0-87a1-cf98ea14d804",
+    "star": false,
+    "kind": "release",
+    "section": "recent"
+  },
+  {
     "title": "The Straight Edge Story Behind CM Punk’s Pepsi Tattoo - THE SCRAP",
     "src": "THE SCRAP",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50UGRyRU9fY1BlLVdQSjVHdVAtMmlCeHVjM2lueGlEZWZlc2x5MVVWX3VoaUhtWkhBR2FTeXdxNHNsN1ZHVHRVcWR6b1hTc0pGTGVFVGFsQTc?oc=5",
@@ -32106,6 +32398,31 @@
       {
         "name": "Time Out Lisboa",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQTdZMkJPWVBLWGxVemx5ZFJIVXhoNkxUZUxVT3ctemVaNzFwNFJFNnpjVWJvcU9DRFZscG43YzM1SEpNenA0XzdEczRHYnVpTlZ5dG1JeUhIdHhIaWNXb0J1Sk9FSERRRkt3dHNhNkItOFNJdnNHM2pRQk5CRHdYOGgyMWQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Pavilhão de Portugal na Bienal de Arte de Veneza recebeu mais de 15 mil visitantes - Público",
+    "src": "Público",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNemNSN3FCN0MxckRONHZrb1I2WWlybEY0MjZIUmhzYnc3M2xvRm5fQi1fdlpQODNoYnpYVzJWc3dLS3dIbEV4c3o5QkJ4elB5VWRFd19jYXBPblU3S1dvRFFIdkhLcjVtZVRLZXpWVjRobl82V2h3dkRMSjJBdkVhSnNQX2N2bHY1NVE3SElPLW5STmlhS2RMQ05zNVZmc1BETXpTOUlMX000U1hzakMzeXpaQVZBWVU1TVJUeE10c1JmdUh3eFE?oc=5",
+    "timestamp": "2026-11-24T16:59:36+00:00",
+    "isoDate": "2026-11-24",
+    "date": "24 Nov",
+    "d": "Pavilhão de Portugal na Bienal de Arte de Veneza recebeu mais de 15 mil visitantes Público",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Público",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNemNSN3FCN0MxckRONHZrb1I2WWlybEY0MjZIUmhzYnc3M2xvRm5fQi1fdlpQODNoYnpYVzJWc3dLS3dIbEV4c3o5QkJ4elB5VWRFd19jYXBPblU3S1dvRFFIdkhLcjVtZVRLZXpWVjRobl82V2h3dkRMSjJBdkVhSnNQX2N2bHY1NVE3SElPLW5STmlhS2RMQ05zNVZmc1BETXpTOUlMX000U1hzakMzeXpaQVZBWVU1TVJUeE10c1JmdUh3eFE?oc=5"
       }
     ],
     "status": "official",
@@ -44171,15 +44488,10 @@
       {
         "name": "MusicBrainz",
         "url": "https://musicbrainz.org/release-group/8c77ab39-db4a-4195-a92d-1b8b23b6cfbb"
-      },
-      {
-        "name": "Alterportal",
-        "url": "https://alterportal.net/2026_albums/190870-night-rider-fatebringer-2026.html"
       }
     ],
     "mbid": "8c77ab39-db4a-4195-a92d-1b8b23b6cfbb",
     "star": false,
-    "alterportal": true,
     "kind": "release",
     "section": "recent"
   },
@@ -51418,15 +51730,10 @@
       {
         "name": "MusicBrainz",
         "url": "https://musicbrainz.org/release-group/b1183c53-78c8-44dd-8344-6de01ad473c2"
-      },
-      {
-        "name": "Alterportal",
-        "url": "https://alterportal.net/2025_albums/190871-trivium-crown-in-the-grave-2026.html"
       }
     ],
     "mbid": "b1183c53-78c8-44dd-8344-6de01ad473c2",
     "star": false,
-    "alterportal": true,
     "kind": "release",
     "section": "recent"
   },
