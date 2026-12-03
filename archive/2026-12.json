@@ -182,10 +182,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -207,10 +207,10 @@
     "status": "rumor",
     "confidence": "low",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -232,10 +232,10 @@
     "status": "rumor",
     "confidence": "low",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -332,10 +332,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -977,10 +977,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -1138,7 +1138,7 @@
     "title": "Taylor Swift diz que fará tudo o que for preciso para proteger a sua música da IA - CNN Portugal",
     "src": "CNN Portugal",
     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSjVveU1SV093dzBQZDgyMEJreGRYSnRsbGI2TG5sS1JvYVpYMDF2clEwbFVtTzhTMTktajNVOGVuR3JnN3hJT3o4ZE8wSnRyXzhIMUl0NXg5bE1yMm9BMWVuOUhUR2VzMlcxRjRtN1V0QUw2ZTNQelFpME1OV3FSS010T2NWUWwtX09LdFVMeFRIaFYxSHhKMHpRRGRoUGU2dnJ0OS1VQi11OGdxeTJjWkJIeW1ZRkxQazBQOWg0RllhUHJ0S0kzaUpfbW5TcHQ2RFltZzhvQjUxRFlWZUpwMDM0eGdEc0prRU1uQ0xDdw?oc=5",
-    "timestamp": "2026-12-03T08:48:27+00:00",
+    "timestamp": "2026-12-03T08:52:46+00:00",
     "isoDate": "2026-12-03",
     "date": "3 Dez",
     "d": "Taylor Swift diz que fará tudo o que for preciso para proteger a sua música da IA CNN Portugal",
@@ -1208,6 +1208,1021 @@
     "star": true,
     "kind": "news",
     "section": "pt"
+  },
+  {
+    "title": "STEVE LUKATHER Says ALEX VAN HALEN Is 'Stepping On The Gas' On Unreleased VAN HALEN Vault Project: 'These Are Completed Tracks With Live Solos That Are Insane'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/steve-lukather-says-alex-van-halen-is-stepping-on-the-gas-on-unreleased-van-halen-vault-project-these-are-completed-tracks-with-live-solos-that-are-insane",
+    "timestamp": "2026-12-03T12:26:44+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "TOTO guitarist Steve Lukather has offered a fresh update on his collaboration with VAN HALEN drummer Alex Van Halen to assemble an album of unreleased archival recordings from the late Eddie Van Halen, revealing that Alex is \"pretty serious about stepping on the gas\" while once again emphasizing tha...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/steve-lukather-says-alex-van-halen-is-stepping-on-the-gas-on-unreleased-van-halen-vault-project-these-are-completed-tracks-with-live-solos-that-are-insane"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "b": "Void Chant",
+    "t": "Threnody of Stars",
+    "g": "black",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "3 Dez",
+    "isoDate": "2026-12-03",
+    "url": "https://alterportal.net/2026_albums/191016-void-chant-threnody-of-stars-2026.html",
+    "d": "Progressive Black Metal / Melodic Black Metal",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/191016-void-chant-threnody-of-stars-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "b": "Stormruler",
+    "t": "Morning Nautical Twilight",
+    "g": "black",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "3 Dez",
+    "isoDate": "2026-12-03",
+    "url": "https://alterportal.net/2026_albums/191013-stormruler-morning-nautical-twilight-2026.html",
+    "d": "Melodic Black Metal",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/191013-stormruler-morning-nautical-twilight-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "b": "Sarnath Eternal",
+    "t": "Hymns of the Darker Paths",
+    "g": "black",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "3 Dez",
+    "isoDate": "2026-12-03",
+    "url": "https://alterportal.net/2026_albums/191017-sarnath-eternal-hymns-of-the-darker-paths-2026.html",
+    "d": "Black Metal",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/191017-sarnath-eternal-hymns-of-the-darker-paths-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "b": "Ruadh",
+    "t": "Rising",
+    "g": "black",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "3 Dez",
+    "isoDate": "2026-12-03",
+    "url": "https://alterportal.net/2026_albums/191015-ruadh-rising-2026.html",
+    "d": "Atmospheric Black Metal",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/191015-ruadh-rising-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "b": "Mastodon",
+    "t": "Supernaut (Black Sabbath cover)",
+    "g": "heavy",
+    "fmt": "Single",
+    "lbl": "Alterportal",
+    "date": "3 Dez",
+    "isoDate": "2026-12-03",
+    "url": "https://alterportal.net/newsongs/191018-mastodon-supernaut-black-sabbath-cover-single-2026.html",
+    "d": "",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/newsongs/191018-mastodon-supernaut-black-sabbath-cover-single-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "b": "Ferndal",
+    "t": "Asuras",
+    "g": "black",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "3 Dez",
+    "isoDate": "2026-12-03",
+    "url": "https://alterportal.net/2026_albums/191014-ferndal-asuras-2026.html",
+    "d": "Atmospheric Black Metal / Melodic Black Metal",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/191014-ferndal-asuras-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "b": "Catalyst Crime",
+    "t": "Acquired Immunity",
+    "g": "heavy",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "3 Dez",
+    "isoDate": "2026-12-03",
+    "url": "https://alterportal.net/2026_albums/191011-catalyst-crime-acquired-immunity-2026.html",
+    "d": "Стиль:",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/191011-catalyst-crime-acquired-immunity-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "b": "Breaking Benjamin",
+    "t": "Through The White",
+    "g": "rock",
+    "fmt": "Single",
+    "lbl": "Alterportal",
+    "date": "3 Dez",
+    "isoDate": "2026-12-03",
+    "url": "https://alterportal.net/alternative/191019-breaking-benjamin-through-the-white-single-2026.html",
+    "d": "Alternative Metal / Post-Grunge",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/alternative/191019-breaking-benjamin-through-the-white-single-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "b": "Arctora",
+    "t": "Dressed in Golden Sunlight",
+    "g": "death",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "3 Dez",
+    "isoDate": "2026-12-03",
+    "url": "https://alterportal.net/2026_albums/191012-arctora-dressed-in-golden-sunlight-2026.html",
+    "d": "Melodic Death Metal / Black Metal",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/191012-arctora-dressed-in-golden-sunlight-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "b": "Apoc",
+    "t": "Blind Waters",
+    "g": "rock",
+    "fmt": "Single",
+    "lbl": "Alterportal",
+    "date": "3 Dez",
+    "isoDate": "2026-12-03",
+    "url": "https://alterportal.net/alternative/191020-apoc-blind-waters-single-2026.html",
+    "d": "Alternative Rock / Modern Rock",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/alternative/191020-apoc-blind-waters-single-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "title": "FLOOR JANSEN: 'I Can Understand That Me Parting Ways With NIGHTWISH Was A Shock' For Fans",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/floor-jansen-i-can-understand-that-me-parting-ways-with-nightwish-was-a-shock-for-fans",
+    "timestamp": "2026-12-03T13:36:09+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "Dutch symphonic metal powerhouse Floor Jansen has addressed fans still reeling from her October 2026 departure from NIGHTWISH, while shedding new light on the coined title, renewed songwriting confidence, and heavier musical direction of her upcoming second solo studio album, \"Hytress\", due January...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/floor-jansen-i-can-understand-that-me-parting-ways-with-nightwish-was-a-shock-for-fans"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "MESHUGGAH's TOMAS HAAKE Says Bassist DICK LÖVGREN Has Been Coming Up With 'Mind-Boggling' Ideas For Potential 10th Album",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/meshuggahs-tomas-haake-says-bassist-dick-lovgren-has-been-coming-up-with-mind-boggling-ideas-for-potential-10th-album",
+    "timestamp": "2026-12-03T12:56:07+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "MESHUGGAH drummer Tomas Haake has offered an encouraging update on the Swedish extreme metal pioneers' next studio album, revealing that bassist Dick Lövgren has quietly been writing material over the past year — even as the band prepares to launch a two-year 40th-anniversary touring cycle in early...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/meshuggahs-tomas-haake-says-bassist-dick-lovgren-has-been-coming-up-with-mind-boggling-ideas-for-potential-10th-album"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "MASTODON Releases Studio Cover Of BLACK SABBATH's 'Supernaut' In Honor Of OZZY OSBOURNE's Birthday",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/mastodon-releases-studio-cover-of-black-sabbaths-supernaut-in-honor-of-ozzy-osbournes-birthday",
+    "timestamp": "2026-12-03T12:11:02+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "Atlanta metal titans MASTODON have officially released the studio version of their cover of BLACK SABBATH's classic 1972 \"Vol. 4\" track \"Supernaut\". Arriving today, December 3, in loving memory of Ozzy Osbourne on what would have been the heavy metal icon's 78th birthday, the track is now available...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/mastodon-releases-studio-cover-of-black-sabbaths-supernaut-in-honor-of-ozzy-osbournes-birthday"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Tomas Haake Reflects on Meshuggah's 40th Anniversary",
+    "src": "Loudwire",
+    "url": "https://loudwire.com/meshuggah-tomas-haake-40th-anniversary-tour-interview/",
+    "timestamp": "2026-12-03T11:37:53+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "Meshuggah drummer Tomas Haake reflects on the band's upcoming 40th anniversary, looks back on his earliest days in music and more in this new interview. Continue reading…",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://loudwire.com/meshuggah-tomas-haake-40th-anniversary-tour-interview/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Savage Lands Premiere New Single & Music Video - Metal Underground.com",
+    "src": "Metal Underground.com",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mNnBBVGRwTkI0M3dJTjNPUHI1YzNzVUZELVRBUDVHZ05MN24wUF9TcFJvMzg2eldkMEFRbnlvTG9lNlIwajItOG1sT3p0RlhnVzhiRDg1elNBNFJoZFRMSG9kVjdZVFdIaFhCcTJ3S2w?oc=5",
+    "timestamp": "2026-12-03T06:39:00+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "Savage Lands Premiere New Single & Music Video Metal Underground.com",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Underground.com",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mNnBBVGRwTkI0M3dJTjNPUHI1YzNzVUZELVRBUDVHZ05MN24wUF9TcFJvMzg2eldkMEFRbnlvTG9lNlIwajItOG1sT3p0RlhnVzhiRDg1elNBNFJoZFRMSG9kVjdZVFdIaFhCcTJ3S2w?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Bruce Dickinson Says Current Iron Maiden Tour Is Likely Last Chance To Hear Early Songs",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/bruce-dickinson-current-tour-last-time-dianno-songs/",
+    "timestamp": "2026-12-03T14:22:53+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "The singer hints that the metal band will no longer perform songs from its first two albums on subsequent tours. Bruce Dickinson Says Current Iron Maiden Tour Is Likely Last Chance To Hear Early Songs Langdon Hickman",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/bruce-dickinson-current-tour-last-time-dianno-songs/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "The Brian Jonestown Massacre announce massive 2027 UK and European tour",
+    "src": "NME",
+    "url": "https://www.nme.com/news/music/the-brian-jonestown-massacre-announce-2027-uk-european-tour-buy-tickets-3977630",
+    "timestamp": "2026-12-03T14:09:44+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "Details of a new album are \"coming soon\" The post The Brian Jonestown Massacre announce massive 2027 UK and European tour appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/music/the-brian-jonestown-massacre-announce-2027-uk-european-tour-buy-tickets-3977630"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Pink Floyd Share Previously Unheard Version Of “Dogs” On 50th Anniversary Of Animals Cover Shoot",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2525276/pink-floyd-share-previously-unheard-version-of-dogs-on-50th-anniversary-of-animals-cover-shoot/news/",
+    "timestamp": "2026-12-03T14:06:58+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "The post Pink Floyd Share Previously Unheard Version Of “Dogs” On 50th Anniversary Of <em>Animals</em> Cover Shoot appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2525276/pink-floyd-share-previously-unheard-version-of-dogs-on-50th-anniversary-of-animals-cover-shoot/news/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Waxahatchee and Kevin Morby Head “South on 35” on New Song",
+    "src": "Pitchfork",
+    "url": "https://pitchfork.com/story/waxahatchee-and-kevin-morby-head-south-on-95-on-new-song/",
+    "timestamp": "2026-12-03T14:05:53+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Pitchfork",
+        "url": "https://pitchfork.com/story/waxahatchee-and-kevin-morby-head-south-on-95-on-new-song/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Pink Floyd Unearth Previously Unheard Version of “Dogs” Ahead of Animals 50th Anniversary: Stream",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/pink-floyd-dogs-unheard-version/",
+    "timestamp": "2026-12-03T14:00:47+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "The archival recording arrives alongside newly unearthed photographs from the album's legendary cover shoot at Battersea Power Station. Pink Floyd Unearth Previously Unheard Version of “Dogs” Ahead of Animals 50th Anniversary: Stream Karan Singh",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/pink-floyd-dogs-unheard-version/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Waxahatchee and Kevin Morby Share New Song “South on 35”: Stream",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/waxahatchee-kevin-morby-south-on-35/",
+    "timestamp": "2026-12-03T14:00:02+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "The single was originally featured in Caleb Hearon's debut HBO comedy special, Model Comedian. Waxahatchee and Kevin Morby Share New Song “South on 35”: Stream Karan Singh",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/waxahatchee-kevin-morby-south-on-35/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "UK Eurovision Song Contest 2027 entrant revealed",
+    "src": "NME",
+    "url": "https://www.nme.com/news/music/uk-eurovision-song-contest-2027-entrant-revealed-3977659",
+    "timestamp": "2026-12-03T13:32:48+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "The award-winning singer-songwriter has six UK Number One singles to her name and will compete in Bulgaria next May The post UK Eurovision Song Contest 2027 entrant revealed appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/music/uk-eurovision-song-contest-2027-entrant-revealed-3977659"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "PS Plus Games for December have been confirmed",
+    "src": "NME",
+    "url": "https://www.nme.com/news/gaming-news/ps-plus-games-december-essential-premium-extra-release-3977657",
+    "timestamp": "2026-12-03T13:08:30+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "If you fancy something other than ‘Grand Theft Auto 6’ The post PS Plus Games for December have been confirmed appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/gaming-news/ps-plus-games-december-essential-premium-extra-release-3977657"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Snot Return With First New Music In Years And Massive 2027 Tour With Nonpoint - That Eric Alper",
+    "src": "That Eric Alper",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZUtJd2N0T3JtN25ENFprNTNXQmg0UkdMaW0tRW9mSzJKaEZGMDdhTm1HTnVEbUFUSlJFNXVLMjVwZnVxYVNpVVJ2QnFSdmkwQWlPR0dFel9PTnZBVXhkMjVHSE9YUTdQYjQ1MTlrM3M3WWFES25qakJ3SXEydUc1UWxoMFJKR09Ta1FNZHR5bEp1VGpHUU9sdGdWZ1I3eG9kdHlkVEFIQm5XU01Yem00UVhRM3RhaVhZb3Mw?oc=5",
+    "timestamp": "2026-12-03T13:03:39+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "Snot Return With First New Music In Years And Massive 2027 Tour With Nonpoint That Eric Alper",
+    "category": "general",
+    "sources": [
+      {
+        "name": "That Eric Alper",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZUtJd2N0T3JtN25ENFprNTNXQmg0UkdMaW0tRW9mSzJKaEZGMDdhTm1HTnVEbUFUSlJFNXVLMjVwZnVxYVNpVVJ2QnFSdmkwQWlPR0dFel9PTnZBVXhkMjVHSE9YUTdQYjQ1MTlrM3M3WWFES25qakJ3SXEydUc1UWxoMFJKR09Ta1FNZHR5bEp1VGpHUU9sdGdWZ1I3eG9kdHlkVEFIQm5XU01Yem00UVhRM3RhaVhZb3Mw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Here’s how much the ‘GTA 6’ soundtrack cost Rockstar in licensing fees",
+    "src": "NME",
+    "url": "https://www.nme.com/news/gaming-news/grand-theft-auto-6-soundtrack-radio-price-cost-license-rockstar-3977654",
+    "timestamp": "2026-12-03T12:43:41+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "Artists behind the 800 licensed songs were paid according to how many records they'd sold The post Here’s how much the ‘GTA 6’ soundtrack cost Rockstar in licensing fees appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/gaming-news/grand-theft-auto-6-soundtrack-radio-price-cost-license-rockstar-3977654"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Blueface Reportedly Arrested in Los Angeles on Domestic Violence Charge - Music Industry Weekly",
+    "src": "Music Industry Weekly",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNajB6ekdiOXlNWElQb0VfaUYybEFYZ1RkSHFoalE4Tm5uTk01TGZHWVBZYzZ0bk5aZTNFaWJ3aEYxd3dOOXdtVWFYVVE3eTRvaTBwNXN2THpoTGI3Z0JCOS1OWEdvR2M1bGJCTmQzTEtPQS1xcW5TZ1VTTjlVdmZVVFM1bkg4dVQ1emhrSE5qUHBXcnl5cHFsRFJFWUVUYWNtbmpJek9YNA?oc=5",
+    "timestamp": "2026-12-03T12:20:30+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "Blueface Reportedly Arrested in Los Angeles on Domestic Violence Charge Music Industry Weekly",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Music Industry Weekly",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNajB6ekdiOXlNWElQb0VfaUYybEFYZ1RkSHFoalE4Tm5uTk01TGZHWVBZYzZ0bk5aZTNFaWJ3aEYxd3dOOXdtVWFYVVE3eTRvaTBwNXN2THpoTGI3Z0JCOS1OWEdvR2M1bGJCTmQzTEtPQS1xcW5TZ1VTTjlVdmZVVFM1bkg4dVQ1emhrSE5qUHBXcnl5cHFsRFJFWUVUYWNtbmpJek9YNA?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "NSYNC & Justin Timberlake Reportedly at Odds Over Scrapped Reunion Plans - That Grape Juice",
+    "src": "That Grape Juice",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZkY2cG1hUkpXX0l5d3A1bGYzMHB4c3hSZERNNmxpTFpQSmJYdHdFNU01eU1pbFdDVF9fZVBzUnhmNmtiUVV0a2ZKVmhlcnRqcVowcXlIUGtZWTQyUGpNV3NQNU9BTUJjX2djbnNFWVp2ZGZUUmctNW02c21rWmM5QjFCUVZvcHZkTEQ4SHNIVHJSN0FYYU1TZDRZNTZrci16UEJ1U1p4OFNPUQ?oc=5",
+    "timestamp": "2026-12-03T12:19:00+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "NSYNC & Justin Timberlake Reportedly at Odds Over Scrapped Reunion Plans That Grape Juice",
+    "category": "general",
+    "sources": [
+      {
+        "name": "That Grape Juice",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZkY2cG1hUkpXX0l5d3A1bGYzMHB4c3hSZERNNmxpTFpQSmJYdHdFNU01eU1pbFdDVF9fZVBzUnhmNmtiUVV0a2ZKVmhlcnRqcVowcXlIUGtZWTQyUGpNV3NQNU9BTUJjX2djbnNFWVp2ZGZUUmctNW02c21rWmM5QjFCUVZvcHZkTEQ4SHNIVHJSN0FYYU1TZDRZNTZrci16UEJ1U1p4OFNPUQ?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Coldplay’s Chris Martin Announces Surprise Show in Brazil to Support Amazonian Communities",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/coldplay-chris-martin-brazil-benefit-show/",
+    "timestamp": "2026-12-03T12:15:58+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "The intimate benefit concert comes just over a year after his appearance at Global Citizen Festival: Amazônia. Coldplay’s Chris Martin Announces Surprise Show in Brazil to Support Amazonian Communities Pedro Camacho",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/coldplay-chris-martin-brazil-benefit-show/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Backstreet Boys Give In to Fan Demand, Announce Two Mexico City Stadium Shows",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/backstreet-boys-announce-mexico-city-shows/",
+    "timestamp": "2026-12-03T12:01:24+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "The group will celebrate their landmark 1999 album Millenium with two nights at Estadio GNP Seguros. Backstreet Boys Give In to Fan Demand, Announce Two Mexico City Stadium Shows Pedro Camacho",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/backstreet-boys-announce-mexico-city-shows/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Rian Johnson argues “dumb” Instagram and TikTok clips have “cheapened” watching films at home",
+    "src": "NME",
+    "url": "https://www.nme.com/news/film/rian-johnson-dumb-instagram-tiktok-clips-cheapened-watching-films-at-home-3977641",
+    "timestamp": "2026-12-03T11:55:31+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "Movie theatres are his \"priority\" after ‘Knives Out’ Netflix deal The post Rian Johnson argues “dumb” Instagram and TikTok clips have “cheapened” watching films at home appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/film/rian-johnson-dumb-instagram-tiktok-clips-cheapened-watching-films-at-home-3977641"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Justin Timberlake's NSYNC Bandmates Reportedly Feel Betrayed After He Scrapped Reunion Plans Following Their Participation In His Documentary - theJasmineBRAND",
+    "src": "theJasmineBRAND",
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNQVlIUGlDUm40ZGlHdGNYUGVPMVFYX3NWZkY0d2lMdGZQUDJOTUdSU01QekFldjJuNFdzeWZYUERudnJPdDE4TzJKQmU3bmFlcnJ0WWtOZjVUeW9mcTNtdDJFeXFLb1B5RXFuYWhyZVdYZEdIeFNPTnhXMU4wd1dnNzdaejB5RnZRSmVjQjYtdzBhVERDM3ExR1E0cW91MmhURHVsU3dzWFY1blF2Z3Y5SnFwSktldDNJejFiNEFjclc1aktjblZVNUExeDZ6UlpmeEJjOGREbGJYYTJsQnNGRWVJUjNDMkZEclR4cWd3Q1FUOFdvSTh6aW1QejlWM0p1RkpKUDJucmJJd3o0?oc=5",
+    "timestamp": "2026-12-03T11:47:14+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "Justin Timberlake's NSYNC Bandmates Reportedly Feel Betrayed After He Scrapped Reunion Plans Following Their Participation In His Documentary theJasmineBRAND",
+    "category": "general",
+    "sources": [
+      {
+        "name": "theJasmineBRAND",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNQVlIUGlDUm40ZGlHdGNYUGVPMVFYX3NWZkY0d2lMdGZQUDJOTUdSU01QekFldjJuNFdzeWZYUERudnJPdDE4TzJKQmU3bmFlcnJ0WWtOZjVUeW9mcTNtdDJFeXFLb1B5RXFuYWhyZVdYZEdIeFNPTnhXMU4wd1dnNzdaejB5RnZRSmVjQjYtdzBhVERDM3ExR1E0cW91MmhURHVsU3dzWFY1blF2Z3Y5SnFwSktldDNJejFiNEFjclc1aktjblZVNUExeDZ6UlpmeEJjOGREbGJYYTJsQnNGRWVJUjNDMkZEclR4cWd3Q1FUOFdvSTh6aW1QejlWM0p1RkpKUDJucmJJd3o0?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Geese Set South American Debut with Lollapalooza Sideshow in Buenos Aires",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/geese-south-american-debut-buenos-aires/",
+    "timestamp": "2026-12-03T11:40:58+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "The Grammy-nominated band will kick off its South American run with an intimate show in the Argentine capital. Geese Set South American Debut with Lollapalooza Sideshow in Buenos Aires Pedro Camacho",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/geese-south-american-debut-buenos-aires/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Taylor Swift “welcomes any chance” to play smaller venues in future: “There’s magic to them – the connection is different”",
+    "src": "NME",
+    "url": "https://www.nme.com/news/music/taylor-swift-welcomes-smaller-venues-theres-magic-to-them-3977636",
+    "timestamp": "2026-12-03T11:37:16+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "The singer has also opened up about the prospect of returning to the road after her record-breaking ‘Eras Tour’ The post Taylor Swift “welcomes any chance” to play smaller venues in future: “There’s magic to them – the connection is different” appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/music/taylor-swift-welcomes-smaller-venues-theres-magic-to-them-3977636"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "‘Behemoth!’ review: Pedro Pascal hits all the right notes in this playful musical drama",
+    "src": "NME",
+    "url": "https://www.nme.com/reviews/film-reviews/behemoth-review-pedro-pascal-tony-gilroy-olivia-wilde-3977557",
+    "timestamp": "2026-12-03T11:30:16+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "A grown-up and entertaining tale of a prodigious cellist The post ‘Behemoth!’ review: Pedro Pascal hits all the right notes in this playful musical drama appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/reviews/film-reviews/behemoth-review-pedro-pascal-tony-gilroy-olivia-wilde-3977557"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Rockstar reportedly spent between $11 million and $16 million on licensed music - Instant Gaming News",
+    "src": "Instant Gaming News",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc3VqR2ZXNFhKQnBiWUMwQlhEcElLeWtzZE50bjNBYkhIVWNwRkRlMzZIdVJOR1FjS0JUbVBhS1NHWU1xN2VQLV9RS2NUaldwUjFPaVNGWVVkN0k1NTJjaXlvNUVHUGtKU0FURkppbmRXNW1FdlFNNXp0S1BkSTZlS3BkQ09SV0U2NEdmR0RQbnhCdFF1TUIycnZfWEpjalBvRkdWbUtnam9aMWt1eVFJVlJoaWRoZS10TWsxU2psRjN5WXZGZ2c?oc=5",
+    "timestamp": "2026-12-03T11:08:05+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "Rockstar reportedly spent between $11 million and $16 million on licensed music Instant Gaming News",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Instant Gaming News",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc3VqR2ZXNFhKQnBiWUMwQlhEcElLeWtzZE50bjNBYkhIVWNwRkRlMzZIdVJOR1FjS0JUbVBhS1NHWU1xN2VQLV9RS2NUaldwUjFPaVNGWVVkN0k1NTJjaXlvNUVHUGtKU0FURkppbmRXNW1FdlFNNXp0S1BkSTZlS3BkQ09SV0U2NEdmR0RQbnhCdFF1TUIycnZfWEpjalBvRkdWbUtnam9aMWt1eVFJVlJoaWRoZS10TWsxU2psRjN5WXZGZ2c?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "U2's new album is about 'defiant joy.' They'll tour it in North America next summer - yoursun.com",
+    "src": "yoursun.com",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPR2FhRlZVYkVvM2phc1gyTkRacGJGVHRVNUYxcXVqWWRCcXFBV012bFJDeGMwZWVuaF8tVUZpWnhCeUh5QkdiaHNDS1JpRmRnN1h0SzlhQ1FjUTB1SjNPcVAwZi1KbG00N0pIQVlqTkxSQ3ZzSU5IMHpkYjNOTDRZay1wUHE2cGRKdjRrcXJSWE12OUtFcXVSOWgtQ2t0ajlDcTVVWjg5ZjlDak1YWGVpZkJoZGVYQk9fV2g0MHpKS1R6UnJYZkltZXNjNHQ5MTJhaGVvUDdOMmJjS3RHMGpaRFNSZV9EUm81M2hESGlKdnRudll2LTlXNEp5ZHhBTDhx?oc=5",
+    "timestamp": "2026-12-03T10:45:00+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "U2's new album is about 'defiant joy.' They'll tour it in North America next summer yoursun.com",
+    "category": "general",
+    "sources": [
+      {
+        "name": "yoursun.com",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPR2FhRlZVYkVvM2phc1gyTkRacGJGVHRVNUYxcXVqWWRCcXFBV012bFJDeGMwZWVuaF8tVUZpWnhCeUh5QkdiaHNDS1JpRmRnN1h0SzlhQ1FjUTB1SjNPcVAwZi1KbG00N0pIQVlqTkxSQ3ZzSU5IMHpkYjNOTDRZay1wUHE2cGRKdjRrcXJSWE12OUtFcXVSOWgtQ2t0ajlDcTVVWjg5ZjlDak1YWGVpZkJoZGVYQk9fV2g0MHpKS1R6UnJYZkltZXNjNHQ5MTJhaGVvUDdOMmJjS3RHMGpaRFNSZV9EUm81M2hESGlKdnRudll2LTlXNEp5ZHhBTDhx?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "CARNAL GHOUL Release New Music Video ‘Carnal Ghoul’ - Metalheads Forever Magazine",
+    "src": "Metalheads Forever Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IdDlsanV1MzZaRjhYWTdKRE90UFRDT3R2aVJwMWJVN0h2X2lJQkdsbkRYYmtvbnBVbDFUd1Ytck9zMXNFTk9fdEYwOXBza1lFMlFFSnFSY2JOVEZSMnNFLXpOQVpMRlh2ZG1fQ3ZyQ01xcnpYZUhFWUh3?oc=5",
+    "timestamp": "2026-12-03T06:39:37+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "CARNAL GHOUL Release New Music Video ‘Carnal Ghoul’ Metalheads Forever Magazine",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Metalheads Forever Magazine",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IdDlsanV1MzZaRjhYWTdKRE90UFRDT3R2aVJwMWJVN0h2X2lJQkdsbkRYYmtvbnBVbDFUd1Ytck9zMXNFTk9fdEYwOXBza1lFMlFFSnFSY2JOVEZSMnNFLXpOQVpMRlh2ZG1fQ3ZyQ01xcnpYZUhFWUh3?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "“Porto 1900”: Edição de livro com vinil e CD das primeiras gravações feitas em Portugal",
+    "src": "Arte Sonora",
+    "url": "https://artesonora.pt/porto-1900-edicao-de-livro-com-vinil-e-cd-das-primeiras-gravacoes-feitas-em-portugal/",
+    "timestamp": "2026-12-03T13:59:39+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "%featured_image% Dezanove anos depois, os registos pioneiros da fonografia nacional estão finalmente prontos para serem ouvidos, descobertos e partilhadas. A espera termina. A história começa a ouvir-se.",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Arte Sonora",
+        "url": "https://artesonora.pt/porto-1900-edicao-de-livro-com-vinil-e-cd-das-primeiras-gravacoes-feitas-em-portugal/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Plutonio destrona Bad Bunny em Portugal: rapper português é o artista mais ouvido de 2026 no Spotify - SAPO",
+    "src": "SAPO",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWTdBNl9ieVBJdUdQUDlIejZuWWJVUFZHUjRodWU3d1BIOHlydFE5dG5ESG96Z2RFZFEtcUg5TWdtZy1lbk5GSGs0bTE3bGNjSkZvdDVLZmVGNmQxUThwMkVwbk9GRDhIV2dHN1Z3Nmkwczh0bi1nUkJDSHdpMEFFUWRaR3ZVZnlLRnlVSFhER0djUHBCVC1Ga2xVY0ZNaTNjMXdfdW9XSFRXaHFualhJZE5YVWRmeE1YSU41Z2YxQnVtZTZaZW9qa0k0bV9Edjh4WW9yTjNoam5XUWpFN2d1eA?oc=5",
+    "timestamp": "2026-12-03T13:00:00+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "Plutonio destrona Bad Bunny em Portugal: rapper português é o artista mais ouvido de 2026 no Spotify SAPO",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "SAPO",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWTdBNl9ieVBJdUdQUDlIejZuWWJVUFZHUjRodWU3d1BIOHlydFE5dG5ESG96Z2RFZFEtcUg5TWdtZy1lbk5GSGs0bTE3bGNjSkZvdDVLZmVGNmQxUThwMkVwbk9GRDhIV2dHN1Z3Nmkwczh0bi1nUkJDSHdpMEFFUWRaR3ZVZnlLRnlVSFhER0djUHBCVC1Ga2xVY0ZNaTNjMXdfdW9XSFRXaHFualhJZE5YVWRmeE1YSU41Z2YxQnVtZTZaZW9qa0k0bV9Edjh4WW9yTjNoam5XUWpFN2d1eA?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Bruno Mars regressa a Portugal em 2027 com espectáculo em Lisboa - Público",
+    "src": "Público",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNFdlNkpub2lhcFVJdzM5dHJldUpDaTVaNW9UaGExdnBvMHBJbE9nR0xTQWZzZWhMTUVmNzFuZXBuNWQ5NjA0NVBkdzN4Nmh0WmVsalFpMi1pMTUxNnoxTHNrWXo1YURDMnZzYXZ0cmNBVWlqZ0ZSNGMtczdrMVgtVnk4ZnFBYUZIU3VqeE5zeURhc1o3MzBQVTBnZmJDb2hQbTBTRnM2SVJkc1pCYnNyX2NnS3lNSVE2?oc=5",
+    "timestamp": "2026-12-03T12:19:15+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "Bruno Mars regressa a Portugal em 2027 com espectáculo em Lisboa Público",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Público",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNFdlNkpub2lhcFVJdzM5dHJldUpDaTVaNW9UaGExdnBvMHBJbE9nR0xTQWZzZWhMTUVmNzFuZXBuNWQ5NjA0NVBkdzN4Nmh0WmVsalFpMi1pMTUxNnoxTHNrWXo1YURDMnZzYXZ0cmNBVWlqZ0ZSNGMtczdrMVgtVnk4ZnFBYUZIU3VqeE5zeURhc1o3MzBQVTBnZmJDb2hQbTBTRnM2SVJkc1pCYnNyX2NnS3lNSVE2?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Quase 10 anos depois, Bruno Mars está de volta a Portugal. Saiba quando e onde poderá ver o “último romântico” da música - SAPO",
+    "src": "SAPO",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNLTNzMzYyWjdoOUtibk8xellINXFIa0JCU0ZvRlNBVUQ2LVVfVHB5WTNjTzNKenZ3blc2MEVHRjZxOTRFZl9ocnJpWENIbVhXekpMc25zWTk3SzFOX1Y1cWhPMWNTRGRKR2VrNzB6TTZLZmQzXzlXLU51UWxEbDBweERzY0R2QWlyVlllU2QtMlhkbHhnQ0dOVnd6T2NnTnBvNTUzZEpiNUhjRU9BeGdoVG1XNjBjTWpmVjdVYzRZaG1iU21mWVAyN0xOM2dURDhEa0NTN3FNaXl4SVVNdTNRS0JpeGZFZS0wVDVmd0YyZUdwczc3cDVN?oc=5",
+    "timestamp": "2026-12-03T08:14:00+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "Quase 10 anos depois, Bruno Mars está de volta a Portugal. Saiba quando e onde poderá ver o “último romântico” da música SAPO",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "SAPO",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNLTNzMzYyWjdoOUtibk8xellINXFIa0JCU0ZvRlNBVUQ2LVVfVHB5WTNjTzNKenZ3blc2MEVHRjZxOTRFZl9ocnJpWENIbVhXekpMc25zWTk3SzFOX1Y1cWhPMWNTRGRKR2VrNzB6TTZLZmQzXzlXLU51UWxEbDBweERzY0R2QWlyVlllU2QtMlhkbHhnQ0dOVnd6T2NnTnBvNTUzZEpiNUhjRU9BeGdoVG1XNjBjTWpmVjdVYzRZaG1iU21mWVAyN0xOM2dURDhEa0NTN3FNaXl4SVVNdTNRS0JpeGZFZS0wVDVmd0YyZUdwczc3cDVN?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "b": "Buried",
+    "t": "Imagined Deformation [Things You Might Have Missed 2026]",
+    "src": "Angry Metal Guy",
+    "date": "3 Dez",
+    "isoDate": "2026-12-03",
+    "timestamp": "2026-12-03T12:31:48+00:00",
+    "url": "https://www.angrymetalguy.com/buried-imagined-deformation-things-you-might-have-missed-2026/",
+    "d": "\"I unearthed Rotterdam death metal quintet Buried during one of my many dives into the depths of Bandcamp, and my god, did the metal gods reward my persistence. Made up of former members of brutal death outfit Pyaemia , Buried first appeared on these pages bac",
+    "score": "",
+    "cat": "metal",
+    "releaseKey": "buried|imagined deformation things you might have missed 2026",
+    "kind": "review",
+    "section": "rev"
   },
   {
     "title": "Jim Root Explains The Biggest Changes Found On Slipknot’s Upcoming New Album",
@@ -4963,31 +5978,6 @@
     "section": "news"
   },
   {
-    "title": "STEVE LUKATHER Says ALEX VAN HALEN Is 'Stepping On The Gas' On Unreleased VAN HALEN Vault Project: 'These Are Completed Tracks With Live Solos That Are Insane'",
-    "src": "Blabbermouth",
-    "url": "https://blabbermouth.net/news/steve-lukather-says-alex-van-halen-is-stepping-on-the-gas-on-unreleased-van-halen-vault-project-these-are-completed-tracks-with-live-solos-that-are-insane",
-    "timestamp": "2026-12-02T19:06:45+00:00",
-    "isoDate": "2026-12-02",
-    "date": "2 Dez",
-    "d": "TOTO guitarist Steve Lukather has offered a fresh update on his collaboration with VAN HALEN drummer Alex Van Halen to assemble an album of unreleased archival recordings from the late Eddie Van Halen, revealing that Alex is \"pretty serious about stepping on the gas\" while once again emphasizing tha...",
-    "category": "metal",
-    "sources": [
-      {
-        "name": "Blabbermouth",
-        "url": "https://blabbermouth.net/news/steve-lukather-says-alex-van-halen-is-stepping-on-the-gas-on-unreleased-van-halen-vault-project-these-are-completed-tracks-with-live-solos-that-are-insane"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": false,
-    "isPT": false,
-    "isCore": false,
-    "star": false,
-    "kind": "news",
-    "section": "news"
-  },
-  {
     "title": "No Warning Return With \"Past the Point,\" Announce New Album Soul Wounds on Flatspot Records",
     "src": "Metal Injection",
     "url": "https://metalinjection.net/new-music/no-warning-past-the-point-soul-wounds-flatspot-records",
@@ -7765,6 +8755,81 @@
       {
         "name": "BroadwayWorld",
         "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeS14ZElFeTYwRFhybk0wd2lwX0dmTTJybHFUOGJYZUtQaDM4ZUlTU0pHTDNweVNZSEtDeG9XdHcwel9uX0dVdGVFVHNJck5sOERvUEl1enY3RzU5WmNwRTlCSjlnM1pqUFhwOF9ydGRySXp2ZEcycElxVy1fQ1kyWEVrLUVTaC13dDlWSEs4WDF4M2NCcXlNbmRKZ2ZtOWxnZGRKckRXZXdEdG50X0ZCa19weDNuWDk3UjF3dUJBNTlpX001ZUlxQkRLbFktN00?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Ranked: The 28 Greatest Rock Bands of All Time, From Legendary to Godlike - Metal Shout",
+    "src": "Metal Shout",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qYnlMVlM0UDFCUnZoWnlVSVFsUFUtWF9MTU55LUFFaV8yRFpFMEI1d3F5eXlhWHZTWW43MUNpTTZXSUZRdnpBTUgtU2JDOUdDV053UFBNeEJfVGNCQ2J3eTVYRURRdw?oc=5",
+    "timestamp": "2026-12-02T11:30:03+00:00",
+    "isoDate": "2026-12-02",
+    "date": "2 Dez",
+    "d": "Ranked: The 28 Greatest Rock Bands of All Time, From Legendary to Godlike Metal Shout",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Shout",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qYnlMVlM0UDFCUnZoWnlVSVFsUFUtWF9MTU55LUFFaV8yRFpFMEI1d3F5eXlhWHZTWW43MUNpTTZXSUZRdnpBTUgtU2JDOUdDV053UFBNeEJfVGNCQ2J3eTVYRURRdw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Foo Fighters Unveil 2027 Take Cover World Tour Dates - Rolling Stone",
+    "src": "Rolling Stone",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbnVMd0RPZ3MwdEFmb2FtUkRuR1J2aWo0cm0yc1lTYmZzcVhjeWZLTGRQNnhLVFF4Uzl3X0tDTWk3a2c5WDVWYU5hWGdEaXRJWnlHQlNYZE01NWJ1VEp4c1g0ZkN1YnpLSVlKVXJYcEFYV2ROX3RIS3NZZE1vVW5Lb2VEZ0ZSZkJDUGJsYmktZHE0eGpxSlhpQUluRlUyTDUtODBvd0Jpd2wzcmJueHI5cVg1SmJjXzBt?oc=5",
+    "timestamp": "2026-12-02T17:05:40+00:00",
+    "isoDate": "2026-12-02",
+    "date": "2 Dez",
+    "d": "Foo Fighters Unveil 2027 Take Cover World Tour Dates Rolling Stone",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Rolling Stone",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbnVMd0RPZ3MwdEFmb2FtUkRuR1J2aWo0cm0yc1lTYmZzcVhjeWZLTGRQNnhLVFF4Uzl3X0tDTWk3a2c5WDVWYU5hWGdEaXRJWnlHQlNYZE01NWJ1VEp4c1g0ZkN1YnpLSVlKVXJYcEFYV2ROX3RIS3NZZE1vVW5Lb2VEZ0ZSZkJDUGJsYmktZHE0eGpxSlhpQUluRlUyTDUtODBvd0Jpd2wzcmJueHI5cVg1SmJjXzBt?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Foo Fighters Announce 2027 North American Tour - Consequence of Sound",
+    "src": "Consequence of Sound",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWjJZcm0wa1NDd1pYY1EtTEIyVlZ0RG5uUkNoOU11cERwbFp5Y2ZuVjczX0VoclR1bW83TmpmNWF5T05vbG9EVVlQNHQ3eS1wOVB2cnFDM2dkWno1c2h3dndDMmlVNFJGLXNySUhIVXFjcG8tTmZhRnBkejBQVmpsejBGaG1zV3ZvRDBjcXhoQlY?oc=5",
+    "timestamp": "2026-12-02T15:35:31+00:00",
+    "isoDate": "2026-12-02",
+    "date": "2 Dez",
+    "d": "Foo Fighters Announce 2027 North American Tour Consequence of Sound",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence of Sound",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWjJZcm0wa1NDd1pYY1EtTEIyVlZ0RG5uUkNoOU11cERwbFp5Y2ZuVjczX0VoclR1bW83TmpmNWF5T05vbG9EVVlQNHQ3eS1wOVB2cnFDM2dkWno1c2h3dndDMmlVNFJGLXNySUhIVXFjcG8tTmZhRnBkejBQVmpsejBGaG1zV3ZvRDBjcXhoQlY?oc=5"
       }
     ],
     "status": "official",
@@ -13983,6 +15048,31 @@
       {
         "name": "OnMilwaukee",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WWXM2UkxvZmZDcXdianhLaUF2cmF3WGdveFlFa0RaaXJNeFVzTlNHeWtWSGlFY0tZYlBCUVVpYl9ldnhPdG9JNkFtRzNhcnpLTDVnMFFBZE9ncGJBdmFoYWhSMkthSWwxSmNJMlU0STlUaUdIMVBhR3RwQQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Why cities across the U.S. are investing in new music venues - USA Today",
+    "src": "USA Today",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSk1rWlR0bTFVZHZNb2UxRDRFVVEzRXJydXJBYk9kSElHWnJHRjcyajllNE8tN3MtSFBIUXJyYkFiSUZwemNya3g2XzNSY0lrRk52OXlaTU1SamxVa0RPdnM4bzR5d1d6aHhKS0thOS1SQkFNR3d5bFZ4aXl4eW15U3VDNVpRenZ2N0NZU2JlblFwdUpVdHpvTUFFaXRoQ2YwRkJWeTVwTnU?oc=5",
+    "timestamp": "2026-12-01T22:02:00+00:00",
+    "isoDate": "2026-12-01",
+    "date": "1 Dez",
+    "d": "Why cities across the U.S. are investing in new music venues USA Today",
+    "category": "general",
+    "sources": [
+      {
+        "name": "USA Today",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSk1rWlR0bTFVZHZNb2UxRDRFVVEzRXJydXJBYk9kSElHWnJHRjcyajllNE8tN3MtSFBIUXJyYkFiSUZwemNya3g2XzNSY0lrRk52OXlaTU1SamxVa0RPdnM4bzR5d1d6aHhKS0thOS1SQkFNR3d5bFZ4aXl4eW15U3VDNVpRenZ2N0NZU2JlblFwdUpVdHpvTUFFaXRoQ2YwRkJWeTVwTnU?oc=5"
       }
     ],
     "status": "official",
