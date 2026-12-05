@@ -17,10 +17,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -42,10 +42,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -67,10 +67,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -92,10 +92,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -103,7 +103,7 @@
     "title": "William Shatner's Metal Band Announces 2027 U.S. Tour Dates",
     "src": "Loudwire",
     "url": "https://loudwire.com/william-shatner-tour-dates-2027/",
-    "timestamp": "2026-12-05T00:41:06+00:00",
+    "timestamp": "2026-12-05T00:42:55+00:00",
     "isoDate": "2026-12-05",
     "date": "5 Dez",
     "d": "Yes, it's the same William Shatner of Star Trek fame who also happens to now have his own metal band. Continue reading…",
@@ -121,10 +121,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -146,10 +146,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -171,10 +171,10 @@
     "status": "rumor",
     "confidence": "low",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -196,10 +196,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -207,9 +207,9 @@
     "title": "18 of the Biggest Emo Hits Ever from When We Were Young Festival Artists - SiriusXM",
     "src": "SiriusXM",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90YWtIaFBoSlg5RmdrSkVNTEdyU3JxTWcxR21jRkZ4U09uUjhSdGtweWE0WklHdEV1Z1BYTnpTcUp0UmxWdzFGMDJMUXJWSmNPREdBOA?oc=5",
-    "timestamp": "2026-12-04T17:21:47+00:00",
-    "isoDate": "2026-12-04",
-    "date": "4 Dez",
+    "timestamp": "2026-12-05T09:25:48+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
     "d": "18 of the Biggest Emo Hits Ever from When We Were Young Festival Artists SiriusXM",
     "category": "core",
     "sources": [
@@ -221,12 +221,897 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Every musician playing concerts and touring Australia in 2027 - RUSSH",
+    "src": "RUSSH",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvS1dIXy1ydGsycUx2THhtbGtGbGdaMzVFV3NsOS00RlJyM1RRSi15X3JWWkZPTmdvVXFSbDlZSExaRnFKbG5zb0VVamhReUYwSjY4MGNCU18wYTN0bFU3cDhFbHdiQQ?oc=5",
+    "timestamp": "2026-12-05T09:42:26+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "Every musician playing concerts and touring Australia in 2027 RUSSH",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "RUSSH",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvS1dIXy1ydGsycUx2THhtbGtGbGdaMzVFV3NsOS00RlJyM1RRSi15X3JWWkZPTmdvVXFSbDlZSExaRnFKbG5zb0VVamhReUYwSjY4MGNCU18wYTN0bFU3cDhFbHdiQQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Forrest Frank bringing Christian music tour to Jack Trice Stadium - Iowa State Daily",
+    "src": "Iowa State Daily",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS3ZmYVRMQWRPcDA4X1BxMmdOMTJ4cmJIS00wRzEwdU93SGNlSHc1dzcxMDdIcmdTTU5mSFdLelItdGdiZm9xcG9OVll4TnVtSmM1OUpfMjBjUFhhZ2RQTjRiMzZNVlBPbVNnVlRLSUFVQjVKa1pIdWZPQ0RrSV93VVNLQkY2QjY1QURtTkpITHVWMXZINVZHZExEWDlsS3pLbW55SXBNRW4?oc=5",
+    "timestamp": "2026-12-05T07:37:35+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "Forrest Frank bringing Christian music tour to Jack Trice Stadium Iowa State Daily",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Iowa State Daily",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS3ZmYVRMQWRPcDA4X1BxMmdOMTJ4cmJIS00wRzEwdU93SGNlSHc1dzcxMDdIcmdTTU5mSFdLelItdGdiZm9xcG9OVll4TnVtSmM1OUpfMjBjUFhhZ2RQTjRiMzZNVlBPbVNnVlRLSUFVQjVKa1pIdWZPQ0RrSV93VVNLQkY2QjY1QURtTkpITHVWMXZINVZHZExEWDlsS3pLbW55SXBNRW4?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Forrest Frank Coming To Jack Trice Stadium July 18 - Iowa State Athletics",
+    "src": "Iowa State Athletics",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYlMwQ1lhdnBRalM5Yzl0eG10MnA3Q2pXZ2E1cGpuSDRaTEg1aV91LVgwMkhmSnhkME5nR2VwQTAyZDBlTmtTQS1GX1ZsLXVkOHFfSkR4clZsZE1mSlVhMEk0bmk4Y0ZIOUI1R0ZZVDUtLTJaZXcwNm0zbkhSSnZiY3FFbWI3QlhWUlcxQXRjd1NsRzBVTmhyTkE2cy0?oc=5",
+    "timestamp": "2026-12-05T01:47:03+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "Forrest Frank Coming To Jack Trice Stadium July 18 Iowa State Athletics",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Iowa State Athletics",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYlMwQ1lhdnBRalM5Yzl0eG10MnA3Q2pXZ2E1cGpuSDRaTEg1aV91LVgwMkhmSnhkME5nR2VwQTAyZDBlTmtTQS1GX1ZsLXVkOHFfSkR4clZsZE1mSlVhMEk0bmk4Y0ZIOUI1R0ZZVDUtLTJaZXcwNm0zbkhSSnZiY3FFbWI3QlhWUlcxQXRjd1NsRzBVTmhyTkE2cy0?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "MISS MAY I's LEVI BENTON: 'I Love MEGADETH Because Of The Theatrics And The Voice'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/miss-may-i-i-love-megadeth-because-of-the-theatrics-and-the-voice",
+    "timestamp": "2026-12-05T12:39:10+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "MISS MAY I frontman Levi Benton has paid tribute to MEGADETH and bandleader Dave Mustaine as the thrash metal icons wind down their storied career, praising Mustaine's theatrical storytelling and snarling vocal conviction while naming \"Holy Wars... The Punishment Due\" as the ultimate gateway track f...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/miss-may-i-i-love-megadeth-because-of-the-theatrics-and-the-voice"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "b": "Star the Motion",
+    "t": "Suit of Swords",
+    "g": "core",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "5 Dez",
+    "isoDate": "2026-12-05",
+    "url": "https://alterportal.net/2026_albums/191039-star-the-motion-suit-of-swords-2026.html",
+    "d": "Melodic Metalcore / NWOAHM",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/191039-star-the-motion-suit-of-swords-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "title": "FLOOR JANSEN Says Leaving NIGHTWISH Allows Full Focus On Her Solo Career And Heavier New Album 'Hytress'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/floor-jansen-says-leaving-nightwish-allows-full-focus-on-her-solo-career-and-heavier-new-album-hytress",
+    "timestamp": "2026-12-05T15:05:45+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "Former NIGHTWISH frontwoman Floor Jansen has opened up about how her departure from the Finnish symphonic metal giants has cleared the path for her to put her full focus behind her solo career — and how Scottish metal outfit BLEED FROM WITHIN helped inspire the heavier direction of her upcoming seco...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/floor-jansen-says-leaving-nightwish-allows-full-focus-on-her-solo-career-and-heavier-new-album-hytress"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Watch: Singer DAVID REECE Reunites With ACCEPT On Stage In Milan, Italy",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/watch-singer-david-reece-reunites-with-accept-on-stage-in-milan-italy",
+    "timestamp": "2026-12-05T14:06:36+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "Video has surfaced of former ACCEPT singer David Reece reuniting onstage with the German heavy metal legends' current lineup on December 2 at Alcatraz in Milan, Italy, where he joined frontman Mark Tornillo to perform the 1989 \"Eat The Heat\" standout \"Hellhammer\" as well as the ACCEPT classic \"Balls...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/watch-singer-david-reece-reunites-with-accept-on-stage-in-milan-italy"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Jiří ‘Big Boss’ Valter, Legendary Root Frontman, Dies At 74 - Metal Addicts",
+    "src": "Metal Addicts",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWnpIclRqZTFzc1JMQWpxNVhXV2c5ZVNlZEh5bmlzYThLMC1xVlBUd2JrNWpJb0NhRFR2aHluSlBua0VJQVczREVTWElQMEhlWEJLY1lnTTlyeFpfbmY3R2FkTmFjQlYzMy05N29LOXlxMjJsclBqb0ZucFEwVTJkVlhvOERrTUVt?oc=5",
+    "timestamp": "2026-12-05T13:45:37+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "Jiří ‘Big Boss’ Valter, Legendary Root Frontman, Dies At 74 Metal Addicts",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Addicts",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWnpIclRqZTFzc1JMQWpxNVhXV2c5ZVNlZEh5bmlzYThLMC1xVlBUd2JrNWpJb0NhRFR2aHluSlBua0VJQVczREVTWElQMEhlWEJLY1lnTTlyeFpfbmY3R2FkTmFjQlYzMy05N29LOXlxMjJsclBqb0ZucFEwVTJkVlhvOERrTUVt?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "ICE NINE KILLS Frontman SPENCER CHARNAS Recalls Opening Over 50 Stadium Shows For METALLICA And Earning Praise From JAMES HETFIELD",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/ice-nine-kills-frontman-spencer-charnas-recalls-opening-over-50-stadium-shows-for-metallica-and-earning-praise-from-james-hetfield",
+    "timestamp": "2026-12-05T13:42:53+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "ICE NINE KILLS frontman Spencer Charnas has looked back on what he calls one of the most surreal milestones of his career: opening more than 50 stadium shows for METALLICA on the thrash legends' \"M72\" world tour and receiving personal encouragement backstage from METALLICA frontman James Hetfield. S...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/ice-nine-kills-frontman-spencer-charnas-recalls-opening-over-50-stadium-shows-for-metallica-and-earning-praise-from-james-hetfield"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Drummer KEVIN VALENTINE Discusses Serving As 'Ghost Musician' On KISS Albums",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/drummer-kevin-valentine-discusses-serving-as-ghost-musician-on-kiss-albums",
+    "timestamp": "2026-12-05T12:56:41+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "In a question-and-answer session during \"KISS Kruise: Land-Locked In Vegas '26\", a destination event that took place from Nov. 13-15 at the Virgin Hotels resort complex in Las Vegas, drummer Kevin Valentine — who performed uncredited on the KISS albums \"Hot In The Shade\", \"Revenge\" and \"Psycho Circu...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/drummer-kevin-valentine-discusses-serving-as-ghost-musician-on-kiss-albums"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "TONY MACALPINE Announces New Album 'Edge Of Insanity: The Second Coming'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/tony-macalpine-announces-new-album-edge-of-insanity-the-second-coming",
+    "timestamp": "2026-12-05T12:44:18+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "World-renowned musician and composer Tony MacAlpine has announced his new album, \"Edge of Insanity: The Second Coming\", set for release on January 22, 2027. Celebrating the announcement, Tony also shares the first single and album opener, \"The Stranger (Tony's Version)\", alongside a visualizer, avai...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/tony-macalpine-announces-new-album-edge-of-insanity-the-second-coming"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "BABYMETAL Take Heavy Music Beyond Its Boundaries With ‘Metal Forth (Deluxe Edition)’ - That Eric Alper",
+    "src": "That Eric Alper",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUU9OR0lGZEFiQXMxbnJEOTgtOF9FUy1iWElPR3djOTZIcUV1SnNVSHdqSVVXWm1vS1djNmNmMkYxQXpFOGR6OHVFZmJqelZpbm1VRl9YbEtkcFIzdFE4RVFCbnlxRy1OMTRvN0hTTENQeVZBRjZtTldVLUxJQVh3SDZtWUNnaVhWbEZKZGE4NTRHYk82dDlTSmtxNFdmbmdUUmF6QUVETHhTSG0xSFREZVI1X1Y5YTR2cm1INjA4cw?oc=5",
+    "timestamp": "2026-12-05T12:31:00+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "BABYMETAL Take Heavy Music Beyond Its Boundaries With ‘Metal Forth (Deluxe Edition)’ That Eric Alper",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "That Eric Alper",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUU9OR0lGZEFiQXMxbnJEOTgtOF9FUy1iWElPR3djOTZIcUV1SnNVSHdqSVVXWm1vS1djNmNmMkYxQXpFOGR6OHVFZmJqelZpbm1VRl9YbEtkcFIzdFE4RVFCbnlxRy1OMTRvN0hTTENQeVZBRjZtTldVLUxJQVh3SDZtWUNnaVhWbEZKZGE4NTRHYk82dDlTSmtxNFdmbmdUUmF6QUVETHhTSG0xSFREZVI1X1Y5YTR2cm1INjA4cw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Trip to Caldera releases debut album Dust & Rubble - KarloBag.eu",
+    "src": "KarloBag.eu",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQalVlc3ZLVnlBdHVMdkVYenlFcmZoa2RYcWFRN1B6NUw0LWpyWVV0SjFUQnNHRDBUTXl1dlJibnlncndiUjBJa0lzTmJTajQtcXp5LTRMQk1vUWFsR24yWWJ6MzFsdkNIUHZQa3BNQ1lVN2NGdUJyclhXZXJJNlpCU3VEWHJvNzBjWnRzRGgyM2M3Q0tkYm1ad3JhZU93aGp4OEd5a0l0V0FmdHctT3pUaGZOVUpjUUE?oc=5",
+    "timestamp": "2026-12-05T10:40:13+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "Trip to Caldera releases debut album Dust & Rubble KarloBag.eu",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "KarloBag.eu",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQalVlc3ZLVnlBdHVMdkVYenlFcmZoa2RYcWFRN1B6NUw0LWpyWVV0SjFUQnNHRDBUTXl1dlJibnlncndiUjBJa0lzTmJTajQtcXp5LTRMQk1vUWFsR24yWWJ6MzFsdkNIUHZQa3BNQ1lVN2NGdUJyclhXZXJJNlpCU3VEWHJvNzBjWnRzRGgyM2M3Q0tkYm1ad3JhZU93aGp4OEd5a0l0V0FmdHctT3pUaGZOVUpjUUE?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Rolling Stones Await Keith Richards Before Touring - Wisevoter",
+    "src": "Wisevoter",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLWh3Wlk4dW4zTE1vRlJGTGx3UEdHd0w0aWFNRjVDWVloNzA0Q0lUTnpaaEpiZjlNaVNxMmhGQWRDTDZYZER1S3FtZEtVdUZ5Yl9rZ3JZRGVIbnpFcXY3OW5WNGxWV2JZYWx4R2lFN1VoUmo4M3J1U213WHFkZkcwX0poM3BjX2py?oc=5",
+    "timestamp": "2026-12-05T10:13:00+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "Rolling Stones Await Keith Richards Before Touring Wisevoter",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Wisevoter",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLWh3Wlk4dW4zTE1vRlJGTGx3UEdHd0w0aWFNRjVDWVloNzA0Q0lUTnpaaEpiZjlNaVNxMmhGQWRDTDZYZER1S3FtZEtVdUZ5Yl9rZ3JZRGVIbnpFcXY3OW5WNGxWV2JZYWx4R2lFN1VoUmo4M3J1U213WHFkZkcwX0poM3BjX2py?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "BLKIIBLK ANNOUNCES SIGNING OF MEXICAN SPEED/THRASH METAL BAND PHANTOM - https://rocknloadmag.com/",
+    "src": "https://rocknloadmag.com/",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcjhPWmdldnpzYjNyOWc1WjNydGc3YmZVRnByNHYyTjd6SzMwRXhOLWNrYmRxdVNoYjB6M2kyZnNMY25NVDRRMlVVLXowNm1LUTZIbHhhdkoyMjBkSkp3MWxnaDE4Q2FPeGlDZDR3VURqeEV1bTRaTWFtOFgybjM4eXVudUtWT19uUW1EdmxYY2VZdmV3X1B4eWRrQQ?oc=5",
+    "timestamp": "2026-12-05T08:14:29+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "BLKIIBLK ANNOUNCES SIGNING OF MEXICAN SPEED/THRASH METAL BAND PHANTOM https://rocknloadmag.com/",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "https://rocknloadmag.com/",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcjhPWmdldnpzYjNyOWc1WjNydGc3YmZVRnByNHYyTjd6SzMwRXhOLWNrYmRxdVNoYjB6M2kyZnNMY25NVDRRMlVVLXowNm1LUTZIbHhhdkoyMjBkSkp3MWxnaDE4Q2FPeGlDZDR3VURqeEV1bTRaTWFtOFgybjM4eXVudUtWT19uUW1EdmxYY2VZdmV3X1B4eWRrQQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Controversial Bob Vylan among acts confirmed in Derbyshire Bearded Theory 2027 line-up - Derbyshire Live",
+    "src": "Derbyshire Live",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSnVsandNbzlDUEpUZkhlMDdjRHZURXZpajZ0c2dNRlZ3X0wzcng1Tl9SWVFpOHE3OVExU3laU2QxdERGZTlzZFVXSENkMURRY2hVbU52dWVfVHFFVWNnR2NWNm9UNGhoUGlaeFBaZnJWdVhITEFVdGVCdEZvbm84bjJpWnhkYklXSkJvcF80ZWVtNF95ZkRDWHB3cjBTdnMtTXZYNmRB0gGmAUFVX3lxTFBKdWxqd01vOUNQSlRmSGUwN2NEdlRFdmlqNnRzZ01GVndfTDNyeDVOX1JZUWk4cTc5UTFTeVpTZDF0REZlOXNkVVdIQ2QxRFFjaFVtTnZ1ZV9UcUVVY2dHY1Y2b1Q0aGhQaVp4UFpmclZ1WEhMQVV0ZUJ0Rm9ubzhuMmlaeGRiSVdKQm9wXzRlZW00X3lmRENYcHdyMFN2cy1Ndlg2ZEE?oc=5",
+    "timestamp": "2026-12-05T07:00:00+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "Controversial Bob Vylan among acts confirmed in Derbyshire Bearded Theory 2027 line-up Derbyshire Live",
+    "category": "core",
+    "sources": [
+      {
+        "name": "Derbyshire Live",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSnVsandNbzlDUEpUZkhlMDdjRHZURXZpajZ0c2dNRlZ3X0wzcng1Tl9SWVFpOHE3OVExU3laU2QxdERGZTlzZFVXSENkMURRY2hVbU52dWVfVHFFVWNnR2NWNm9UNGhoUGlaeFBaZnJWdVhITEFVdGVCdEZvbm84bjJpWnhkYklXSkJvcF80ZWVtNF95ZkRDWHB3cjBTdnMtTXZYNmRB0gGmAUFVX3lxTFBKdWxqd01vOUNQSlRmSGUwN2NEdlRFdmlqNnRzZ01GVndfTDNyeDVOX1JZUWk4cTc5UTFTeVpTZDF0REZlOXNkVVdIQ2QxRFFjaFVtTnZ1ZV9UcUVVY2dHY1Y2b1Q0aGhQaVp4UFpmclZ1WEhMQVV0ZUJ0Rm9ubzhuMmlaeGRiSVdKQm9wXzRlZW00X3lmRENYcHdyMFN2cy1Ndlg2ZEE?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
     "isBreaking": false,
     "isPT": false,
     "isCore": true,
     "star": false,
     "kind": "news",
     "section": "core"
+  },
+  {
+    "title": "Montreal’s anti-fascist black metal festival returns for a second year - Thelinknewspaper",
+    "src": "Thelinknewspaper",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMjJNbExHUFhpT1lXY1E1cWhsSkhjWlVXNG80UlE3cUozLTZXeVRYRnB4d3F6TGJYN2F2SVFJRi0wX2ZEQjdlZ2xWSklsVmVyOG9xd1B6dkQ3UWtMcnpyLTBuNUQzZWFBcC1VU2ExM2JpTFVNWF84NU1tTzh5SFJzOXpTWFZHVm50RmhYeVJVcVFISDdxNzJ3U0J0UlpSb1pWb1J6LUNXLVI?oc=5",
+    "timestamp": "2026-12-05T03:27:07+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "Montreal’s anti-fascist black metal festival returns for a second year Thelinknewspaper",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Thelinknewspaper",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMjJNbExHUFhpT1lXY1E1cWhsSkhjWlVXNG80UlE3cUozLTZXeVRYRnB4d3F6TGJYN2F2SVFJRi0wX2ZEQjdlZ2xWSklsVmVyOG9xd1B6dkQ3UWtMcnpyLTBuNUQzZWFBcC1VU2ExM2JpTFVNWF84NU1tTzh5SFJzOXpTWFZHVm50RmhYeVJVcVFISDdxNzJ3U0J0UlpSb1pWb1J6LUNXLVI?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Good Things Festival 2026: Melbourne. Through the Lens (Photographs and Review) - Blunt Magazine",
+    "src": "Blunt Magazine",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb0VsdHZEZFZVUV9WLS1mYm51OHkzelo4bE5GVjRSa3BaZGQwS1p1ZnRrY0VWV0g5NjBSdzdaY1E0UDFxV2Z6ZW9hZUJkLUtIeFAwZHF0STNkNlJUNFhTbEJFekd6OE9QQkJYUHRwZ1lvN05DcHRKZ2FkMWw4SkFrU0lLcEJtMFE?oc=5",
+    "timestamp": "2026-12-05T02:55:29+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "Good Things Festival 2026: Melbourne. Through the Lens (Photographs and Review) Blunt Magazine",
+    "category": "core",
+    "sources": [
+      {
+        "name": "Blunt Magazine",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb0VsdHZEZFZVUV9WLS1mYm51OHkzelo4bE5GVjRSa3BaZGQwS1p1ZnRrY0VWV0g5NjBSdzdaY1E0UDFxV2Z6ZW9hZUJkLUtIeFAwZHF0STNkNlJUNFhTbEJFekd6OE9QQkJYUHRwZ1lvN05DcHRKZ2FkMWw4SkFrU0lLcEJtMFE?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Ronnie Wood calls Rolling Stones’ live hiatus “frustrating” as he hints at more shows",
+    "src": "NME",
+    "url": "https://www.nme.com/news/music/keith-richards-says-the-rolling-stones-live-hiatus-is-frustrating-3977870",
+    "timestamp": "2026-12-05T11:46:22+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "\"We'll wait until [Keith Richards is] feeling better\" The post Ronnie Wood calls Rolling Stones’ live hiatus “frustrating” as he hints at more shows appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/music/keith-richards-says-the-rolling-stones-live-hiatus-is-frustrating-3977870"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Rock band announces 30th anniversary tour after beloved member’s death - Syracuse.com",
+    "src": "Syracuse.com",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGdzMUJ1MlRDbGhLNnN5M2UyYzNnVFhGTnAzbkNrRm9rTS1QbGZjcGZBVExrOXR1T09DbzYtdkdFdHdvV1VYamFfaWNTU1VTc09jN1VocjNHQURjZW1nNlZGd1d2a1BKMUdPWXhVdnBXNkNIUl9IYTJReXA3OUE2RHY2VEtiTjJESE5nMjg5U1FrdWIzbWgxSGt2OEk3NHREb2tYMlJEdVFvaTlfeDExQmx1dUpJQkJYUVhfOXVB0gHSAUFVX3lxTE9ocThLRVVkMVBDTkpsLUp6eEI4YXk2akdTbkxLZXJram00MHBHQzNUYzF1dnlJUnYxVUoyTVdfMmdBQzJqVnloOHYzTGZyYzl0YlY3ODE5UXNrbVJ5WGFLcFBqazhvZG5qdGdlamQ2ODM5Rkt1NmNlemlybkZmSS0tMzBIRFNUa1JoYXktS3h1NERBQmNfTmJOQWQyOGxKdUZEYzlRaUx2aFFVWS1iUlJYU0x2RERYTXY0SVJKbkoyak1ILXhTRzlBbVdxcDRKT1ByZw?oc=5",
+    "timestamp": "2026-12-05T11:02:00+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "Rock band announces 30th anniversary tour after beloved member’s death Syracuse.com",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Syracuse.com",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGdzMUJ1MlRDbGhLNnN5M2UyYzNnVFhGTnAzbkNrRm9rTS1QbGZjcGZBVExrOXR1T09DbzYtdkdFdHdvV1VYamFfaWNTU1VTc09jN1VocjNHQURjZW1nNlZGd1d2a1BKMUdPWXhVdnBXNkNIUl9IYTJReXA3OUE2RHY2VEtiTjJESE5nMjg5U1FrdWIzbWgxSGt2OEk3NHREb2tYMlJEdVFvaTlfeDExQmx1dUpJQkJYUVhfOXVB0gHSAUFVX3lxTE9ocThLRVVkMVBDTkpsLUp6eEI4YXk2akdTbkxLZXJram00MHBHQzNUYzF1dnlJUnYxVUoyTVdfMmdBQzJqVnloOHYzTGZyYzl0YlY3ODE5UXNrbVJ5WGFLcFBqazhvZG5qdGdlamQ2ODM5Rkt1NmNlemlybkZmSS0tMzBIRFNUa1JoYXktS3h1NERBQmNfTmJOQWQyOGxKdUZEYzlRaUx2aFFVWS1iUlJYU0x2RERYTXY0SVJKbkoyak1ILXhTRzlBbVdxcDRKT1ByZw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Watch R.E.M.’s Michael Stipe and Peter Buck reunite to perform ‘Swan Swan H’ for first time in 21 years",
+    "src": "NME",
+    "url": "https://www.nme.com/news/music/watch-r-e-m-s-michael-stipe-and-peter-buck-reunite-to-perform-swan-swan-h-for-first-time-in-21-years-3977854",
+    "timestamp": "2026-12-05T10:17:57+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "The former bandmates made an appearance in Athens, Georgia last night (Friday December 4) The post Watch R.E.M.’s Michael Stipe and Peter Buck reunite to perform ‘Swan Swan H’ for first time in 21 years appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/music/watch-r-e-m-s-michael-stipe-and-peter-buck-reunite-to-perform-swan-swan-h-for-first-time-in-21-years-3977854"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Oceans Ate Alaska release new music video for ‘Manifest Misery’ - Distorted Sound Magazine -",
+    "src": "Distorted Sound Magazine -",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcHlBS1kxcHJvVTZPZkkzUWxOZi1OQ09lUVptb1Q3aEZWZUhnOW01UGFuczNvU0ZOLWxHMzFUdUM1c1VqV1FVTjBFYmxmZVVpZFlkZklHRGNXcEFuWTByZUJIMVZaNGkxMGZnMzJacEU5Wlh5V3JhaEJ0aTIwYkZiT3ozemgxTGlvSmJOLUVHWGI0aE5CenhJ?oc=5",
+    "timestamp": "2026-12-05T09:31:35+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "Oceans Ate Alaska release new music video for ‘Manifest Misery’ Distorted Sound Magazine -",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Distorted Sound Magazine -",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcHlBS1kxcHJvVTZPZkkzUWxOZi1OQ09lUVptb1Q3aEZWZUhnOW01UGFuczNvU0ZOLWxHMzFUdUM1c1VqV1FVTjBFYmxmZVVpZFlkZklHRGNXcEFuWTByZUJIMVZaNGkxMGZnMzJacEU5Wlh5V3JhaEJ0aTIwYkZiT3ozemgxTGlvSmJOLUVHWGI0aE5CenhJ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Watch Carly Rae Jepsen play viral ‘Run Away With Me’ mission on ‘GTA 6’",
+    "src": "NME",
+    "url": "https://www.nme.com/news/music/watch-carly-rae-jepsen-play-viral-run-away-with-me-mission-gta-6-3977837",
+    "timestamp": "2026-12-05T08:51:10+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "\"Gave it my best shot\" The post Watch Carly Rae Jepsen play viral ‘Run Away With Me’ mission on ‘GTA 6’ appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/music/watch-carly-rae-jepsen-play-viral-run-away-with-me-mission-gta-6-3977837"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "College Park’s ‘Mr. M’ and Councilmember Eric Olson Release New Album - Hyattsville Wire",
+    "src": "Hyattsville Wire",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xTzlqLUEwTUZaRWtDT0xESEFNajg0LUlvcjBtYVZ2dHg3ZkE2V1RTTWdodXo2LWNBNlI3R0FqdjVsTm40VmN6NWpkUlJpT21YYkRFRng2ekpjVVRFZGVQeTVacmQ0Tk5JcFNaYXJjMFk?oc=5",
+    "timestamp": "2026-12-05T06:45:21+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "College Park’s ‘Mr. M’ and Councilmember Eric Olson Release New Album Hyattsville Wire",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Hyattsville Wire",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xTzlqLUEwTUZaRWtDT0xESEFNajg0LUlvcjBtYVZ2dHg3ZkE2V1RTTWdodXo2LWNBNlI3R0FqdjVsTm40VmN6NWpkUlJpT21YYkRFRng2ekpjVVRFZGVQeTVacmQ0Tk5JcFNaYXJjMFk?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "“David Gilmour called me and got upset about it”: When Pink Floyd hired jazz guitarist Lee Ritenour for The Wall - Louder",
+    "src": "Louder",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZc3E1b2hhSnFDMnMzbjY1RFkyVnVRUmdUZ091OEdyUWpEa0JFVVctMjNlblhOODlWTlBYVVpXZ3JTbTdzeGRwUC1rUmxPWUxSWERxVkZYWHhySngwTVhvUTRIVzdVUzN6NlRrZF9XZEFLQmljcWxqSUd4dDczZw?oc=5",
+    "timestamp": "2026-12-05T06:00:00+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "“David Gilmour called me and got upset about it”: When Pink Floyd hired jazz guitarist Lee Ritenour for The Wall Louder",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Louder",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZc3E1b2hhSnFDMnMzbjY1RFkyVnVRUmdUZ091OEdyUWpEa0JFVVctMjNlblhOODlWTlBYVVpXZ3JTbTdzeGRwUC1rUmxPWUxSWERxVkZYWHhySngwTVhvUTRIVzdVUzN6NlRrZF9XZEFLQmljcWxqSUd4dDczZw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "R.E.M.’s Michael Stipe & Peter Buck Play “Swan Swan H” For The First Time In 21 Years",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2526453/r-e-m-s-michael-stipe-peter-buck-play-swan-swan-h-for-the-first-time-in-21-years/news/",
+    "timestamp": "2026-12-05T05:21:00+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "The post R.E.M.’s Michael Stipe & Peter Buck Play “Swan Swan H” For The First Time In 21 Years appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2526453/r-e-m-s-michael-stipe-peter-buck-play-swan-swan-h-for-the-first-time-in-21-years/news/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Cardi B Confirms New Music and Another Tour Are Coming in 2027 - Yahoo",
+    "src": "Yahoo",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaER3RE83dFZPM0lzc1VBdFo1SS1jT0JYRHNfMUFUeFJuTXBpMVZQY2pLSmh3emhpQjl4aUkyTURZN0wxR0JUUTdIYTFvbHk4X3JRN0xmYXc5Mll0YzNsNmFiTl9iN3VuSEl3S25sMWVnMjFaSWh5eHh2bkRFcFprU1ZhbHQ4S2ZHV2dWdnhWcWJfUUt1Q3NkZTNOSWE?oc=5",
+    "timestamp": "2026-12-05T04:58:00+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "Cardi B Confirms New Music and Another Tour Are Coming in 2027 Yahoo",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaER3RE83dFZPM0lzc1VBdFo1SS1jT0JYRHNfMUFUeFJuTXBpMVZQY2pLSmh3emhpQjl4aUkyTURZN0wxR0JUUTdIYTFvbHk4X3JRN0xmYXc5Mll0YzNsNmFiTl9iN3VuSEl3S25sMWVnMjFaSWh5eHh2bkRFcFprU1ZhbHQ4S2ZHV2dWdnhWcWJfUUt1Q3NkZTNOSWE?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "William Shatner Announces Spring 2027 North American Tour Dates - mxdwn Music",
+    "src": "mxdwn Music",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRUJ1amFxT0FmWGptckxsSDJCbGE3X0UyM1Y4OTBFN3lEUi1wZmloeWpvU0lic3EzVXRTUDZYVGZVYXVxZG5xYURScDJNQ215R0V1YkdLRnNZWksyYUJpc0JjNHBjWThUamZESURBUHMweEswZVJycFppWmhUXzlTQnBzS1pPWDg3ZXN1cS1wZDlZR01XTjRicXB0OThtYUkwSlRiUFlnSdIBrAFBVV95cUxPdGItaHdWWXBkaWRaMVFXbFRJdGNjb19lVUxhUzhibG9pSzh2b0ZWVlFhUExjRTA4ZkJmdjNLamNBblRIdWV5U2U0U1V3am1tUnJVamlYaWhyMVQzYXFnd21idDhWMkx6RXhCNXFaSzExTmo5TGJ5NGRjZEwzN2FlcXNyemZVUk9mX0g3b1o4d1ZjUExoSnZGejF1ZW1VaVBFNm5MNnR5RHFVLUFy?oc=5",
+    "timestamp": "2026-12-05T04:06:39+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "William Shatner Announces Spring 2027 North American Tour Dates mxdwn Music",
+    "category": "general",
+    "sources": [
+      {
+        "name": "mxdwn Music",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRUJ1amFxT0FmWGptckxsSDJCbGE3X0UyM1Y4OTBFN3lEUi1wZmloeWpvU0lic3EzVXRTUDZYVGZVYXVxZG5xYURScDJNQ215R0V1YkdLRnNZWksyYUJpc0JjNHBjWThUamZESURBUHMweEswZVJycFppWmhUXzlTQnBzS1pPWDg3ZXN1cS1wZDlZR01XTjRicXB0OThtYUkwSlRiUFlnSdIBrAFBVV95cUxPdGItaHdWWXBkaWRaMVFXbFRJdGNjb19lVUxhUzhibG9pSzh2b0ZWVlFhUExjRTA4ZkJmdjNLamNBblRIdWV5U2U0U1V3am1tUnJVamlYaWhyMVQzYXFnd21idDhWMkx6RXhCNXFaSzExTmo5TGJ5NGRjZEwzN2FlcXNyemZVUk9mX0g3b1o4d1ZjUExoSnZGejF1ZW1VaVBFNm5MNnR5RHFVLUFy?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "This Week In Music: LISA’s Christmas Single and iHeartRadio’s Jingle Ball Tour - beatroutemedia.com",
+    "src": "beatroutemedia.com",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY2Q4MXoyZUp4a2ROQUhVZ24zdmhYRWlIY2UwX0NYQ0c1OVlWbE9RNWhHQk16eEVNczN3SXlfUldiSjBOeG9GSHpXem1KNlg5RGNrVUdiUTRqc3JodF9mV19qdDhaT1NVb1NzdkFka3hzc04tNWdvOUFCV3lFRVZwUkxFTjZGZTJEbXZxWl9neE9FdWdoNmR0STdXcHM0RUJzNnhvLXNn?oc=5",
+    "timestamp": "2026-12-05T03:45:16+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "This Week In Music: LISA’s Christmas Single and iHeartRadio’s Jingle Ball Tour beatroutemedia.com",
+    "category": "general",
+    "sources": [
+      {
+        "name": "beatroutemedia.com",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY2Q4MXoyZUp4a2ROQUhVZ24zdmhYRWlIY2UwX0NYQ0c1OVlWbE9RNWhHQk16eEVNczN3SXlfUldiSjBOeG9GSHpXem1KNlg5RGNrVUdiUTRqc3JodF9mV19qdDhaT1NVb1NzdkFka3hzc04tNWdvOUFCV3lFRVZwUkxFTjZGZTJEbXZxWl9neE9FdWdoNmR0STdXcHM0RUJzNnhvLXNn?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Concert Review: Sabaton Dominates Boston's MGM Music Hall - Rock DNA Magazine",
+    "src": "Rock DNA Magazine",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTXIxclVLcTlSNnRIc0Z1RDZmanpsQ2Y4NUR0bXd1QVd1SnByYmNMbUNPNGZLY2FPTHBONzRjbFIwYk1BVUljc0FTNFdKUEZfMHh2bjJTcDVQMF9pMXZ4c3dLTDl3eFV4MEpyUENTREcxY3Q2NXRodUdJQmZnZU9HTDFLb2hqQ0VwSlZmOHhaTQ?oc=5",
+    "timestamp": "2026-12-05T03:04:46+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "Concert Review: Sabaton Dominates Boston's MGM Music Hall Rock DNA Magazine",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Rock DNA Magazine",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTXIxclVLcTlSNnRIc0Z1RDZmanpsQ2Y4NUR0bXd1QVd1SnByYmNMbUNPNGZLY2FPTHBONzRjbFIwYk1BVUljc0FTNFdKUEZfMHh2bjJTcDVQMF9pMXZ4c3dLTDl3eFV4MEpyUENTREcxY3Q2NXRodUdJQmZnZU9HTDFLb2hqQ0VwSlZmOHhaTQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "YouTube Demonetizes AI-Generated Music",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/youtube-demonetizes-ai-generated-music/",
+    "timestamp": "2026-12-05T02:49:39+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "YouTube Music is cracking down on AI-generated music, excluding fully AI-generated tracks from subscription payouts and algorithmic recommendations. YouTube Demonetizes AI-Generated Music Alex Young",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/youtube-demonetizes-ai-generated-music/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Rockstar Games Reportedly Spent Nearly $16 Million On Music Licensing For Grand Theft Auto VI - mxdwn Music",
+    "src": "mxdwn Music",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNTNpd3hNall6c3BaY2hldUtQb2ttMDR2S1ROU1NZVnV3ZlhUdHdoa1RGNEluamZJbUQxYXJRRHdsNnhXOG5PTXIzVlpuVE01aHNubUtPZUpleTY3YjIwOTlVbWlkeUFIWnQ0a2IwTzhvaDhGdU5KSUoydXNvWXpXcFJUdHpGaXRtXzB3N1dfSV8xXzZDMTgxMEpIeExlTGt6d0VWVE4zZ1J1VXFaOWxiTFYwV0lMNmZTcmlMenpUTWpYb0NhZTZUdUpYQUluUdIB0wFBVV95cUxPVm5vUVhHUEM4bVN5dm5Tb01SYnBWMzkzdW16c1ZXcUc3OU5qUEZGYm96RnFmY2o1TG9jckNhdlVXbWRrb1pyNFBUenhUYy1HeGFpMk9ZWHl3TWdUVWVIeldyYzd0b09DX0xBX2xiQW1jaEpQckNNX2ZWYVZSNGxvTzRmUFd0aUtUOWtZZU9BQUV4R1lCY1pORDRGbW40ejk0eFlnX3NDLUFXWlEwYUpjYUp4blZoWDg3X3pnTFYyckwwX0U4VjZGM0R5MmN0UVdQeVR3?oc=5",
+    "timestamp": "2026-12-05T01:46:30+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "Rockstar Games Reportedly Spent Nearly $16 Million On Music Licensing For Grand Theft Auto VI mxdwn Music",
+    "category": "general",
+    "sources": [
+      {
+        "name": "mxdwn Music",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNTNpd3hNall6c3BaY2hldUtQb2ttMDR2S1ROU1NZVnV3ZlhUdHdoa1RGNEluamZJbUQxYXJRRHdsNnhXOG5PTXIzVlpuVE01aHNubUtPZUpleTY3YjIwOTlVbWlkeUFIWnQ0a2IwTzhvaDhGdU5KSUoydXNvWXpXcFJUdHpGaXRtXzB3N1dfSV8xXzZDMTgxMEpIeExlTGt6d0VWVE4zZ1J1VXFaOWxiTFYwV0lMNmZTcmlMenpUTWpYb0NhZTZUdUpYQUluUdIB0wFBVV95cUxPVm5vUVhHUEM4bVN5dm5Tb01SYnBWMzkzdW16c1ZXcUc3OU5qUEZGYm96RnFmY2o1TG9jckNhdlVXbWRrb1pyNFBUenhUYy1HeGFpMk9ZWHl3TWdUVWVIeldyYzd0b09DX0xBX2xiQW1jaEpQckNNX2ZWYVZSNGxvTzRmUFd0aUtUOWtZZU9BQUV4R1lCY1pORDRGbW40ejk0eFlnX3NDLUFXWlEwYUpjYUp4blZoWDg3X3pnTFYyckwwX0U4VjZGM0R5MmN0UVdQeVR3?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "William Shatner's Metal Band Announces 2027 U.S. Tour Dates - Loudwire",
+    "src": "Loudwire",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE03S211U1JINDFBYXZBWFlsYVNhakhLV1haQTkxZG8tRmpybW40TTRUSlhjRlNzTDVXU3hqbVh2RVd2LXVueTlSMjNDT1Z0RFFEenBrTWtQdFplamVFNkk4aUxpZw?oc=5",
+    "timestamp": "2026-12-05T00:42:55+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "William Shatner's Metal Band Announces 2027 U.S. Tour Dates Loudwire",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE03S211U1JINDFBYXZBWFlsYVNhakhLV1haQTkxZG8tRmpybW40TTRUSlhjRlNzTDVXU3hqbVh2RVd2LXVueTlSMjNDT1Z0RFFEenBrTWtQdFplamVFNkk4aUxpZw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Raye e Rosalía lideram nomeações para os Grammys 2027",
+    "src": "Arte Sonora",
+    "url": "https://artesonora.pt/raye-e-rosalia-lideram-nomeacoes-para-os-grammys-2027/",
+    "timestamp": "2026-12-05T14:14:22+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "%featured_image% Os vencedores ainda não são conhecidos mas já será seguro afirmar que os Grammys 2027 serão no feminino.",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Arte Sonora",
+        "url": "https://artesonora.pt/raye-e-rosalia-lideram-nomeacoes-para-os-grammys-2027/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Bruno Mars anuncia concerto em Portugal para 2027 e já sabemos os preços dos bilhetes - Magazine.HD",
+    "src": "Magazine.HD",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa01WYjEybUl5YnlxNFZQSTg5YWxiNEdBM2thWkpIZEhPY1hUcTRjb21VaW5FMDRfb0ttV2VKWTkyRG03TDJoQWNxaVRuTHRyWEZlbXZxOHNoZmNRMXV3RFVNMnc3Z3RSUkdZenRCTmItcUFzV3gyN0N5MUFHZmZ6eUNfQ0h0Z1dB?oc=5",
+    "timestamp": "2026-12-05T08:30:07+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "Bruno Mars anuncia concerto em Portugal para 2027 e já sabemos os preços dos bilhetes Magazine.HD",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Magazine.HD",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa01WYjEybUl5YnlxNFZQSTg5YWxiNEdBM2thWkpIZEhPY1hUcTRjb21VaW5FMDRfb0ttV2VKWTkyRG03TDJoQWNxaVRuTHRyWEZlbXZxOHNoZmNRMXV3RFVNMnc3Z3RSUkdZenRCTmItcUFzV3gyN0N5MUFHZmZ6eUNfQ0h0Z1dB?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "b": "Grand Theft Auto VI",
+    "t": "The Album (Deluxe Edition)",
+    "src": "Pitchfork",
+    "date": "5 Dez",
+    "isoDate": "2026-12-05",
+    "timestamp": "2026-12-05T05:00:00+00:00",
+    "url": "https://pitchfork.com/reviews/albums/various-artists-grand-theft-auto-vi-the-album-deluxe-edition/",
+    "d": "",
+    "score": "",
+    "cat": "general",
+    "releaseKey": "grand theft auto vi|the album deluxe edition",
+    "kind": "review",
+    "section": "rev"
   },
   {
     "title": "Slayyyter is bringing her new tour to Tampa - Tampa Bay Times",
@@ -1231,31 +2116,6 @@
     "star": true,
     "kind": "news",
     "section": "buzz"
-  },
-  {
-    "title": "Every musician playing concerts and touring Australia in 2027 - RUSSH",
-    "src": "RUSSH",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvS1dIXy1ydGsycUx2THhtbGtGbGdaMzVFV3NsOS00RlJyM1RRSi15X3JWWkZPTmdvVXFSbDlZSExaRnFKbG5zb0VVamhReUYwSjY4MGNCU18wYTN0bFU3cDhFbHdiQQ?oc=5",
-    "timestamp": "2026-12-04T23:29:31+00:00",
-    "isoDate": "2026-12-04",
-    "date": "4 Dez",
-    "d": "Every musician playing concerts and touring Australia in 2027 RUSSH",
-    "category": "metal",
-    "sources": [
-      {
-        "name": "RUSSH",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvS1dIXy1ydGsycUx2THhtbGtGbGdaMzVFV3NsOS00RlJyM1RRSi15X3JWWkZPTmdvVXFSbDlZSExaRnFKbG5zb0VVamhReUYwSjY4MGNCU18wYTN0bFU3cDhFbHdiQQ?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": true,
-    "isPT": false,
-    "isCore": false,
-    "star": true,
-    "kind": "news",
-    "section": "news"
   },
   {
     "title": "Emily Blunt told Christopher Nolan to “shut up” on ‘Oppenheimer’ set because his direction was “unhelpful”",
@@ -3342,17 +4202,17 @@
     "section": "buzz"
   },
   {
-    "title": "Forrest Frank announces 'Jesus Generation Tour' concert stop at Colorado stadium - 9NEWS",
-    "src": "9NEWS",
+    "title": "Forrest Frank, Phil Wickham set 'Jesus Generation Tour' concert stop at Colorado stadium - 9News",
+    "src": "9News",
     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWFhzUE9VNkgwcHVrYW5LQ0tnODlkWmJiMEgyRXQ2U0lGS3haMUdia2xUX0lqLU4zd2gxWVZNTTdUWmtmclJwRlFvWDllOU1LcE5WWnB2VWR6dEFxQ000SnFRQmplZTVscTRpcVdxVXc4WDQ2NGRoVjV2X1U3OFI1SjVrSW5IdmhxT0I2czYwc3hIcVhYeFRGYklkU2cxUG4xeFFxdUN0OUJCMnFyWWtqRmFON1BNV2Q1NEd3UXhJRHAyX29PTzZHOTVuRThuTkpyTGE1ZWtHV2FWSURTa3hTUEhNYXgtVzhzRFZ6bUNjWC05MDRV?oc=5",
     "timestamp": "2026-12-04T16:26:00+00:00",
     "isoDate": "2026-12-04",
     "date": "4 Dez",
-    "d": "Forrest Frank announces 'Jesus Generation Tour' concert stop at Colorado stadium 9NEWS",
+    "d": "Forrest Frank, Phil Wickham set 'Jesus Generation Tour' concert stop at Colorado stadium 9News",
     "category": "general",
     "sources": [
       {
-        "name": "9NEWS",
+        "name": "9News",
         "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWFhzUE9VNkgwcHVrYW5LQ0tnODlkWmJiMEgyRXQ2U0lGS3haMUdia2xUX0lqLU4zd2gxWVZNTTdUWmtmclJwRlFvWDllOU1LcE5WWnB2VWR6dEFxQ000SnFRQmplZTVscTRpcVdxVXc4WDQ2NGRoVjV2X1U3OFI1SjVrSW5IdmhxT0I2czYwc3hIcVhYeFRGYklkU2cxUG4xeFFxdUN0OUJCMnFyWWtqRmFON1BNV2Q1NEd3UXhJRHAyX29PTzZHOTVuRThuTkpyTGE1ZWtHV2FWSURTa3hTUEhNYXgtVzhzRFZ6bUNjWC05MDRV?oc=5"
       }
     ],
@@ -3429,31 +4289,6 @@
       {
         "name": "KTVB",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPblpkTm04bDd1UkR1WUk0S1BKZXVHNVVNMFluX1JZSmpkcFJqb0owT2dHY1RfaGJ3T3NNRi1acHk1SzFmQ0E1QldkOVk1TDZaS1l6TWJ2MVRCWEhFck1JeU9lbWp1QU13YkI4cDBQY1oybDBubVlOeGtFeTF1ZFBTdFhaRG9RNXRMdnNSV0YwT2tkWkR4by1iUktQOS1MZVRnZjhEWEpadWhIVWZMUmROVzV2anJPWHdsai1CMWRjcHBacllsc3c?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": false,
-    "isPT": false,
-    "isCore": false,
-    "star": false,
-    "kind": "news",
-    "section": "buzz"
-  },
-  {
-    "title": "Forrest Frank bringing Christian music tour to Jack Trice Stadium - Iowa State Daily",
-    "src": "Iowa State Daily",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS3ZmYVRMQWRPcDA4X1BxMmdOMTJ4cmJIS00wRzEwdU93SGNlSHc1dzcxMDdIcmdTTU5mSFdLelItdGdiZm9xcG9OVll4TnVtSmM1OUpfMjBjUFhhZ2RQTjRiMzZNVlBPbVNnVlRLSUFVQjVKa1pIdWZPQ0RrSV93VVNLQkY2QjY1QURtTkpITHVWMXZINVZHZExEWDlsS3pLbW55SXBNRW4?oc=5",
-    "timestamp": "2026-12-04T16:09:33+00:00",
-    "isoDate": "2026-12-04",
-    "date": "4 Dez",
-    "d": "Forrest Frank bringing Christian music tour to Jack Trice Stadium Iowa State Daily",
-    "category": "general",
-    "sources": [
-      {
-        "name": "Iowa State Daily",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS3ZmYVRMQWRPcDA4X1BxMmdOMTJ4cmJIS00wRzEwdU93SGNlSHc1dzcxMDdIcmdTTU5mSFdLelItdGdiZm9xcG9OVll4TnVtSmM1OUpfMjBjUFhhZ2RQTjRiMzZNVlBPbVNnVlRLSUFVQjVKa1pIdWZPQ0RrSV93VVNLQkY2QjY1QURtTkpITHVWMXZINVZHZExEWDlsS3pLbW55SXBNRW4?oc=5"
       }
     ],
     "status": "official",
@@ -3713,10 +4548,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -3724,7 +4559,7 @@
     "title": "Music News: ALL TIME LOW MULTI-PLATINUM ROCKERS CELEBRATE 20TH ANNIVERSARY OF ‘SO WRONG, IT’S RIGHT’ WITH 2027 GLOBAL HEADLINE TOUR - Rock DNA Magazine",
     "src": "Rock DNA Magazine",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVW5ELVlleVZuLXgtb0Z5bnhJUWFwOHJXYkFvVk04bGtxOGUzOXZJSHRSb0VINmlDYzNNYTRPbmNxeDRKWDBzenFwUlNVZU5COU44U1Vmb0VFQnNNUjcxbTBkdEdJSlVQc2pkQzZiMmxqREkwbUswaFNHS1A0UkVqSW5wTTBWalZzc3FUNXFKRFdDZ211SkE?oc=5",
-    "timestamp": "2026-12-04T15:19:23+00:00",
+    "timestamp": "2026-12-04T15:16:59+00:00",
     "isoDate": "2026-12-04",
     "date": "4 Dez",
     "d": "Music News: ALL TIME LOW MULTI-PLATINUM ROCKERS CELEBRATE 20TH ANNIVERSARY OF ‘SO WRONG, IT’S RIGHT’ WITH 2027 GLOBAL HEADLINE TOUR Rock DNA Magazine",
@@ -3833,31 +4668,6 @@
       {
         "name": "The Express Tribune",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMEhMb194ZERaU0FvQ1BFTndjTFNOT2NhY29nNVVGQ3c2UEs0SlhyRWJORkR0NTNKZUNJNzl6bEpRTlVrZklnNTdVS0t5SFctS2h6N1ZManNtNExyaHhrdUdTc1VTNW1uV2lmSmFXQXl4Zm5VVG5JU3ZBdnJMb0pKN2I4RVdLSmR1N0NCVVZpZWlFSVVpb3ZzcHMtdnF1dVczSkJkS3hCeE1QbUxFSUdHeE1tYjlFOTAyYVpjZHMzONIBxwFBVV95cUxQUUItY3JxYlZ0ekdEanY2UzRDN28zQU1YcTJTMWZoSkE3aW90MHZnRGtXeGs0R3VwNDZoanBUcHB6Mm41aDFhX1BrcDlYQ1ZvMlRhR0xfMVZFMUFLZE5kM3pCaFpVZnlCQXVUbUpJYUdac0o5MWZMUldLek9xR1VJT3Vmb3lraWNPRldzc3hPMzZtX1QxZm1pSk5XU196ek01WW1takJUd0ZZQzhwUl90ZTdMU2ZLRnBhOFR4LW9NUlBkUmxjOUM0?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": false,
-    "isPT": false,
-    "isCore": false,
-    "star": false,
-    "kind": "news",
-    "section": "buzz"
-  },
-  {
-    "title": "Forrest Frank Coming To Jack Trice Stadium July 18 - Iowa State Athletics",
-    "src": "Iowa State Athletics",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYlMwQ1lhdnBRalM5Yzl0eG10MnA3Q2pXZ2E1cGpuSDRaTEg1aV91LVgwMkhmSnhkME5nR2VwQTAyZDBlTmtTQS1GX1ZsLXVkOHFfSkR4clZsZE1mSlVhMEk0bmk4Y0ZIOUI1R0ZZVDUtLTJaZXcwNm0zbkhSSnZiY3FFbWI3QlhWUlcxQXRjd1NsRzBVTmhyTkE2cy0?oc=5",
-    "timestamp": "2026-12-04T15:02:02+00:00",
-    "isoDate": "2026-12-04",
-    "date": "4 Dez",
-    "d": "Forrest Frank Coming To Jack Trice Stadium July 18 Iowa State Athletics",
-    "category": "general",
-    "sources": [
-      {
-        "name": "Iowa State Athletics",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYlMwQ1lhdnBRalM5Yzl0eG10MnA3Q2pXZ2E1cGpuSDRaTEg1aV91LVgwMkhmSnhkME5nR2VwQTAyZDBlTmtTQS1GX1ZsLXVkOHFfSkR4clZsZE1mSlVhMEk0bmk4Y0ZIOUI1R0ZZVDUtLTJaZXcwNm0zbkhSSnZiY3FFbWI3QlhWUlcxQXRjd1NsRzBVTmhyTkE2cy0?oc=5"
       }
     ],
     "status": "official",
@@ -4366,10 +5176,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -4391,10 +5201,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -4416,10 +5226,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -4441,10 +5251,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -4466,10 +5276,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -4491,10 +5301,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -4516,10 +5326,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -4541,10 +5351,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -4566,10 +5376,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -4591,10 +5401,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -4616,10 +5426,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -4636,12 +5446,16 @@
       {
         "name": "Blabbermouth",
         "url": "https://blabbermouth.net/news/william-shatner-announces-early-2027-tour-with-his-heavy-metal-band"
+      },
+      {
+        "name": "BLABBERMOUTH.NET",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcGJMVlFBMVB3emRTRUR4SGhtdUJHWHpJNmhQMWpvYWFNQTNjSUFqMEZoX3hGVUZRWmtRTXFlYWtaUTFWaC0yLUh5VVN3aU1XMVgtYUo5OUxLNzhpZE5zYlFtUGNTdGp3d0hBMmFvWEFyZXZJT3JPYnd3Q1JOSWFQTGJtcHU4a3l6QU1za3RzOXJzeE83OU1pdFJMdGlyQQ?oc=5"
       }
     ],
     "status": "official",
     "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": true,
+    "sourceCount": 2,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
     "star": true,
@@ -4666,10 +5480,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -4691,10 +5505,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -4716,10 +5530,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -4866,10 +5680,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -4891,10 +5705,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -4916,10 +5730,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -4941,10 +5755,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -4966,10 +5780,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -5016,10 +5830,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -5041,10 +5855,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -5066,10 +5880,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -5091,10 +5905,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -5116,10 +5930,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -5141,10 +5955,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -5166,10 +5980,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -5191,10 +6005,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -5391,10 +6205,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -5591,10 +6405,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -5641,10 +6455,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -5666,10 +6480,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -5691,10 +6505,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -5716,10 +6530,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -5727,7 +6541,7 @@
     "title": "MEGADETH Earns GRAMMY® Nomination In Best Metal Performance Category - XS ROCK",
     "src": "XS ROCK",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNG9DX1ZrTmI2djNnWmJITHFwRjhXcmQ2SFhYcnhrMGhucklPQ19PX3cyZS1BcGw3VGYwd3NxQ2lFbFJTRE9BNVpCTmpUaWtkaV9OOFhfM2tVQkJuQmNCc3V2Y0VwOWlweVVQM0J0R2xBa0FCMDFjNXpydmo2LVJrZW9uWjBidEVTTHFreWpzMEU?oc=5",
-    "timestamp": "2026-12-04T21:14:46+00:00",
+    "timestamp": "2026-12-04T21:25:09+00:00",
     "isoDate": "2026-12-04",
     "date": "4 Dez",
     "d": "MEGADETH Earns GRAMMY® Nomination In Best Metal Performance Category XS ROCK",
@@ -5741,10 +6555,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -5766,10 +6580,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -5777,7 +6591,7 @@
     "title": "Nate Bergman 'It Makes No Difference (Ft. She Returns From War)' Christmas Cover Out Now - All Music Magazine UK",
     "src": "All Music Magazine UK",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYndYVXhUUFFGSU1hWUhpMVY4NkJzODdaRjJxVHN0SzQ0eDhlcjNGZUNzbFVxclBSOUgzRmhKQm9yLWtJdDAxSjBGUkp5NE5ZTlFCZ3JXRGJGTjhwanNrMkRyYkFfdGZnTnBJdUVVWXpTaHBiU3IzSkpwbUVFaGkyZnVrYW9ZdjlSblZvSGY0M21oQzloSXJVVFd0aWVLWnV6WV9GbUgzUTc5aFc2RC1LeHkyOVdUSEFEYVp2Um4zWDM?oc=5",
-    "timestamp": "2026-12-04T20:56:36+00:00",
+    "timestamp": "2026-12-04T21:01:39+00:00",
     "isoDate": "2026-12-04",
     "date": "4 Dez",
     "d": "Nate Bergman 'It Makes No Difference (Ft. She Returns From War)' Christmas Cover Out Now All Music Magazine UK",
@@ -5791,10 +6605,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -5816,10 +6630,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -5841,10 +6655,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -5961,15 +6775,19 @@
       {
         "name": "AOL.com",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRFJKM0FKOXdTWE5CSHlWSk1xdGp4WEg2aDJ1VkZXQjBndFBFZUNaVTBEd3NMSE1YbjhBZ2tQUlptRW50V1VMQWNhaEVVb0VhZExoM3dsNzNxS3pZV3dPUkVJLVZBZll4YUdSNWNQNXZLNWFWcmt2YXZYdlJ5X2pXNzVEVl9lRGhVZGc?oc=5"
+      },
+      {
+        "name": "Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSHFhRXlzTFk0bXRzbDgyeUdsSms3R0lVcC05aE9MeGxLNHFBUE9fZUNaaXdSMmhpVjJzb0lCZEFaVkg5bkhPZ0JlSmtPUjhnWTVkenlxVjdqUGZxczNpWThjTjRwTE0xN0I2V2NPb25PdV9SemkxeVN3Q2JfR1dDSHN2cldzYWJzNExaNk0xR1p5LVRxR21rckdBSXNtenVtSHhwMFB3aTJtRjh3c0FNTUQyc0UwQQ?oc=5"
       }
     ],
     "status": "official",
     "confidence": "confirmed",
-    "sourceCount": 1,
+    "sourceCount": 2,
     "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": false,
+    "star": true,
     "kind": "news",
     "section": "news"
   },
@@ -5991,10 +6809,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -6016,10 +6834,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -6041,10 +6859,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -6066,10 +6884,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -6091,10 +6909,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -6417,31 +7235,6 @@
     "section": "recent"
   },
   {
-    "title": "MISS MAY I's LEVI BENTON: 'I Love MEGADETH Because Of The Theatrics And The Voice'",
-    "src": "Blabbermouth",
-    "url": "https://blabbermouth.net/news/miss-may-i-i-love-megadeth-because-of-the-theatrics-and-the-voice",
-    "timestamp": "2026-12-04T23:39:26+00:00",
-    "isoDate": "2026-12-04",
-    "date": "4 Dez",
-    "d": "MISS MAY I frontman Levi Benton has paid tribute to MEGADETH and bandleader Dave Mustaine as the thrash metal icons wind down their storied career, praising Mustaine's theatrical storytelling and snarling vocal conviction while naming \"Holy Wars... The Punishment Due\" as the ultimate gateway track f...",
-    "category": "metal",
-    "sources": [
-      {
-        "name": "Blabbermouth",
-        "url": "https://blabbermouth.net/news/miss-may-i-i-love-megadeth-because-of-the-theatrics-and-the-voice"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": true,
-    "isPT": false,
-    "isCore": false,
-    "star": true,
-    "kind": "news",
-    "section": "news"
-  },
-  {
     "title": "William Shatner Announces 2027 Tour With Heavy Metal Band - cwibc.co.id",
     "src": "cwibc.co.id",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2UElqSDUxekpuM1RZN1AxV0Y5azdPTnVFSEtnWnpfcHFRanEtVDRBdnh3LVZXbG8weXA4VW51TEVsWU9lajJZUFN5czM1X0RDNDlubElYcjltOUtyQS13RU1DZVVNX09OeTFyTlJB?oc=5",
@@ -6463,7 +7256,7 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 2,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
     "star": true,
@@ -6513,10 +7306,10 @@
     "status": "rumor",
     "confidence": "low",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -6538,21 +7331,21 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
   {
-    "title": "L4LM’s 2026 Tour of the Year: John Scofield’s ‘Electrospective’ - Live For Live Music",
+    "title": "L4LM’s 2026 Tour of the Year: John Scofield’s Electrospective - Live For Live Music",
     "src": "Live For Live Music",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZDNzOW9LOHg3Y1ZVRmlpbV9ockN0NzhiS25Cdzd1cDBLcHBma2hkS3hUQlNHTkNWUkhza0FqX21VOVBNeWdFMko3LVFHLXZRVjlrUjZHWjVfOFViN3NNaThEYktYT2NQRGYwcWtSRERYaDg5VE5WQWF6MDQ3b3J1RTZSX0YtMUVScXJkemFncUgwNDA2S2tNajhqTQ?oc=5",
     "timestamp": "2026-12-04T21:19:17+00:00",
     "isoDate": "2026-12-04",
     "date": "4 Dez",
-    "d": "L4LM’s 2026 Tour of the Year: John Scofield’s ‘Electrospective’ Live For Live Music",
+    "d": "L4LM’s 2026 Tour of the Year: John Scofield’s Electrospective Live For Live Music",
     "category": "general",
     "sources": [
       {
@@ -6563,10 +7356,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -6588,10 +7381,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -6613,10 +7406,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -6638,10 +7431,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -6663,10 +7456,10 @@
     "status": "rumor",
     "confidence": "low",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -6813,10 +7606,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -6838,10 +7631,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -6863,10 +7656,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -6888,10 +7681,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -6908,6 +7701,519 @@
       {
         "name": "Notícias de Coimbra",
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQnIzMXhQYjV6WDh6UnpwbllQMFlXMHJEbkltcEh3cGcxMDBVRktZVzktalhtUU1ZY0ZBRjdwaFhkbDVjVGhOUkx6aTdDMFp6amV5YVNoV2VNZDc2S1hoS2VkdzljN0ZhaFZidUV6Y1lnbklPTWdKM1JhVkw0Q3pDNHJ3UkJkSDR3Mm85b2pZaTE0TjhZeU1lWUhEVlZzQTZ1RlBIV0NIV1pPMlZlRHJDLVhuMHRuQTZnQ0xqdTZpZzE3ckNBcjBN?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "b": "SIENNA SPIRO",
+    "t": "The End of the World",
+    "g": "pop",
+    "fmt": "Single",
+    "lbl": "MusicBrainz",
+    "date": "4 Dez",
+    "isoDate": "2026-12-04",
+    "url": "https://musicbrainz.org/release-group/cd447f4a-13f2-4e67-904b-2e0835e02e15",
+    "d": "soundtrack, easy listening, cover, traditional pop",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/cd447f4a-13f2-4e67-904b-2e0835e02e15"
+      }
+    ],
+    "mbid": "cd447f4a-13f2-4e67-904b-2e0835e02e15",
+    "star": false,
+    "kind": "release",
+    "section": "main"
+  },
+  {
+    "b": "Jayface",
+    "t": "Beyond The Light Album",
+    "g": "prog",
+    "fmt": "Album",
+    "lbl": "MusicBrainz",
+    "date": "4 Dez",
+    "isoDate": "2026-12-04",
+    "url": "https://musicbrainz.org/release-group/e127fc0f-ba3d-4374-8e28-3b2cf8da8638",
+    "d": "trance, electronic, dance, techno, progressive trance",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/e127fc0f-ba3d-4374-8e28-3b2cf8da8638"
+      }
+    ],
+    "mbid": "e127fc0f-ba3d-4374-8e28-3b2cf8da8638",
+    "star": false,
+    "kind": "release",
+    "section": "main"
+  },
+  {
+    "b": "Mael",
+    "t": "Altered Heads",
+    "g": "electro",
+    "fmt": "Album",
+    "lbl": "MusicBrainz",
+    "date": "4 Dez",
+    "isoDate": "2026-12-04",
+    "url": "https://musicbrainz.org/release-group/01cb3708-9311-4884-859d-040cf4792b81",
+    "d": "electronic, breakcore, instrumental, canada, dnb",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/01cb3708-9311-4884-859d-040cf4792b81"
+      }
+    ],
+    "mbid": "01cb3708-9311-4884-859d-040cf4792b81",
+    "star": false,
+    "kind": "release",
+    "section": "main"
+  },
+  {
+    "title": "IDLES Unleash a Ferocious 12-Song Set at Pinkpop Festival 2022 - That Eric Alper",
+    "src": "That Eric Alper",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM2FCalNXOTZyeGh4QXlWaDJzMTNrT2tFSmRoeFpnZHBfaU84YWE1bnNGWEtxY2Vld2JXX05SLWZESUtQbFlOUnlYdVRpTnJoWUtyUHRtM2EtalozdEZxemRUMjIxZGVNcEt6SV92VHpYcGxxSzV6MHU0WWZMVzNQN2t3WkhsRTFQTlpPSy1qVUZjek5PSl94cC0tWDNBYUNOdWEwSktMTQ?oc=5",
+    "timestamp": "2026-12-04T19:04:54+00:00",
+    "isoDate": "2026-12-04",
+    "date": "4 Dez",
+    "d": "IDLES Unleash a Ferocious 12-Song Set at Pinkpop Festival 2022 That Eric Alper",
+    "category": "core",
+    "sources": [
+      {
+        "name": "That Eric Alper",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM2FCalNXOTZyeGh4QXlWaDJzMTNrT2tFSmRoeFpnZHBfaU84YWE1bnNGWEtxY2Vld2JXX05SLWZESUtQbFlOUnlYdVRpTnJoWUtyUHRtM2EtalozdEZxemRUMjIxZGVNcEt6SV92VHpYcGxxSzV6MHU0WWZMVzNQN2t3WkhsRTFQTlpPSy1qVUZjek5PSl94cC0tWDNBYUNOdWEwSktMTQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Currents bring a touch of pop punk to their new single ‘Lost’ - Reckless Press",
+    "src": "Reckless Press",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRUFoWHlDb2Nja1pqSTVOZkt5MVdYWlZXYnFBemtUV2VoakVSbGFmMl9UZWJVa1hZeEdyNEJoZDFNMWN5YTRIcXdteEp5S2tTUlM1d3FHWXZSalRTVFp5Y2NwREpCa3dMM25GTkxYZ2wzUGhOblI4T1lfN3o5a2hES1FHODMwYW5XUzkwdEVBVmkwT1gtUnFyVWZBLXpzeHctZU1sSk4wU2NGSENY?oc=5",
+    "timestamp": "2026-12-04T13:39:24+00:00",
+    "isoDate": "2026-12-04",
+    "date": "4 Dez",
+    "d": "Currents bring a touch of pop punk to their new single ‘Lost’ Reckless Press",
+    "category": "core",
+    "sources": [
+      {
+        "name": "Reckless Press",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRUFoWHlDb2Nja1pqSTVOZkt5MVdYWlZXYnFBemtUV2VoakVSbGFmMl9UZWJVa1hZeEdyNEJoZDFNMWN5YTRIcXdteEp5S2tTUlM1d3FHWXZSalRTVFp5Y2NwREpCa3dMM25GTkxYZ2wzUGhOblI4T1lfN3o5a2hES1FHODMwYW5XUzkwdEVBVmkwT1gtUnFyVWZBLXpzeHctZU1sSk4wU2NGSENY?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Al Tase3: The Lebanese Band Finding Common Ground Between Metal & Oud - SceneNoise",
+    "src": "SceneNoise",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSFdnMnVoa0pkVDJlTS1VLWJkOHNSVWtobjFYTklyc2NxNmg3enZpdkZuaVF1Ml8yd2lNWXFNSWNsejkzM1FyT1ZSRkYtdG5GYmw3NHpSb0pKZ2NPdGZ2cXdpQ29CLVd4UDhxTDdqejdVZy1LWHFaSUlVZ2ZpakRfeUM5T1poSFFpQXltcUNaMzE3NkhDdDdNcFhlRUtQaDQ?oc=5",
+    "timestamp": "2026-12-04T13:00:14+00:00",
+    "isoDate": "2026-12-04",
+    "date": "4 Dez",
+    "d": "Al Tase3: The Lebanese Band Finding Common Ground Between Metal & Oud SceneNoise",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "SceneNoise",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSFdnMnVoa0pkVDJlTS1VLWJkOHNSVWtobjFYTklyc2NxNmg3enZpdkZuaVF1Ml8yd2lNWXFNSWNsejkzM1FyT1ZSRkYtdG5GYmw3NHpSb0pKZ2NPdGZ2cXdpQ29CLVd4UDhxTDdqejdVZy1LWHFaSUlVZ2ZpakRfeUM5T1poSFFpQXltcUNaMzE3NkhDdDdNcFhlRUtQaDQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "McDougal: Looking back at my top Rock/Metal Album releases in 2026 - Iowa State Daily",
+    "src": "Iowa State Daily",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSjhmSjE3SE4yM19PM3JBeFVLS2RtVTlkNHFRU0JNUXVZb2wwN0dmQVI4Z0VjTGxOeWhyc0VuT3EtY000OFpTVDYxREV4VDJDemt4YS1HdTFZZzFOQy1kOUpRRXNCaHFhMTVmcXFCczN4VE1RdVA1bGtmUXRRZ1BEYjlyVWJTbEVNaURRcm9icnViZlV4dnVrZkg1RzREZU5GQW5kbkNCQ00zSnRf?oc=5",
+    "timestamp": "2026-12-04T05:17:23+00:00",
+    "isoDate": "2026-12-04",
+    "date": "4 Dez",
+    "d": "McDougal: Looking back at my top Rock/Metal Album releases in 2026 Iowa State Daily",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Iowa State Daily",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSjhmSjE3SE4yM19PM3JBeFVLS2RtVTlkNHFRU0JNUXVZb2wwN0dmQVI4Z0VjTGxOeWhyc0VuT3EtY000OFpTVDYxREV4VDJDemt4YS1HdTFZZzFOQy1kOUpRRXNCaHFhMTVmcXFCczN4VE1RdVA1bGtmUXRRZ1BEYjlyVWJTbEVNaURRcm9icnViZlV4dnVrZkg1RzREZU5GQW5kbkNCQ00zSnRf?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Country music superstar Ella Langley to stop in Charlotte on tour: Here’s when - WBTV",
+    "src": "WBTV",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMDJoenFNTUkyeTNDa1RTTkJOZkFzRnFvVmtoRGRMZHhGZ2xObFM2czVKejZLN2I1YndVTUZvZndBRnpZM2FLNkw2SGR5elp5TXdsUFhkNmI2amhRTC1DeXVfUklRQ2FkQkxNWm5lUHBlWlhZd2hpMUkydEJpa0R0NkRReGdlOVkzaFlsS2ZjVkdTb1hSaF9LOUE1OVpodDF4cVBWMEFMTzVsUQ?oc=5",
+    "timestamp": "2026-12-04T23:25:34+00:00",
+    "isoDate": "2026-12-04",
+    "date": "4 Dez",
+    "d": "Country music superstar Ella Langley to stop in Charlotte on tour: Here’s when WBTV",
+    "category": "general",
+    "sources": [
+      {
+        "name": "WBTV",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMDJoenFNTUkyeTNDa1RTTkJOZkFzRnFvVmtoRGRMZHhGZ2xObFM2czVKejZLN2I1YndVTUZvZndBRnpZM2FLNkw2SGR5elp5TXdsUFhkNmI2amhRTC1DeXVfUklRQ2FkQkxNWm5lUHBlWlhZd2hpMUkydEJpa0R0NkRReGdlOVkzaFlsS2ZjVkdTb1hSaF9LOUE1OVpodDF4cVBWMEFMTzVsUQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "ROMANCE FRAUDSTER TOOK £8,500 FROM WOMAN'S BANKING APP MINUTES AFTER MEETING IN ASDA CAR PARK - The Shade Borough",
+    "src": "The Shade Borough",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc0szUURtVVE3ZEpfZGtOLWd4N2lPcTllSEVpREVoNHl2WVIxRzFaa2dwZUZtbDJZLUJMS08ycTAxVGNQZlU0RXlhSXlRNEZfbDV3MEhObzA1MjBSTS1lZ0tJYVJWVkNfR3FzRER3OG9JUW9YMWFJX0xKclptQ3h3M0tZWEx3UmdKY2VHUTZnU2dXclJxUlBKQThjUGhXVWFTSlExOWMyY1o5NHM?oc=5",
+    "timestamp": "2026-12-04T21:56:11+00:00",
+    "isoDate": "2026-12-04",
+    "date": "4 Dez",
+    "d": "ROMANCE FRAUDSTER TOOK £8,500 FROM WOMAN'S BANKING APP MINUTES AFTER MEETING IN ASDA CAR PARK The Shade Borough",
+    "category": "general",
+    "sources": [
+      {
+        "name": "The Shade Borough",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc0szUURtVVE3ZEpfZGtOLWd4N2lPcTllSEVpREVoNHl2WVIxRzFaa2dwZUZtbDJZLUJMS08ycTAxVGNQZlU0RXlhSXlRNEZfbDV3MEhObzA1MjBSTS1lZ0tJYVJWVkNfR3FzRER3OG9JUW9YMWFJX0xKclptQ3h3M0tZWEx3UmdKY2VHUTZnU2dXclJxUlBKQThjUGhXVWFTSlExOWMyY1o5NHM?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "After a Decade-Long Hiatus, BESTie Is Seizing on Viral Moment With Reunion & New Album: ‘It’s Now Or Never’ - Billboard",
+    "src": "Billboard",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWlk2NHBTLVhxNnVJU1lpSTh2OTl4am41OVRZTWJrdi1kQlRTT0VxVy13OVNfcWVtQ0tURzR0NGM1ejRvb0RLdThqTHdQZk0tc0lfeVBvUXBnUzlwQ0gydnVaOGxBUHR2bjBVbTYtUjlwT1VIMEJWa2xMLThxd2tGSnE2eFFmaGdVVWxn?oc=5",
+    "timestamp": "2026-12-04T21:21:52+00:00",
+    "isoDate": "2026-12-04",
+    "date": "4 Dez",
+    "d": "After a Decade-Long Hiatus, BESTie Is Seizing on Viral Moment With Reunion & New Album: ‘It’s Now Or Never’ Billboard",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Billboard",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWlk2NHBTLVhxNnVJU1lpSTh2OTl4am41OVRZTWJrdi1kQlRTT0VxVy13OVNfcWVtQ0tURzR0NGM1ejRvb0RLdThqTHdQZk0tc0lfeVBvUXBnUzlwQ0gydnVaOGxBUHR2bjBVbTYtUjlwT1VIMEJWa2xMLThxd2tGSnE2eFFmaGdVVWxn?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Forrest Frank announces concert stop at Colorado stadium - Denver Gazette",
+    "src": "Denver Gazette",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZU9ka2hfZktNd1NEMEVSX3J2bkNOZnlJaE5fMEVVcFZsS0dfQzBiMTRLazlGOF8yZ3Z6VXJsaFNYdzJXZVkwSTJhUEVxdWt3a1pVVkRUT3duZm5Nd3h0ZUl3RzlhdGtSaWtUZ0RtaEg3cTZjbkF1M19hZHRkRGFwYnBUdm1PWmdGbWd0TGUwLW55RnFBbWxFWENjcWZpSWc?oc=5",
+    "timestamp": "2026-12-04T20:52:06+00:00",
+    "isoDate": "2026-12-04",
+    "date": "4 Dez",
+    "d": "Forrest Frank announces concert stop at Colorado stadium Denver Gazette",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Denver Gazette",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZU9ka2hfZktNd1NEMEVSX3J2bkNOZnlJaE5fMEVVcFZsS0dfQzBiMTRLazlGOF8yZ3Z6VXJsaFNYdzJXZVkwSTJhUEVxdWt3a1pVVkRUT3duZm5Nd3h0ZUl3RzlhdGtSaWtUZ0RtaEg3cTZjbkF1M19hZHRkRGFwYnBUdm1PWmdGbWd0TGUwLW55RnFBbWxFWENjcWZpSWc?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Popular singer added to spring lineup at Carter-Finley in Raleigh. How to see him - Raleigh News & Observer",
+    "src": "Raleigh News & Observer",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92MDV6ODBwWWQyVW93UWg1WFBNUjhZdDNzRElMRUdZRnpXMTR0WUluTEdZNXZqLVhpeW9VdlVsRG5vQzFXbEM5anI3RjRhN200bGtUMmxFYzdIZUZ4QUtWNWR0c2ZockNQal9yYi1R0gFuQVVfeXFMTldwTTk4RnBlMDR1ZGYtd1hKanZtSzdFZ1lYYjU2LWJ5WFBPUXI1ejRVRU1EZF9Dcm9aQXpyYlR6ajdTRDBKNW5TR3UwNU5kLTNGZ2VPZzUxUTZnU3FmQ1pWUEhPcFM4VG1xZzNyZkE?oc=5",
+    "timestamp": "2026-12-04T19:08:56+00:00",
+    "isoDate": "2026-12-04",
+    "date": "4 Dez",
+    "d": "Popular singer added to spring lineup at Carter-Finley in Raleigh. How to see him Raleigh News & Observer",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Raleigh News & Observer",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92MDV6ODBwWWQyVW93UWg1WFBNUjhZdDNzRElMRUdZRnpXMTR0WUluTEdZNXZqLVhpeW9VdlVsRG5vQzFXbEM5anI3RjRhN200bGtUMmxFYzdIZUZ4QUtWNWR0c2ZockNQal9yYi1R0gFuQVVfeXFMTldwTTk4RnBlMDR1ZGYtd1hKanZtSzdFZ1lYYjU2LWJ5WFBPUXI1ejRVRU1EZF9Dcm9aQXpyYlR6ajdTRDBKNW5TR3UwNU5kLTNGZ2VPZzUxUTZnU3FmQ1pWUEhPcFM4VG1xZzNyZkE?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Forrest Frank Announces Massive 2027 Stadium Tour After Record-Breaking Summer - Crosswalk.com",
+    "src": "Crosswalk.com",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOUw1S204MWxQdmZLZXZIejNNTmQwb0ZyTWlGTGFMUlJQcks0UllfaEdlbTk5cnBIQkJ4dXFsejJydWN1bHdiNnVxTlNZbDZXbklBVXk1XzJEd1pNZDVwck9oVnVVNDRYMkNhTVJYdTVZYTRWZ0RqY1hqNk4ycmFpb190UUJKanprclVGMWxwaWlsQm9hcWVCbmpPZEljeVZoTFZJUFlER0RhN1RkSWJlMDBBQVdWV2YyX3VzSXEzeDlyX3FOT2NKSXRQdnRRblYzOXFMaUJRdTBicU9qT2I0?oc=5",
+    "timestamp": "2026-12-04T18:16:00+00:00",
+    "isoDate": "2026-12-04",
+    "date": "4 Dez",
+    "d": "Forrest Frank Announces Massive 2027 Stadium Tour After Record-Breaking Summer Crosswalk.com",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Crosswalk.com",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOUw1S204MWxQdmZLZXZIejNNTmQwb0ZyTWlGTGFMUlJQcks0UllfaEdlbTk5cnBIQkJ4dXFsejJydWN1bHdiNnVxTlNZbDZXbklBVXk1XzJEd1pNZDVwck9oVnVVNDRYMkNhTVJYdTVZYTRWZ0RqY1hqNk4ycmFpb190UUJKanprclVGMWxwaWlsQm9hcWVCbmpPZEljeVZoTFZJUFlER0RhN1RkSWJlMDBBQVdWV2YyX3VzSXEzeDlyX3FOT2NKSXRQdnRRblYzOXFMaUJRdTBicU9qT2I0?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Forrest Frank announces 'Jesus Generation Tour' concert stop at Colorado stadium - Yahoo",
+    "src": "Yahoo",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc2hTZDd1QU5FTXRCbUFFZXZtY1kzVW1OWXh6QVRZMFlERlhydzlzcjJfdGEzbDd3MUl6ZHhRMXlUT1UzTzNVZG9LM1hUbE1DZEtZUUR4N2UzNWRlMGNGLU9vN3pXcE92enBaMXlwT2ctVC01dFpaMDV1ZEJaUFV2WEhId1BLZnJQa2NNY3lRUzkzNHM3SUI2TnZLUzJlZzFRYk9RZllwWkRRcmFNZTBsNWo3bUNQQQ?oc=5",
+    "timestamp": "2026-12-04T16:26:25+00:00",
+    "isoDate": "2026-12-04",
+    "date": "4 Dez",
+    "d": "Forrest Frank announces 'Jesus Generation Tour' concert stop at Colorado stadium Yahoo",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc2hTZDd1QU5FTXRCbUFFZXZtY1kzVW1OWXh6QVRZMFlERlhydzlzcjJfdGEzbDd3MUl6ZHhRMXlUT1UzTzNVZG9LM1hUbE1DZEtZUUR4N2UzNWRlMGNGLU9vN3pXcE92enBaMXlwT2ctVC01dFpaMDV1ZEJaUFV2WEhId1BLZnJQa2NNY3lRUzkzNHM3SUI2TnZLUzJlZzFRYk9RZllwWkRRcmFNZTBsNWo3bUNQQQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Forrest Frank is bringing his world tour to Jack Trice Stadium in 2027 - The Des Moines Register",
+    "src": "The Des Moines Register",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTDJxVXRIWVk3VEVVeTJKOER2X1RkeXRjTkt0YWs2NnFucTJJUWFrUXgzVlpiTzJuWjAzX0l4MXh4UXZUWlVtTmdvVWRWd3RKYnk5ZDJyOXNPVFZQNm9GbkFLTEZTUDdZbWIxdm1nOWRrOFMxckJvTzljVl9HLWZiM1dwXzQwdTFydVhGd1VoZzV4eW9OSjR0OGt2cDNoeFlmZFFFQXFaUk8yWXBjUmNTWkNjQ0FCVDNEQ21KQVZVN3ZGSlZEUk5rZmpmY0JNLV9wOC1nVUVzNEJndDg?oc=5",
+    "timestamp": "2026-12-04T16:23:00+00:00",
+    "isoDate": "2026-12-04",
+    "date": "4 Dez",
+    "d": "Forrest Frank is bringing his world tour to Jack Trice Stadium in 2027 The Des Moines Register",
+    "category": "general",
+    "sources": [
+      {
+        "name": "The Des Moines Register",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTDJxVXRIWVk3VEVVeTJKOER2X1RkeXRjTkt0YWs2NnFucTJJUWFrUXgzVlpiTzJuWjAzX0l4MXh4UXZUWlVtTmdvVWRWd3RKYnk5ZDJyOXNPVFZQNm9GbkFLTEZTUDdZbWIxdm1nOWRrOFMxckJvTzljVl9HLWZiM1dwXzQwdTFydVhGd1VoZzV4eW9OSjR0OGt2cDNoeFlmZFFFQXFaUk8yWXBjUmNTWkNjQ0FCVDNEQ21KQVZVN3ZGSlZEUk5rZmpmY0JNLV9wOC1nVUVzNEJndDg?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "All Time Low Announce 20th Anniversary Tour for ‘So Wrong, It’s Right’ - MELODIC Magazine",
+    "src": "MELODIC Magazine",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTHktNlcxanlPNHpIU0Z2NnhvWDMyYUd2ckZJbGh4a0hIWmR0dWhvbnluUFZ3M0dhQXZIRHlYOTBWeGY0R3ozdEVRTjZWMHBfUDY1R1R0amNueEgzYk1wWUdsTWd6emw4OU5SSVF2TEFkQW1vNTZSQ1hlTWJaekdwcFdiM09adEZyVVA4QTZ2MWJFZ2F0a2FHc2I5cG5VN3o2SjVCeVRkTVVwLUZNQkJZ?oc=5",
+    "timestamp": "2026-12-04T15:21:01+00:00",
+    "isoDate": "2026-12-04",
+    "date": "4 Dez",
+    "d": "All Time Low Announce 20th Anniversary Tour for ‘So Wrong, It’s Right’ MELODIC Magazine",
+    "category": "general",
+    "sources": [
+      {
+        "name": "MELODIC Magazine",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTHktNlcxanlPNHpIU0Z2NnhvWDMyYUd2ckZJbGh4a0hIWmR0dWhvbnluUFZ3M0dhQXZIRHlYOTBWeGY0R3ozdEVRTjZWMHBfUDY1R1R0amNueEgzYk1wWUdsTWd6emw4OU5SSVF2TEFkQW1vNTZSQ1hlTWJaekdwcFdiM09adEZyVVA4QTZ2MWJFZ2F0a2FHc2I5cG5VN3o2SjVCeVRkTVVwLUZNQkJZ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "FORREST FRANK RELEASES ‘THE JESUS GENERATION’ ALBUM AND ANNOUNCES HISTORIC CHRISTIAN MUSIC STADIUM WORLD TOUR - Boise State University Athletics",
+    "src": "Boise State University Athletics",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZUtMSVVMTTMzRFNYbzRLcHZJeXF4SlhSRUV0TjkxR3N6NlJfc2ZWeWxXTHdiZksyOWFxMmg0VXV2cDVQd1JqT0puVnAwRU1KLXRyUWt5dVcwdnVveHhJSGNyV0Y1OUNiOXRXbHp1YzV3N09tNWRwUWZySFBweHB2cno2VWhjRnR2SFBGN19hcm5tOUo1ODdjMFpvQWxVWDZmV3JCM1dicThDeVhRRGJXbjR5T1JhS01lRTJ2TDYxU3dvMk9HdnBQOTY5R0YtNDlPdHYtMnBQajZMY2hLZWdRM0ZEZEQzUEI5VzNB?oc=5",
+    "timestamp": "2026-12-04T14:59:08+00:00",
+    "isoDate": "2026-12-04",
+    "date": "4 Dez",
+    "d": "FORREST FRANK RELEASES ‘THE JESUS GENERATION’ ALBUM AND ANNOUNCES HISTORIC CHRISTIAN MUSIC STADIUM WORLD TOUR Boise State University Athletics",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Boise State University Athletics",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZUtMSVVMTTMzRFNYbzRLcHZJeXF4SlhSRUV0TjkxR3N6NlJfc2ZWeWxXTHdiZksyOWFxMmg0VXV2cDVQd1JqT0puVnAwRU1KLXRyUWt5dVcwdnVveHhJSGNyV0Y1OUNiOXRXbHp1YzV3N09tNWRwUWZySFBweHB2cno2VWhjRnR2SFBGN19hcm5tOUo1ODdjMFpvQWxVWDZmV3JCM1dicThDeVhRRGJXbjR5T1JhS01lRTJ2TDYxU3dvMk9HdnBQOTY5R0YtNDlPdHYtMnBQajZMY2hLZWdRM0ZEZEQzUEI5VzNB?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Country music superstar Ella Langley to make Charlotte stop on concert tour: Here’s when - WBTV",
+    "src": "WBTV",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYkppZ1lkMEhlU0ZpaUlTQUZyd3FxeXRnYi13b1Y0WXAyX09wNWwtVFE5YjhTTWJGVmlnZm51VEF0eTEyR2tvWkhPZGRhY3ZTYjFVVHFJM1hmUXpjbVJaV2hrRi1tUHZfRFpQWDkyNVJCSXNqYVF5MV9IQUpvTy0wNXhod2pUMnBxMFZzMXdVRGlfQkIyeUpHcjZTOE1uNDBqZmNOSTBNZVl1dFBVS1ZaZUc4NNIBxwFBVV95cUxOWngyZFZWSGRmMEF6U1RLcWJXd1FwSFBBenBQSVcyZmwyZ1NRS2JXR2MwQ20zbnlIOU5oVkJYNzRPclBZZDFHS2hXOHNYOFVoZHNxOWtYc1RrSzZucUQ5WlhvQ1l3MEE5OTFQRE9PTVJKWGJ5bkJpdExRV1E1UUN2TmVudWNVZWFjdGxSN2NoTHg5U2tud0VQeEhWd0x5Rk40X1V3aEpoUWN1U255TWZrVTF4dURuMVVabzlCNDByeGZNWjZ4U1ZF?oc=5",
+    "timestamp": "2026-12-04T14:06:00+00:00",
+    "isoDate": "2026-12-04",
+    "date": "4 Dez",
+    "d": "Country music superstar Ella Langley to make Charlotte stop on concert tour: Here’s when WBTV",
+    "category": "general",
+    "sources": [
+      {
+        "name": "WBTV",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYkppZ1lkMEhlU0ZpaUlTQUZyd3FxeXRnYi13b1Y0WXAyX09wNWwtVFE5YjhTTWJGVmlnZm51VEF0eTEyR2tvWkhPZGRhY3ZTYjFVVHFJM1hmUXpjbVJaV2hrRi1tUHZfRFpQWDkyNVJCSXNqYVF5MV9IQUpvTy0wNXhod2pUMnBxMFZzMXdVRGlfQkIyeUpHcjZTOE1uNDBqZmNOSTBNZVl1dFBVS1ZaZUc4NNIBxwFBVV95cUxOWngyZFZWSGRmMEF6U1RLcWJXd1FwSFBBenBQSVcyZmwyZ1NRS2JXR2MwQ20zbnlIOU5oVkJYNzRPclBZZDFHS2hXOHNYOFVoZHNxOWtYc1RrSzZucUQ5WlhvQ1l3MEE5OTFQRE9PTVJKWGJ5bkJpdExRV1E1UUN2TmVudWNVZWFjdGxSN2NoTHg5U2tud0VQeEhWd0x5Rk40X1V3aEpoUWN1U255TWZrVTF4dURuMVVabzlCNDByeGZNWjZ4U1ZF?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "The New Rock + Metal Albums Out This Week - Loudwire",
+    "src": "Loudwire",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nTUp5MUNLYUxYdTdBNzBoMmt3ajZFcjhxSXl3MGJsWU1ra1U0UEoxa2pacEE4bGp1NHJtMkZmUFVUa2xteHZEbDlqZWpsTkx6bXhtLVVSTENISkZULWFrZnpzYS0zLUZXbXZqMy1RVVE3VlE?oc=5",
+    "timestamp": "2026-12-04T05:01:48+00:00",
+    "isoDate": "2026-12-04",
+    "date": "4 Dez",
+    "d": "The New Rock + Metal Albums Out This Week Loudwire",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nTUp5MUNLYUxYdTdBNzBoMmt3ajZFcjhxSXl3MGJsWU1ra1U0UEoxa2pacEE4bGp1NHJtMkZmUFVUa2xteHZEbDlqZWpsTkx6bXhtLVVSTENISkZULWFrZnpzYS0zLUZXbXZqMy1RVVE3VlE?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Cultura jamaicana inspira disco de aniversário de Richie Campbell - SIC Notícias",
+    "src": "SIC Notícias",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLTI3bGJtUEhiYkczUC1OS2M0VFE3RkdGMTNkam54VjNGU1M2V1pWNGZMYnRid0pjcklfWWUySDdJckFTSVEtVEpEZlNmdmNJekd1akdZMGNBZHZfVG9qSm5KemRpYVRHaUZ6blhTNWlmZ0V2LXFvMUZZalQzd1NtU1FMdFZxRXdVdFUzdmNNMWtkMGFCSzhuUHNVdDNXcHlJM0VTNTRNWWtxZW9qVGc1b0ROY0s5TVFkVHdZWFNXVDY2RFlNUTk0c3ltNA?oc=5",
+    "timestamp": "2026-12-04T23:01:38+00:00",
+    "isoDate": "2026-12-04",
+    "date": "4 Dez",
+    "d": "Cultura jamaicana inspira disco de aniversário de Richie Campbell SIC Notícias",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "SIC Notícias",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLTI3bGJtUEhiYkczUC1OS2M0VFE3RkdGMTNkam54VjNGU1M2V1pWNGZMYnRid0pjcklfWWUySDdJckFTSVEtVEpEZlNmdmNJekd1akdZMGNBZHZfVG9qSm5KemRpYVRHaUZ6blhTNWlmZ0V2LXFvMUZZalQzd1NtU1FMdFZxRXdVdFUzdmNNMWtkMGFCSzhuUHNVdDNXcHlJM0VTNTRNWWtxZW9qVGc1b0ROY0s5TVFkVHdZWFNXVDY2RFlNUTk0c3ltNA?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Música nova para o fim de semana: o azul de Camané, as versões dos Linda Martini e a verdade de Filipe Sambado - Expresso",
+    "src": "Expresso",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNODdPNGxKR0FvUG1OTVp1RGdtMl9Nd1Y0QTNpcVVFQVlvMEVPTmtBWkhfaFJ5YXNCdDVWNTdxenA1RHhHamZMRHlCVHlCYUEwNWI2aTQ5bHdMckk2bXJQbFBremdWU2szdTVtMjRjcmRkTG9WZ2xtRzh4aXo1TGJ0U1hLZXNGMUR4OHZGY3dBcjF1U0swNXZYZFNBRkY3bDUxLUJIRlBnNkhuNDQwZUEyX001dHJxc3RMM1pzaml3ak9VSlVvbUEwUmlrQUVHYkxWZjFjWFFKRm1KSnRYVVM5TDJTQ0x2SXNxR25jUFotUWhpck1XczVJbk4zSEc0dHBPUG1Z?oc=5",
+    "timestamp": "2026-12-04T14:25:54+00:00",
+    "isoDate": "2026-12-04",
+    "date": "4 Dez",
+    "d": "Música nova para o fim de semana: o azul de Camané, as versões dos Linda Martini e a verdade de Filipe Sambado Expresso",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Expresso",
+        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNODdPNGxKR0FvUG1OTVp1RGdtMl9Nd1Y0QTNpcVVFQVlvMEVPTmtBWkhfaFJ5YXNCdDVWNTdxenA1RHhHamZMRHlCVHlCYUEwNWI2aTQ5bHdMckk2bXJQbFBremdWU2szdTVtMjRjcmRkTG9WZ2xtRzh4aXo1TGJ0U1hLZXNGMUR4OHZGY3dBcjF1U0swNXZYZFNBRkY3bDUxLUJIRlBnNkhuNDQwZUEyX001dHJxc3RMM1pzaml3ak9VSlVvbUEwUmlrQUVHYkxWZjFjWFFKRm1KSnRYVVM5TDJTQ0x2SXNxR25jUFotUWhpck1XczVJbk4zSEc0dHBPUG1Z?oc=5"
       }
     ],
     "status": "official",
@@ -13914,6 +15220,131 @@
     "section": "pt"
   },
   {
+    "title": "Andy Taylor’s Secret Heavy Metal Career Revealed Beyond Duran Duran’s Pop-Rock Fame - Speaks Media",
+    "src": "Speaks Media",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVWNabjNhM3BLLTZPZm9PMGR3d3lHSjF3cDgySHA0ZkFKaE53MjNBNnA5aU1ndmlZcW80Z3VRVHdRcmplS191R3ZpelhJOHpGNUpVOFJjN2lyXzhJeTVaNy1HazJPN2hOSE10YnpoQVN0MWZWbG1xT0lQZU90cUxhWF9NNEhMYmRKR2NObzlrR0pmYVp0QkZrX2R0TXZ3WF82alpKSHNmWFhabVNxNDFRWlZnYzFTS3hk?oc=5",
+    "timestamp": "2026-12-03T15:04:26+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "Andy Taylor’s Secret Heavy Metal Career Revealed Beyond Duran Duran’s Pop-Rock Fame Speaks Media",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Speaks Media",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVWNabjNhM3BLLTZPZm9PMGR3d3lHSjF3cDgySHA0ZkFKaE53MjNBNnA5aU1ndmlZcW80Z3VRVHdRcmplS191R3ZpelhJOHpGNUpVOFJjN2lyXzhJeTVaNy1HazJPN2hOSE10YnpoQVN0MWZWbG1xT0lQZU90cUxhWF9NNEhMYmRKR2NObzlrR0pmYVp0QkZrX2R0TXZ3WF82alpKSHNmWFhabVNxNDFRWlZnYzFTS3hk?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "7 Times Heavy Metal and Wrestling Rocked Together - Pro Wrestling Stories",
+    "src": "Pro Wrestling Stories",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbS0yQkFBMjZPbjZLM21CdGhlaEFPZURfR1NrRjd6cWJjOG91em5ONjJReG5UUnFPb1E5czVJc2FPVWhnTjdLQjRveFpQdHdlVVlUSW1nNE44N0F2Yi16ZDFKcENrM29kMGl2ZVVnTk02c1pFNnMwVHVYVjFnejJhem13?oc=5",
+    "timestamp": "2026-12-03T20:52:22+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "7 Times Heavy Metal and Wrestling Rocked Together Pro Wrestling Stories",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Pro Wrestling Stories",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbS0yQkFBMjZPbjZLM21CdGhlaEFPZURfR1NrRjd6cWJjOG91em5ONjJReG5UUnFPb1E5czVJc2FPVWhnTjdLQjRveFpQdHdlVVlUSW1nNE44N0F2Yi16ZDFKcENrM29kMGl2ZVVnTk02c1pFNnMwVHVYVjFnejJhem13?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "METAL SLUDGE EXCLUSIVE….. Jason McMaster of Dangerous Toys talks about the band’s 1989 “ST” debut recently reissued & remastered as “The Definitive Edition” on Kenyon Records - Metal Sludge",
+    "src": "Metal Sludge",
+    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOa3NQc3U4YUwyZjZRV25GTVNTbDRwbGhqNWZDN0Z5aWw3RFNWWGE4UW5PcU16VlpFQjhkVElQWnd6T2x1M2JCOVVQRDQ5Tm0xR3owbnJMOFRhRlEzZy1NTGJnV25mWUhEc05kY2FDWkZfWVp6RWxjbUZERndtRUx5Z0poUmRPdFN6YXdydXNZenVZb0poUHEzeVlxajFFOXVZclRwbEFWWU1feXR3XzNVMHdmbnEtUVBBMnRib1QxTW51VmZKdEd4RU9jSS0wUEhKbEJYMFdLLTV3TlV4VGw5dFBsZUFvTl9iWGdsTC04N3hzS2prVEZkTG9YZEQ0YXlzX3AzTlNPQjA5ajlnNjhXMkRVU0c?oc=5",
+    "timestamp": "2026-12-03T08:00:00+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "METAL SLUDGE EXCLUSIVE….. Jason McMaster of Dangerous Toys talks about the band’s 1989 “ST” debut recently reissued & remastered as “The Definitive Edition” on Kenyon Records Metal Sludge",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Sludge",
+        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOa3NQc3U4YUwyZjZRV25GTVNTbDRwbGhqNWZDN0Z5aWw3RFNWWGE4UW5PcU16VlpFQjhkVElQWnd6T2x1M2JCOVVQRDQ5Tm0xR3owbnJMOFRhRlEzZy1NTGJnV25mWUhEc05kY2FDWkZfWVp6RWxjbUZERndtRUx5Z0poUmRPdFN6YXdydXNZenVZb0poUHEzeVlxajFFOXVZclRwbEFWWU1feXR3XzNVMHdmbnEtUVBBMnRib1QxTW51VmZKdEd4RU9jSS0wUEhKbEJYMFdLLTV3TlV4VGw5dFBsZUFvTl9iWGdsTC04N3hzS2prVEZkTG9YZEQ0YXlzX3AzTlNPQjA5ajlnNjhXMkRVU0c?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Há um novo nome a juntar a Zeca Pagodinho, Alcione e Jorge Aragão para o Coala Festival em 2027: conhece todas as datas - Lisboa Secreta",
+    "src": "Lisboa Secreta",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3alFOeDFUUWI2Mnh4SVRkTTRsUkY4VjFMbkpyMENTVlhwZmlCdWdhdzR4c3hqZHNDNWR0VUdHX0NZMFBVOU5KZ1RSa19nZmdTa0VQUXBWY0c?oc=5",
+    "timestamp": "2026-12-03T15:27:02+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "Há um novo nome a juntar a Zeca Pagodinho, Alcione e Jorge Aragão para o Coala Festival em 2027: conhece todas as datas Lisboa Secreta",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Lisboa Secreta",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3alFOeDFUUWI2Mnh4SVRkTTRsUkY4VjFMbkpyMENTVlhwZmlCdWdhdzR4c3hqZHNDNWR0VUdHX0NZMFBVOU5KZ1RSa19nZmdTa0VQUXBWY0c?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "A passagem de ano no Porto não acaba à meia-noite: a Avenida dos Aliados recebe oito horas de música, drones e concertos gratuitos de David Fonseca e dos Quatro e Meia - Porto Secreto",
+    "src": "Porto Secreto",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VeDJxQWFFYkZ0M25uX3g4MGFmZTRFQ00wNmRLYjhOMlA1VjdYU3hyWUl5d3hvMUpDSXhPUUlKYVRQVmo4OXhPQ0VFOF9saEk3a01SZDBLd1d4eE50bzlGM2prYVpKN3k1TFpRYTVnbnJWU1ZDeXdZbzQ0RQ?oc=5",
+    "timestamp": "2026-12-03T08:39:37+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "A passagem de ano no Porto não acaba à meia-noite: a Avenida dos Aliados recebe oito horas de música, drones e concertos gratuitos de David Fonseca e dos Quatro e Meia Porto Secreto",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Porto Secreto",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VeDJxQWFFYkZ0M25uX3g4MGFmZTRFQ00wNmRLYjhOMlA1VjdYU3hyWUl5d3hvMUpDSXhPUUlKYVRQVmo4OXhPQ0VFOF9saEk3a01SZDBLd1d4eE50bzlGM2prYVpKN3k1TFpRYTVnbnJWU1ZDeXdZbzQ0RQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
     "title": "Jim Root Explains The Biggest Changes Found On Slipknot’s Upcoming New Album",
     "src": "ThePRP",
     "url": "https://www.theprp.com/2026/12/01/news/jim-root-explains-the-biggest-changes-found-on-slipknots-upcoming-new-album/",
@@ -18142,31 +19573,6 @@
     "section": "core"
   },
   {
-    "title": "Andy Taylor’s Secret Heavy Metal Career Revealed Beyond Duran Duran’s Pop-Rock Fame - Speaks Media",
-    "src": "Speaks Media",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVWNabjNhM3BLLTZPZm9PMGR3d3lHSjF3cDgySHA0ZkFKaE53MjNBNnA5aU1ndmlZcW80Z3VRVHdRcmplS191R3ZpelhJOHpGNUpVOFJjN2lyXzhJeTVaNy1HazJPN2hOSE10YnpoQVN0MWZWbG1xT0lQZU90cUxhWF9NNEhMYmRKR2NObzlrR0pmYVp0QkZrX2R0TXZ3WF82alpKSHNmWFhabVNxNDFRWlZnYzFTS3hk?oc=5",
-    "timestamp": "2026-12-02T15:22:48+00:00",
-    "isoDate": "2026-12-02",
-    "date": "2 Dez",
-    "d": "Andy Taylor’s Secret Heavy Metal Career Revealed Beyond Duran Duran’s Pop-Rock Fame Speaks Media",
-    "category": "metal",
-    "sources": [
-      {
-        "name": "Speaks Media",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVWNabjNhM3BLLTZPZm9PMGR3d3lHSjF3cDgySHA0ZkFKaE53MjNBNnA5aU1ndmlZcW80Z3VRVHdRcmplS191R3ZpelhJOHpGNUpVOFJjN2lyXzhJeTVaNy1HazJPN2hOSE10YnpoQVN0MWZWbG1xT0lQZU90cUxhWF9NNEhMYmRKR2NObzlrR0pmYVp0QkZrX2R0TXZ3WF82alpKSHNmWFhabVNxNDFRWlZnYzFTS3hk?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": false,
-    "isPT": false,
-    "isCore": false,
-    "star": false,
-    "kind": "news",
-    "section": "news"
-  },
-  {
     "title": "Riki Rachtman Calls ‘Hair Metal’ an Insult, and Dee Snider Explains Why Musicians Hate It - K104.7",
     "src": "K104.7",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZlJQeXlwNnBySjBzMDUxYWxjTmx3TUVwdGxwZzFfQ040Q2hNNFVHUDE4U3lJdEwxZnRDWEx6LWNrZUdtVXZ6dmNDWk5JNDViejFGcFF3ZDJ0RmV6VDc2eGl5SmllVHZhMDNNamUyZjJDb2R0NmVVMGtsdFlJRjBvaFN1a25vd3dBZ0g4N09yQjh6SDdVRFRabVFFUlZKb1UxX3dGOS1RRHBKdjR1XzN1cGFvc1h5NTg?oc=5",
@@ -21336,6 +22742,31 @@
     "section": "pt"
   },
   {
+    "title": "Robots Make Mistakes Releases Evolutionary War EP - Wisevoter",
+    "src": "Wisevoter",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSFFsSFc1blQwcFlDZ05fbzFiMzg3Zk1jYUl4Y0hPd3ppTlNheGxsT01zLVI4N210MnJPNmV2a1F6TnNsVUk1T3dDc1ZLXzE1SVk2MWY1dVpmOU9uUURuV3RoZUNyczNtWFJOYThMZlFUaXRmWW9PQ3lJczdmY3c4UkNvZi1EWFU0SDdwMW1oVkJDRTFiV1M2WQ?oc=5",
+    "timestamp": "2026-12-02T18:37:00+00:00",
+    "isoDate": "2026-12-02",
+    "date": "2 Dez",
+    "d": "Robots Make Mistakes Releases Evolutionary War EP Wisevoter",
+    "category": "core",
+    "sources": [
+      {
+        "name": "Wisevoter",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSFFsSFc1blQwcFlDZ05fbzFiMzg3Zk1jYUl4Y0hPd3ppTlNheGxsT01zLVI4N210MnJPNmV2a1F6TnNsVUk1T3dDc1ZLXzE1SVk2MWY1dVpmOU9uUURuV3RoZUNyczNtWFJOYThMZlFUaXRmWW9PQ3lJczdmY3c4UkNvZi1EWFU0SDdwMW1oVkJDRTFiV1M2WQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
+  },
+  {
     "title": "Dream Theater têm regresso marcado a Portugal em 2027",
     "src": "Arte Sonora",
     "url": "https://artesonora.pt/dream-theater-tem-regresso-marcado-a-portugal-em-2027/",
@@ -23022,17 +24453,17 @@
     "section": "news"
   },
   {
-    "title": "Zack de la Rocha's modern rock interests are still shaped by classic hardcore roots and activism - Legit News",
-    "src": "Legit News",
+    "title": "Zack de la Rocha's modern rock interests are still shaped by classic hardcore roots and activism - Legit.ng",
+    "src": "Legit.ng",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNclpBWDI0MFlfNGVxLTk3Unp2aU1lVzE0SW0wNHdJcVd1MWxpa0pVRDNycDZJVzdkRTJpWkh4c2hHT2RMZ1RaaF96Ujk0TGdCbWpJUUtuWEJtS281UWhMeGktSUN4OEtDUnZmMEx3MXl5dXlhUnBBQmdEdjRudlJmVEpTTUEtMUlHcDBvak1DTXJYaGhKdV9pTjNqbDg4dU9xNk85RjdNQnZSZVFtSU9Ga081aHdFX25BeUt3Yk1wLTBIRDRGdnFLeWR4bW5yZw?oc=5",
     "timestamp": "2026-12-01T16:46:18+00:00",
     "isoDate": "2026-12-01",
     "date": "1 Dez",
-    "d": "Zack de la Rocha's modern rock interests are still shaped by classic hardcore roots and activism Legit News",
+    "d": "Zack de la Rocha's modern rock interests are still shaped by classic hardcore roots and activism Legit.ng",
     "category": "core",
     "sources": [
       {
-        "name": "Legit News",
+        "name": "Legit.ng",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNclpBWDI0MFlfNGVxLTk3Unp2aU1lVzE0SW0wNHdJcVd1MWxpa0pVRDNycDZJVzdkRTJpWkh4c2hHT2RMZ1RaaF96Ujk0TGdCbWpJUUtuWEJtS281UWhMeGktSUN4OEtDUnZmMEx3MXl5dXlhUnBBQmdEdjRudlJmVEpTTUEtMUlHcDBvak1DTXJYaGhKdV9pTjNqbDg4dU9xNk85RjdNQnZSZVFtSU9Ga081aHdFX25BeUt3Yk1wLTBIRDRGdnFLeWR4bW5yZw?oc=5"
       }
     ],
@@ -23447,17 +24878,17 @@
     "section": "news"
   },
   {
-    "title": "Meet the Beastie Boys and their genre-bending records that remain iconic decades later - Legit News",
-    "src": "Legit News",
+    "title": "Meet the Beastie Boys and their genre-bending records that remain iconic decades later - Legit.ng",
+    "src": "Legit.ng",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNekhFMXMzREtmN0dXMDVpLWxzSFNjYnAydGpLMnhTS2JibUpKNGZpbGpRUlFBN3VvbWxVcWN5SVpUanBpUHp3TXV1cndBWjl4SVlHNjRkcEFlVkpRN3VPcnBsV3c0cjhELVR3SnJCVGlTSXNSQ0g0dmpoR0ZPbWZKRmg5Y1ZUcHJIdE85dDJibXljWTV1Z3I4MS1OSXZfRnhyNU5LM253UWFwR20wSXI4VUE0cUxrZllG?oc=5",
     "timestamp": "2026-12-01T13:44:28+00:00",
     "isoDate": "2026-12-01",
     "date": "1 Dez",
-    "d": "Meet the Beastie Boys and their genre-bending records that remain iconic decades later Legit News",
+    "d": "Meet the Beastie Boys and their genre-bending records that remain iconic decades later Legit.ng",
     "category": "core",
     "sources": [
       {
-        "name": "Legit News",
+        "name": "Legit.ng",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNekhFMXMzREtmN0dXMDVpLWxzSFNjYnAydGpLMnhTS2JibUpKNGZpbGpRUlFBN3VvbWxVcWN5SVpUanBpUHp3TXV1cndBWjl4SVlHNjRkcEFlVkpRN3VPcnBsV3c0cjhELVR3SnJCVGlTSXNSQ0g0dmpoR0ZPbWZKRmg5Y1ZUcHJIdE85dDJibXljWTV1Z3I4MS1OSXZfRnhyNU5LM253UWFwR20wSXI4VUE0cUxrZllG?oc=5"
       }
     ],
