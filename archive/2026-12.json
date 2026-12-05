@@ -221,10 +221,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -246,10 +246,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -271,10 +271,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -591,10 +591,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -766,10 +766,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -791,10 +791,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -1091,10 +1091,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -1110,6 +1110,321 @@
     "score": "",
     "cat": "general",
     "releaseKey": "grand theft auto vi|the album deluxe edition",
+    "kind": "review",
+    "section": "rev"
+  },
+  {
+    "title": "Lorna Shore’s Will Ramos Shows Off His Actual New Head Tattoo Following Recent Hoax",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/05/news/lorna-shores-will-ramos-shows-off-his-actual-new-head-tattoo-following-recent-hoax/",
+    "timestamp": "2026-12-05T17:48:39+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "A two-faced move. The post Lorna Shore’s Will Ramos Shows Off His Actual New Head Tattoo Following Recent Hoax appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/05/news/lorna-shores-will-ramos-shows-off-his-actual-new-head-tattoo-following-recent-hoax/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Watch: Polaris Debuted A New Track Titled “Nest Of Vultures” Live This Weekend",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/05/news/watch-polaris-debuted-a-new-track-titled-nest-of-vultures-live-this-weekend/",
+    "timestamp": "2026-12-05T17:36:41+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "Australian progressive metalcore band Polaris debuted an as-yet unreleased new track live onstage this week. That song, “Nest Of Vultures“, got its first airing during the band’s time onstage at the Melbourne, AUS stop of the ‘Good Things‘ festival yesterday December 04th. The group have since gone on to perform it aga",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/05/news/watch-polaris-debuted-a-new-track-titled-nest-of-vultures-live-this-weekend/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "KENNY ARONOFF Explains JOEY KRAMER's Limited Involvement In AEROSMITH's Hollywood Bowl Concerts",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/kenny-aronoff-explains-joey-kramers-limited-involvement-in-aerosmiths-hollywood-bowl-concerts",
+    "timestamp": "2026-12-05T16:19:05+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "Veteran rock and session drummer Kenny Aronoff has reflected on serving as house drummer for the star-studded \"California Dream On: Aerosmith & Friends\" tribute concerts at the Hollywood Bowl — sharing behind-the-scenes details on AEROSMITH drummer Joey Kramer's limited return to the stage — while a...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/kenny-aronoff-explains-joey-kramers-limited-involvement-in-aerosmiths-hollywood-bowl-concerts"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Rob Halford's Industrial Detour: The Strange, Vital Story of 2wo",
+    "src": "Metal Injection",
+    "url": "https://metalinjection.net/editorials/rob-halford-2wo-trent-reznor-industrial-album",
+    "timestamp": "2026-12-05T15:44:36+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "Next to Ozzy Osbourne and maybe Bruce Dickinson, no front person inspires such universal reverence as Rob Halford. The heralded voice of gold at the forefront of Judas Priest, his […] The post Rob Halford's Industrial Detour: The Strange, Vital Story of 2wo appeared first on Metal Injection .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://metalinjection.net/editorials/rob-halford-2wo-trent-reznor-industrial-album"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Watch: Rammstein's Till Lindemann Wrestles Little People in NSFW \"Ohne Sex\" Video",
+    "src": "Metal Injection",
+    "url": "https://metalinjection.net/news/watch-rammsteins-till-lindemann-wrestles-little-people-in-nsfw-ohne-sex-video",
+    "timestamp": "2026-12-05T15:24:26+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "Till Lindemann has never met a taboo he couldn't hit with a flying elbow drop, and nobody could ever accuse the Rammstein frontman of being overly \"woke.\" His new solo […] The post Watch: Rammstein's Till Lindemann Wrestles Little People in NSFW \"Ohne Sex\" Video appeared first on Metal Injection .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://metalinjection.net/news/watch-rammsteins-till-lindemann-wrestles-little-people-in-nsfw-ohne-sex-video"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Ozzy Osbourne Bourbon, Will Ramos Gets a Head Tattoo + More Top Stories of the Week",
+    "src": "Metal Injection",
+    "url": "https://metalinjection.net/injection-reflection/ozzy-osbourne-bourbon-will-ramos-gets-a-head-tattoo-more-top-stories-of-the-week",
+    "timestamp": "2026-12-05T15:03:37+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "Plus more tours, more tours and... more tours. The post Ozzy Osbourne Bourbon, Will Ramos Gets a Head Tattoo + More Top Stories of the Week appeared first on Metal Injection .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://metalinjection.net/injection-reflection/ozzy-osbourne-bourbon-will-ramos-gets-a-head-tattoo-more-top-stories-of-the-week"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Paul McCartney: “I Don’t See the Point of Worrying” About Death",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/paul-mccartney-i-dont-see-the-point-of-worrying-about-death/",
+    "timestamp": "2026-12-05T17:18:53+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "Besides, the 84-year-old Beatle is going to live forever. Paul McCartney: “I Don’t See the Point of Worrying” About Death Alex Young",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/paul-mccartney-i-dont-see-the-point-of-worrying-about-death/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "YouTube Demonetizes AI Music",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2526673/youtube-demonetizes-ai-music/news/",
+    "timestamp": "2026-12-05T16:55:13+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "The post YouTube Demonetizes AI Music appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2526673/youtube-demonetizes-ai-music/news/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Donald Trump Pardons Billie Holiday And Anuel AA",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2526669/donald-trump-pardons-billie-holiday-and-anuel-aa/news/",
+    "timestamp": "2026-12-05T16:34:41+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "The post Donald Trump Pardons Billie Holiday And Anuel AA appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2526669/donald-trump-pardons-billie-holiday-and-anuel-aa/news/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Artists Cancel Pioneer Works Shows After Venue Hosts Palantir Holiday Party",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2526665/artists-cancel-pioneer-works-shows-after-venue-hosts-palantir-holiday-party/news/",
+    "timestamp": "2026-12-05T15:47:12+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "The post Artists Cancel Pioneer Works Shows After Venue Hosts Palantir Holiday Party appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2526665/artists-cancel-pioneer-works-shows-after-venue-hosts-palantir-holiday-party/news/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "whose alleged three-year contract is reportedly worth approximately R30 million. - taungdailynews.com",
+    "src": "taungdailynews.com",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeWNDUG00SFNFZWMwZnYwM0hLQnNCd2ZOMHZEeHF4Q0VTTnV3UFJaZTZ4Y09HZ2V5TzR4NUZHaTNsU1dSYXFjUDFKVFFlNzZIVlprLTlXUUZTaFcxcXJ3MGkzTGdIQkxRMFFOUTRGVUZNdXFaU2RBc2t2eVdJV3ZSMDUwYkRsWDlUNkc5UjRTNlludjFmZXMtcy1HQndaeTdZX1JaQlFHT3NObi1fTE92QQ?oc=5",
+    "timestamp": "2026-12-05T11:06:35+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "whose alleged three-year contract is reportedly worth approximately R30 million. taungdailynews.com",
+    "category": "general",
+    "sources": [
+      {
+        "name": "taungdailynews.com",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeWNDUG00SFNFZWMwZnYwM0hLQnNCd2ZOMHZEeHF4Q0VTTnV3UFJaZTZ4Y09HZ2V5TzR4NUZHaTNsU1dSYXFjUDFKVFFlNzZIVlprLTlXUUZTaFcxcXJ3MGkzTGdIQkxRMFFOUTRGVUZNdXFaU2RBc2t2eVdJV3ZSMDUwYkRsWDlUNkc5UjRTNlludjFmZXMtcy1HQndaeTdZX1JaQlFHT3NObi1fTE92QQ?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Phoebe Bridgers on Her ‘Primetime’ Acting Debut, and Rocking Her Original Theme Song ‘On Video’ on Tour: ‘Seeing Boyfriends or Fathers Who Got Dragged Along Headbang Is a Blast’ - Variety",
+    "src": "Variety",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUDZSR2NVTHNMOXZRU0NfTVF0aU1JUlNMTHZLT0xuMEZsSGdBalBBVkxMLWdxemZweWc3Q0xlaEtwQy1ZRkRxZWFPMF9DMHhvMUxaNGJLeUtRWm0xUjRCejhuWWtlRWdUZEJWanFjNWE3d0Jtc0pjRzlFbG43SkotZWt5WUlBMk9HdWxGQnhIbkxXUDg2WjIzekVYWVEtOWJsRk9lLWFld2E?oc=5",
+    "timestamp": "2026-12-05T00:54:00+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "Phoebe Bridgers on Her ‘Primetime’ Acting Debut, and Rocking Her Original Theme Song ‘On Video’ on Tour: ‘Seeing Boyfriends or Fathers Who Got Dragged Along Headbang Is a Blast’ Variety",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Variety",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUDZSR2NVTHNMOXZRU0NfTVF0aU1JUlNMTHZLT0xuMEZsSGdBalBBVkxMLWdxemZweWc3Q0xlaEtwQy1ZRkRxZWFPMF9DMHhvMUxaNGJLeUtRWm0xUjRCejhuWWtlRWdUZEJWanFjNWE3d0Jtc0pjRzlFbG43SkotZWt5WUlBMk9HdWxGQnhIbkxXUDg2WjIzekVYWVEtOWJsRk9lLWFld2E?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "b": "AMG Goes Ranking",
+    "t": "Mastodon",
+    "src": "Angry Metal Guy",
+    "date": "5 Dez",
+    "isoDate": "2026-12-05",
+    "timestamp": "2026-12-05T16:23:03+00:00",
+    "url": "https://www.angrymetalguy.com/amg-goes-ranking-mastodon/",
+    "d": "No one expects the Spanish Inquisition or a surprise Mastodon ranking! The post AMG Goes Ranking – Mastodon appeared first on Angry Metal Guy .",
+    "score": "",
+    "cat": "metal",
+    "releaseKey": "amg goes ranking|mastodon",
     "kind": "review",
     "section": "rev"
   },
@@ -1526,6 +1841,10 @@
       {
         "name": "Loudwire",
         "url": "https://loudwire.com/2026-hard-rock-metal-album-release-calendar/"
+      },
+      {
+        "name": "Loudwire",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nTUp5MUNLYUxYdTdBNzBoMmt3ajZFcjhxSXl3MGJsWU1ra1U0UEoxa2pacEE4bGp1NHJtMkZmUFVUa2xteHZEbDlqZWpsTkx6bXhtLVVSTENISkZULWFrZnpzYS0zLUZXbXZqMy1RVVE3VlE?oc=5"
       }
     ],
     "status": "official",
@@ -8214,6 +8533,181 @@
       {
         "name": "Expresso",
         "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNODdPNGxKR0FvUG1OTVp1RGdtMl9Nd1Y0QTNpcVVFQVlvMEVPTmtBWkhfaFJ5YXNCdDVWNTdxenA1RHhHamZMRHlCVHlCYUEwNWI2aTQ5bHdMckk2bXJQbFBremdWU2szdTVtMjRjcmRkTG9WZ2xtRzh4aXo1TGJ0U1hLZXNGMUR4OHZGY3dBcjF1U0swNXZYZFNBRkY3bDUxLUJIRlBnNkhuNDQwZUEyX001dHJxc3RMM1pzaml3ak9VSlVvbUEwUmlrQUVHYkxWZjFjWFFKRm1KSnRYVVM5TDJTQ0x2SXNxR25jUFotUWhpck1XczVJbk4zSEc0dHBPUG1Z?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "WILLIAM SHATNER announces U.S. tour with his metal band - Lambgoat",
+    "src": "Lambgoat",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc0dQWWF1a3Z6SGlzTjdoZTNrUzhqeC1PeDhyeDZFMnhGaEYxS2s0eDRYblFHS0ZsaWVlMHdaLW1ZaU1DNE9fNGFjalZLVUM1QUctemZXYjZ4d29qeHNoME8xV0hoTEthUzdFZS1UWXlfV0RnU1Bic1RIYmFoYk5JQzVYS2NEa0tNSE1ocHoyOA?oc=5",
+    "timestamp": "2026-12-04T21:59:00+00:00",
+    "isoDate": "2026-12-04",
+    "date": "4 Dez",
+    "d": "WILLIAM SHATNER announces U.S. tour with his metal band Lambgoat",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Lambgoat",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc0dQWWF1a3Z6SGlzTjdoZTNrUzhqeC1PeDhyeDZFMnhGaEYxS2s0eDRYblFHS0ZsaWVlMHdaLW1ZaU1DNE9fNGFjalZLVUM1QUctemZXYjZ4d29qeHNoME8xV0hoTEthUzdFZS1UWXlfV0RnU1Bic1RIYmFoYk5JQzVYS2NEa0tNSE1ocHoyOA?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "William Shatner, 95, to perform with his metal band in Mount Clemens - The Detroit News",
+    "src": "The Detroit News",
+    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNN1JhR05KX0lWWGhJeVRGX2duVVlpU0oyamkyclgwVVpjOEJXaWdGRndpbGVqWjZvRWdqcFNnSGZodXdmTGRCZ1J2dmp2OVdrMHdlS1pta293RVJteGI1cy1iOG0yTmNwYzJyWjBiSURqWjZoTzlzTmlXTkNOUnhzdmlTX2xnX1ZKXzFhcm1acGQ4SkdBakZoZUhBTWxmWEN2ZnRPa0dvY0N4YV95aXJrUmdmdkU2ZlhMQjhZWXZpZm94d2M5R2l6R01zZVpVOXJXLXg1N0JKNmV6cUMyamZIbnVhOVl1YXJETTdBWWx6V2toOWw2UnN3NkIxRHA?oc=5",
+    "timestamp": "2026-12-04T21:08:15+00:00",
+    "isoDate": "2026-12-04",
+    "date": "4 Dez",
+    "d": "William Shatner, 95, to perform with his metal band in Mount Clemens The Detroit News",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "The Detroit News",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNN1JhR05KX0lWWGhJeVRGX2duVVlpU0oyamkyclgwVVpjOEJXaWdGRndpbGVqWjZvRWdqcFNnSGZodXdmTGRCZ1J2dmp2OVdrMHdlS1pta293RVJteGI1cy1iOG0yTmNwYzJyWjBiSURqWjZoTzlzTmlXTkNOUnhzdmlTX2xnX1ZKXzFhcm1acGQ4SkdBakZoZUhBTWxmWEN2ZnRPa0dvY0N4YV95aXJrUmdmdkU2ZlhMQjhZWXZpZm94d2M5R2l6R01zZVpVOXJXLXg1N0JKNmV6cUMyamZIbnVhOVl1YXJETTdBWWx6V2toOWw2UnN3NkIxRHA?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "95-Year-Old William Shatner Announces Tour with Heavy Metal Band - Consequence of Sound",
+    "src": "Consequence of Sound",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkekdERzJrVVFCd2twMTB5WGJmTmxyZVU0WlVpSTBTNGNBSk9NVkhwdzVQZXlsNXBzU2NDeDR1VWktZVNoXzRweVM1bm5wc0hINHR4R29qOTRCMnpMcUhQM0s5SFpHNFM3N3VEVDUxVWcwcmVDTGtZSg?oc=5",
+    "timestamp": "2026-12-04T17:16:55+00:00",
+    "isoDate": "2026-12-04",
+    "date": "4 Dez",
+    "d": "95-Year-Old William Shatner Announces Tour with Heavy Metal Band Consequence of Sound",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Consequence of Sound",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkekdERzJrVVFCd2twMTB5WGJmTmxyZVU0WlVpSTBTNGNBSk9NVkhwdzVQZXlsNXBzU2NDeDR1VWktZVNoXzRweVM1bm5wc0hINHR4R29qOTRCMnpMcUhQM0s5SFpHNFM3N3VEVDUxVWcwcmVDTGtZSg?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Currents explore the darker side of romance on new single “Lost” - Chaoszine",
+    "src": "Chaoszine",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcVFObmg3N2c0Z0JZSHVDc2FpYmRpZklIZHNsQ0c2Xy1YVDFscVIxY2F0S0NxNVg1em1QVy1WbklQVHh2a09feEZDSWk3SDliVXY0OUtYc3dWV1hndThlVnhuTWdFQXdkRHg4Um9ucDAwYkVaUUR6T01ra2VyS3JVVlB5RktncUtVVkZGUTBB?oc=5",
+    "timestamp": "2026-12-04T10:04:25+00:00",
+    "isoDate": "2026-12-04",
+    "date": "4 Dez",
+    "d": "Currents explore the darker side of romance on new single “Lost” Chaoszine",
+    "category": "core",
+    "sources": [
+      {
+        "name": "Chaoszine",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcVFObmg3N2c0Z0JZSHVDc2FpYmRpZklIZHNsQ0c2Xy1YVDFscVIxY2F0S0NxNVg1em1QVy1WbklQVHh2a09feEZDSWk3SDliVXY0OUtYc3dWV1hndThlVnhuTWdFQXdkRHg4Um9ucDAwYkVaUUR6T01ra2VyS3JVVlB5RktncUtVVkZGUTBB?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Rumor Is Making Its Mark On More Than 100 Miami Art Week Events - Complex",
+    "src": "Complex",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xWVRjTjVjVy1NZllYYW14S3FSTGQ2ejBJdERCRUhFTDhheU1hb2s2anNCdXM0a0FxV1ZZcWVYUTFNU0NRTWtTcF9IVWxtR0hJSTY2bTlzeFpSWjBKOFk3ZlF1U2Q3dFRPN3FkaGhpeS0tQQ?oc=5",
+    "timestamp": "2026-12-04T21:59:22+00:00",
+    "isoDate": "2026-12-04",
+    "date": "4 Dez",
+    "d": "Rumor Is Making Its Mark On More Than 100 Miami Art Week Events Complex",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Complex",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xWVRjTjVjVy1NZllYYW14S3FSTGQ2ejBJdERCRUhFTDhheU1hb2s2anNCdXM0a0FxV1ZZcWVYUTFNU0NRTWtTcF9IVWxtR0hJSTY2bTlzeFpSWjBKOFk3ZlF1U2Q3dFRPN3FkaGhpeS0tQQ?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Brave Rival announce new album, release “The Obsession” - Blues Rock Review",
+    "src": "Blues Rock Review",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYXFwcnNoenNfS3I3MVVjSmEwS0lpNmxQZmNLcTJLcUtlWTdnT3ptZEcxTWd5MllWekRUYnZtTDBpeVFoM3VyR2VhOUZHMzNkREw1ZENCbVdHNmE4ODVjbHc1c1JZTUk0a2x3NFBIWFh6VVQyMnJNSGVjQmZPb2pJLWU3OXpKMUtubHFPdEQ1MmV5Q2ZNYnVZRA?oc=5",
+    "timestamp": "2026-12-04T13:00:00+00:00",
+    "isoDate": "2026-12-04",
+    "date": "4 Dez",
+    "d": "Brave Rival announce new album, release “The Obsession” Blues Rock Review",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Blues Rock Review",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYXFwcnNoenNfS3I3MVVjSmEwS0lpNmxQZmNLcTJLcUtlWTdnT3ptZEcxTWd5MllWekRUYnZtTDBpeVFoM3VyR2VhOUZHMzNkREw1ZENCbVdHNmE4ODVjbHc1c1JZTUk0a2x3NFBIWFh6VVQyMnJNSGVjQmZPb2pJLWU3OXpKMUtubHFPdEQ1MmV5Q2ZNYnVZRA?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "“O Rui Veloso dá o concerto, acaba, vai para o camarim. Começa tudo a cantar a ‘Paixão’ e ele: ‘estão a cantar esta porquê?’ Teve de voltar” - Expresso",
+    "src": "Expresso",
+    "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPSEw1bGwyR1l1RHdHdnVBUk1MSEdGYTRGd1RmSXBfWkUxeEZidVpiZWpWUlRkMS1ZYTZieFNzTFVWZGJWMlp0WVdkRnAxQlhHd25JcUQzZUZXOTF5c09IbW0xVEFhX2VPeV91Y29PTTdFejJieG5vcUFwckwtRE5MakN0bE9IQWtxWVZnT3FaMTNhWmllWWVvTS1Ud1c4M0NZSTBFR0lCbHpGUzdHcEQweHdGR1JYcWJrVS1uYjNjbjRSWU14NGZQcGg4cElBSnlrTzFEWlFoLTA2VzBJWF9kbmx3S1NMR1pOLUE0OUhKN3FwMDNSTFFlZ1RQeW5lMGdOU0c0QzJoVUxkT242Z3o2SFZRSTdOYmwtN2pJbk56b0dkQWlJNXc?oc=5",
+    "timestamp": "2026-12-04T17:34:00+00:00",
+    "isoDate": "2026-12-04",
+    "date": "4 Dez",
+    "d": "“O Rui Veloso dá o concerto, acaba, vai para o camarim. Começa tudo a cantar a ‘Paixão’ e ele: ‘estão a cantar esta porquê?’ Teve de voltar” Expresso",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Expresso",
+        "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPSEw1bGwyR1l1RHdHdnVBUk1MSEdGYTRGd1RmSXBfWkUxeEZidVpiZWpWUlRkMS1ZYTZieFNzTFVWZGJWMlp0WVdkRnAxQlhHd25JcUQzZUZXOTF5c09IbW0xVEFhX2VPeV91Y29PTTdFejJieG5vcUFwckwtRE5MakN0bE9IQWtxWVZnT3FaMTNhWmllWWVvTS1Ud1c4M0NZSTBFR0lCbHpGUzdHcEQweHdGR1JYcWJrVS1uYjNjbjRSWU14NGZQcGg4cElBSnlrTzFEWlFoLTA2VzBJWF9kbmx3S1NMR1pOLUE0OUhKN3FwMDNSTFFlZ1RQeW5lMGdOU0c0QzJoVUxkT242Z3o2SFZRSTdOYmwtN2pJbk56b0dkQWlJNXc?oc=5"
       }
     ],
     "status": "official",
@@ -15345,6 +15839,31 @@
     "section": "pt"
   },
   {
+    "title": "Canada’s Oro Open Air Festival to Debut in 2027 with 100-Plus Rock and Metal Bands - Consequence of Sound",
+    "src": "Consequence of Sound",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5hRVUwSGVGV083WkVQcHlZd19RX1pKRHpNR091RGJHNDA2UWIya3QteU5JTzh3UnZCWDVxZDNYSHZob203ZklZbGJNajMwa19YV1pQMmVTeFRsQ2tLcEEwSzloQ05UVS02OTd0bmxjYVFzNDNZQ3JzTw?oc=5",
+    "timestamp": "2026-12-03T15:35:27+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "Canada’s Oro Open Air Festival to Debut in 2027 with 100-Plus Rock and Metal Bands Consequence of Sound",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Consequence of Sound",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5hRVUwSGVGV083WkVQcHlZd19RX1pKRHpNR091RGJHNDA2UWIya3QteU5JTzh3UnZCWDVxZDNYSHZob203ZklZbGJNajMwa19YV1pQMmVTeFRsQ2tLcEEwSzloQ05UVS02OTd0bmxjYVFzNDNZQ3JzTw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
     "title": "Jim Root Explains The Biggest Changes Found On Slipknot’s Upcoming New Album",
     "src": "ThePRP",
     "url": "https://www.theprp.com/2026/12/01/news/jim-root-explains-the-biggest-changes-found-on-slipknots-upcoming-new-album/",
@@ -18319,10 +18838,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
