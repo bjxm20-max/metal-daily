@@ -357,10 +357,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -382,10 +382,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -407,10 +407,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -432,10 +432,10 @@
     "status": "rumor",
     "confidence": "low",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -557,10 +557,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -582,10 +582,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -607,10 +607,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -618,7 +618,7 @@
     "title": "Diljit Dosanjh Is Reportedly an American Citizen: Indian Fans May Find This News Hard to Believe - theopenpress.in",
     "src": "theopenpress.in",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY3htMXQ2WTMxZ19ORURxZGZTSTllZ1F0Z2ZQbHN5ODlWQ2EyM24yc19EVnQ2enhLcXpOdEFmT2RsSGRyWXpTZmVHWjVKckszakhwM00xZlVHcGtfV2FRcFVmcEtYUXJoRTE4amhhYzhoN200djJmSU1GMVN5eWJxMW1PcTMzQVFTelVxZUhZS2VXZnZUM1UyS1FGemE?oc=5",
-    "timestamp": "2026-12-06T18:50:41+00:00",
+    "timestamp": "2026-12-06T21:22:30+00:00",
     "isoDate": "2026-12-06",
     "date": "6 Dez",
     "d": "Diljit Dosanjh Is Reportedly an American Citizen: Indian Fans May Find This News Hard to Believe theopenpress.in",
@@ -657,10 +657,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -877,15 +877,19 @@
       {
         "name": "10TV",
         "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWjhjNEtBelIxcFJCdllMUk00Yi1IcGp6NGkydGRyUnZWS1BJbFRnUGJydVZRMGU1YmIyOUVqeVloRVRIUkxpb3pHTnV6RllibDBCSld2XzVwMEI3UDg3VDFaX016QUpyOXR2U0o0YUZHbEh4QkdUR2lvcVhSaXhVQlVIeXUwMzlEY3dpb2hULTFTWnFYSFprMExKc0RpQm40dHlFMlloaU93MmpHMnlQN1BZOFlHQmJqZW9jcGUyTnhMb3FMU1AwZUlNNnlBZTkwSDBPUTRKYno2LUh1RV80LVQyVGtkMnpkWG53?oc=5"
+      },
+      {
+        "name": "Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYWx3enFQS2U1Z01HMm1mSWwtU2JKSEVaSHhLc3lxMDh0UnNYbzlrUnNzbG11ZkJVTWRxN2tvRHJZdlRhLVZCMXI4bEZQczZPc2s3aHBmeDdCdWZNN3lYWkZBV0VUbUsxTEw5dEotQnY1WkxTSkVlQnVTcW1CNjZCNllqVWlaclYtNGR1dXVZTFE3QWU0Z0F2dTU2SVE3VjFSa21qRUNiWHdpdTBMZ3Buaw?oc=5"
       }
     ],
     "status": "official",
     "confidence": "confirmed",
-    "sourceCount": 1,
+    "sourceCount": 2,
     "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": false,
+    "star": true,
     "kind": "news",
     "section": "buzz"
   },
@@ -932,10 +936,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -1456,10 +1460,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -1506,10 +1510,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -1531,10 +1535,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -1592,7 +1596,7 @@
     "title": "Capital region nightlife, events and more things to do — Albany Times Union - Times Union",
     "src": "Times Union",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTUhhVnVTRzNEc1hQZFRwdG82SHo4OFdTVEZfYVY4bXBKeXJGSVBLTmVzQldOMllfU2p4Q0Z4RG5BbGlBakQxQkRfQllYampBSXNqNVQxWldsdEhHRXByUGNBMHFaN29mcTEzNWk5WDF4NEpmbzJ4VmtNTzkwaWgxYnZuSXJhWUwxX1J5Mi13YmlCYmJENGotU0ZxVElKRF81QWI3N2hKTmhLWWg4YWNncEpsckU?oc=5",
-    "timestamp": "2026-12-06T18:00:30+00:00",
+    "timestamp": "2026-12-06T18:02:42+00:00",
     "isoDate": "2026-12-06",
     "date": "6 Dez",
     "d": "Capital region nightlife, events and more things to do — Albany Times Union Times Union",
@@ -1601,6 +1605,10 @@
       {
         "name": "Times Union",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTUhhVnVTRzNEc1hQZFRwdG82SHo4OFdTVEZfYVY4bXBKeXJGSVBLTmVzQldOMllfU2p4Q0Z4RG5BbGlBakQxQkRfQllYampBSXNqNVQxWldsdEhHRXByUGNBMHFaN29mcTEzNWk5WDF4NEpmbzJ4VmtNTzkwaWgxYnZuSXJhWUwxX1J5Mi13YmlCYmJENGotU0ZxVElKRF81QWI3N2hKTmhLWWg4YWNncEpsckU?oc=5"
+      },
+      {
+        "name": "Times Union",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNmpSUm1SSXVMQUJYdnFSci1odW5paTBwSEs0dXlPUDFPTy14cTAtbFJqcGQzRXVfbnJxUDJsXzZRVnU1N0NOSFBQbWxjanp2c2RqNVpldm00V2hvYVJ3RTJWUlJKOHBBdXR1TUVaUWVsa3VpdDFnazhzbnN2d0ZXR1AtUVV5M2tKRXpJdy10MjlESVU?oc=5"
       },
       {
         "name": "Times Union",
@@ -1616,7 +1624,15 @@
       },
       {
         "name": "Times Union",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTG1UYXBFTGhLQk5oSUgtaW5JbWJKMkdHWl9OdF8yY3FtR1BSTzFhSkxKVGJDY2gySkFKSW1BOFNWeFJzZUVyaFY2WkVuQ2RVdHFPUjlXQzVINVNTbEhHV21NMm9Ha1JuS1FsMnBFZXh3X3NscVFLd0pxRVZickJJTHA4OEtaU2dZSFFQX0dBWDh0cjRzVVUyX0ZjVjM5NXFSRkJUbGN6djg5b3hndklGbDA3ZUlibGM?oc=5"
+      },
+      {
+        "name": "Times Union",
         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTHItNDJrSkZEYUxlUzFsNkJPMEotMVlxaHNVM05JZF9YS3MyMFpNa0U5NG1XZGFXUnlMcGNkSlhXOWk4ak1nYzhhRks2Tm9KelFmS2JxRFZNT1BkUmhuWi1oOTJzajVrQnRaZU94Y182UTZDSTBVdG1RaTMxUnZNM196TzQ3N0ZnLVJPUkpPdmpjWVF3TTFUVndYa1ZWdDBBbUg0bEJ2dDhMVUREWGdfZ0d2ZTc3YmUwd3Z6a1Jsdzc0WnlRcU9rRDlWdFJkQXIxczRwVFFOVmU?oc=5"
+      },
+      {
+        "name": "Times Union",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZl8yTGRCOW9lRlFvRDZRdGJ1a0p6ZHVLM1BKMzkxSTYzZktzN3JMaXZoQjFobjdnd0xKa3NXWHlkRDNheDJZbHVEQzJCX1pXc3MtOFhYR2RSZklLbUg5YjdyRDJiVnNMR3lBeTkzMWd0QU84VEFvM2R3X1JLUm1ONGF0amtPRnBRd3puS3RkNjd6WVRnTkFIZEVDQTVwQnYydm9URlVB?oc=5"
       }
     ],
     "status": "official",
@@ -1928,6 +1944,231 @@
     "star": true,
     "kind": "news",
     "section": "pt"
+  },
+  {
+    "title": "Tom Morello Responds To Recent Derision Over His “I Am Not Yours To Command” Music Video",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/06/news/tom-morello-responds-to-recent-derision-over-his-i-am-not-yours-to-command-music-video/",
+    "timestamp": "2026-12-06T21:36:00+00:00",
+    "isoDate": "2026-12-06",
+    "date": "6 Dez",
+    "d": "The video has found Morello's fashion sense and more the object of ridicule from some. The post Tom Morello Responds To Recent Derision Over His “I Am Not Yours To Command” Music Video appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/06/news/tom-morello-responds-to-recent-derision-over-his-i-am-not-yours-to-command-music-video/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "The 25+ Best Female Metal Singers, Ranked - Ranker",
+    "src": "Ranker",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04ZUFZRjVZS2xlN0JybVF1NzJ6NzZhX0MybTRPZlVwazVwLUJ1ZE5ndWtLTFFZblZ1YkRXclRMSGl4THN5Y1d2S2ROc2VPMXBWSnBHd0FLLUFwWlRGaFAxY2loOA?oc=5",
+    "timestamp": "2026-12-06T21:27:53+00:00",
+    "isoDate": "2026-12-06",
+    "date": "6 Dez",
+    "d": "The 25+ Best Female Metal Singers, Ranked Ranker",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Ranker",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04ZUFZRjVZS2xlN0JybVF1NzJ6NzZhX0MybTRPZlVwazVwLUJ1ZE5ndWtLTFFZblZ1YkRXclRMSGl4THN5Y1d2S2ROc2VPMXBWSnBHd0FLLUFwWlRGaFAxY2loOA?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "GOOD THINGS FESTIVAL 2026 – FLEMINGTON SHOWGROUNDS - Australian Musician Magazine",
+    "src": "Australian Musician Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVTVyLVl6TFVnNHFQSWZXNUV0WFc3cFBlejZhbWxoM3JaaUdabWNEMEJ0YmRrLXI1c0xKRmYxMFUxdFRwNUNxQmpBNVh2eGd6SndVaXZYNUVyUHh1T0xKNDVINlNBZTJHYUtKSTBCc055ZzA4WVVXek9zcEQ4OUw3QWRfREppandwLVdR?oc=5",
+    "timestamp": "2026-12-06T21:22:02+00:00",
+    "isoDate": "2026-12-06",
+    "date": "6 Dez",
+    "d": "GOOD THINGS FESTIVAL 2026 – FLEMINGTON SHOWGROUNDS Australian Musician Magazine",
+    "category": "core",
+    "sources": [
+      {
+        "name": "Australian Musician Magazine",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVTVyLVl6TFVnNHFQSWZXNUV0WFc3cFBlejZhbWxoM3JaaUdabWNEMEJ0YmRrLXI1c0xKRmYxMFUxdFRwNUNxQmpBNVh2eGd6SndVaXZYNUVyUHh1T0xKNDVINlNBZTJHYUtKSTBCc055ZzA4WVVXek9zcEQ4OUw3QWRfREppandwLVdR?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "DOUG PINNICK Has Already Written 15 Heavy, 'Dogman'-Inspired Songs For Next KING'S X Album",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/doug-pinnick-has-already-written-15-heavy-dogman-inspired-songs-for-next-kings-x-album",
+    "timestamp": "2026-12-06T21:19:36+00:00",
+    "isoDate": "2026-12-06",
+    "date": "6 Dez",
+    "d": "KING'S X bassist and vocalist Doug \"dUg\" Pinnick has revealed that the veteran progressive hard rock trio plans to take a couple of months off from touring in 2027 to work on a new studio album — and teased that he has already written roughly 15 heavy, \"Dogman\"-inspired riffs for the project. Speaki...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/doug-pinnick-has-already-written-15-heavy-dogman-inspired-songs-for-next-kings-x-album"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "medium",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "JON BON JOVI Reflects On Four-Year Vocal Surgery Recovery: 'I Refused To Go Out Until I Was At 102 Percent'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/jon-bon-jovi-reflects-on-four-year-vocal-surgery-recovery-i-refused-to-go-out-until-i-was-at-102-percent",
+    "timestamp": "2026-12-06T21:14:04+00:00",
+    "isoDate": "2026-12-06",
+    "date": "6 Dez",
+    "d": "Jon Bon Jovi has opened up about the grueling four-year recovery following his major vocal cord surgery and the emotional return to the concert stage that brought BON JOVI back to arenas and stadiums across North America and Europe in summer 2026. Speaking with legendary producer and CHIC co-founder...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/jon-bon-jovi-reflects-on-four-year-vocal-surgery-recovery-i-refused-to-go-out-until-i-was-at-102-percent"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "BRANDON SALLER Says ATREYU Doesn't Use Pre-Recorded Vocal Tracks Or Pitch Correction: 'I Don't Really Give A F*** About' Sounding 'Perfect'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/brandon-saller-says-atreyu-doesnt-use-live-vocal-tracks-or-pitch-correction-i-dont-really-give-a-f-about-sounding-perfect",
+    "timestamp": "2026-12-06T20:11:29+00:00",
+    "isoDate": "2026-12-06",
+    "date": "6 Dez",
+    "d": "ATREYU frontman and drummer Brandon Saller says the band draws a strict line against using pre-recorded vocal tracks or live pitch correction on stage — even as modern rock and metal production makes backing tracks nearly universal — and maintains an informal rule that every song must still hold up...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/brandon-saller-says-atreyu-doesnt-use-live-vocal-tracks-or-pitch-correction-i-dont-really-give-a-f-about-sounding-perfect"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Billie Holiday and Anuel AA Pardoned by Donald Trump",
+    "src": "Pitchfork",
+    "url": "https://pitchfork.com/story/billie-holiday-and-anuel-aa-pardoned-by-donald-trump/",
+    "timestamp": "2026-12-06T20:29:56+00:00",
+    "isoDate": "2026-12-06",
+    "date": "6 Dez",
+    "d": "",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Pitchfork",
+        "url": "https://pitchfork.com/story/billie-holiday-and-anuel-aa-pardoned-by-donald-trump/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Paul Simon Announces Final Tour of Australia and New Zealand - Rolling Stone Australia",
+    "src": "Rolling Stone Australia",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa1paM01ad3N0eDFWMnFHRW54bjBPX3JjMW1CLVhKemd2SllFUV9DNVVCdUtsLWJBZlFxRkRwSTkzWk53Y0dlVWg3Q0NXcXc0OWZXSDhMNDlLY0JuRjhYRW12LU9pTlNTUUNZVnpSenVra2xPdUtwTHJoS1RHdHUxTXhlczVqX2JrUnVMSk5fOXdZNXhrSmNWSXY2b3hRSUZGMHI4?oc=5",
+    "timestamp": "2026-12-06T20:15:00+00:00",
+    "isoDate": "2026-12-06",
+    "date": "6 Dez",
+    "d": "Paul Simon Announces Final Tour of Australia and New Zealand Rolling Stone Australia",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Rolling Stone Australia",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa1paM01ad3N0eDFWMnFHRW54bjBPX3JjMW1CLVhKemd2SllFUV9DNVVCdUtsLWJBZlFxRkRwSTkzWk53Y0dlVWg3Q0NXcXc0OWZXSDhMNDlLY0JuRjhYRW12LU9pTlNTUUNZVnpSenVra2xPdUtwTHJoS1RHdHUxTXhlczVqX2JrUnVMSk5fOXdZNXhrSmNWSXY2b3hRSUZGMHI4?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Agape Gospel Band members reportedly killed in road accident weeks after Harare performance - ZBC NEWS",
+    "src": "ZBC NEWS",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ3dreVRGU0o1dlVuY2dsRWdCMFo3VzRVcFE1dU9YNld5MXNWR0tqX1FTNUJWbFgzRnlHSFBFalRGckVHeTNPdWlzTzJJNXJtWE1xTU11ejRZZEN3ZGFTYTE1LXZhUkFuOThKeXozWWRTZUcyXzRYS2JoUlU5eXFDVElYNVQtN19rdEt1TExhXzY1WVpPVXZFOE9sYUNNYi1rUTg4?oc=5",
+    "timestamp": "2026-12-06T18:40:36+00:00",
+    "isoDate": "2026-12-06",
+    "date": "6 Dez",
+    "d": "Agape Gospel Band members reportedly killed in road accident weeks after Harare performance ZBC NEWS",
+    "category": "general",
+    "sources": [
+      {
+        "name": "ZBC NEWS",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ3dreVRGU0o1dlVuY2dsRWdCMFo3VzRVcFE1dU9YNld5MXNWR0tqX1FTNUJWbFgzRnlHSFBFalRGckVHeTNPdWlzTzJJNXJtWE1xTU11ejRZZEN3ZGFTYTE1LXZhUkFuOThKeXozWWRTZUcyXzRYS2JoUlU5eXFDVElYNVQtN19rdEt1TExhXzY1WVpPVXZFOE9sYUNNYi1rUTg4?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
   },
   {
     "title": "William Shatner's Metal Band Announces 2027 U.S. Tour Dates",
@@ -3852,6 +4093,31 @@
     "alterportal": true,
     "kind": "release",
     "section": "alter"
+  },
+  {
+    "title": "Latvian music journalist Klāss Vāvere dies, reportedly on hike in Mexico / Article - Latvian Public Media",
+    "src": "Latvian Public Media",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVTM2Q2wwMjdETHpTT3pfYk14QnBTV0VrcThDeWFOdFVrVDVPM2QteS1jUjA3eXR0MFdBcDZ3RUhyVnpfWlVVR2hpaks1eExkRURfUDJUV1dGcU84cWNLdlh5WGwxbTlmYXB2Y0tvUTBqNElyN2l6WGRmeEx1Z19kVnV2aUJfanFTV1Z3VGJVdHJHWWdrcDlvOXpFMDlMSzl6RV95X2Vxd0ROU3M1R2t6UGVmUDJNdHNxTzNMeEEwTWpmMUFrSnp1Vm9PRWk?oc=5",
+    "timestamp": "2026-12-05T15:07:43+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "Latvian music journalist Klāss Vāvere dies, reportedly on hike in Mexico / Article Latvian Public Media",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Latvian Public Media",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVTM2Q2wwMjdETHpTT3pfYk14QnBTV0VrcThDeWFOdFVrVDVPM2QteS1jUjA3eXR0MFdBcDZ3RUhyVnpfWlVVR2hpaks1eExkRURfUDJUV1dGcU84cWNLdlh5WGwxbTlmYXB2Y0tvUTBqNElyN2l6WGRmeEx1Z19kVnV2aUJfanFTV1Z3VGJVdHJHWWdrcDlvOXpFMDlMSzl6RV95X2Vxd0ROU3M1R2t6UGVmUDJNdHNxTzNMeEEwTWpmMUFrSnp1Vm9PRWk?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
   },
   {
     "title": "Every musician playing concerts and touring Australia in 2027 - RUSSH",
@@ -11342,6 +11608,74 @@
     "section": "buzz"
   },
   {
+    "b": "Sanctuarium",
+    "t": "Impetuous Behest for Detestable Expulsion",
+    "g": "death",
+    "fmt": "Album",
+    "lbl": "MusicBrainz",
+    "date": "4 Dez",
+    "isoDate": "2026-12-04",
+    "url": "https://musicbrainz.org/release-group/30f44195-0e15-4711-852d-1c139adde16c",
+    "d": "death metal",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/30f44195-0e15-4711-852d-1c139adde16c"
+      }
+    ],
+    "mbid": "30f44195-0e15-4711-852d-1c139adde16c",
+    "star": false,
+    "kind": "release",
+    "section": "recent"
+  },
+  {
+    "b": "MUNI",
+    "t": "GOOD PROBLEMS, Pt. 2",
+    "g": "heavy",
+    "fmt": "Single",
+    "lbl": "MusicBrainz",
+    "date": "4 Dez",
+    "isoDate": "2026-12-04",
+    "url": "https://musicbrainz.org/release-group/a0512b3b-8b06-443e-ac90-209c9973eb43",
+    "d": "",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/a0512b3b-8b06-443e-ac90-209c9973eb43"
+      }
+    ],
+    "mbid": "a0512b3b-8b06-443e-ac90-209c9973eb43",
+    "star": false,
+    "country": "PT",
+    "kind": "release",
+    "section": "recent"
+  },
+  {
+    "title": "WILLIAM SHATNER Announces Early 2027 Tour With His Heavy Metal Band - BLABBERMOUTH.NET",
+    "src": "BLABBERMOUTH.NET",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcGJMVlFBMVB3emRTRUR4SGhtdUJHWHpJNmhQMWpvYWFNQTNjSUFqMEZoX3hGVUZRWmtRTXFlYWtaUTFWaC0yLUh5VVN3aU1XMVgtYUo5OUxLNzhpZE5zYlFtUGNTdGp3d0hBMmFvWEFyZXZJT3JPYnd3Q1JOSWFQTGJtcHU4a3l6QU1za3RzOXJzeE83OU1pdFJMdGlyQQ?oc=5",
+    "timestamp": "2026-12-04T18:42:43+00:00",
+    "isoDate": "2026-12-04",
+    "date": "4 Dez",
+    "d": "WILLIAM SHATNER Announces Early 2027 Tour With His Heavy Metal Band BLABBERMOUTH.NET",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "BLABBERMOUTH.NET",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcGJMVlFBMVB3emRTRUR4SGhtdUJHWHpJNmhQMWpvYWFNQTNjSUFqMEZoX3hGVUZRWmtRTXFlYWtaUTFWaC0yLUh5VVN3aU1XMVgtYUo5OUxLNzhpZE5zYlFtUGNTdGp3d0hBMmFvWEFyZXZJT3JPYnd3Q1JOSWFQTGJtcHU4a3l6QU1za3RzOXJzeE83OU1pdFJMdGlyQQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
     "b": "Scandroid",
     "t": "Lost Horizon transmission 03: Orion",
     "g": "electro",
@@ -18583,6 +18917,31 @@
     "star": false,
     "kind": "news",
     "section": "pt"
+  },
+  {
+    "title": "What 12 Other Metal Bands Think About Metallica - Metal Shout",
+    "src": "Metal Shout",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5DeUJlSlF6bkJpYTd4OUFTVkkxVUJPSlZibjlOUWx3TGpKYkw5am93a2x1b2VVZnZ5cFh1X3NjTjV3aEVYZFZfUk50NEF4Q0ljejNjWGhrbzZuM0FvdEhDcXY4TllSUWZaVDhLOTVSa3ptbEZ0TG9J?oc=5",
+    "timestamp": "2026-12-03T12:40:02+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "What 12 Other Metal Bands Think About Metallica Metal Shout",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Shout",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5DeUJlSlF6bkJpYTd4OUFTVkkxVUJPSlZibjlOUWx3TGpKYkw5am93a2x1b2VVZnZ5cFh1X3NjTjV3aEVYZFZfUk50NEF4Q0ljejNjWGhrbzZuM0FvdEhDcXY4TllSUWZaVDhLOTVSa3ptbEZ0TG9J?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
   },
   {
     "title": "Taylor Swift diz que fará tudo o que for preciso para proteger a sua música da IA - CNN Portugal",
