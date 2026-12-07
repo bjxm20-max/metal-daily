@@ -176,10 +176,6 @@
       },
       {
         "name": "Times Union",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbzloMW9FaVBFMEdPZUI1WVNud1NkTGFTT1ltZGt4Y1BoT0piQ3ZqdnozYnpYNnB4bVRidXZuWTdFdTVXSGhLc2UzNklraEFlQnY1Wmh6QXNWRTg0V1VrREVpanJzSFowUXU0ZUNvWUJVRWhnQlhvWW5wSWlHdVFhNFhVSGFCVHJObkJPNDJsdXcxQk9QMnloek9NNlFiekZybjhmLTNWZWQzSlAyNzV2OEwzbllEVGo1RjJ2Xw?oc=5"
-      },
-      {
-        "name": "Times Union",
         "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPT2QzTWRFTzNONG1PWUFSSDFxelk1VEJUTnBWNmFuRzdyTTNTeEMwVWJLZEV0aWd5b0xMQlptS1ZwNnBqRGtSd1RNdFB3N3gxODVUQ3lQNnZtN3ZmU2Y2d3dYUmJEY0hLa3k5WVJBNnBJSG1iMXNhSVVWZVZLRnh3ejBMNk5FOUExbUZFT1pTSlRKbXJOMEZmMXMtT1NfNENIdmlpR0gwT3k4aXAwUGVwbnR3VW9GOFNmbnhOQmtKTWZmZmZNekpWMHRvNVNGLW5zSXYyTTQ4U0NHX1NkTDduWVF6cEdMeDdLbndpb29rZEUzMU1WLUllWUtxcC16RG8xNXRB?oc=5"
       },
       {
@@ -227,26 +223,6 @@
     "section": "news"
   },
   {
-    "b": "Starset",
-    "t": "r e v e l a t 1 0 n s",
-    "g": "heavy",
-    "fmt": "Album",
-    "lbl": "Alterportal",
-    "date": "7 Dez",
-    "isoDate": "2026-12-07",
-    "url": "https://alterportal.net/2026_albums/191010-starset-r-e-v-e-l-a-t-1-0-n-s-2026.html",
-    "d": "Стиль:",
-    "sources": [
-      {
-        "name": "Alterportal",
-        "url": "https://alterportal.net/2026_albums/191010-starset-r-e-v-e-l-a-t-1-0-n-s-2026.html"
-      }
-    ],
-    "alterportal": true,
-    "kind": "release",
-    "section": "alter"
-  },
-  {
     "title": "GTA 6: Rockstar Reportedly Spent up to $16 Million Licensing 800+ Songs - IMDb",
     "src": "IMDb",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45cXhaMHVpZW5OY25YeGVJQmsxSU5KVWdSczZydHd1ZTJLTWs4V1NOX1c1dVpMcTJtRWdTeVNFTXZHdkFKNjFCRTFyTFk3N3hHY21XTDNtcmJoR2xScS1CTHZIRDNjSFE?oc=5",
@@ -274,26 +250,6 @@
     "star": true,
     "kind": "news",
     "section": "buzz"
-  },
-  {
-    "b": "Tabloid Fire",
-    "t": "Crave (feat. Veda & Three Days Grace)",
-    "g": "rock",
-    "fmt": "Single",
-    "lbl": "Alterportal",
-    "date": "7 Dez",
-    "isoDate": "2026-12-07",
-    "url": "https://alterportal.net/alternative/191047-tabloid-fire-crave-feat-veda-amp-three-days-grace-single.html",
-    "d": "Alternative Rock / Post-Grunge / Female Vocal",
-    "sources": [
-      {
-        "name": "Alterportal",
-        "url": "https://alterportal.net/alternative/191047-tabloid-fire-crave-feat-veda-amp-three-days-grace-single.html"
-      }
-    ],
-    "alterportal": true,
-    "kind": "release",
-    "section": "alter"
   },
   {
     "title": "Obey The Brave Announce Their Reunion",
@@ -521,7 +477,7 @@
     "section": "news"
   },
   {
-    "title": "Nuno Bettencourt Names His Top Guitar Player of 2026",
+    "title": "Nuno Bettencourt Names His Favorite Guitar Player of 2026",
     "src": "Loudwire",
     "url": "https://loudwire.com/nuno-bettencourt-favorite-guitarist-2026/",
     "timestamp": "2026-12-07T17:18:24+00:00",
@@ -1078,7 +1034,7 @@
     "title": "CREED Announces 2027 North American Tour With Support From SHINEDOWN",
     "src": "Blabbermouth",
     "url": "https://blabbermouth.net/news/creed-announces-2027-north-american-tour-with-support-from-shinedown",
-    "timestamp": "2026-12-07T15:10:12+00:00",
+    "timestamp": "2026-12-07T18:53:45+00:00",
     "isoDate": "2026-12-07",
     "date": "7 Dez",
     "d": "Grammy Award-winning rock powerhouse CREED has announced its massive 39-city \"Creed: The One Tour\" for summer 2027, featuring multi-platinum chart-toppers SHINEDOWN as direct support across all dates. Promoted by Live Nation, the North American trek launches on Wednesday, June 2 at the KFC Yum! Cent...",
@@ -1192,10 +1148,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -1217,10 +1173,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -1242,10 +1198,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -1292,10 +1248,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -1317,10 +1273,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -1342,10 +1298,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -1367,10 +1323,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -1392,10 +1348,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -1417,10 +1373,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -1442,10 +1398,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -1891,11 +1847,15 @@
       {
         "name": "Consequence",
         "url": "https://consequence.net/2026/12/chicago-styx-summer-2027-us-tour/"
+      },
+      {
+        "name": "Consequence of Sound",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YUUJaR0J2TjY4N3NBTTVRX0hSRFlydHhZS25STHU0XzZxcjlzRG9DNVdjMWRaNmRjM3hzSUxRSzZBMEFTNUp2N2xCdUJocGdoUnRFLXRSZEMtZ0hVQU9XR2RReE5XZ1Y3ME1GajhNNFJvWHM?oc=5"
       }
     ],
     "status": "official",
     "confidence": "confirmed",
-    "sourceCount": 1,
+    "sourceCount": 2,
     "isBreaking": true,
     "isPT": false,
     "isCore": false,
@@ -2266,11 +2226,15 @@
       {
         "name": "Consequence",
         "url": "https://consequence.net/2026/12/knifeplay-2027-north-american-tour-new-song-joy-stream/"
+      },
+      {
+        "name": "Consequence of Sound",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZWNMUHlNMWVoeWJYNkFwWTFMSUZLZjJPOUI0U0poNjVPZEcwZ1RTd3dsaFpTX3ZTLW9SR29pRWU3SnNRS3Z6aW81Z0tUV0VQcHlXWi0xczBrNmFqOS1nS0pqRjlLUFU5dnE1RmdUOUV6bWswWF84R3ZkZEFsdUxKdFh0RGM2eTZOSUVIcHlYUWg?oc=5"
       }
     ],
     "status": "official",
     "confidence": "confirmed",
-    "sourceCount": 1,
+    "sourceCount": 2,
     "isBreaking": true,
     "isPT": false,
     "isCore": false,
@@ -2675,10 +2639,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -2700,10 +2664,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -2750,10 +2714,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -2775,10 +2739,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -2800,10 +2764,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -2825,10 +2789,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -2850,10 +2814,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -2875,10 +2839,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -2900,10 +2864,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -2925,10 +2889,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -3225,10 +3189,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -3250,21 +3214,21 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
   {
-    "title": "José Miguel Sardica é o novo director-geral da Biblioteca Nacional de Portugal - Público",
+    "title": "José Miguel Sardica, um historiador que gosta de biografias, é o novo director da Biblioteca Nacional - Público",
     "src": "Público",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbC1FdkM0cm9LNTF0U3ZSSXBaRUs2a0Y0OGlxWXNrV1NjUm16d0o2QW1YSUgyOW1XdF9EclVEeHM5Z0NacExmOHdxcFVacUdKbTFpSC1CWGNEQUdZSVpWOFQxMVU1NXc0WFZhbXMxV1AtQnh4OWpGZmZyTmpWZTFhcHZJRFR2dkVTLXJnWTVKbFpuSVpNUDl6U242VGtBcFFwdGNtVXltZnBXNm1FOXpQWTM2bGFQRVBId3dxS1VlTEVDMTdkakZrQnp1eGU?oc=5",
-    "timestamp": "2026-12-07T10:42:55+00:00",
+    "timestamp": "2026-12-07T18:23:55+00:00",
     "isoDate": "2026-12-07",
     "date": "7 Dez",
-    "d": "José Miguel Sardica é o novo director-geral da Biblioteca Nacional de Portugal Público",
+    "d": "José Miguel Sardica, um historiador que gosta de biografias, é o novo director da Biblioteca Nacional Público",
     "category": "pt",
     "sources": [
       {
@@ -3275,10 +3239,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": false,
+    "isBreaking": true,
     "isPT": true,
     "isCore": false,
-    "star": false,
+    "star": true,
     "kind": "news",
     "section": "pt"
   },
@@ -3446,6 +3410,1366 @@
     "releaseKey": "pitchfork|love century",
     "kind": "review",
     "section": "rev"
+  },
+  {
+    "b": "Three Days Grace",
+    "t": "Alienation Tour: Live In Nashville",
+    "g": "heavy",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "7 Dez",
+    "isoDate": "2026-12-07",
+    "url": "https://alterportal.net/alternative/191049-three-days-grace-alienation-tour-live-in-nashville-2026.html",
+    "d": "",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/alternative/191049-three-days-grace-alienation-tour-live-in-nashville-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "title": "KERRY KING Says Upcoming Second Solo Album 'The End Of All Gods' Is 'Pretty Special': 'We Got A Slamming Record Here'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/kerry-king-says-upcoming-second-solo-album-the-end-of-all-gods-is-pretty-special-we-got-a-slamming-record-here",
+    "timestamp": "2026-12-07T22:01:21+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "SLAYER co-founding guitarist Kerry King says his solo band's upcoming second studio album, \"The End Of All Gods\", is \"pretty special\" — revealing that he built the record around a stockpile of material written during the COVID-19 pandemic and held back from his 2024 solo debut, \"From Hell I Rise\". S...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/kerry-king-says-upcoming-second-solo-album-the-end-of-all-gods-is-pretty-special-we-got-a-slamming-record-here"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "BROZERZ take their hardcore and grind out of the rehearsal room to the streets of Saint-Denis - IDIOTEQ.com",
+    "src": "IDIOTEQ.com",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XUE5NS1RPRTlxcXFOOHItRmlTaERzSmo5SjBvQjZFT2NmNGVQaXdfTzNtcFV3Nm5vaEcwVXZXVHcwZ0VHZG5haHlDR0hZdGZmNkFwT1Y3N0FGZ21CcVE?oc=5",
+    "timestamp": "2026-12-07T21:47:24+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "BROZERZ take their hardcore and grind out of the rehearsal room to the streets of Saint-Denis IDIOTEQ.com",
+    "category": "core",
+    "sources": [
+      {
+        "name": "IDIOTEQ.com",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XUE5NS1RPRTlxcXFOOHItRmlTaERzSmo5SjBvQjZFT2NmNGVQaXdfTzNtcFV3Nm5vaEcwVXZXVHcwZ0VHZG5haHlDR0hZdGZmNkFwT1Y3N0FGZ21CcVE?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "French hardcore Oi! band Fléau question the glory of war and who gets remembered on \"Immortels\" - IDIOTEQ.com",
+    "src": "IDIOTEQ.com",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRdWN0dDh1YTA3SWNZTUlLaWpFVFRtN1FYU0pLOVJVZ2RrUGhFbmxlQVlwR2VzOHZSMjk1dkxab1NZMm5FQ3YzTmZtRjZRcEtiMzROYXVsNjZlZDY2R2dqcXVBLW5vWVc4MjRJNA?oc=5",
+    "timestamp": "2026-12-07T21:37:49+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "French hardcore Oi! band Fléau question the glory of war and who gets remembered on \"Immortels\" IDIOTEQ.com",
+    "category": "core",
+    "sources": [
+      {
+        "name": "IDIOTEQ.com",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRdWN0dDh1YTA3SWNZTUlLaWpFVFRtN1FYU0pLOVJVZ2RrUGhFbmxlQVlwR2VzOHZSMjk1dkxab1NZMm5FQ3YzTmZtRjZRcEtiMzROYXVsNjZlZDY2R2dqcXVBLW5vWVc4MjRJNA?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "JONATHAN CAIN On Abandoning Plans To Make JOURNEY's Latest Trek His Farewell Tour: 'God Was Telling Me Something Else'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/jonathan-cain-on-abandoning-plans-to-make-journeys-latest-trek-his-farewell-tour-god-was-telling-me-something-else",
+    "timestamp": "2026-12-07T21:32:58+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "JOURNEY keyboardist Jonathan Cain says he has reconsidered his plans to retire from the legendary rock band — crediting packed arena crowds full of younger fans and a reconciliation with longtime bandmate Neal Schon for convincing him to keep going. Speaking with CCM Magazine following the completio...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/jonathan-cain-on-abandoning-plans-to-make-journeys-latest-trek-his-farewell-tour-god-was-telling-me-something-else"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "The 5 Best Heavy Metal Bands Of The '80s, Ranked - Grunge",
+    "src": "Grunge",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WVi1RanVmOW9MeUtKdkVZZEVKZWRjdWhWa3UwQVdsdHRCY2RrV1FSbHhJZGtaN0NPZzBSaF9OT0JJVVdKc29lSklJOWEyYTA3TUZZUUI0WHlabV9qVk5hb3FsN2RGT0tBVXN6NGJvMGJsbDg?oc=5",
+    "timestamp": "2026-12-07T21:07:00+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "The 5 Best Heavy Metal Bands Of The '80s, Ranked Grunge",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Grunge",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WVi1RanVmOW9MeUtKdkVZZEVKZWRjdWhWa3UwQVdsdHRCY2RrV1FSbHhJZGtaN0NPZzBSaF9OT0JJVVdKc29lSklJOWEyYTA3TUZZUUI0WHlabV9qVk5hb3FsN2RGT0tBVXN6NGJvMGJsbDg?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Maresme Hardcore: EXPIRA are building their own scene on the Catalan coast - IDIOTEQ.com",
+    "src": "IDIOTEQ.com",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12MGp3QUZYcDA0S2ZDdTRDOUE3Q2FHbTdfTDFVQnRaUzlHNURvWm5DcHB6eUhsSWUzZEpuTEJNTzhENG9zbTdTWUQtY0Vsbk45QUt2NjNiTktteDRWck5rMzFn?oc=5",
+    "timestamp": "2026-12-07T21:03:39+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Maresme Hardcore: EXPIRA are building their own scene on the Catalan coast IDIOTEQ.com",
+    "category": "core",
+    "sources": [
+      {
+        "name": "IDIOTEQ.com",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12MGp3QUZYcDA0S2ZDdTRDOUE3Q2FHbTdfTDFVQnRaUzlHNURvWm5DcHB6eUhsSWUzZEpuTEJNTzhENG9zbTdTWUQtY0Vsbk45QUt2NjNiTktteDRWck5rMzFn?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "VOTE: More Anticipated Feb. 2027 Album - Ayron Jones vs. Slash",
+    "src": "Loudwire",
+    "url": "https://loudwire.com/most-anticipated-feb-2027-album-ayron-jones-excuse-me-vs-slashs-flying-blind/",
+    "timestamp": "2026-12-07T20:56:53+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Two modern rock greats in Ayron Jones and Slash will be releasing new albums in February. Which are you anticipating more? Continue reading…",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://loudwire.com/most-anticipated-feb-2027-album-ayron-jones-excuse-me-vs-slashs-flying-blind/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Former PRIMUS Drummer TIM 'HERB' ALEXANDER Reflects On 1996 Split From Band, Heart Health And Stepping Away From Touring",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/former-primus-drummer-tim-herb-alexander-reflects-on-1996-split-from-band-heart-health-and-stepping-away-from-touring",
+    "timestamp": "2026-12-07T20:54:43+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Former PRIMUS and A PERFECT CIRCLE drummer Tim \"Herb\" Alexander has reflected on his 1996 split from PRIMUS, his ongoing focus on his heart health, and his decision to step away from touring to focus on coaching drummers through his educational platform Stick Academy. Appearing on The Drum Social Po...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/former-primus-drummer-tim-herb-alexander-reflects-on-1996-split-from-band-heart-health-and-stepping-away-from-touring"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "JORN LANDE Warns A.I. Threatens To 'Water Out' Human Craftsmanship In Music, Predicts Counter-Demand For Raw, Soulful Recordings",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/jorn-lande-warns-a-i-threatens-to-water-out-human-craftsmanship-in-music-predicts-counter-demand-for-raw-soulful-recordings",
+    "timestamp": "2026-12-07T20:23:56+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Norwegian heavy rock and metal vocalist Jorn Lande has weighed in on the rapid rise of artificial intelligence in the music industry, warning that A.I. threatens to dilute genuine human craftsmanship while expressing hope that listeners will continue to seek out raw, soulful, human-made recordings a...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/jorn-lande-warns-a-i-threatens-to-water-out-human-craftsmanship-in-music-predicts-counter-demand-for-raw-soulful-recordings"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "CRAIG LOCICERO Says FORBIDDEN Is Already Gearing Up To Write Next Studio Album, Addresses CHRIS KONTOS's 'Surprise' Exit",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/craig-locicero-says-forbidden-is-already-gearing-up-to-write-next-studio-album-addresses-chris-kontoss-surprise-exit",
+    "timestamp": "2026-12-07T19:53:25+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "FORBIDDEN founding guitarist Craig Locicero says the Bay Area thrash veterans are already gearing up to begin writing their next studio album — and confirmed that former drummer Chris Kontos's recent departure from the band came as a surprise to his bandmates. Speaking with Robb Chavez of Robbs Meta...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/craig-locicero-says-forbidden-is-already-gearing-up-to-write-next-studio-album-addresses-chris-kontoss-surprise-exit"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Acid Bath Announce Detroit, MI Show With King Woman, Rickshaw Billie’s Burger Patrol & Temple Of Void",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/07/news/acid-bath-announce-detroit-mi-show-with-king-woman-rickshaw-billies-burger-patrol-temple-of-void/",
+    "timestamp": "2026-12-07T19:33:08+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Taking place in early April. The post Acid Bath Announce Detroit, MI Show With King Woman, Rickshaw Billie’s Burger Patrol & Temple Of Void appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/07/news/acid-bath-announce-detroit-mi-show-with-king-woman-rickshaw-billies-burger-patrol-temple-of-void/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Second All-Star Tribute Show For Mark Lanegan Announced",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/07/news/second-all-star-tribute-show-for-mark-lanegan-announced/",
+    "timestamp": "2026-12-07T19:21:57+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Members of Guns N' Roses, Queens Of The Stone Age, Dinosaur Jr., Depeche Mode and more will take part. The post Second All-Star Tribute Show For Mark Lanegan Announced appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/07/news/second-all-star-tribute-show-for-mark-lanegan-announced/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "THE DEVIL WEARS PRADA's MIKE HRANICA Opens Up About Managing Anxiety With Therapy-Built Mental 'Tools' And Avoiding Burnout On Tour",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/the-devil-wears-pradas-mike-hranica-opens-up-about-managing-anxiety-with-therapy-built-mental-tools-and-avoiding-burnout-on-tour",
+    "timestamp": "2026-12-07T19:21:41+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "THE DEVIL WEARS PRADA vocalist Mike Hranica has opened up about using music as an emotional outlet, relying on therapy-built mental \"tools\" to manage anxiety, and setting firm boundaries to protect his physical and mental energy on tour. Speaking with Weezy of The Moshville Times for Men's Health Aw...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/the-devil-wears-pradas-mike-hranica-opens-up-about-managing-anxiety-with-therapy-built-mental-tools-and-avoiding-burnout-on-tour"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Watch: Frozen Soul Joined By Machine Head's Rob Flynn at Recent San Francisco Show",
+    "src": "Metal Injection",
+    "url": "https://metalinjection.net/news/frozen-soul-rob-flynn-machine-head",
+    "timestamp": "2026-12-07T19:16:47+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Their tour continues tonight in British Columbia. The post Watch: Frozen Soul Joined By Machine Head's Rob Flynn at Recent San Francisco Show appeared first on Metal Injection .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://metalinjection.net/news/frozen-soul-rob-flynn-machine-head"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Watch: The Gothenburg Symphony Orchestra Paid Tribute To At The Gates, In Flames & Dark Tranquillity Last Weekend",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/07/news/watch-the-gothenburg-symphony-orchestra-paid-tribute-to-at-the-gates-in-flames-dark-tranquillity-last-weekend/",
+    "timestamp": "2026-12-07T19:10:50+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Symphonic melodeath got a whole new spin. The post Watch: The Gothenburg Symphony Orchestra Paid Tribute To At The Gates, In Flames & Dark Tranquillity Last Weekend appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/07/news/watch-the-gothenburg-symphony-orchestra-paid-tribute-to-at-the-gates-in-flames-dark-tranquillity-last-weekend/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "'Unlike Anything Else' - William Shatner Names Best Rock Album",
+    "src": "Loudwire",
+    "url": "https://loudwire.com/william-shatner-greatest-rock-album/",
+    "timestamp": "2026-12-07T18:56:36+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "William Shatner named The Who's 'Who's Next' as the greatest rock album ever and complimented Pete Townshend's guitar playing. Continue reading…",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://loudwire.com/william-shatner-greatest-rock-album/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "'Unlike Anything Else' - William Shatner Names the Greatest Rock Album Ever - Loudwire",
+    "src": "Loudwire",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1ZEVENlNRRFAwUURWQ0hacDVtbHJjbk1QUXdsQUNvTzEtNHR2cXZ0YjFMbXVQcmxoQ0tialJwRGxWNk5OWFJ1NEhYRERqZ01GTkNTbzh5eWgzeXRCem1MNEdxc2dwWDFu?oc=5",
+    "timestamp": "2026-12-07T18:56:36+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "'Unlike Anything Else' - William Shatner Names the Greatest Rock Album Ever Loudwire",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1ZEVENlNRRFAwUURWQ0hacDVtbHJjbk1QUXdsQUNvTzEtNHR2cXZ0YjFMbXVQcmxoQ0tialJwRGxWNk5OWFJ1NEhYRERqZ01GTkNTbzh5eWgzeXRCem1MNEdxc2dwWDFu?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Which local metal, country, and red-dirt bands are rocking Oklahoma this week? - News On 6",
+    "src": "News On 6",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTTVPLXJkWGlsU0lpcXhTYlFJcjN3UnA4Mk1aQlAyM2RzZElCV3pRLVFFYWljVjF6dm1ra1VVZVJRRWo5cmt6TmdJZFNBbGFJeDdJdE1pNl9nREVZQjdQTUlkamVieXpkNUk2SHhTQTZZYjNFR003M0FQeElwdHB6LQ?oc=5",
+    "timestamp": "2026-12-07T18:52:33+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Which local metal, country, and red-dirt bands are rocking Oklahoma this week? News On 6",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "News On 6",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTTVPLXJkWGlsU0lpcXhTYlFJcjN3UnA4Mk1aQlAyM2RzZElCV3pRLVFFYWljVjF6dm1ra1VVZVJRRWo5cmt6TmdJZFNBbGFJeDdJdE1pNl9nREVZQjdQTUlkamVieXpkNUk2SHhTQTZZYjNFR003M0FQeElwdHB6LQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "JAY JAY FRENCH On Why TWISTED SISTER's 'We're Not Gonna Take It' Resonates Around The Globe: 'It's A One-Size-Fits-All Song'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/jay-jay-french-on-why-twisted-sisters-were-not-gonna-take-it-resonates-around-the-globe-its-a-one-size-fits-all-song",
+    "timestamp": "2026-12-07T18:49:35+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "TWISTED SISTER founding guitarist Jay Jay French has reflected on the label-executive revelation that paved the way for the band's 1984 MTV explosion, and explained why \"We're Not Gonna Take It\" and \"I Wanna Rock\" remain the most commercially licensed heavy metal songs in history. Speaking on Beyond...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/jay-jay-french-on-why-twisted-sisters-were-not-gonna-take-it-resonates-around-the-globe-its-a-one-size-fits-all-song"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Will Ferrell Got Pierce the Veil's Vic Fuentes to Play His Holiday Party",
+    "src": "Metal Injection",
+    "url": "https://metalinjection.net/news/will-ferrell-got-pierce-the-veil-to-play-his-holiday-party",
+    "timestamp": "2026-12-07T18:48:36+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Metalcore is really picking up traction, huh? The post Will Ferrell Got Pierce the Veil's Vic Fuentes to Play His Holiday Party appeared first on Metal Injection .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://metalinjection.net/news/will-ferrell-got-pierce-the-veil-to-play-his-holiday-party"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Nine Inch Nails Release Three Pro-Shot Videos From Nine Inch Noize Coachella Performance",
+    "src": "Metal Injection",
+    "url": "https://metalinjection.net/news/nine-inch-noize-coachella-official-footage",
+    "timestamp": "2026-12-07T18:24:21+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Easily that festival's best performance. The post Nine Inch Nails Release Three Pro-Shot Videos From Nine Inch Noize Coachella Performance appeared first on Metal Injection .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://metalinjection.net/news/nine-inch-noize-coachella-official-footage"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "The Metal Injection Store Now Has 700+ Band Shirts, Hoodies And Longsleeves",
+    "src": "Metal Injection",
+    "url": "https://metalinjection.net/exclusive-2/the-metal-injection-store-now-has-700-band-shirts-hoodies-and-longsleeves",
+    "timestamp": "2026-12-07T17:21:28+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Stock up before it's too cold. The post The Metal Injection Store Now Has 700+ Band Shirts, Hoodies And Longsleeves appeared first on Metal Injection .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://metalinjection.net/exclusive-2/the-metal-injection-store-now-has-700-band-shirts-hoodies-and-longsleeves"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Ranked: The 26 Greatest ’80s Rock Bands, From Great to Godlike - Metal Shout",
+    "src": "Metal Shout",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93UVJrd2U1Yi1vWDFzdVJiNl95dm01UGlLTWk2TUllMWhFSFFQdF9Cd0dSd1JzdTZfQ3R6TnhNX09zdW5kQVBaM05lRFgwQmR0U0VBRUdNTWc3QS1YV0E?oc=5",
+    "timestamp": "2026-12-07T16:35:04+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Ranked: The 26 Greatest ’80s Rock Bands, From Great to Godlike Metal Shout",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Shout",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93UVJrd2U1Yi1vWDFzdVJiNl95dm01UGlLTWk2TUllMWhFSFFQdF9Cd0dSd1JzdTZfQ3R6TnhNX09zdW5kQVBaM05lRFgwQmR0U0VBRUdNTWc3QS1YV0E?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Limp Bizkit to headline Ozzfest as festival returns to UK after 17 years - Welwyn Hatfield Times",
+    "src": "Welwyn Hatfield Times",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaVBzM0paWXJrQ29zT1dkWHR1QVJ4am04MzBpbndYdzcxMlM4bEc3SnY2c1RWN3lJNHVycnRRSVJ1X1NDNy05V0dHNWxCdjg2ZVU5OGVhXzR4Nmc3ZTNYRVBZWkEwU0xMNjFDQVhoek12UUpOYkx5c1NDUDZ5T0tQYVc2UzNNTnFEeXZWT1VwLWNveVJaOHJHNzl0bU1wZlRTZ3lDa09LS0NCTVdJUTVSTF92ZkxyUQ?oc=5",
+    "timestamp": "2026-12-07T15:01:58+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Limp Bizkit to headline Ozzfest as festival returns to UK after 17 years Welwyn Hatfield Times",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Welwyn Hatfield Times",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaVBzM0paWXJrQ29zT1dkWHR1QVJ4am04MzBpbndYdzcxMlM4bEc3SnY2c1RWN3lJNHVycnRRSVJ1X1NDNy05V0dHNWxCdjg2ZVU5OGVhXzR4Nmc3ZTNYRVBZWkEwU0xMNjFDQVhoek12UUpOYkx5c1NDUDZ5T0tQYVc2UzNNTnFEeXZWT1VwLWNveVJaOHJHNzl0bU1wZlRTZ3lDa09LS0NCTVdJUTVSTF92ZkxyUQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Trump Administration Reportedly Planning To Use TikTok Settlement Money To Pay For Triumphal Arch & Fu... - mxdwn Music",
+    "src": "mxdwn Music",
+    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMVI0Wm1tdGJ3ZnBxczZ6T2M1NlNjZDkyU1UzWlVRSTlDaHhmX0F6UDVZRWduRDlLWGROR05aTlVFX0ZLRXNxeGFkdnNLYmVZMEk2VlJxLXloSEJyckM1akgtVm01VHVJUjlscGxSamZVajJ1TWdoU3dqTW1IYlRoOWdGOGtLQnpQdDFBNlVKOXh3TldIY2NkOWtsYmtha2lJXzdHZURuQUhTNjlUWm1Ld1YwYjZPNXRZcFVUX0lYTHBDVVhZWlBKcUZfTVFKWndtb0ZNQnkxUkN6c1dxcTNKdk5jcUpUeTRzamo1RU1sT3FlUV9BUWd3bTJYTDbSAYICQVVfeXFMT29WNlVZWDV0X05GZGRKR19rd1RPTk0yTGpvVWhJTF9FVk1SZS1TVFFZby1wV1JvWE5UNF9PMEJ0MTYyMl92ZGNfYlFvVVdOUENPR1VqUVdKdlVJR090RWJtdm1TWElOM01WV1gydEZIS2tPVzNIR2h3ZW1Ea3NhV3locFNtYTdKVDE1N0QydmlyNnpoZ2ZuXzEwMW4xN0hndy0tQUJuX2ZjTVpMYjBQbGNxbzE5dl8zdUtYWnBjNmtuVFlXNHZtVTZzSVVvdFFmUUdyMXItR0RBN2NIQ2tqZS1OZW5wQ2NSZ0JVeWFGQmdHdTRJeHVOTW01YnBLTGZDb2N3?oc=5",
+    "timestamp": "2026-12-07T22:05:50+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Trump Administration Reportedly Planning To Use TikTok Settlement Money To Pay For Triumphal Arch & Fu... mxdwn Music",
+    "category": "general",
+    "sources": [
+      {
+        "name": "mxdwn Music",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMVI0Wm1tdGJ3ZnBxczZ6T2M1NlNjZDkyU1UzWlVRSTlDaHhmX0F6UDVZRWduRDlLWGROR05aTlVFX0ZLRXNxeGFkdnNLYmVZMEk2VlJxLXloSEJyckM1akgtVm01VHVJUjlscGxSamZVajJ1TWdoU3dqTW1IYlRoOWdGOGtLQnpQdDFBNlVKOXh3TldIY2NkOWtsYmtha2lJXzdHZURuQUhTNjlUWm1Ld1YwYjZPNXRZcFVUX0lYTHBDVVhZWlBKcUZfTVFKWndtb0ZNQnkxUkN6c1dxcTNKdk5jcUpUeTRzamo1RU1sT3FlUV9BUWd3bTJYTDbSAYICQVVfeXFMT29WNlVZWDV0X05GZGRKR19rd1RPTk0yTGpvVWhJTF9FVk1SZS1TVFFZby1wV1JvWE5UNF9PMEJ0MTYyMl92ZGNfYlFvVVdOUENPR1VqUVdKdlVJR090RWJtdm1TWElOM01WV1gydEZIS2tPVzNIR2h3ZW1Ea3NhV3locFNtYTdKVDE1N0QydmlyNnpoZ2ZuXzEwMW4xN0hndy0tQUJuX2ZjTVpMYjBQbGNxbzE5dl8zdUtYWnBjNmtuVFlXNHZtVTZzSVVvdFFmUUdyMXItR0RBN2NIQ2tqZS1OZW5wQ2NSZ0JVeWFGQmdHdTRJeHVOTW01YnBLTGZDb2N3?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "The White Lotus’s Final Season Might Feature an “All-Stars” Cast",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/the-white-lotus-final-season-all-stars/",
+    "timestamp": "2026-12-07T22:02:02+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Mike White could potentially end the series with a very special Season 6, according to HBO's Casey Bloys. The White Lotus’s Final Season Might Feature an “All-Stars” Cast Liz Shannon Miller",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/the-white-lotus-final-season-all-stars/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Music Hall Of Williamsburg Bids Farewell With TV On The Radio",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2530072/music-hall-of-williamsburg-bids-farewell-with-tv-on-the-radio/news/",
+    "timestamp": "2026-12-07T21:42:38+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "The post Music Hall Of Williamsburg Bids Farewell With TV On The Radio appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2530072/music-hall-of-williamsburg-bids-farewell-with-tv-on-the-radio/news/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Third Eye Blind and 311 announce 2027 tour with July 7 stop at Blossom Music Center - Cleveland.com",
+    "src": "Cleveland.com",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOY1VhbmdZNUt5TmFYOFIxZjZTUWVoU3N3TnNTZEx3cjFMdFo5cnF0d3d5TlR2a0pIVVJRTE01WXF4d0JkcWlPSTMwZ21ZM1ZILXEyQVF5ZEVQVVZVdVhyaWRoVk1QOWdIYlFvT2dGcGFFbmtENXFiOUozTjJ3ZktqWXBiVFhMbThuMHp2WUxPWG5RaUUya0lMdHQxbzh0bzVFOUtqMDVyR0RpcWpwS2R6dnhULVVfWFMwUTRwaDR4NTRWRzFYX3BRRFYyQ2c4UWZPd2c?oc=5",
+    "timestamp": "2026-12-07T21:38:00+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Third Eye Blind and 311 announce 2027 tour with July 7 stop at Blossom Music Center Cleveland.com",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Cleveland.com",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOY1VhbmdZNUt5TmFYOFIxZjZTUWVoU3N3TnNTZEx3cjFMdFo5cnF0d3d5TlR2a0pIVVJRTE01WXF4d0JkcWlPSTMwZ21ZM1ZILXEyQVF5ZEVQVVZVdVhyaWRoVk1QOWdIYlFvT2dGcGFFbmtENXFiOUozTjJ3ZktqWXBiVFhMbThuMHp2WUxPWG5RaUUya0lMdHQxbzh0bzVFOUtqMDVyR0RpcWpwS2R6dnhULVVfWFMwUTRwaDR4NTRWRzFYX3BRRFYyQ2c4UWZPd2c?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "James T. Russell, Pioneer Behind Compact Disc Technology, Dead at 95",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/james-t-russell-compact-disc-pioneer-dead-95/",
+    "timestamp": "2026-12-07T21:29:22+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Russell developed key optical recording and error-correction technology decades before Sony and Philips introduced the modern CD. James T. Russell, Pioneer Behind Compact Disc Technology, Dead at 95 Alex Krinsky",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/james-t-russell-compact-disc-pioneer-dead-95/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Jack White Announces Spring 2027 North American Tour Dates - mxdwn Music",
+    "src": "mxdwn Music",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT0Vqb0EtdFlhVUJwdDNTQTA2TGYyZlhSTlFMM0NWSnFHS3R3S3BqSFRMZGtwM2VzUG11dkFuN05kNF9JUkFFS1F2VW13bmhzSENTOUtPZ0lWRTl5V3BiT3JocTBSdWRUWlZIR1c5TkpkUlhxNUR1VEtuMTRnV0ZaaTYxVi1HdHZoTENNWWUxSEVWZ2o2Qm1KeGJlTTE5bmZj0gGmAUFVX3lxTE51MVFKaEZHQmtTUmo0VGlzZTI1bDBmSzZmcnlDNXZSbjVKVkZrUHQzeU1Yc0lPUjllZjNaVjRXN2U5S2h6ZEtsQUtqR21KSDJLOXhHWlBxLTZWYlJSd2FYUVZVNXlwLTJWSi00NE1ncUZKbVZjQklhc1M1WHVhblB1Q0EzV1hkS2tFRXFCQmk4TmJSQjJnUDRMNEI0VlprVGs0bm5kX1E?oc=5",
+    "timestamp": "2026-12-07T21:03:11+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Jack White Announces Spring 2027 North American Tour Dates mxdwn Music",
+    "category": "general",
+    "sources": [
+      {
+        "name": "mxdwn Music",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT0Vqb0EtdFlhVUJwdDNTQTA2TGYyZlhSTlFMM0NWSnFHS3R3S3BqSFRMZGtwM2VzUG11dkFuN05kNF9JUkFFS1F2VW13bmhzSENTOUtPZ0lWRTl5V3BiT3JocTBSdWRUWlZIR1c5TkpkUlhxNUR1VEtuMTRnV0ZaaTYxVi1HdHZoTENNWWUxSEVWZ2o2Qm1KeGJlTTE5bmZj0gGmAUFVX3lxTE51MVFKaEZHQmtTUmo0VGlzZTI1bDBmSzZmcnlDNXZSbjVKVkZrUHQzeU1Yc0lPUjllZjNaVjRXN2U5S2h6ZEtsQUtqR21KSDJLOXhHWlBxLTZWYlJSd2FYUVZVNXlwLTJWSi00NE1ncUZKbVZjQklhc1M1WHVhblB1Q0EzV1hkS2tFRXFCQmk4TmJSQjJnUDRMNEI0VlprVGs0bm5kX1E?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Third Eye Blind, 311 to bring Summer Gods Tour to the Hollywood Bowl - Los Angeles Daily News",
+    "src": "Los Angeles Daily News",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcVBUWUUxRmxXRmhTZVU5aXFTZ1NtUUlrOU50VnVVSld0eWhxaEFZdmRSRXVJSlltZVhVcGg0YVVjUUJPcWZGWU9aUnNtQW85XzBLUmdCMHJ4RWlIcWE4MDh0RGpzMU44SFVoa2lLYkV3eDk3NzhvLWV2R0pZeDlNRDZkM1VQMFEzZjBlUzEwWE9DUGdnR1AzbjNjY05nYjM1MHBuemZLQVg?oc=5",
+    "timestamp": "2026-12-07T20:46:16+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Third Eye Blind, 311 to bring Summer Gods Tour to the Hollywood Bowl Los Angeles Daily News",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Los Angeles Daily News",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcVBUWUUxRmxXRmhTZVU5aXFTZ1NtUUlrOU50VnVVSld0eWhxaEFZdmRSRXVJSlltZVhVcGg0YVVjUUJPcWZGWU9aUnNtQW85XzBLUmdCMHJ4RWlIcWE4MDh0RGpzMU44SFVoa2lLYkV3eDk3NzhvLWV2R0pZeDlNRDZkM1VQMFEzZjBlUzEwWE9DUGdnR1AzbjNjY05nYjM1MHBuemZLQVg?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "MOD SUN Lives by a Tattoo: “Five Minutes From Now Could Be Your Best Moment”: Podcast",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/mod-sun-lives-by-a-tattoo-five-minutes-from-now-could-be-your-best-moment-podcast/",
+    "timestamp": "2026-12-07T20:43:19+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "The singer-songwriter explains how he doesn't fight his hardest feelings — he gives them a hug. MOD SUN Lives by a Tattoo: “Five Minutes From Now Could Be Your Best Moment”: Podcast Ben Kaye",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/mod-sun-lives-by-a-tattoo-five-minutes-from-now-could-be-your-best-moment-podcast/"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "medium",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Queen’s Brian May: Smartphones Take Joy Away from Playing Guitar Live",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/queen-brian-may-smartphones-take-joy-away-playing-guitar-live/",
+    "timestamp": "2026-12-07T20:31:54+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "The guitar legend says smartphones have added pressure for artists to perform perfectly during concerts. Queen’s Brian May: Smartphones Take Joy Away from Playing Guitar Live Spencer Kaufman",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/queen-brian-may-smartphones-take-joy-away-playing-guitar-live/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Don Toliver and TikTok Celebrate the Release of His New Album ‘Nitrous’ with An Exclusive In-App Fan Experience - Digital Music News",
+    "src": "Digital Music News",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSEhJeE1zTnVhR21NQ2E5a09Qb19LMVlsMTBPSmRyeUtzeUxrb0o1MFJSUjI4cDZuVE1ieHNDNUN1WmhaWmhaU3dsWmZ1TDlMeHZmSGpRMG1xNFZPYUlXQ2Y3VFEtNk9SRm5hMGpFaHg4dDVRd2VSTlYyVkc0VWpnbEY0MlNEdw?oc=5",
+    "timestamp": "2026-12-07T20:30:27+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Don Toliver and TikTok Celebrate the Release of His New Album ‘Nitrous’ with An Exclusive In-App Fan Experience Digital Music News",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Digital Music News",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSEhJeE1zTnVhR21NQ2E5a09Qb19LMVlsMTBPSmRyeUtzeUxrb0o1MFJSUjI4cDZuVE1ieHNDNUN1WmhaWmhaU3dsWmZ1TDlMeHZmSGpRMG1xNFZPYUlXQ2Y3VFEtNk9SRm5hMGpFaHg4dDVRd2VSTlYyVkc0VWpnbEY0MlNEdw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "underscores Announces 2027 North American Tour, Including Rescheduled Charli xcx Dates",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/underscores-2027-north-american-tour-charli-xcx-rescheduled-dates/",
+    "timestamp": "2026-12-07T20:24:29+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "The run follows underscores’ first Grammy nomination, a breakout year for U, and a new wave of attention after “Do It” landed in Grand Theft Auto VI. underscores Announces 2027 North American Tour, Including Rescheduled Charli xcx Dates Alex Krinsky",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/underscores-2027-north-american-tour-charli-xcx-rescheduled-dates/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "James Blake-Affiliated Music Platform Vault Shuts Down",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2529997/james-blake-affiliated-music-platform-vault-shuts-down/news/",
+    "timestamp": "2026-12-07T20:15:11+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "The post James Blake-Affiliated Music Platform Vault Shuts Down appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2529997/james-blake-affiliated-music-platform-vault-shuts-down/news/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "mxdwn Interview: DrangonForce’s Herman Li Discusses New Self-Titled Album, Representing a New Chapter - mxdwn Music",
+    "src": "mxdwn Music",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcVJqMTQxcDRFY1duX25ORkhrdnFNdVhPdy1UcmgzTF9OV0NEMFlrNmRqOUc2NzQ0VlhPS1JtY2VXV21oeVo1aHQ4ZUt4Tl9VaFllS19vckdhTjBLWTFFSWozdHpYYXJFT2txakV2cm10TmU3UzR1Y3U1bnU4UlVWZ21yNTlWVTBMbHlrWklRc19yeEI3X09Yend1bWY5MXFscmFVbW5BSHQybjFjdndPeUJXZThfZ2N5ZTR3bnY1N09ja3JycDJoNUFKY2lVNFdzWWxLZWlMcGVEZ9IB3wFBVV95cUxOOHVtM3h0OE5wQXhWbVk1M3ZQeWZ2R2FiWlNJRHA5Wm83LVp0Z3RhR0F2WlU2bmNEWnFNVklwbk9Qd0ctV1k2eTJncFNKLTMtVXpCYk1Sd3BRajh1MFJZVW1fdnl5YktUSDhBRFlCeW1XeGxnbV9zcXY3RDZ1TWNjbktWQUZkSWdEa2NuWTJqNjhVa0E2alpCRENXaDFNM1VyQ0FHXzlsSWNPWHRDajdYaTlUYlZIenVfUkdOU1NXS3oxSEctcWxQMnZneDBncmx1RnQwMUZ2Y0tyZzRqM2FR?oc=5",
+    "timestamp": "2026-12-07T20:00:01+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "mxdwn Interview: DrangonForce’s Herman Li Discusses New Self-Titled Album, Representing a New Chapter mxdwn Music",
+    "category": "general",
+    "sources": [
+      {
+        "name": "mxdwn Music",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcVJqMTQxcDRFY1duX25ORkhrdnFNdVhPdy1UcmgzTF9OV0NEMFlrNmRqOUc2NzQ0VlhPS1JtY2VXV21oeVo1aHQ4ZUt4Tl9VaFllS19vckdhTjBLWTFFSWozdHpYYXJFT2txakV2cm10TmU3UzR1Y3U1bnU4UlVWZ21yNTlWVTBMbHlrWklRc19yeEI3X09Yend1bWY5MXFscmFVbW5BSHQybjFjdndPeUJXZThfZ2N5ZTR3bnY1N09ja3JycDJoNUFKY2lVNFdzWWxLZWlMcGVEZ9IB3wFBVV95cUxOOHVtM3h0OE5wQXhWbVk1M3ZQeWZ2R2FiWlNJRHA5Wm83LVp0Z3RhR0F2WlU2bmNEWnFNVklwbk9Qd0ctV1k2eTJncFNKLTMtVXpCYk1Sd3BRajh1MFJZVW1fdnl5YktUSDhBRFlCeW1XeGxnbV9zcXY3RDZ1TWNjbktWQUZkSWdEa2NuWTJqNjhVa0E2alpCRENXaDFNM1VyQ0FHXzlsSWNPWHRDajdYaTlUYlZIenVfUkdOU1NXS3oxSEctcWxQMnZneDBncmx1RnQwMUZ2Y0tyZzRqM2FR?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "DJ Haram, Cleo Reed, More Sign Letter Denouncing Pioneer Works for Hosting Palantir Party",
+    "src": "Pitchfork",
+    "url": "https://pitchfork.com/story/dj-haram-cleo-reed-kelly-moran-and-more-sign-open-letter-in-wake-of-pioneer-works-palantir-party/",
+    "timestamp": "2026-12-07T19:56:20+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Pitchfork",
+        "url": "https://pitchfork.com/story/dj-haram-cleo-reed-kelly-moran-and-more-sign-open-letter-in-wake-of-pioneer-works-palantir-party/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Limp Bizkit Bring Out Father Of Fan Who Died At Their Big Day Out Set 25 Years Ago",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2529920/limp-bizkit-bring-out-father-of-fan-who-died-at-their-big-day-out-set-25-years-ago/news/",
+    "timestamp": "2026-12-07T19:46:57+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "The post Limp Bizkit Bring Out Father Of Fan Who Died At Their Big Day Out Set 25 Years Ago appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2529920/limp-bizkit-bring-out-father-of-fan-who-died-at-their-big-day-out-set-25-years-ago/news/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Underscores Reboots Canceled Shows for 2027",
+    "src": "Pitchfork",
+    "url": "https://pitchfork.com/story/underscores-reboots-canceled-shows-for-2027/",
+    "timestamp": "2026-12-07T19:29:16+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Pitchfork",
+        "url": "https://pitchfork.com/story/underscores-reboots-canceled-shows-for-2027/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Mark Lanegan Tribute Concerts in Seattle to Feature Josh Homme, Dave Gahan, Greg Dulli & More",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/mark-lanegan-seattle-tribute-concerts-josh-homme-dave-gahan/",
+    "timestamp": "2026-12-07T19:10:15+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "The Paramount Theatre shows will feature Soulsavers as the house band, with a rotating cast of Lanegan’s friends and collaborators. Mark Lanegan Tribute Concerts in Seattle to Feature Josh Homme, Dave Gahan, Greg Dulli & More Alex Krinsky",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/mark-lanegan-seattle-tribute-concerts-josh-homme-dave-gahan/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Third Eye Blind to mark 30th anniversary of debut on tour with 311 - San Francisco Chronicle",
+    "src": "San Francisco Chronicle",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUXRCb2h3eS1IVTV2TEtkX19YSnVoN0RuaW9NYjFMV3BpS0xwY01QaHV0VWNQamxPeVJKd0VTbjFrVWVPSUZhRWREVXRud1AtbkloTEd2UlVJV1lBaGRIZnZKYmw5Tm5rTG54WjdUQlRLVXhVc2ZjUFNEdHd4Yl82eU92NWRpY0JHTm1TWEZyUFVHRUE?oc=5",
+    "timestamp": "2026-12-07T19:02:00+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Third Eye Blind to mark 30th anniversary of debut on tour with 311 San Francisco Chronicle",
+    "category": "general",
+    "sources": [
+      {
+        "name": "San Francisco Chronicle",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUXRCb2h3eS1IVTV2TEtkX19YSnVoN0RuaW9NYjFMV3BpS0xwY01QaHV0VWNQamxPeVJKd0VTbjFrVWVPSUZhRWREVXRud1AtbkloTEd2UlVJV1lBaGRIZnZKYmw5Tm5rTG54WjdUQlRLVXhVc2ZjUFNEdHd4Yl82eU92NWRpY0JHTm1TWEZyUFVHRUE?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Third Eye Blind, 311 bring Summer Gods tour to Blossom Music Center in 2027 - Cleveland 19 News",
+    "src": "Cleveland 19 News",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWnE3UEYtWHpEUl80dFBCRUdkZUpjU2swVTkwbjJPbTJCa29iSmZTVlUybzQwNklOZ2R6YlViRG84SHNDRDRYMWJsUHoxR2FHMnZHR0dOTXVTZkZjOVA0S093ajlpcEtIVjlvODhJQllrblUyM0RZbm84VkVuQzlpSU1Jbi1JRmV3Y0FqTFRpV0pUcXRyb25Id29FQmlualZsQU9XQ3M1Q1JKdEpf?oc=5",
+    "timestamp": "2026-12-07T18:04:05+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Third Eye Blind, 311 bring Summer Gods tour to Blossom Music Center in 2027 Cleveland 19 News",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Cleveland 19 News",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWnE3UEYtWHpEUl80dFBCRUdkZUpjU2swVTkwbjJPbTJCa29iSmZTVlUybzQwNklOZ2R6YlViRG84SHNDRDRYMWJsUHoxR2FHMnZHR0dOTXVTZkZjOVA0S093ajlpcEtIVjlvODhJQllrblUyM0RZbm84VkVuQzlpSU1Jbi1JRmV3Y0FqTFRpV0pUcXRyb25Id29FQmlualZsQU9XQ3M1Q1JKdEpf?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Joyer Announce New EP 400 Miles: Hear “On And On”",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2529818/joyer-announce-new-ep-400-miles-hear-on-and-on/music/",
+    "timestamp": "2026-12-07T18:00:02+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "The post Joyer Announce New EP <em>400 Miles</em>: Hear “On And On” appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2529818/joyer-announce-new-ep-400-miles-hear-on-and-on/music/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Crowded House Announce New Album Far Beyond, Map Out 2027 Tour - Consequence of Sound",
+    "src": "Consequence of Sound",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUIzTzZ3NnJrWEkzTDhNNVBqbnN5bWplVGV2UTdTZzlMYmg3bUIxbHdaQ19RejNVVlR3R0J4eWhlTU1vMkkzUWRTd2F2UHFUWDJ6TlFWVXpUU3A0VGRJTG1IOGFWNGJWVUE1VlVraXFXSll6d1dOMUltTU9udnFKZzRwSQ?oc=5",
+    "timestamp": "2026-12-07T16:53:54+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Crowded House Announce New Album Far Beyond, Map Out 2027 Tour Consequence of Sound",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence of Sound",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUIzTzZ3NnJrWEkzTDhNNVBqbnN5bWplVGV2UTdTZzlMYmg3bUIxbHdaQ19RejNVVlR3R0J4eWhlTU1vMkkzUWRTd2F2UHFUWDJ6TlFWVXpUU3A0VGRJTG1IOGFWNGJWVUE1VlVraXFXSll6d1dOMUltTU9udnFKZzRwSQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "311 and Third Eye Blind Announce Co-Headlining Summer 2027 US Tour - Consequence of Sound",
+    "src": "Consequence of Sound",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12YmI1dDVTY0twMUppbXFlREIxV1h0YjVxS295bzczWTYtQ0xVMi05dGVXZ2J2ZmZVZ1VRVnZtNGkyUmFSTnZVa2RSdlkxeVpzNF96RUFRREFXc182Q3pUc01INFUxTGd3M1I4SmdsbGRTQ2p4ck03Zl9MMWk?oc=5",
+    "timestamp": "2026-12-07T15:10:53+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "311 and Third Eye Blind Announce Co-Headlining Summer 2027 US Tour Consequence of Sound",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence of Sound",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12YmI1dDVTY0twMUppbXFlREIxV1h0YjVxS295bzczWTYtQ0xVMi05dGVXZ2J2ZmZVZ1VRVnZtNGkyUmFSTnZVa2RSdlkxeVpzNF96RUFRREFXc182Q3pUc01INFUxTGd3M1I4SmdsbGRTQ2p4ck03Zl9MMWk?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Third Eye Blind, 311 Playing Vintage LPs On Tour - SPIN Magazine",
+    "src": "SPIN Magazine",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RQ2dmZDJZX2xKTWJ3ZDhraC1vdEYtQ3IwSlFkektMdDJEUEdSNDREY3BfUFRrRHhkS3lwVnVHTWFlZk1XWkdnd09rd0dMeUgwYXl3LXQ3d05NWDFEWS1YTTZoeXRlMGVha0p6cnVRN3RqM1JEa0tJag?oc=5",
+    "timestamp": "2026-12-07T15:01:00+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Third Eye Blind, 311 Playing Vintage LPs On Tour SPIN Magazine",
+    "category": "general",
+    "sources": [
+      {
+        "name": "SPIN Magazine",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RQ2dmZDJZX2xKTWJ3ZDhraC1vdEYtQ3IwSlFkektMdDJEUEdSNDREY3BfUFRrRHhkS3lwVnVHTWFlZk1XWkdnd09rd0dMeUgwYXl3LXQ3d05NWDFEWS1YTTZoeXRlMGVha0p6cnVRN3RqM1JEa0tJag?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Creed Announce 2027 North American Tour with Shinedown - Consequence of Sound",
+    "src": "Consequence of Sound",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9UaFFBZUtjejQ2S2M0b2xqaVlHeF9TVjV0Rmh3UWRBYkZvWTZWY0N0eWtZOElpNDU1ZlBsZmoxVE1JdkRDMjJBYm5vZVoxTlRvNTZkdUJlbUZUSDExQm9vZTF0dmlxQXpVWFN1VUZlS3FmLWdQVXc1bUEzNWZ2QQ?oc=5",
+    "timestamp": "2026-12-07T15:00:43+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Creed Announce 2027 North American Tour with Shinedown Consequence of Sound",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence of Sound",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9UaFFBZUtjejQ2S2M0b2xqaVlHeF9TVjV0Rmh3UWRBYkZvWTZWY0N0eWtZOElpNDU1ZlBsZmoxVE1JdkRDMjJBYm5vZVoxTlRvNTZkdUJlbUZUSDExQm9vZTF0dmlxQXpVWFN1VUZlS3FmLWdQVXc1bUEzNWZ2QQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Jewel Announces 2027 “An Evening With Jewel” Acoustic Tour - Consequence of Sound",
+    "src": "Consequence of Sound",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYkFxeW83ZDZGbnlOSTAza2tuOVBZZXBnQ3h2dUlEMUhNc3RXdnl3aUNaVmtvdXBRWk54YlZfTTk2VWZvOUJXdDFKMldIeEsycjItd1dQMC1hanNwSVZFdzFpcno3MlVrREEyRnVDa3NwTEZiM1RfX1R3YzgyNlJ2SFZkUUwxUQ?oc=5",
+    "timestamp": "2026-12-07T15:00:19+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Jewel Announces 2027 “An Evening With Jewel” Acoustic Tour Consequence of Sound",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence of Sound",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYkFxeW83ZDZGbnlOSTAza2tuOVBZZXBnQ3h2dUlEMUhNc3RXdnl3aUNaVmtvdXBRWk54YlZfTTk2VWZvOUJXdDFKMldIeEsycjItd1dQMC1hanNwSVZFdzFpcno3MlVrREEyRnVDa3NwTEZiM1RfX1R3YzgyNlJ2SFZkUUwxUQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Barracuda regressa em dezembro e prepara nova etapa na antiga Tendinha dos Clérigos",
+    "src": "Arte Sonora",
+    "url": "https://artesonora.pt/barracuda-regressa-em-dezembro-e-prepara-nova-etapa-na-antiga-tendinha-dos-clerigos/",
+    "timestamp": "2026-12-07T21:21:25+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "%featured_image% Depois de um encerramento inesperado e de vários meses de incerteza, o Barracuda, famoso clube de roque da cidade do Porto, prepara-se para regressar à noite da Invicta.",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Arte Sonora",
+        "url": "https://artesonora.pt/barracuda-regressa-em-dezembro-e-prepara-nova-etapa-na-antiga-tendinha-dos-clerigos/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Chico Chico inicia nova fase com turnê pela Europa e chegada do primeiro filho - SAPO",
+    "src": "SAPO",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZWN4Q1RsenJtSG9jSFk1X1JQQ185eEpCbUhybDY1SERYMkxuZXlycUF3Rm1jSDMzWk1XUk5LZW1mRkdrZmxwOHJ0c004NVI5N3J0SVdPbXZnU2NaSDE3NGk5SVpZYm85OWk1NWhTdGk2NlRKVU1wX2lvTFl2MTdTTDFBRjIzSDFqQmJnYXo0ejN4NHJtZGtkVmtlUXBXaWVWVW5DQzNwcm5vUGlrT0RZOHQ0emJleEc4SjJIU0YySWtRS0pXZVZGVW5B?oc=5",
+    "timestamp": "2026-12-07T17:39:00+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Chico Chico inicia nova fase com turnê pela Europa e chegada do primeiro filho SAPO",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "SAPO",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZWN4Q1RsenJtSG9jSFk1X1JQQ185eEpCbUhybDY1SERYMkxuZXlycUF3Rm1jSDMzWk1XUk5LZW1mRkdrZmxwOHJ0c004NVI5N3J0SVdPbXZnU2NaSDE3NGk5SVpZYm85OWk1NWhTdGk2NlRKVU1wX2lvTFl2MTdTTDFBRjIzSDFqQmJnYXo0ejN4NHJtZGtkVmtlUXBXaWVWVW5DQzNwcm5vUGlrT0RZOHQ0emJleEc4SjJIU0YySWtRS0pXZVZGVW5B?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Simon Kirke e a venda do catálogo - 89 A Rádio Rock",
+    "src": "89 A Rádio Rock",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUG8tS3NmU0NPUzZxWTY3anBGLU9iSWVfWmlVUFlGbDhqMXlEZXFYUlZUMWZ0SXJVWlJqXzlGODMwbmp2SHRDN1lXYy1scmRNRE80emF1ZEthZGo5RmdjaHFyaVZKVnJMb2dPTE5VOFN4U3pGWWhOSEc5ZEUzbTZRWE5FcVIyd25QOTFITzJiQ2kxRm8?oc=5",
+    "timestamp": "2026-12-07T16:45:46+00:00",
+    "isoDate": "2026-12-07",
+    "date": "7 Dez",
+    "d": "Simon Kirke e a venda do catálogo 89 A Rádio Rock",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "89 A Rádio Rock",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUG8tS3NmU0NPUzZxWTY3anBGLU9iSWVfWmlVUFlGbDhqMXlEZXFYUlZUMWZ0SXJVWlJqXzlGODMwbmp2SHRDN1lXYy1scmRNRE80emF1ZEthZGo5RmdjaHFyaVZKVnJMb2dPTE5VOFN4U3pGWWhOSEc5ZEUzbTZRWE5FcVIyd25QOTFITzJiQ2kxRm8?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "b": "Starset",
+    "t": "r e v e l a t 1 0 n s",
+    "g": "heavy",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "6 Dez",
+    "isoDate": "2026-12-06",
+    "url": "https://alterportal.net/2026_albums/191010-starset-r-e-v-e-l-a-t-1-0-n-s-2026.html",
+    "d": "Стиль:",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/191010-starset-r-e-v-e-l-a-t-1-0-n-s-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "b": "Tabloid Fire",
+    "t": "Crave (feat. Veda & Three Days Grace)",
+    "g": "rock",
+    "fmt": "Single",
+    "lbl": "Alterportal",
+    "date": "6 Dez",
+    "isoDate": "2026-12-06",
+    "url": "https://alterportal.net/alternative/191047-tabloid-fire-crave-feat-veda-amp-three-days-grace-single.html",
+    "d": "Alternative Rock / Post-Grunge / Female Vocal",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/alternative/191047-tabloid-fire-crave-feat-veda-amp-three-days-grace-single.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
   },
   {
     "title": "The 25+ Best Female Metal Singers, Ranked - Ranker",
@@ -4225,19 +5549,15 @@
       {
         "name": "10TV",
         "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWjhjNEtBelIxcFJCdllMUk00Yi1IcGp6NGkydGRyUnZWS1BJbFRnUGJydVZRMGU1YmIyOUVqeVloRVRIUkxpb3pHTnV6RllibDBCSld2XzVwMEI3UDg3VDFaX016QUpyOXR2U0o0YUZHbEh4QkdUR2lvcVhSaXhVQlVIeXUwMzlEY3dpb2hULTFTWnFYSFprMExKc0RpQm40dHlFMlloaU93MmpHMnlQN1BZOFlHQmJqZW9jcGUyTnhMb3FMU1AwZUlNNnlBZTkwSDBPUTRKYno2LUh1RV80LVQyVGtkMnpkWG53?oc=5"
-      },
-      {
-        "name": "Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYWx3enFQS2U1Z01HMm1mSWwtU2JKSEVaSHhLc3lxMDh0UnNYbzlrUnNzbG11ZkJVTWRxN2tvRHJZdlRhLVZCMXI4bEZQczZPc2s3aHBmeDdCdWZNN3lYWkZBV0VUbUsxTEw5dEotQnY1WkxTSkVlQnVTcW1CNjZCNllqVWlaclYtNGR1dXVZTFE3QWU0Z0F2dTU2SVE3VjFSa21qRUNiWHdpdTBMZ3Buaw?oc=5"
       }
     ],
     "status": "official",
     "confidence": "confirmed",
-    "sourceCount": 2,
+    "sourceCount": 1,
     "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -5631,6 +6951,51 @@
       {
         "name": "Distorted Sound Magazine -",
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdVNoWVRPQi1nWTluY1hjSHJWbk9kMzM3azF2UXNGb1I3LS0xRTNSeElvakhfNno5ZkVwMWEzYnZEV1hzU3VQeTlBOHg4b0NTYzVKUGpBc1VBMDhWUG5yQXBmcWlqeGtHbnNKcGVzQjA3aTJ5b2cxamtFYnZ5cnc0YlVzM1daQQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "b": "ARKWAVE",
+    "t": "Welcome To My Diary",
+    "g": "heavy",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "6 Dez",
+    "isoDate": "2026-12-06",
+    "url": "https://alterportal.net/2026_albums/191048-arkwave-welcome-to-my-diary-2026.html",
+    "d": "",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/191048-arkwave-welcome-to-my-diary-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "title": "It looks like The Devil Wears Prada will release more music in 2027… - Chaoszine",
+    "src": "Chaoszine",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTDR6SEhBeUZEeHVlRjItSUpJN1A2MU5hdXlBc2RaT21obkJvVlRkXzRoMnRwY0RHZ3JJMm1TeUgyTE8tZGpUcFJoT0l1YzFMLWMxUDhoQmlpLTM2ZmIyLUgtdWtZWG84V2htenJXQ3lTb1dvOXBFVjFiTUtPRHhvalVtOXFDQVJ5amlkYlJSUzRNWXBn?oc=5",
+    "timestamp": "2026-12-06T18:20:29+00:00",
+    "isoDate": "2026-12-06",
+    "date": "6 Dez",
+    "d": "It looks like The Devil Wears Prada will release more music in 2027… Chaoszine",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Chaoszine",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTDR6SEhBeUZEeHVlRjItSUpJN1A2MU5hdXlBc2RaT21obkJvVlRkXzRoMnRwY0RHZ3JJMm1TeUgyTE8tZGpUcFJoT0l1YzFMLWMxUDhoQmlpLTM2ZmIyLUgtdWtZWG84V2htenJXQ3lTb1dvOXBFVjFiTUtPRHhvalVtOXFDQVJ5amlkYlJSUzRNWXBn?oc=5"
       }
     ],
     "status": "official",
@@ -7634,6 +8999,52 @@
       {
         "name": "musicatotal.net",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94WEx0VVJtOHZZd0Y2SkxSNHFtbFBSODR6LV9zSU03UzkxeWZHclYxRDA0SDFXLXloNjd3Z25rUlN5NjQ5TWlPVUlqVjdZRndGX0h1SHdtaE9rWXgtZ0piZ21NNVVQSHFuMkxMNFhTZzJ6dUxxMU5B?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "b": "After Six",
+    "t": "Lay Awake (With These Empty Walls) [Demo]",
+    "g": "core",
+    "fmt": "Single",
+    "lbl": "MusicBrainz",
+    "date": "5 Dez",
+    "isoDate": "2026-12-05",
+    "url": "https://musicbrainz.org/release-group/0717c72d-3899-41a5-b2a3-c94c244cce6f",
+    "d": "emo, post-hardcore",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/0717c72d-3899-41a5-b2a3-c94c244cce6f"
+      }
+    ],
+    "mbid": "0717c72d-3899-41a5-b2a3-c94c244cce6f",
+    "star": true,
+    "kind": "release",
+    "section": "recent"
+  },
+  {
+    "title": "Morreu a cantora Dina - RTP",
+    "src": "RTP",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CNmdwRzJ3UTdUclF3N1R4cThJcXZDQVE0bldvak5nUUdfNndPeXZRS3MtLU94YjJQS3BkS1M5ZGR4WlQzd1FjYkVaQ3ZBQlhuSGZleXdtWUNpZHZ5cnJfcGFBc0h3SWN0UUVMd3JXUUJkclBFdmJZYjNFY284NkU?oc=5",
+    "timestamp": "2026-12-05T08:56:19+00:00",
+    "isoDate": "2026-12-05",
+    "date": "5 Dez",
+    "d": "Morreu a cantora Dina RTP",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "RTP",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CNmdwRzJ3UTdUclF3N1R4cThJcXZDQVE0bldvak5nUUdfNndPeXZRS3MtLU94YjJQS3BkS1M5ZGR4WlQzd1FjYkVaQ3ZBQlhuSGZleXdtWUNpZHZ5cnJfcGFBc0h3SWN0UUVMd3JXUUJkclBFdmJZYjNFY284NkU?oc=5"
       }
     ],
     "status": "official",
