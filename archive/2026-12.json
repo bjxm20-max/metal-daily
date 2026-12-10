@@ -17,10 +17,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -42,10 +42,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -67,10 +67,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -92,10 +92,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -117,35 +117,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
-    "kind": "news",
-    "section": "core"
-  },
-  {
-    "title": "'Sonic Dissent: 27 Years of Punk and Hardcore at ABC No Rio' (Exclusive Book Excerpt) - No Echo",
-    "src": "No Echo",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVE5aUExpeWdYSmczbFVuemR2c0ZNb0hGWm5tQ2VDY2NZam1BbW1zYjdROFg1TVF5QTMxdHJTa1RYNVk1amxLdUZFV3hIcmV5Zkp6QzdJZUg3U0N2R2x6c3p1ZjBXNHRmd2ZqbmxxUTVMTjFUbGlBdWprM1JyMzFEdGpFcw?oc=5",
-    "timestamp": "2026-12-10T00:39:43+00:00",
-    "isoDate": "2026-12-10",
-    "date": "10 Dez",
-    "d": "'Sonic Dissent: 27 Years of Punk and Hardcore at ABC No Rio' (Exclusive Book Excerpt) No Echo",
-    "category": "core",
-    "sources": [
-      {
-        "name": "No Echo",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVE5aUExpeWdYSmczbFVuemR2c0ZNb0hGWm5tQ2VDY2NZam1BbW1zYjdROFg1TVF5QTMxdHJTa1RYNVk1amxLdUZFV3hIcmV5Zkp6QzdJZUg3U0N2R2x6c3p1ZjBXNHRmd2ZqbmxxUTVMTjFUbGlBdWprM1JyMzFEdGpFcw?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": true,
-    "isPT": false,
-    "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -273,7 +248,7 @@
     "title": "This weekend in Anchorage: Music and film fests, the Solstice Tree Tour, Polar Plunge and holiday music - Anchorage Daily News",
     "src": "Anchorage Daily News",
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaEdIeWo4ZVB1amRuWXdhejg4U2xsQXkxU3FwcVl5ZEJ5RWJ4cDlBT2U3ZGNJQ3c2UVhfOFNtRlJRYjhDdkRxMFBHVm5hZmlrSGxBXzJXVUVYazVmX1lXbnlTZ2ROenlqOGt0VVRmOFpzWFZSM1BzeHYxckFYMWp3VVJmLWhVZ0kxT09wcnk5WDNLM3hWOThOTVlHUFVQVDhVNnE5NUd5czNzMWF5ZVZpTGRNZGdIcXBfMjVXZUVpRUtkT0hJdWQxWXhEaldVUVdTOUFn?oc=5",
-    "timestamp": "2026-12-10T00:13:30+00:00",
+    "timestamp": "2026-12-10T01:07:28+00:00",
     "isoDate": "2026-12-10",
     "date": "10 Dez",
     "d": "This weekend in Anchorage: Music and film fests, the Solstice Tree Tour, Polar Plunge and holiday music Anchorage Daily News",
@@ -527,10 +502,10 @@
     "status": "rumor",
     "confidence": "low",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -593,6 +568,81 @@
     "releaseKey": "pitchfork|mammoth",
     "kind": "review",
     "section": "rev"
+  },
+  {
+    "title": "Back To The Beginning",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/reviews/back-to-the-beginning",
+    "timestamp": "2026-12-10T06:16:36+00:00",
+    "isoDate": "2026-12-10",
+    "date": "10 Dez",
+    "d": "All good things come to an end, and the fathers of heavy metal did indeed go out with a bang last year on home turf, Birmingham, England, their original stomping grounds. The aptly titled \"Back To The Beginning\" was Ozzy Osbourne's landmark farewell concert, as well as BLACK SABBATH's original lineu...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/reviews/back-to-the-beginning"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Todos os concertos marcados para 2026 e 2027 em Portugal - Expresso",
+    "src": "Expresso",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZW9zTVFXSEVIdGxVTVl2T3Mzd0luN3Q1RWpnUFZOaXNsQjdKQzRFd2lhSWh4LWU1VlNXRXBMc1ZodDlqS2pQdUdYUThJV2VqTWYwVHpCVVRIR2twbmZVT1BMc0VaLUpGYlNYVFh4Q1hRZFZxQUxTUC04LUNKUXV4dkVmeldYZjhERlF6THJkd1dGX0NQSXdhSUdFdkpZNU5iNk1nMmVsYlpXZnJKd0E?oc=5",
+    "timestamp": "2026-12-10T04:20:26+00:00",
+    "isoDate": "2026-12-10",
+    "date": "10 Dez",
+    "d": "Todos os concertos marcados para 2026 e 2027 em Portugal Expresso",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Expresso",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZW9zTVFXSEVIdGxVTVl2T3Mzd0luN3Q1RWpnUFZOaXNsQjdKQzRFd2lhSWh4LWU1VlNXRXBMc1ZodDlqS2pQdUdYUThJV2VqTWYwVHpCVVRIR2twbmZVT1BMc0VaLUpGYlNYVFh4Q1hRZFZxQUxTUC04LUNKUXV4dkVmeldYZjhERlF6THJkd1dGX0NQSXdhSUdFdkpZNU5iNk1nMmVsYlpXZnJKd0E?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "'Sonic Dissent: 27 Years of Punk and Hardcore at ABC No Rio' (Exclusive Book Excerpt) - No Echo",
+    "src": "No Echo",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVE5aUExpeWdYSmczbFVuemR2c0ZNb0hGWm5tQ2VDY2NZam1BbW1zYjdROFg1TVF5QTMxdHJTa1RYNVk1amxLdUZFV3hIcmV5Zkp6QzdJZUg3U0N2R2x6c3p1ZjBXNHRmd2ZqbmxxUTVMTjFUbGlBdWprM1JyMzFEdGpFcw?oc=5",
+    "timestamp": "2026-12-09T17:25:00+00:00",
+    "isoDate": "2026-12-09",
+    "date": "9 Dez",
+    "d": "'Sonic Dissent: 27 Years of Punk and Hardcore at ABC No Rio' (Exclusive Book Excerpt) No Echo",
+    "category": "core",
+    "sources": [
+      {
+        "name": "No Echo",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVE5aUExpeWdYSmczbFVuemR2c0ZNb0hGWm5tQ2VDY2NZam1BbW1zYjdROFg1TVF5QTMxdHJTa1RYNVk1amxLdUZFV3hIcmV5Zkp6QzdJZUg3U0N2R2x6c3p1ZjBXNHRmd2ZqbmxxUTVMTjFUbGlBdWprM1JyMzFEdGpFcw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
   },
   {
     "title": "Shows of the Week: Ring in the Holiday Spirit at Punkmas - Willamette Week",
@@ -1324,31 +1374,6 @@
       {
         "name": "Loudwire",
         "url": "https://loudwire.com/alice-cooper-tommy-henriksen-defends-axl-rose/"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": false,
-    "isPT": false,
-    "isCore": false,
-    "star": false,
-    "kind": "news",
-    "section": "news"
-  },
-  {
-    "title": "Back to the Beginning",
-    "src": "Blabbermouth",
-    "url": "https://blabbermouth.net/reviews/back-to-the-beginning",
-    "timestamp": "2026-12-09T16:43:19+00:00",
-    "isoDate": "2026-12-09",
-    "date": "9 Dez",
-    "d": "All good things come to an end, and the fathers of heavy metal did indeed go out with a bang last year on home turf, Birmingham, England, their original stomping grounds. The aptly titled \"Back to the Beginning\" was Ozzy Osbourne's landmark farewell concert, as well as BLACK SABBATH's original lineu...",
-    "category": "metal",
-    "sources": [
-      {
-        "name": "Blabbermouth",
-        "url": "https://blabbermouth.net/reviews/back-to-the-beginning"
       }
     ],
     "status": "official",
@@ -3537,31 +3562,6 @@
     "section": "pt"
   },
   {
-    "title": "Todos os concertos marcados para 2026 e 2027 em Portugal - Expresso",
-    "src": "Expresso",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZW9zTVFXSEVIdGxVTVl2T3Mzd0luN3Q1RWpnUFZOaXNsQjdKQzRFd2lhSWh4LWU1VlNXRXBMc1ZodDlqS2pQdUdYUThJV2VqTWYwVHpCVVRIR2twbmZVT1BMc0VaLUpGYlNYVFh4Q1hRZFZxQUxTUC04LUNKUXV4dkVmeldYZjhERlF6THJkd1dGX0NQSXdhSUdFdkpZNU5iNk1nMmVsYlpXZnJKd0E?oc=5",
-    "timestamp": "2026-12-09T23:52:02+00:00",
-    "isoDate": "2026-12-09",
-    "date": "9 Dez",
-    "d": "Todos os concertos marcados para 2026 e 2027 em Portugal Expresso",
-    "category": "pt",
-    "sources": [
-      {
-        "name": "Expresso",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZW9zTVFXSEVIdGxVTVl2T3Mzd0luN3Q1RWpnUFZOaXNsQjdKQzRFd2lhSWh4LWU1VlNXRXBMc1ZodDlqS2pQdUdYUThJV2VqTWYwVHpCVVRIR2twbmZVT1BMc0VaLUpGYlNYVFh4Q1hRZFZxQUxTUC04LUNKUXV4dkVmeldYZjhERlF6THJkd1dGX0NQSXdhSUdFdkpZNU5iNk1nMmVsYlpXZnJKd0E?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": true,
-    "isPT": true,
-    "isCore": false,
-    "star": true,
-    "kind": "news",
-    "section": "pt"
-  },
-  {
     "title": "Adam Cohen traz a Lisboa “Everybody Knows”, uma celebração do legado de Leonard Cohen",
     "src": "Arte Sonora",
     "url": "https://artesonora.pt/adam-cohen-traz-a-lisboa-everybody-knows-uma-celebracao-do-legado-de-leonard-cohen/",
@@ -3699,15 +3699,19 @@
       {
         "name": "Diário de Notícias",
         "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeUl6MlB3bTI1clNhNVRRQTJTWk1Qd3F6LWZZYVVkb2tQUUhJdzZmYjZkenViYTQ0MEhBdGxpRVZzOEl6Y0dzTTBUVE5faEtwcGNWWUZmaWhfd0pPZkxMUm4xS2F5NUxxc2Z2aGRUbE9WclJTb2tRVzRYcGplNjlWN1g4VDJSM3BJTUtHejdCVl9FeFlwTl9ZYS1IUU1PZzNkRm9QSVVYX25JSTlLRmd3dGJBc2toaTg3NEQwa1dKVVNlUWo5WVZ1Sms4NklaVXZ3Nk9WSUQyc09WNHg4YWRZNjRRdU92NVRPR1ZJ?oc=5"
+      },
+      {
+        "name": "SAPO",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRTlmdkZGa2czQl9YTFRjU3c1SDRUX2NULV9KVjUxY3FSYUhINVU1d3h1N3ZISk9zR0syVEVRdVJRdFdJRFpydGZwVF9ZSFNUa2RPV1B4MkQ2LU5TQUxSS1dqMGVqV1FYMENXdjd4ejl5ZVRJMDhkU3lQdFdsT3g2MUQ5bjE1dmg4NmFwT2RZdkFpdjhHSlBrMGhtV3NmXzRVdmRZdW1HemdXaEFobC1RRk9PMEI2VnVpZ3JUdFNxUVJRckdYVDJwMER0dUlJWFdndlR0OHRaRnhqVUZsTnplWVhmbnFiR0tFTTBxTE5wVlh3MHJQUHlJeEFleU5zZlZoS1E?oc=5"
       }
     ],
     "status": "official",
     "confidence": "confirmed",
-    "sourceCount": 1,
+    "sourceCount": 2,
     "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": false,
+    "star": true,
     "kind": "news",
     "section": "pt"
   },
@@ -3909,10 +3913,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -3934,10 +3938,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -4159,10 +4163,10 @@
     "status": "rumor",
     "confidence": "low",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -4363,10 +4367,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -4648,10 +4652,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -4673,10 +4677,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -4723,10 +4727,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -4843,6 +4847,148 @@
       {
         "name": "Rádio Comercial",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdTV3Q1RYV1EyM25CYkxXRWFlU0pYR0x2aGtZV2lqTmhNWlczM2xvNDV5VUlOSVpJQXZvZENKdVNnRHJFa256TU9mNzBiRldocnpYakxNOUl4Z0N3OGR6RlBmT3NuVWh5cjRxZkhhMkFDeUdvX1FrYmtoQ0Y2cnQ3emdBNzdqZlFoQlRYR0owMmszeC1TdWpwUjhqSFJJWHJLcXNRd09KdzQ3M00?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "b": "WadeLen",
+    "t": "nuance",
+    "g": "electro",
+    "fmt": "Reissue",
+    "lbl": "MusicBrainz",
+    "date": "9 Dez",
+    "isoDate": "2026-12-09",
+    "url": "https://musicbrainz.org/release-group/9525af8a-ed74-426d-bdfa-eb24d667e338",
+    "d": "instrumental, electronic rock",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/9525af8a-ed74-426d-bdfa-eb24d667e338"
+      }
+    ],
+    "mbid": "9525af8a-ed74-426d-bdfa-eb24d667e338",
+    "star": false,
+    "kind": "release",
+    "section": "recent"
+  },
+  {
+    "b": "Redemption",
+    "t": "BE BETTER",
+    "g": "core",
+    "fmt": "EP",
+    "lbl": "MusicBrainz",
+    "date": "9 Dez",
+    "isoDate": "2026-12-09",
+    "url": "https://musicbrainz.org/release-group/b9251ff3-befd-4149-b1ed-998685f05287",
+    "d": "hardcore punk",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/b9251ff3-befd-4149-b1ed-998685f05287"
+      }
+    ],
+    "mbid": "b9251ff3-befd-4149-b1ed-998685f05287",
+    "star": false,
+    "kind": "release",
+    "section": "recent"
+  },
+  {
+    "title": "'George Michael: The Faith Tour' Brilliantly Magnifies the Commercial Peak of a Pop Music Superstar - The Contending",
+    "src": "The Contending",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYlRBamhDTndDOG41eU50cW5PeV8zMDRoSm1VMDQ2QUxmVmpxOUZHUElhblFmZmZBY2NFQjlIcTlRUzVaSTFBcEdDeUNZVHhQS25ZbHk0ckhmM2d1VTFTektaa3lGaUppT2pZU3NBUnhka0h2OTVNeHVpSWtHRnZHVk1sMXl6RVYzdjFqelJLaFhDNmZlSGxOQ2V0aDhyNWliSHpZS1l4SGRVNG5xVE9pQjMzSHlxRFBva3ZFRkNCRng?oc=5",
+    "timestamp": "2026-12-09T22:33:13+00:00",
+    "isoDate": "2026-12-09",
+    "date": "9 Dez",
+    "d": "'George Michael: The Faith Tour' Brilliantly Magnifies the Commercial Peak of a Pop Music Superstar The Contending",
+    "category": "general",
+    "sources": [
+      {
+        "name": "The Contending",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYlRBamhDTndDOG41eU50cW5PeV8zMDRoSm1VMDQ2QUxmVmpxOUZHUElhblFmZmZBY2NFQjlIcTlRUzVaSTFBcEdDeUNZVHhQS25ZbHk0ckhmM2d1VTFTektaa3lGaUppT2pZU3NBUnhka0h2OTVNeHVpSWtHRnZHVk1sMXl6RVYzdjFqelJLaFhDNmZlSGxOQ2V0aDhyNWliSHpZS1l4SGRVNG5xVE9pQjMzSHlxRFBva3ZFRkNCRng?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Don Toliver & Victony Reportedly Team Up on NITROUS Deluxe - Tooxclusive",
+    "src": "Tooxclusive",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxRjMtVnc1cTFQaFpXV2hkZWtFalF0R0tUeXEtZG9RaTNJRVBEVlhtREdndURKNVAzUDlDWjJjX1RfYnpadzdTdEhRX2c3eHpGY2w0RTRFV2R0MnlmZDdaSGdsRHloTlRmX25YQkgwLTdsZw?oc=5",
+    "timestamp": "2026-12-09T02:19:07+00:00",
+    "isoDate": "2026-12-09",
+    "date": "9 Dez",
+    "d": "Don Toliver & Victony Reportedly Team Up on NITROUS Deluxe Tooxclusive",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Tooxclusive",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxRjMtVnc1cTFQaFpXV2hkZWtFalF0R0tUeXEtZG9RaTNJRVBEVlhtREdndURKNVAzUDlDWjJjX1RfYnpadzdTdEhRX2c3eHpGY2w0RTRFV2R0MnlmZDdaSGdsRHloTlRmX25YQkgwLTdsZw?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Vale a pena visitar o Vila Vita Parc para fazer suas compras de Natal? 🎄 - The Portugal News",
+    "src": "The Portugal News",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQlpmUURGZjJ2RjFQXzVRWVRXbTBiQ000cnkySW54SVU0SDRJeUwzY2tEdHcyTksxaWpqQXFzOC1hcWtsNGhtYUx5Y2VBMTdGMGZEczFXcG1JOFVhU3pMZ3B2WWxZWTdhNE1EWl9JY01DVkJ6enpsWlRNLWEyb3RwNm9aUGhJZS1WQXgwakI5SW00NjBQNWxIdEJQZ003SWZwSTZPQmpUOXRZbWNjYlE4RnBuakdVSzBRdEEwSWx5UjRUdGJvQ3pnYVU1cVk?oc=5",
+    "timestamp": "2026-12-09T15:38:09+00:00",
+    "isoDate": "2026-12-09",
+    "date": "9 Dez",
+    "d": "Vale a pena visitar o Vila Vita Parc para fazer suas compras de Natal? 🎄 The Portugal News",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "The Portugal News",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQlpmUURGZjJ2RjFQXzVRWVRXbTBiQ000cnkySW54SVU0SDRJeUwzY2tEdHcyTksxaWpqQXFzOC1hcWtsNGhtYUx5Y2VBMTdGMGZEczFXcG1JOFVhU3pMZ3B2WWxZWTdhNE1EWl9JY01DVkJ6enpsWlRNLWEyb3RwNm9aUGhJZS1WQXgwakI5SW00NjBQNWxIdEJQZ003SWZwSTZPQmpUOXRZbWNjYlE4RnBuakdVSzBRdEEwSWx5UjRUdGJvQ3pnYVU1cVk?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Olavo Bilac, Moçambique e a reinvenção dos “Santos e Pecadores”: entrevista sem filtros - TVI",
+    "src": "TVI",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbUJ4SWlpZFVXRDItekhkdzNGU0tQMU9uMHI1TUpBblMwTDFzTW92QVFoTEVudHNBT2JKYU9SMUZpTnFXcjZuNm9oSjhFZzFXdkE3Q2lIRi15N1M3V2RZQlRfd0UwT21aTmUyMGIzNkoyOXJtM3pPR29rd2lzR2VXYzZSVHRJMWdTV013a1BvLVRYMDJqVFpseTJOVFlVVVdpaFFiS20tWjlvVTFJZUFibUtCbjdKNnBzUHlBS3dQUEhUbE5kV0FNVi11N29Kd1E?oc=5",
+    "timestamp": "2026-12-09T11:29:53+00:00",
+    "isoDate": "2026-12-09",
+    "date": "9 Dez",
+    "d": "Olavo Bilac, Moçambique e a reinvenção dos “Santos e Pecadores”: entrevista sem filtros TVI",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "TVI",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbUJ4SWlpZFVXRDItekhkdzNGU0tQMU9uMHI1TUpBblMwTDFzTW92QVFoTEVudHNBT2JKYU9SMUZpTnFXcjZuNm9oSjhFZzFXdkE3Q2lIRi15N1M3V2RZQlRfd0UwT21aTmUyMGIzNkoyOXJtM3pPR29rd2lzR2VXYzZSVHRJMWdTV013a1BvLVRYMDJqVFpseTJOVFlVVVdpaFFiS20tWjlvVTFJZUFibUtCbjdKNnBzUHlBS3dQUEhUbE5kV0FNVi11N29Kd1E?oc=5"
       }
     ],
     "status": "official",
@@ -10372,6 +10518,31 @@
     "section": "pt"
   },
   {
+    "title": "The HU and Apocalyptica Announce Spring 2027 North American Tour - Consequence of Sound",
+    "src": "Consequence of Sound",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTElzb1l3QnNyUVJycUs3SVhUblRzbE1GOEZGbU4tcGxRUnlxS2dHZnJ1NGVVc3YwZF96UVJDRWhMV1ZPaEFad0FBeHNzSW5LZG80MFdRaGtwZ0xzcks3RWtNdHhVd1lnVEN0ZVVsSGg2ckxWSHhkc0ZfWTV3ZFR0bGE3WElzVzRORk51bg?oc=5",
+    "timestamp": "2026-12-08T21:04:24+00:00",
+    "isoDate": "2026-12-08",
+    "date": "8 Dez",
+    "d": "The HU and Apocalyptica Announce Spring 2027 North American Tour Consequence of Sound",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence of Sound",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTElzb1l3QnNyUVJycUs3SVhUblRzbE1GOEZGbU4tcGxRUnlxS2dHZnJ1NGVVc3YwZF96UVJDRWhMV1ZPaEFad0FBeHNzSW5LZG80MFdRaGtwZ0xzcks3RWtNdHhVd1lnVEN0ZVVsSGg2ckxWSHhkc0ZfWTV3ZFR0bGE3WElzVzRORk51bg?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
     "title": "Portugal Compacto junta-se à celebração dos 30 anos da Compact Records na Póvoa Arena - Glam Magazine",
     "src": "Glam Magazine",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRlh0VnBQdC14bkxYcExqcFd6aEtySEI4TnB5OFpfY2UzWDBVVWk5ZXB1MjVjb3VqTjhGQ0h6cGhuVlFKcmI2akw2eFFlbThoRmZ2V3c2MGVIdGEtV3NlX2JaVWFrWS1jQ0NRRDhuNFNiM2VSTUV3TkpuVmh1QU04TUZIM0xwM3ZKYUJuNF9RSmNmY3BDSlljbkMzS0VyS0ZHd25nRzI3ekM4VTZwbXI1Qw?oc=5",
@@ -10469,19 +10640,11 @@
       },
       {
         "name": "Times Union",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTHItNDJrSkZEYUxlUzFsNkJPMEotMVlxaHNVM05JZF9YS3MyMFpNa0U5NG1XZGFXUnlMcGNkSlhXOWk4ak1nYzhhRks2Tm9KelFmS2JxRFZNT1BkUmhuWi1oOTJzajVrQnRaZU94Y182UTZDSTBVdG1RaTMxUnZNM196TzQ3N0ZnLVJPUkpPdmpjWVF3TTFUVndYa1ZWdDBBbUg0bEJ2dDhMVUREWGdfZ0d2ZTc3YmUwd3Z6a1Jsdzc0WnlRcU9rRDlWdFJkQXIxczRwVFFOVmU?oc=5"
-      },
-      {
-        "name": "Times Union",
         "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPT2QzTWRFTzNONG1PWUFSSDFxelk1VEJUTnBWNmFuRzdyTTNTeEMwVWJLZEV0aWd5b0xMQlptS1ZwNnBqRGtSd1RNdFB3N3gxODVUQ3lQNnZtN3ZmU2Y2d3dYUmJEY0hLa3k5WVJBNnBJSG1iMXNhSVVWZVZLRnh3ejBMNk5FOUExbUZFT1pTSlRKbXJOMEZmMXMtT1NfNENIdmlpR0gwT3k4aXAwUGVwbnR3VW9GOFNmbnhOQmtKTWZmZmZNekpWMHRvNVNGLW5zSXYyTTQ4U0NHX1NkTDduWVF6cEdMeDdLbndpb29rZEUzMU1WLUllWUtxcC16RG8xNXRB?oc=5"
       },
       {
         "name": "Times Union",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZl8yTGRCOW9lRlFvRDZRdGJ1a0p6ZHVLM1BKMzkxSTYzZktzN3JMaXZoQjFobjdnd0xKa3NXWHlkRDNheDJZbHVEQzJCX1pXc3MtOFhYR2RSZklLbUg5YjdyRDJiVnNMR3lBeTkzMWd0QU84VEFvM2R3X1JLUm1ONGF0amtPRnBRd3puS3RkNjd6WVRnTkFIZEVDQTVwQnYydm9URlVB?oc=5"
-      },
-      {
-        "name": "Times Union",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaU9tcFRiTGdYWVRUcUZfUWdzSkFEX01QV3ktbzh4emE2YkpybkdsQzFHZFRwWXh5Z1NOUjBOUUE3UkdTNFYxdjZFbVVTUk9UXzhYTEtaOFVVbzZJenNZX19IOEQ3SXBLWHR6WVdVVGYyN3JaeHFLdTdKc0FqOV80cWpST0Y0bUpBb1NWMEtTYmd6dDRqUnBNT3lrNTNFVEc3dk9ScWlJWG52SzZNc0x0emlZdnVUa0Q4aV84cGFBMUh5NTdGZlE1UVJB?oc=5"
       }
     ],
     "status": "official",
@@ -27963,6 +28126,27 @@
     "section": "main"
   },
   {
+    "b": "Michael J. Blood",
+    "t": "IV",
+    "g": "electro",
+    "fmt": "Album",
+    "lbl": "MusicBrainz",
+    "date": "4 Dez",
+    "isoDate": "2026-12-04",
+    "url": "https://musicbrainz.org/release-group/3791d755-6f0a-4ec8-83d7-42ccdac64592",
+    "d": "electronic, house, techno",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/3791d755-6f0a-4ec8-83d7-42ccdac64592"
+      }
+    ],
+    "mbid": "3791d755-6f0a-4ec8-83d7-42ccdac64592",
+    "star": false,
+    "kind": "release",
+    "section": "main"
+  },
+  {
     "b": "Scandroid",
     "t": "Lost Horizon transmission 03: Orion",
     "g": "electro",
@@ -35394,6 +35578,56 @@
       {
         "name": "Time Out Lisboa",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81VEFENExEMy1yNTNQWnB6TVNRaUE2cnl1VzJKOG5sZDhJMHJmbWVFMTdTdmZ5Yk1OSXBvWGl2djkzSXpNdWZkMDRlRTI5UEY5Y3pBZmN0QXotTi0tU0RWTFRDWnJmZw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Festival da Canção 2026: André Amaro - \"Dá-me a tua mão\" - Eurovisionworld",
+    "src": "Eurovisionworld",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRm5keHJQQkZfOEpwTlJ2bE5FOWlSc1lBaE9zUEZUOU9WU3dkbzlEdDNOYUFKZGp5cDctWXZ0UVcycUxUWUdPbkhBcnYwZlFFTjRKR2U0b3MxT0V3em1XMlR3OE9fUlZjTGtWUkZXanR6bUY4WHlUSmJLVS1sWWg1c1R0cllaUWZFM2pJSmVyQU9XN3M?oc=5",
+    "timestamp": "2026-12-03T23:04:16+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "Festival da Canção 2026: André Amaro - \"Dá-me a tua mão\" Eurovisionworld",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Eurovisionworld",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRm5keHJQQkZfOEpwTlJ2bE5FOWlSc1lBaE9zUEZUOU9WU3dkbzlEdDNOYUFKZGp5cDctWXZ0UVcycUxUWUdPbkhBcnYwZlFFTjRKR2U0b3MxT0V3em1XMlR3OE9fUlZjTGtWUkZXanR6bUY4WHlUSmJLVS1sWWg1c1R0cllaUWZFM2pJSmVyQU9XN3M?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "De EU.CLIDES a Ana Lua Caiano: uma noite musical portuguesa no SIM São Paulo’26 - Rimas e Batidas",
+    "src": "Rimas e Batidas",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcFFxNHZUUTZpUHFUTk9GdTVmUmUxTW5EZ1VCS3NtMHlpemR2a0NxbGp6RERtOFhEQ29YYnJHRzVZeUMyQm9lemRDaVp0WGdiaEItbVhCdVA5bUJUQ2xaaXphVFl1SnhRNmdaZVRCdHRUNXRieTNIbEJWUGhvbjE2a0xfdmF4Tk1rLWFZNk13WFBicUlWRlJ5QkotNTdCcm8wR1lUQnl1Q0FEYnM?oc=5",
+    "timestamp": "2026-12-03T13:54:34+00:00",
+    "isoDate": "2026-12-03",
+    "date": "3 Dez",
+    "d": "De EU.CLIDES a Ana Lua Caiano: uma noite musical portuguesa no SIM São Paulo’26 Rimas e Batidas",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Rimas e Batidas",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcFFxNHZUUTZpUHFUTk9GdTVmUmUxTW5EZ1VCS3NtMHlpemR2a0NxbGp6RERtOFhEQ29YYnJHRzVZeUMyQm9lemRDaVp0WGdiaEItbVhCdVA5bUJUQ2xaaXphVFl1SnhRNmdaZVRCdHRUNXRieTNIbEJWUGhvbjE2a0xfdmF4Tk1rLWFZNk13WFBicUlWRlJ5QkotNTdCcm8wR1lUQnl1Q0FEYnM?oc=5"
       }
     ],
     "status": "official",
