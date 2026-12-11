@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-11",
   "range": "27 Nov – 11 Dez 2026",
-  "generatedAt": "2026-12-11T02:24:51.117096+00:00",
+  "generatedAt": "2026-12-11T05:15:38.105939+00:00",
   "freshAt": "04/07 22:08",
   "fresh": [
     {
@@ -317,6 +317,125 @@
   ],
   "recent": [
     {
+      "b": "Warpaint",
+      "t": "Artifact",
+      "g": "indie",
+      "fmt": "Live",
+      "lbl": "MusicBrainz",
+      "date": "11 Dez",
+      "isoDate": "2026-12-11",
+      "url": "https://musicbrainz.org/release-group/b26c2536-ae2b-4908-aa91-5033e017d170",
+      "d": "indie rock",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b26c2536-ae2b-4908-aa91-5033e017d170"
+        }
+      ],
+      "mbid": "b26c2536-ae2b-4908-aa91-5033e017d170",
+      "star": false
+    },
+    {
+      "b": "Void Sector Zero",
+      "t": "Dead Space Enigma",
+      "g": "death",
+      "fmt": "Album",
+      "lbl": "MusicBrainz",
+      "date": "11 Dez",
+      "isoDate": "2026-12-11",
+      "url": "https://musicbrainz.org/release-group/42ddc397-6be5-4f89-b688-9f8d4f5cf187",
+      "d": "progressive metal, thrash metal, metal, death metal, technical death metal",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/42ddc397-6be5-4f89-b688-9f8d4f5cf187"
+        }
+      ],
+      "mbid": "42ddc397-6be5-4f89-b688-9f8d4f5cf187",
+      "star": false
+    },
+    {
+      "b": "Team Alice",
+      "t": "Team Alice",
+      "g": "rock",
+      "fmt": "Album",
+      "lbl": "MusicBrainz",
+      "date": "11 Dez",
+      "isoDate": "2026-12-11",
+      "url": "https://musicbrainz.org/release-group/6e9bcd41-2146-4d58-8718-361c6945238e",
+      "d": "math rock, emo",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6e9bcd41-2146-4d58-8718-361c6945238e"
+        }
+      ],
+      "mbid": "6e9bcd41-2146-4d58-8718-361c6945238e",
+      "star": false
+    },
+    {
+      "b": "Hardpoint",
+      "t": "Hardpoint Demo",
+      "g": "core",
+      "fmt": "EP",
+      "lbl": "MusicBrainz",
+      "date": "11 Dez",
+      "isoDate": "2026-12-11",
+      "url": "https://musicbrainz.org/release-group/8a83b320-1255-4564-94e4-d61fb7eb4633",
+      "d": "hardcore punk",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8a83b320-1255-4564-94e4-d61fb7eb4633"
+        }
+      ],
+      "mbid": "8a83b320-1255-4564-94e4-d61fb7eb4633",
+      "star": false
+    },
+    {
+      "b": "Flannelmouth",
+      "t": "Cool as a Memory",
+      "g": "indie",
+      "fmt": "EP",
+      "lbl": "MusicBrainz",
+      "date": "11 Dez",
+      "isoDate": "2026-12-11",
+      "url": "https://musicbrainz.org/release-group/2b86f8ce-531e-4170-a3d7-83c8d69b6f4f",
+      "d": "rock, indie rock, indie pop, dream pop",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2b86f8ce-531e-4170-a3d7-83c8d69b6f4f"
+        }
+      ],
+      "mbid": "2b86f8ce-531e-4170-a3d7-83c8d69b6f4f",
+      "star": false
+    },
+    {
+      "b": "Critical Fear",
+      "t": "Dark Fate",
+      "g": "death",
+      "fmt": "Album",
+      "lbl": "MusicBrainz",
+      "date": "11 Dez",
+      "isoDate": "2026-12-11",
+      "url": "https://musicbrainz.org/release-group/b47c9625-9d0f-463c-b20d-62127c6d8b35",
+      "d": "thrash metal, death metal",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b47c9625-9d0f-463c-b20d-62127c6d8b35"
+        },
+        {
+          "name": "Alterportal",
+          "url": "https://alterportal.net/2026_albums/191077-critical-fear-dark-fate-2026.html"
+        }
+      ],
+      "mbid": "b47c9625-9d0f-463c-b20d-62127c6d8b35",
+      "star": false,
+      "alterportal": true
+    },
+    {
       "b": "Slain Divine",
       "t": "Slytheral",
       "g": "death",
@@ -605,24 +724,6 @@
       "alterportal": true
     },
     {
-      "b": "Critical Fear",
-      "t": "Dark Fate",
-      "g": "thrash",
-      "fmt": "Album",
-      "lbl": "Alterportal",
-      "date": "10 Dez",
-      "isoDate": "2026-12-10",
-      "url": "https://alterportal.net/2026_albums/191077-critical-fear-dark-fate-2026.html",
-      "d": "Thrash Metal",
-      "sources": [
-        {
-          "name": "Alterportal",
-          "url": "https://alterportal.net/2026_albums/191077-critical-fear-dark-fate-2026.html"
-        }
-      ],
-      "alterportal": true
-    },
-    {
       "b": "Book of Wyrms",
       "t": "Megacelestial",
       "g": "rock",
@@ -695,6 +796,25 @@
       "alterportal": true
     },
     {
+      "b": "WadeLen",
+      "t": "nuance",
+      "g": "electro",
+      "fmt": "Reissue",
+      "lbl": "MusicBrainz",
+      "date": "9 Dez",
+      "isoDate": "2026-12-09",
+      "url": "https://musicbrainz.org/release-group/9525af8a-ed74-426d-bdfa-eb24d667e338",
+      "d": "instrumental, electronic rock",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/9525af8a-ed74-426d-bdfa-eb24d667e338"
+        }
+      ],
+      "mbid": "9525af8a-ed74-426d-bdfa-eb24d667e338",
+      "star": false
+    },
+    {
       "b": "The Word Alive",
       "t": "Lethal Dose",
       "g": "core",
@@ -711,6 +831,44 @@
         }
       ],
       "alterportal": true
+    },
+    {
+      "b": "Silent Planet",
+      "t": "Magnolia",
+      "g": "heavy",
+      "fmt": "Single",
+      "lbl": "MusicBrainz",
+      "date": "9 Dez",
+      "isoDate": "2026-12-09",
+      "url": "https://musicbrainz.org/release-group/b3ba1419-69ec-4cfd-b1b4-da59b51b10f9",
+      "d": "metal",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b3ba1419-69ec-4cfd-b1b4-da59b51b10f9"
+        }
+      ],
+      "mbid": "b3ba1419-69ec-4cfd-b1b4-da59b51b10f9",
+      "star": false
+    },
+    {
+      "b": "Redemption",
+      "t": "BE BETTER",
+      "g": "core",
+      "fmt": "EP",
+      "lbl": "MusicBrainz",
+      "date": "9 Dez",
+      "isoDate": "2026-12-09",
+      "url": "https://musicbrainz.org/release-group/b9251ff3-befd-4149-b1ed-998685f05287",
+      "d": "hardcore punk",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b9251ff3-befd-4149-b1ed-998685f05287"
+        }
+      ],
+      "mbid": "b9251ff3-befd-4149-b1ed-998685f05287",
+      "star": false
     },
     {
       "b": "Point North",
@@ -747,6 +905,25 @@
         }
       ],
       "alterportal": true
+    },
+    {
+      "b": "MeeM",
+      "t": "Le Miroir de l'Âme",
+      "g": "pop",
+      "fmt": "Album",
+      "lbl": "MusicBrainz",
+      "date": "9 Dez",
+      "isoDate": "2026-12-09",
+      "url": "https://musicbrainz.org/release-group/72b29023-f0bc-4e2a-b9bb-550cc2ca4ee9",
+      "d": "rock, alternative rock, dream pop",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/72b29023-f0bc-4e2a-b9bb-550cc2ca4ee9"
+        }
+      ],
+      "mbid": "72b29023-f0bc-4e2a-b9bb-550cc2ca4ee9",
+      "star": false
     },
     {
       "b": "Hokka",
@@ -1109,6 +1286,25 @@
       "alterportal": true
     },
     {
+      "b": "Heal",
+      "t": "One",
+      "g": "core",
+      "fmt": "Album",
+      "lbl": "MusicBrainz",
+      "date": "5 Dez",
+      "isoDate": "2026-12-05",
+      "url": "https://musicbrainz.org/release-group/86504932-ef51-439d-81ce-4d790a971fff",
+      "d": "metalcore, post-hardcore",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/86504932-ef51-439d-81ce-4d790a971fff"
+        }
+      ],
+      "mbid": "86504932-ef51-439d-81ce-4d790a971fff",
+      "star": true
+    },
+    {
       "b": "Bad Plans",
       "t": "Everything But Numb",
       "g": "indus",
@@ -1125,6 +1321,82 @@
         }
       ],
       "alterportal": true
+    },
+    {
+      "b": "After Six",
+      "t": "Lay Awake (With These Empty Walls) [Demo]",
+      "g": "core",
+      "fmt": "Single",
+      "lbl": "MusicBrainz",
+      "date": "5 Dez",
+      "isoDate": "2026-12-05",
+      "url": "https://musicbrainz.org/release-group/0717c72d-3899-41a5-b2a3-c94c244cce6f",
+      "d": "emo, post-hardcore",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0717c72d-3899-41a5-b2a3-c94c244cce6f"
+        }
+      ],
+      "mbid": "0717c72d-3899-41a5-b2a3-c94c244cce6f",
+      "star": false
+    },
+    {
+      "b": "yeule",
+      "t": "a+e",
+      "g": "electro",
+      "fmt": "EP",
+      "lbl": "MusicBrainz",
+      "date": "4 Dez",
+      "isoDate": "2026-12-04",
+      "url": "https://musicbrainz.org/release-group/b05ddd22-a10f-44b7-bfb5-b70e53bf2d5e",
+      "d": "electronic, pop, ambient, indie rock, glitch",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b05ddd22-a10f-44b7-bfb5-b70e53bf2d5e"
+        }
+      ],
+      "mbid": "b05ddd22-a10f-44b7-bfb5-b70e53bf2d5e",
+      "star": false
+    },
+    {
+      "b": "xSodom&Gomorrahx",
+      "t": "With Hands Clasped Firmly Around The Sun",
+      "g": "core",
+      "fmt": "EP",
+      "lbl": "MusicBrainz",
+      "date": "4 Dez",
+      "isoDate": "2026-12-04",
+      "url": "https://musicbrainz.org/release-group/88361853-6f4c-47a3-bbcf-d070f17f04a5",
+      "d": "metal, metalcore",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/88361853-6f4c-47a3-bbcf-d070f17f04a5"
+        }
+      ],
+      "mbid": "88361853-6f4c-47a3-bbcf-d070f17f04a5",
+      "star": false
+    },
+    {
+      "b": "U.S. Christmas",
+      "t": "The Dark And Narrow",
+      "g": "rock",
+      "fmt": "Album",
+      "lbl": "MusicBrainz",
+      "date": "4 Dez",
+      "isoDate": "2026-12-04",
+      "url": "https://musicbrainz.org/release-group/31fa4ba2-bee2-4eef-bf96-3656da14ca6c",
+      "d": "rock, experimental, psychedelic rock, space rock, noise rock",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/31fa4ba2-bee2-4eef-bf96-3656da14ca6c"
+        }
+      ],
+      "mbid": "31fa4ba2-bee2-4eef-bf96-3656da14ca6c",
+      "star": false
     },
     {
       "b": "Till Lindemann",
@@ -1145,6 +1417,25 @@
       "alterportal": true
     },
     {
+      "b": "The Bug",
+      "t": "Ladybug 5",
+      "g": "indus",
+      "fmt": "EP",
+      "lbl": "MusicBrainz",
+      "date": "4 Dez",
+      "isoDate": "2026-12-04",
+      "url": "https://musicbrainz.org/release-group/1b0be7f9-bb06-4cd5-9a00-d938e9dc06c2",
+      "d": "dub, ambient dub, post-industrial, illbient, dub techno",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/1b0be7f9-bb06-4cd5-9a00-d938e9dc06c2"
+        }
+      ],
+      "mbid": "1b0be7f9-bb06-4cd5-9a00-d938e9dc06c2",
+      "star": false
+    },
+    {
       "b": "Tancredi",
       "t": "HO VISTO UN UOMO (il male)",
       "g": "pop",
@@ -1163,6 +1454,44 @@
       "alterportal": true
     },
     {
+      "b": "SILVERWARE",
+      "t": "ECHO CHAMBER",
+      "g": "indie",
+      "fmt": "Album",
+      "lbl": "MusicBrainz",
+      "date": "4 Dez",
+      "isoDate": "2026-12-04",
+      "url": "https://musicbrainz.org/release-group/dd1d131e-0117-425b-823d-93618c27b11e",
+      "d": "rock, alternative rock, indie rock, indie, independent",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/dd1d131e-0117-425b-823d-93618c27b11e"
+        }
+      ],
+      "mbid": "dd1d131e-0117-425b-823d-93618c27b11e",
+      "star": false
+    },
+    {
+      "b": "Sanctuarium",
+      "t": "Impetuous Behest for Detestable Expulsion",
+      "g": "death",
+      "fmt": "Album",
+      "lbl": "MusicBrainz",
+      "date": "4 Dez",
+      "isoDate": "2026-12-04",
+      "url": "https://musicbrainz.org/release-group/30f44195-0e15-4711-852d-1c139adde16c",
+      "d": "death metal",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/30f44195-0e15-4711-852d-1c139adde16c"
+        }
+      ],
+      "mbid": "30f44195-0e15-4711-852d-1c139adde16c",
+      "star": false
+    },
+    {
       "b": "PlasticSkin",
       "t": "Weightless (Nailed to the Floor)",
       "g": "heavy",
@@ -1179,6 +1508,25 @@
         }
       ],
       "alterportal": true
+    },
+    {
+      "b": "Panic Room",
+      "t": "The Serpent",
+      "g": "core",
+      "fmt": "Single",
+      "lbl": "MusicBrainz",
+      "date": "4 Dez",
+      "isoDate": "2026-12-04",
+      "url": "https://musicbrainz.org/release-group/b16e1339-0b0b-4fbf-aa6e-0fc6d4a431ee",
+      "d": "thrash metal, metal, hardcore punk, crossover thrash",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b16e1339-0b0b-4fbf-aa6e-0fc6d4a431ee"
+        }
+      ],
+      "mbid": "b16e1339-0b0b-4fbf-aa6e-0fc6d4a431ee",
+      "star": false
     },
     {
       "b": "negativespace.",
@@ -1219,6 +1567,44 @@
       "country": "PT"
     },
     {
+      "b": "Mosh Or Die",
+      "t": "1985",
+      "g": "thrash",
+      "fmt": "EP",
+      "lbl": "MusicBrainz",
+      "date": "4 Dez",
+      "isoDate": "2026-12-04",
+      "url": "https://musicbrainz.org/release-group/f923d9c0-dc20-4e45-abd6-6c8c43a8f9d1",
+      "d": "thrash metal, crossover thrash",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f923d9c0-dc20-4e45-abd6-6c8c43a8f9d1"
+        }
+      ],
+      "mbid": "f923d9c0-dc20-4e45-abd6-6c8c43a8f9d1",
+      "star": false
+    },
+    {
+      "b": "Morphine",
+      "t": "Cocoon",
+      "g": "rock",
+      "fmt": "Album",
+      "lbl": "MusicBrainz",
+      "date": "4 Dez",
+      "isoDate": "2026-12-04",
+      "url": "https://musicbrainz.org/release-group/ccce195d-6f6b-4a3c-a3f5-38f8d7ec657d",
+      "d": "rock, alternative rock",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/ccce195d-6f6b-4a3c-a3f5-38f8d7ec657d"
+        }
+      ],
+      "mbid": "ccce195d-6f6b-4a3c-a3f5-38f8d7ec657d",
+      "star": false
+    },
+    {
       "b": "Mayday Parade",
       "t": "Sweet, Sad, Sugar (Deluxe)",
       "g": "heavy",
@@ -1237,6 +1623,44 @@
       "alterportal": true
     },
     {
+      "b": "Mark Sheeky",
+      "t": "Nightfood",
+      "g": "prog",
+      "fmt": "Album",
+      "lbl": "MusicBrainz",
+      "date": "4 Dez",
+      "isoDate": "2026-12-04",
+      "url": "https://musicbrainz.org/release-group/3752fba9-5c2f-4174-8f09-37458ee92ea4",
+      "d": "rock, electronic, pop, progressive rock, dance",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/3752fba9-5c2f-4174-8f09-37458ee92ea4"
+        }
+      ],
+      "mbid": "3752fba9-5c2f-4174-8f09-37458ee92ea4",
+      "star": false
+    },
+    {
+      "b": "Keep Pace",
+      "t": "Keep Pace Demo",
+      "g": "core",
+      "fmt": "EP",
+      "lbl": "MusicBrainz",
+      "date": "4 Dez",
+      "isoDate": "2026-12-04",
+      "url": "https://musicbrainz.org/release-group/0a8b8b06-7942-403f-b161-0bce78ea14a8",
+      "d": "hardcore punk",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0a8b8b06-7942-403f-b161-0bce78ea14a8"
+        }
+      ],
+      "mbid": "0a8b8b06-7942-403f-b161-0bce78ea14a8",
+      "star": false
+    },
+    {
       "b": "Jutes",
       "t": "Chin Up, Beautiful (Deluxe)",
       "g": "heavy",
@@ -1253,6 +1677,25 @@
         }
       ],
       "alterportal": true
+    },
+    {
+      "b": "Haxprocess",
+      "t": "Endlessly Flowing Cascades of Grief",
+      "g": "death",
+      "fmt": "Album",
+      "lbl": "MusicBrainz",
+      "date": "4 Dez",
+      "isoDate": "2026-12-04",
+      "url": "https://musicbrainz.org/release-group/efc01bda-ce0c-4491-ac0d-ad14a7568c68",
+      "d": "progressive metal, death metal",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/efc01bda-ce0c-4491-ac0d-ad14a7568c68"
+        }
+      ],
+      "mbid": "efc01bda-ce0c-4491-ac0d-ad14a7568c68",
+      "star": false
     },
     {
       "b": "Finding Ghosts",
@@ -1327,6 +1770,25 @@
       "alterportal": true
     },
     {
+      "b": "Bleeding Heart",
+      "t": "Dead Beliefs",
+      "g": "core",
+      "fmt": "EP",
+      "lbl": "MusicBrainz",
+      "date": "4 Dez",
+      "isoDate": "2026-12-04",
+      "url": "https://musicbrainz.org/release-group/043dcbbe-b5ed-4e0f-8142-8da208c518e9",
+      "d": "hardcore punk",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/043dcbbe-b5ed-4e0f-8142-8da208c518e9"
+        }
+      ],
+      "mbid": "043dcbbe-b5ed-4e0f-8142-8da208c518e9",
+      "star": false
+    },
+    {
       "b": "Backhand Blue",
       "t": "Brick by Brick",
       "g": "heavy",
@@ -1363,6 +1825,25 @@
       "alterportal": true
     },
     {
+      "b": "Hopeless Decadent",
+      "t": "With Silver Bells and Bullet Shells",
+      "g": "core",
+      "fmt": "Single",
+      "lbl": "MusicBrainz",
+      "date": "3 Dez",
+      "isoDate": "2026-12-03",
+      "url": "https://musicbrainz.org/release-group/fcd9131f-4d1c-41c5-8006-6b5f58d186ea",
+      "d": "deathcore",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/fcd9131f-4d1c-41c5-8006-6b5f58d186ea"
+        }
+      ],
+      "mbid": "fcd9131f-4d1c-41c5-8006-6b5f58d186ea",
+      "star": false
+    },
+    {
       "b": "Bitter Breath",
       "t": "The Ache of Absorbing",
       "g": "core",
@@ -1379,6 +1860,310 @@
         }
       ],
       "alterportal": true
+    },
+    {
+      "b": "rum 8",
+      "t": "Dundrande delirium, Vol 3",
+      "g": "folk",
+      "fmt": "Album",
+      "lbl": "MusicBrainz",
+      "date": "2 Dez",
+      "isoDate": "2026-12-02",
+      "url": "https://musicbrainz.org/release-group/5c2b74cd-d45e-4783-8412-84781cd83cf3",
+      "d": "post-rock, folk, progg, alternative, kraut",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/5c2b74cd-d45e-4783-8412-84781cd83cf3"
+        }
+      ],
+      "mbid": "5c2b74cd-d45e-4783-8412-84781cd83cf3",
+      "star": false
+    },
+    {
+      "b": "No Warning",
+      "t": "PAST THE POINT",
+      "g": "core",
+      "fmt": "Single",
+      "lbl": "MusicBrainz",
+      "date": "2 Dez",
+      "isoDate": "2026-12-02",
+      "url": "https://musicbrainz.org/release-group/84e9a057-5fb7-4169-8679-17e170a7b531",
+      "d": "hardcore punk, tough guy hardcore",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/84e9a057-5fb7-4169-8679-17e170a7b531"
+        }
+      ],
+      "mbid": "84e9a057-5fb7-4169-8679-17e170a7b531",
+      "star": false
+    },
+    {
+      "b": "Ethel Cain",
+      "t": "Punish II",
+      "g": "doom",
+      "fmt": "Single",
+      "lbl": "MusicBrainz",
+      "date": "2 Dez",
+      "isoDate": "2026-12-02",
+      "url": "https://musicbrainz.org/release-group/1b01ff6c-583d-4fa6-907f-9fa1dc79dd7c",
+      "d": "post-rock, industrial, power electronics, drone, dark ambient",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/1b01ff6c-583d-4fa6-907f-9fa1dc79dd7c"
+        }
+      ],
+      "mbid": "1b01ff6c-583d-4fa6-907f-9fa1dc79dd7c",
+      "star": false
+    },
+    {
+      "b": "S.O.B",
+      "t": "DEMO",
+      "g": "core",
+      "fmt": "EP",
+      "lbl": "MusicBrainz",
+      "date": "1 Dez",
+      "isoDate": "2026-12-01",
+      "url": "https://musicbrainz.org/release-group/7a22b182-e455-4b30-bdc7-2947680ad710",
+      "d": "hardcore punk, tough guy hardcore",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/7a22b182-e455-4b30-bdc7-2947680ad710"
+        }
+      ],
+      "mbid": "7a22b182-e455-4b30-bdc7-2947680ad710",
+      "star": false
+    },
+    {
+      "b": "Lacross Club",
+      "t": "Vote Lacross",
+      "g": "rock",
+      "fmt": "EP",
+      "lbl": "MusicBrainz",
+      "date": "1 Dez",
+      "isoDate": "2026-12-01",
+      "url": "https://musicbrainz.org/release-group/06eef434-c8aa-4e49-8b95-d760b700ac1d",
+      "d": "rock",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/06eef434-c8aa-4e49-8b95-d760b700ac1d"
+        }
+      ],
+      "mbid": "06eef434-c8aa-4e49-8b95-d760b700ac1d",
+      "star": false
+    },
+    {
+      "b": "Jockey",
+      "t": "Live in Denton, TX 8/8/26",
+      "g": "core",
+      "fmt": "Live",
+      "lbl": "MusicBrainz",
+      "date": "1 Dez",
+      "isoDate": "2026-12-01",
+      "url": "https://musicbrainz.org/release-group/8e68db52-1bf7-47d6-bf9a-7f4cb163cbb4",
+      "d": "emo, post-hardcore",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/8e68db52-1bf7-47d6-bf9a-7f4cb163cbb4"
+        }
+      ],
+      "mbid": "8e68db52-1bf7-47d6-bf9a-7f4cb163cbb4",
+      "star": false
+    },
+    {
+      "b": "Infant Annihilator",
+      "t": "The Somnial Plunge Into Cyclic Ebullition",
+      "g": "core",
+      "fmt": "Album",
+      "lbl": "MusicBrainz",
+      "date": "1 Dez",
+      "isoDate": "2026-12-01",
+      "url": "https://musicbrainz.org/release-group/bd5afbd5-49df-4baa-b7c6-fe6f9098d7c4",
+      "d": "technical death metal, deathcore",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/bd5afbd5-49df-4baa-b7c6-fe6f9098d7c4"
+        }
+      ],
+      "mbid": "bd5afbd5-49df-4baa-b7c6-fe6f9098d7c4",
+      "star": false
+    },
+    {
+      "b": "Gemstar",
+      "t": "THE ONLY EQUAL",
+      "g": "core",
+      "fmt": "Single",
+      "lbl": "MusicBrainz",
+      "date": "1 Dez",
+      "isoDate": "2026-12-01",
+      "url": "https://musicbrainz.org/release-group/0c094ae2-bb5a-41ea-8c46-c3dbd585ae55",
+      "d": "beatdown hardcore",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0c094ae2-bb5a-41ea-8c46-c3dbd585ae55"
+        }
+      ],
+      "mbid": "0c094ae2-bb5a-41ea-8c46-c3dbd585ae55",
+      "star": false
+    },
+    {
+      "b": "Turn Cold",
+      "t": "Disaster Recipe",
+      "g": "thrash",
+      "fmt": "EP",
+      "lbl": "MusicBrainz",
+      "date": "30 Nov",
+      "isoDate": "2026-11-30",
+      "url": "https://musicbrainz.org/release-group/30f8bc53-93ed-407d-bdc4-17f9f96cef97",
+      "d": "thrash metal, crossover thrash",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/30f8bc53-93ed-407d-bdc4-17f9f96cef97"
+        }
+      ],
+      "mbid": "30f8bc53-93ed-407d-bdc4-17f9f96cef97",
+      "star": false
+    },
+    {
+      "b": "Torquoise",
+      "t": "Dreaming Bloom",
+      "g": "rock",
+      "fmt": "EP",
+      "lbl": "MusicBrainz",
+      "date": "30 Nov",
+      "isoDate": "2026-11-30",
+      "url": "https://musicbrainz.org/release-group/53bd23a7-8692-435a-9fb2-1fc5b004bbf8",
+      "d": "psychedelic rock",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/53bd23a7-8692-435a-9fb2-1fc5b004bbf8"
+        }
+      ],
+      "mbid": "53bd23a7-8692-435a-9fb2-1fc5b004bbf8",
+      "star": false
+    },
+    {
+      "b": "Paint Chip Eater",
+      "t": "DEMO 2026",
+      "g": "death",
+      "fmt": "Single",
+      "lbl": "MusicBrainz",
+      "date": "30 Nov",
+      "isoDate": "2026-11-30",
+      "url": "https://musicbrainz.org/release-group/114bd48c-d432-4f01-9082-166384c81aee",
+      "d": "slam death metal",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/114bd48c-d432-4f01-9082-166384c81aee"
+        }
+      ],
+      "mbid": "114bd48c-d432-4f01-9082-166384c81aee",
+      "star": false
+    },
+    {
+      "b": "Overthrone",
+      "t": "BEG",
+      "g": "heavy",
+      "fmt": "Single",
+      "lbl": "MusicBrainz",
+      "date": "30 Nov",
+      "isoDate": "2026-11-30",
+      "url": "https://musicbrainz.org/release-group/e9becd3c-983a-41d6-88de-fc8cef627bcb",
+      "d": "metal",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/e9becd3c-983a-41d6-88de-fc8cef627bcb"
+        }
+      ],
+      "mbid": "e9becd3c-983a-41d6-88de-fc8cef627bcb",
+      "star": false
+    },
+    {
+      "b": "Krigsärr",
+      "t": "6 Tracks Demo",
+      "g": "punk",
+      "fmt": "EP",
+      "lbl": "MusicBrainz",
+      "date": "30 Nov",
+      "isoDate": "2026-11-30",
+      "url": "https://musicbrainz.org/release-group/f1159eb6-8326-4c61-b300-1f778c710bbf",
+      "d": "punk, crust punk, d-beat, raw punk",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f1159eb6-8326-4c61-b300-1f778c710bbf"
+        }
+      ],
+      "mbid": "f1159eb6-8326-4c61-b300-1f778c710bbf",
+      "star": false
+    },
+    {
+      "b": "Big Mistake",
+      "t": "The Demo",
+      "g": "core",
+      "fmt": "EP",
+      "lbl": "MusicBrainz",
+      "date": "30 Nov",
+      "isoDate": "2026-11-30",
+      "url": "https://musicbrainz.org/release-group/609e72d7-fc7b-421c-a87d-1f89d3661f47",
+      "d": "hardcore punk",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/609e72d7-fc7b-421c-a87d-1f89d3661f47"
+        }
+      ],
+      "mbid": "609e72d7-fc7b-421c-a87d-1f89d3661f47",
+      "star": false
+    },
+    {
+      "b": "Nyxia Veil",
+      "t": "Love-Hate Sickness",
+      "g": "indus",
+      "fmt": "Single",
+      "lbl": "MusicBrainz",
+      "date": "29 Nov",
+      "isoDate": "2026-11-29",
+      "url": "https://musicbrainz.org/release-group/0147f8f1-9498-476e-b3f3-ad1dd1505d83",
+      "d": "industrial metal, gothic metal, alternative metal",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0147f8f1-9498-476e-b3f3-ad1dd1505d83"
+        }
+      ],
+      "mbid": "0147f8f1-9498-476e-b3f3-ad1dd1505d83",
+      "star": false
+    },
+    {
+      "b": "Man of Steel",
+      "t": "Promo Tape",
+      "g": "core",
+      "fmt": "Single",
+      "lbl": "MusicBrainz",
+      "date": "29 Nov",
+      "isoDate": "2026-11-29",
+      "url": "https://musicbrainz.org/release-group/988c7a5a-9f56-48e5-b885-e3372acc0413",
+      "d": "hardcore punk",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/988c7a5a-9f56-48e5-b885-e3372acc0413"
+        }
+      ],
+      "mbid": "988c7a5a-9f56-48e5-b885-e3372acc0413",
+      "star": false
     },
     {
       "b": "ShyScarf",
@@ -1401,6 +2186,44 @@
       "country": "PT"
     },
     {
+      "b": "Stop the Suns From Setting",
+      "t": "This Crude Matter",
+      "g": "heavy",
+      "fmt": "EP",
+      "lbl": "MusicBrainz",
+      "date": "27 Nov",
+      "isoDate": "2026-11-27",
+      "url": "https://musicbrainz.org/release-group/a3e004f0-cc97-44e1-903f-b8951f982cc5",
+      "d": "metal",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/a3e004f0-cc97-44e1-903f-b8951f982cc5"
+        }
+      ],
+      "mbid": "a3e004f0-cc97-44e1-903f-b8951f982cc5",
+      "star": false
+    },
+    {
+      "b": "Spouse",
+      "t": "Wishing on Numbers",
+      "g": "rock",
+      "fmt": "Album",
+      "lbl": "MusicBrainz",
+      "date": "27 Nov",
+      "isoDate": "2026-11-27",
+      "url": "https://musicbrainz.org/release-group/2856db4d-530a-47c6-aaf4-90ff260205e8",
+      "d": "post-rock, shoegaze, emo, alternative, canberra",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2856db4d-530a-47c6-aaf4-90ff260205e8"
+        }
+      ],
+      "mbid": "2856db4d-530a-47c6-aaf4-90ff260205e8",
+      "star": false
+    },
+    {
       "b": "ShyBelligerent",
       "t": "I'm Finna Quit Rapping Pt 2",
       "g": "hiphop",
@@ -1421,6 +2244,215 @@
       "country": "PT"
     },
     {
+      "b": "SHILLELY",
+      "t": "SUMMER'S END",
+      "g": "core",
+      "fmt": "Single",
+      "lbl": "MusicBrainz",
+      "date": "27 Nov",
+      "isoDate": "2026-11-27",
+      "url": "https://musicbrainz.org/release-group/6897f87f-3b4b-44d1-becc-a630338b96c3",
+      "d": "hardcore punk, oi, street punk",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/6897f87f-3b4b-44d1-becc-a630338b96c3"
+        }
+      ],
+      "mbid": "6897f87f-3b4b-44d1-becc-a630338b96c3",
+      "star": false
+    },
+    {
+      "b": "Roderick Newport",
+      "t": "Santa Take Me Back to 1983",
+      "g": "rock",
+      "fmt": "Single",
+      "lbl": "MusicBrainz",
+      "date": "27 Nov",
+      "isoDate": "2026-11-27",
+      "url": "https://musicbrainz.org/release-group/b2117a88-eb89-4417-88c4-3919eb92c961",
+      "d": "rock, heavy metal, hard rock, christian rock, christmas music",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b2117a88-eb89-4417-88c4-3919eb92c961"
+        }
+      ],
+      "mbid": "b2117a88-eb89-4417-88c4-3919eb92c961",
+      "star": false
+    },
+    {
+      "b": "Pure Living Hell",
+      "t": "Brute Force Hymns",
+      "g": "core",
+      "fmt": "EP",
+      "lbl": "MusicBrainz",
+      "date": "27 Nov",
+      "isoDate": "2026-11-27",
+      "url": "https://musicbrainz.org/release-group/af835db9-b735-49b4-9f79-651a879f66a7",
+      "d": "metalcore",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/af835db9-b735-49b4-9f79-651a879f66a7"
+        }
+      ],
+      "mbid": "af835db9-b735-49b4-9f79-651a879f66a7",
+      "star": false
+    },
+    {
+      "b": "Peter Gabriel",
+      "t": "o\\i",
+      "g": "rock",
+      "fmt": "Album",
+      "lbl": "MusicBrainz",
+      "date": "27 Nov",
+      "isoDate": "2026-11-27",
+      "url": "https://musicbrainz.org/release-group/1537fb97-3578-44f8-9ae5-9045eb4bfdf5",
+      "d": "rock, offizielle charts",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/1537fb97-3578-44f8-9ae5-9045eb4bfdf5"
+        }
+      ],
+      "mbid": "1537fb97-3578-44f8-9ae5-9045eb4bfdf5",
+      "star": false
+    },
+    {
+      "b": "PeelingFlesh",
+      "t": "PeelingFlesh",
+      "g": "death",
+      "fmt": "Album",
+      "lbl": "MusicBrainz",
+      "date": "27 Nov",
+      "isoDate": "2026-11-27",
+      "url": "https://musicbrainz.org/release-group/365437a0-fc33-4ae3-8188-adc8ccc972bf",
+      "d": "slam death metal",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/365437a0-fc33-4ae3-8188-adc8ccc972bf"
+        }
+      ],
+      "mbid": "365437a0-fc33-4ae3-8188-adc8ccc972bf",
+      "star": false
+    },
+    {
+      "b": "Paperthin Fleet",
+      "t": "Goonery",
+      "g": "indie",
+      "fmt": "Single",
+      "lbl": "MusicBrainz",
+      "date": "27 Nov",
+      "isoDate": "2026-11-27",
+      "url": "https://musicbrainz.org/release-group/3f369744-2539-4947-9923-86f0efa160bd",
+      "d": "alternative rock, indie rock",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/3f369744-2539-4947-9923-86f0efa160bd"
+        }
+      ],
+      "mbid": "3f369744-2539-4947-9923-86f0efa160bd",
+      "star": false
+    },
+    {
+      "b": "Oakenthrone",
+      "t": "Ad Silvam",
+      "g": "black",
+      "fmt": "Album",
+      "lbl": "MusicBrainz",
+      "date": "27 Nov",
+      "isoDate": "2026-11-27",
+      "url": "https://musicbrainz.org/release-group/b4e40b14-a80c-4217-a79e-e35fae819f43",
+      "d": "black metal, atmospheric black metal",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/b4e40b14-a80c-4217-a79e-e35fae819f43"
+        }
+      ],
+      "mbid": "b4e40b14-a80c-4217-a79e-e35fae819f43",
+      "star": false
+    },
+    {
+      "b": "Northlane",
+      "t": "Anemoia",
+      "g": "core",
+      "fmt": "Album",
+      "lbl": "MusicBrainz",
+      "date": "27 Nov",
+      "isoDate": "2026-11-27",
+      "url": "https://musicbrainz.org/release-group/30a1f7ef-86cc-4411-8567-6362169cc36e",
+      "d": "electronic, drum and bass, industrial metal, progressive metal, metal",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/30a1f7ef-86cc-4411-8567-6362169cc36e"
+        }
+      ],
+      "mbid": "30a1f7ef-86cc-4411-8567-6362169cc36e",
+      "star": false
+    },
+    {
+      "b": "Neal Morse & The Resonance",
+      "t": "River of Light",
+      "g": "prog",
+      "fmt": "Album",
+      "lbl": "MusicBrainz",
+      "date": "27 Nov",
+      "isoDate": "2026-11-27",
+      "url": "https://musicbrainz.org/release-group/9af6550f-2935-41bd-975c-aaf1409e88b1",
+      "d": "progressive rock",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/9af6550f-2935-41bd-975c-aaf1409e88b1"
+        }
+      ],
+      "mbid": "9af6550f-2935-41bd-975c-aaf1409e88b1",
+      "star": false
+    },
+    {
+      "b": "Monovoid",
+      "t": "Dissolving the Brain",
+      "g": "core",
+      "fmt": "Album",
+      "lbl": "MusicBrainz",
+      "date": "27 Nov",
+      "isoDate": "2026-11-27",
+      "url": "https://musicbrainz.org/release-group/2cad7c71-b56f-4023-b80e-13b9937f2a0a",
+      "d": "progressive metal, post-hardcore, sludge metal",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/2cad7c71-b56f-4023-b80e-13b9937f2a0a"
+        }
+      ],
+      "mbid": "2cad7c71-b56f-4023-b80e-13b9937f2a0a",
+      "star": false
+    },
+    {
+      "b": "Mindwar",
+      "t": "Prison of Lies",
+      "g": "core",
+      "fmt": "Single",
+      "lbl": "MusicBrainz",
+      "date": "27 Nov",
+      "isoDate": "2026-11-27",
+      "url": "https://musicbrainz.org/release-group/520f8528-4373-4c95-8ca5-14a24a43b1df",
+      "d": "hardcore punk, crossover thrash",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/520f8528-4373-4c95-8ca5-14a24a43b1df"
+        }
+      ],
+      "mbid": "520f8528-4373-4c95-8ca5-14a24a43b1df",
+      "star": false
+    },
+    {
       "b": "Luricane",
       "t": "I. Chasing a Dying Dream, Pt. 1",
       "g": "heavy",
@@ -1439,6 +2471,120 @@
       "mbid": "ec8e8250-9e49-42bf-9a23-1b4a7299da54",
       "star": false,
       "country": "PT"
+    },
+    {
+      "b": "KATSEYE",
+      "t": "KATSEYE: The Dance Breaks",
+      "g": "rnb",
+      "fmt": "EP",
+      "lbl": "MusicBrainz",
+      "date": "27 Nov",
+      "isoDate": "2026-11-27",
+      "url": "https://musicbrainz.org/release-group/35d252a9-c9f3-4327-aecc-6c42b88dd37e",
+      "d": "pop, electro, disco, new jack swing, post-disco",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/35d252a9-c9f3-4327-aecc-6c42b88dd37e"
+        }
+      ],
+      "mbid": "35d252a9-c9f3-4327-aecc-6c42b88dd37e",
+      "star": false
+    },
+    {
+      "b": "James Yorkston",
+      "t": "La Magnifica",
+      "g": "folk",
+      "fmt": "Reissue",
+      "lbl": "MusicBrainz",
+      "date": "27 Nov",
+      "isoDate": "2026-11-27",
+      "url": "https://musicbrainz.org/release-group/89896ddd-32f9-45ad-8b3f-79a08af1519d",
+      "d": "alternative rock, folk, indie folk",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/89896ddd-32f9-45ad-8b3f-79a08af1519d"
+        }
+      ],
+      "mbid": "89896ddd-32f9-45ad-8b3f-79a08af1519d",
+      "star": false
+    },
+    {
+      "b": "Dinosaur Jr.",
+      "t": "Bouncing Off the Walls: The Green Mind Tour 1991",
+      "g": "indie",
+      "fmt": "Live",
+      "lbl": "MusicBrainz",
+      "date": "27 Nov",
+      "isoDate": "2026-11-27",
+      "url": "https://musicbrainz.org/release-group/f4088897-ddd0-4848-8a8a-6a5f864c8950",
+      "d": "indie rock, alternative pop",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/f4088897-ddd0-4848-8a8a-6a5f864c8950"
+        }
+      ],
+      "mbid": "f4088897-ddd0-4848-8a8a-6a5f864c8950",
+      "star": false
+    },
+    {
+      "b": "Dead Among The Dead",
+      "t": "Demo",
+      "g": "core",
+      "fmt": "Single",
+      "lbl": "MusicBrainz",
+      "date": "27 Nov",
+      "isoDate": "2026-11-27",
+      "url": "https://musicbrainz.org/release-group/1657f5d8-b79c-489b-a796-0416951f1881",
+      "d": "metalcore, grindcore",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/1657f5d8-b79c-489b-a796-0416951f1881"
+        }
+      ],
+      "mbid": "1657f5d8-b79c-489b-a796-0416951f1881",
+      "star": false
+    },
+    {
+      "b": "Blue Simmons",
+      "t": "boring music for a boring place",
+      "g": "indie",
+      "fmt": "Album",
+      "lbl": "MusicBrainz",
+      "date": "27 Nov",
+      "isoDate": "2026-11-27",
+      "url": "https://musicbrainz.org/release-group/0fed07d5-6b25-4422-81e1-2eda951b9a3e",
+      "d": "indie rock",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/0fed07d5-6b25-4422-81e1-2eda951b9a3e"
+        }
+      ],
+      "mbid": "0fed07d5-6b25-4422-81e1-2eda951b9a3e",
+      "star": false
+    },
+    {
+      "b": "Aodon",
+      "t": "Khamsin",
+      "g": "black",
+      "fmt": "Album",
+      "lbl": "MusicBrainz",
+      "date": "27 Nov",
+      "isoDate": "2026-11-27",
+      "url": "https://musicbrainz.org/release-group/631f777c-d2a6-45b6-8435-b98d91c29aaa",
+      "d": "atmospheric black metal",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/631f777c-d2a6-45b6-8435-b98d91c29aaa"
+        }
+      ],
+      "mbid": "631f777c-d2a6-45b6-8435-b98d91c29aaa",
+      "star": false
     }
   ],
   "alter": [
@@ -2489,326 +3635,98 @@
   ],
   "main": [
     {
-      "b": "Felix Blume",
-      "t": "Golden Era Holiday Tape",
+      "b": "GALOBIZZY",
+      "t": "PLATINUM AT 16",
       "g": "hiphop",
-      "fmt": "Album",
-      "lbl": "MusicBrainz",
-      "date": "4 Dez",
-      "isoDate": "2026-12-04",
-      "url": "https://musicbrainz.org/release-group/e5c1be18-7e59-4a92-9272-87702cd40dd7",
-      "d": "hip hop",
-      "sources": [
-        {
-          "name": "MusicBrainz",
-          "url": "https://musicbrainz.org/release-group/e5c1be18-7e59-4a92-9272-87702cd40dd7"
-        }
-      ],
-      "mbid": "e5c1be18-7e59-4a92-9272-87702cd40dd7",
-      "star": false
-    },
-    {
-      "b": "Fléau Dicaprio",
-      "t": "Épicure",
-      "g": "hiphop",
-      "fmt": "Album",
-      "lbl": "MusicBrainz",
-      "date": "4 Dez",
-      "isoDate": "2026-12-04",
-      "url": "https://musicbrainz.org/release-group/b3eab8cb-ef93-42ec-b537-d52f66db2936",
-      "d": "hip hop, rap québ",
-      "sources": [
-        {
-          "name": "MusicBrainz",
-          "url": "https://musicbrainz.org/release-group/b3eab8cb-ef93-42ec-b537-d52f66db2936"
-        }
-      ],
-      "mbid": "b3eab8cb-ef93-42ec-b537-d52f66db2936",
-      "star": false
-    },
-    {
-      "b": "yeule",
-      "t": "a+e",
-      "g": "electro",
       "fmt": "EP",
       "lbl": "MusicBrainz",
-      "date": "4 Dez",
-      "isoDate": "2026-12-04",
-      "url": "https://musicbrainz.org/release-group/b05ddd22-a10f-44b7-bfb5-b70e53bf2d5e",
-      "d": "electronic, pop, ambient, indie rock, glitch",
+      "date": "11 Dez",
+      "isoDate": "2026-12-11",
+      "url": "https://musicbrainz.org/release-group/4d11167a-8f5e-468a-81fe-958f2fa1a798",
+      "d": "hip hop soul",
       "sources": [
         {
           "name": "MusicBrainz",
-          "url": "https://musicbrainz.org/release-group/b05ddd22-a10f-44b7-bfb5-b70e53bf2d5e"
+          "url": "https://musicbrainz.org/release-group/4d11167a-8f5e-468a-81fe-958f2fa1a798"
         }
       ],
-      "mbid": "b05ddd22-a10f-44b7-bfb5-b70e53bf2d5e",
+      "mbid": "4d11167a-8f5e-468a-81fe-958f2fa1a798",
       "star": false
     },
     {
-      "b": "SILVERWARE",
-      "t": "ECHO CHAMBER",
+      "b": "Flannelmouth",
+      "t": "Cool as a Memory",
       "g": "indie",
-      "fmt": "Album",
-      "lbl": "MusicBrainz",
-      "date": "4 Dez",
-      "isoDate": "2026-12-04",
-      "url": "https://musicbrainz.org/release-group/dd1d131e-0117-425b-823d-93618c27b11e",
-      "d": "rock, alternative rock, indie rock, indie, independent",
-      "sources": [
-        {
-          "name": "MusicBrainz",
-          "url": "https://musicbrainz.org/release-group/dd1d131e-0117-425b-823d-93618c27b11e"
-        }
-      ],
-      "mbid": "dd1d131e-0117-425b-823d-93618c27b11e",
-      "star": false
-    },
-    {
-      "b": "French 79",
-      "t": "Close to the Giants",
-      "g": "electro",
-      "fmt": "Album",
-      "lbl": "MusicBrainz",
-      "date": "4 Dez",
-      "isoDate": "2026-12-04",
-      "url": "https://musicbrainz.org/release-group/e163bc07-9b4f-4246-8d20-09759a2c2873",
-      "d": "electronic, pop, electro",
-      "sources": [
-        {
-          "name": "MusicBrainz",
-          "url": "https://musicbrainz.org/release-group/e163bc07-9b4f-4246-8d20-09759a2c2873"
-        }
-      ],
-      "mbid": "e163bc07-9b4f-4246-8d20-09759a2c2873",
-      "star": false
-    },
-    {
-      "b": "Slayyyter",
-      "t": "WOR$T GIRL IN AMERICA / wor$t man in america",
-      "g": "electro",
-      "fmt": "Reissue",
-      "lbl": "MusicBrainz",
-      "date": "4 Dez",
-      "isoDate": "2026-12-04",
-      "url": "https://musicbrainz.org/release-group/374f5d3f-d281-4995-9d55-4682dee5de6c",
-      "d": "electronic, pop, electropop, dance-pop, electroclash",
-      "sources": [
-        {
-          "name": "MusicBrainz",
-          "url": "https://musicbrainz.org/release-group/374f5d3f-d281-4995-9d55-4682dee5de6c"
-        }
-      ],
-      "mbid": "374f5d3f-d281-4995-9d55-4682dee5de6c",
-      "star": false
-    },
-    {
-      "b": "Mark Sheeky",
-      "t": "Nightfood",
-      "g": "prog",
-      "fmt": "Album",
-      "lbl": "MusicBrainz",
-      "date": "4 Dez",
-      "isoDate": "2026-12-04",
-      "url": "https://musicbrainz.org/release-group/3752fba9-5c2f-4174-8f09-37458ee92ea4",
-      "d": "rock, electronic, pop, progressive rock, dance",
-      "sources": [
-        {
-          "name": "MusicBrainz",
-          "url": "https://musicbrainz.org/release-group/3752fba9-5c2f-4174-8f09-37458ee92ea4"
-        }
-      ],
-      "mbid": "3752fba9-5c2f-4174-8f09-37458ee92ea4",
-      "star": false
-    },
-    {
-      "b": "Sophya AiX",
-      "t": "Still in the Bed I Outgrew",
-      "g": "pop",
-      "fmt": "Single",
-      "lbl": "MusicBrainz",
-      "date": "4 Dez",
-      "isoDate": "2026-12-04",
-      "url": "https://musicbrainz.org/release-group/add92d88-2616-41da-b25f-d1b9c3306b0e",
-      "d": "alternative pop, moody, atmospheric, dark pop",
-      "sources": [
-        {
-          "name": "MusicBrainz",
-          "url": "https://musicbrainz.org/release-group/add92d88-2616-41da-b25f-d1b9c3306b0e"
-        }
-      ],
-      "mbid": "add92d88-2616-41da-b25f-d1b9c3306b0e",
-      "star": false
-    },
-    {
-      "b": "Lotic",
-      "t": "Primordium",
-      "g": "electro",
-      "fmt": "Single",
-      "lbl": "MusicBrainz",
-      "date": "4 Dez",
-      "isoDate": "2026-12-04",
-      "url": "https://musicbrainz.org/release-group/8d0d0fcb-8746-4895-a60d-2415b7adb340",
-      "d": "electronic, electro",
-      "sources": [
-        {
-          "name": "MusicBrainz",
-          "url": "https://musicbrainz.org/release-group/8d0d0fcb-8746-4895-a60d-2415b7adb340"
-        }
-      ],
-      "mbid": "8d0d0fcb-8746-4895-a60d-2415b7adb340",
-      "star": false
-    },
-    {
-      "b": "Freestyle Man",
-      "t": "Vorbeiflug",
-      "g": "electro",
-      "fmt": "Album",
-      "lbl": "MusicBrainz",
-      "date": "4 Dez",
-      "isoDate": "2026-12-04",
-      "url": "https://musicbrainz.org/release-group/e6fb5857-c363-4301-8988-0d4f200984ca",
-      "d": "electronic, instrumental",
-      "sources": [
-        {
-          "name": "MusicBrainz",
-          "url": "https://musicbrainz.org/release-group/e6fb5857-c363-4301-8988-0d4f200984ca"
-        }
-      ],
-      "mbid": "e6fb5857-c363-4301-8988-0d4f200984ca",
-      "star": false
-    },
-    {
-      "b": "Chmura",
-      "t": "Aperture",
-      "g": "electro",
       "fmt": "EP",
       "lbl": "MusicBrainz",
-      "date": "4 Dez",
-      "isoDate": "2026-12-04",
-      "url": "https://musicbrainz.org/release-group/e12ba9d1-bacb-4022-aae8-505f51c05919",
-      "d": "electronic, electro",
+      "date": "11 Dez",
+      "isoDate": "2026-12-11",
+      "url": "https://musicbrainz.org/release-group/2b86f8ce-531e-4170-a3d7-83c8d69b6f4f",
+      "d": "rock, indie rock, indie pop, dream pop",
       "sources": [
         {
           "name": "MusicBrainz",
-          "url": "https://musicbrainz.org/release-group/e12ba9d1-bacb-4022-aae8-505f51c05919"
+          "url": "https://musicbrainz.org/release-group/2b86f8ce-531e-4170-a3d7-83c8d69b6f4f"
         }
       ],
-      "mbid": "e12ba9d1-bacb-4022-aae8-505f51c05919",
+      "mbid": "2b86f8ce-531e-4170-a3d7-83c8d69b6f4f",
       "star": false
     },
     {
-      "b": "Aly Bouchnak",
-      "t": "Silly Goodbye Dance",
-      "g": "electro",
-      "fmt": "Single",
+      "b": "Warpaint",
+      "t": "Artifact",
+      "g": "indie",
+      "fmt": "Live",
       "lbl": "MusicBrainz",
-      "date": "4 Dez",
-      "isoDate": "2026-12-04",
-      "url": "https://musicbrainz.org/release-group/74a40f05-3c66-44dd-9726-cd360533da8d",
-      "d": "dance-pop, children's music, family music, ai, kids pop",
+      "date": "11 Dez",
+      "isoDate": "2026-12-11",
+      "url": "https://musicbrainz.org/release-group/b26c2536-ae2b-4908-aa91-5033e017d170",
+      "d": "indie rock",
       "sources": [
         {
           "name": "MusicBrainz",
-          "url": "https://musicbrainz.org/release-group/74a40f05-3c66-44dd-9726-cd360533da8d"
+          "url": "https://musicbrainz.org/release-group/b26c2536-ae2b-4908-aa91-5033e017d170"
         }
       ],
-      "mbid": "74a40f05-3c66-44dd-9726-cd360533da8d",
+      "mbid": "b26c2536-ae2b-4908-aa91-5033e017d170",
       "star": false
     },
     {
-      "b": "Michael J. Blood",
-      "t": "IV",
-      "g": "electro",
-      "fmt": "Album",
-      "lbl": "MusicBrainz",
-      "date": "4 Dez",
-      "isoDate": "2026-12-04",
-      "url": "https://musicbrainz.org/release-group/3791d755-6f0a-4ec8-83d7-42ccdac64592",
-      "d": "electronic, house, techno",
-      "sources": [
-        {
-          "name": "MusicBrainz",
-          "url": "https://musicbrainz.org/release-group/3791d755-6f0a-4ec8-83d7-42ccdac64592"
-        }
-      ],
-      "mbid": "3791d755-6f0a-4ec8-83d7-42ccdac64592",
-      "star": false
-    },
-    {
-      "b": "SIENNA SPIRO",
-      "t": "The End of the World",
-      "g": "pop",
-      "fmt": "Single",
-      "lbl": "MusicBrainz",
-      "date": "4 Dez",
-      "isoDate": "2026-12-04",
-      "url": "https://musicbrainz.org/release-group/cd447f4a-13f2-4e67-904b-2e0835e02e15",
-      "d": "soundtrack, easy listening, cover, traditional pop",
-      "sources": [
-        {
-          "name": "MusicBrainz",
-          "url": "https://musicbrainz.org/release-group/cd447f4a-13f2-4e67-904b-2e0835e02e15"
-        }
-      ],
-      "mbid": "cd447f4a-13f2-4e67-904b-2e0835e02e15",
-      "star": false
-    },
-    {
-      "b": "The Bug",
-      "t": "Ladybug 5",
-      "g": "indus",
-      "fmt": "EP",
-      "lbl": "MusicBrainz",
-      "date": "4 Dez",
-      "isoDate": "2026-12-04",
-      "url": "https://musicbrainz.org/release-group/1b0be7f9-bb06-4cd5-9a00-d938e9dc06c2",
-      "d": "dub, ambient dub, post-industrial, illbient, dub techno",
-      "sources": [
-        {
-          "name": "MusicBrainz",
-          "url": "https://musicbrainz.org/release-group/1b0be7f9-bb06-4cd5-9a00-d938e9dc06c2"
-        }
-      ],
-      "mbid": "1b0be7f9-bb06-4cd5-9a00-d938e9dc06c2",
-      "star": false
-    },
-    {
-      "b": "Jayface",
-      "t": "Beyond The Light Album",
-      "g": "prog",
-      "fmt": "Album",
-      "lbl": "MusicBrainz",
-      "date": "4 Dez",
-      "isoDate": "2026-12-04",
-      "url": "https://musicbrainz.org/release-group/e127fc0f-ba3d-4374-8e28-3b2cf8da8638",
-      "d": "trance, electronic, dance, techno, progressive trance",
-      "sources": [
-        {
-          "name": "MusicBrainz",
-          "url": "https://musicbrainz.org/release-group/e127fc0f-ba3d-4374-8e28-3b2cf8da8638"
-        }
-      ],
-      "mbid": "e127fc0f-ba3d-4374-8e28-3b2cf8da8638",
-      "star": false
-    },
-    {
-      "b": "Mael",
-      "t": "Altered Heads",
+      "b": "Patricia",
+      "t": "Songs for Josephine",
       "g": "electro",
       "fmt": "Album",
       "lbl": "MusicBrainz",
-      "date": "4 Dez",
-      "isoDate": "2026-12-04",
-      "url": "https://musicbrainz.org/release-group/01cb3708-9311-4884-859d-040cf4792b81",
-      "d": "electronic, breakcore, instrumental, canada, dnb",
+      "date": "11 Dez",
+      "isoDate": "2026-12-11",
+      "url": "https://musicbrainz.org/release-group/f1a48b08-08fa-4369-856a-eddb640f02a3",
+      "d": "electronic, ambient",
       "sources": [
         {
           "name": "MusicBrainz",
-          "url": "https://musicbrainz.org/release-group/01cb3708-9311-4884-859d-040cf4792b81"
+          "url": "https://musicbrainz.org/release-group/f1a48b08-08fa-4369-856a-eddb640f02a3"
         }
       ],
-      "mbid": "01cb3708-9311-4884-859d-040cf4792b81",
+      "mbid": "f1a48b08-08fa-4369-856a-eddb640f02a3",
+      "star": false
+    },
+    {
+      "b": "Justice",
+      "t": "Grand Theft Auto VI: Original Score",
+      "g": "electro",
+      "fmt": "Album",
+      "lbl": "MusicBrainz",
+      "date": "11 Dez",
+      "isoDate": "2026-12-11",
+      "url": "https://musicbrainz.org/release-group/75d55a17-e338-4c48-9f81-e4233fb59a15",
+      "d": "electronic, electro, score, video game music",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/75d55a17-e338-4c48-9f81-e4233fb59a15"
+        }
+      ],
+      "mbid": "75d55a17-e338-4c48-9f81-e4233fb59a15",
       "star": false
     }
   ],
@@ -2818,6 +3736,25 @@
       "lbl": "Lançamentos anunciados",
       "isoDate": "2026-12-11",
       "items": [
+        {
+          "b": "Hardpoint",
+          "t": "Hardpoint Demo",
+          "g": "core",
+          "fmt": "EP",
+          "lbl": "MusicBrainz",
+          "date": "11 Dez",
+          "isoDate": "2026-12-11",
+          "url": "https://musicbrainz.org/release-group/8a83b320-1255-4564-94e4-d61fb7eb4633",
+          "d": "hardcore punk",
+          "sources": [
+            {
+              "name": "MusicBrainz",
+              "url": "https://musicbrainz.org/release-group/8a83b320-1255-4564-94e4-d61fb7eb4633"
+            }
+          ],
+          "mbid": "8a83b320-1255-4564-94e4-d61fb7eb4633",
+          "star": true
+        },
         {
           "b": "Void Sector Zero",
           "t": "Dead Space Enigma",
@@ -2835,6 +3772,25 @@
             }
           ],
           "mbid": "42ddc397-6be5-4f89-b688-9f8d4f5cf187",
+          "star": false
+        },
+        {
+          "b": "Critical Fear",
+          "t": "Dark Fate",
+          "g": "death",
+          "fmt": "Album",
+          "lbl": "MusicBrainz",
+          "date": "11 Dez",
+          "isoDate": "2026-12-11",
+          "url": "https://musicbrainz.org/release-group/b47c9625-9d0f-463c-b20d-62127c6d8b35",
+          "d": "thrash metal, death metal",
+          "sources": [
+            {
+              "name": "MusicBrainz",
+              "url": "https://musicbrainz.org/release-group/b47c9625-9d0f-463c-b20d-62127c6d8b35"
+            }
+          ],
+          "mbid": "b47c9625-9d0f-463c-b20d-62127c6d8b35",
           "star": false
         },
         {
@@ -3078,6 +4034,52 @@
     }
   ],
   "news": [
+    {
+      "title": "Death Angel Frontman Mark Osegueda Says Band Will Record New Album This Summer - Wisevoter",
+      "src": "Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUGVNVjh0Q25NdmhiQVlMSVpxQTIxUkNQcHMycXgzY0lPSEhiX3hXRDI2UzV0eW9ZOHJIZ1pfcEoxVm5hUmRSVmJ5ZkExZU12dUVaUmduaW1SMGpoWkktcUk0ZUJsbUt2RGpvUTBpTlZPWHhrbXkxM1lSRjZjSVp2TE5GSXU2NTdoYXZLOFZoOUFDYlhDZUd3Tk5MRmM?oc=5",
+      "timestamp": "2026-12-11T02:24:00+00:00",
+      "isoDate": "2026-12-11",
+      "date": "11 Dez",
+      "d": "Death Angel Frontman Mark Osegueda Says Band Will Record New Album This Summer Wisevoter",
+      "category": "metal",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUGVNVjh0Q25NdmhiQVlMSVpxQTIxUkNQcHMycXgzY0lPSEhiX3hXRDI2UzV0eW9ZOHJIZ1pfcEoxVm5hUmRSVmJ5ZkExZU12dUVaUmduaW1SMGpoWkktcUk0ZUJsbUt2RGpvUTBpTlZPWHhrbXkxM1lSRjZjSVp2TE5GSXU2NTdoYXZLOFZoOUFDYlhDZUd3Tk5MRmM?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": true,
+      "isPT": false,
+      "isCore": false,
+      "star": true
+    },
+    {
+      "title": "The Times-News Events - Bodysnatcher - Burlington Times-News",
+      "src": "Burlington Times-News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOek5tUkdnb05fUk1QdWF1Nm9jamtDNy1veXVEU3Y3M3Y2Z3JvcFdRQUdHNWw2YnU1cTVQVG9HTEhTckJKcE82WE5XLVludHhEQWVwSlZMWTF2RUl3TmFJd0MtWVo1Y19McjV2YnZMaTcwRnpCZUxGR3hWMkhaTmFYSlM1UG00TERrOGRTNGd1Qi05Zw?oc=5",
+      "timestamp": "2026-12-11T02:08:00+00:00",
+      "isoDate": "2026-12-11",
+      "date": "11 Dez",
+      "d": "The Times-News Events - Bodysnatcher Burlington Times-News",
+      "category": "core",
+      "sources": [
+        {
+          "name": "Burlington Times-News",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOek5tUkdnb05fUk1QdWF1Nm9jamtDNy1veXVEU3Y3M3Y2Z3JvcFdRQUdHNWw2YnU1cTVQVG9HTEhTckJKcE82WE5XLVludHhEQWVwSlZMWTF2RUl3TmFJd0MtWVo1Y19McjV2YnZMaTcwRnpCZUxGR3hWMkhaTmFYSlM1UG00TERrOGRTNGd1Qi05Zw?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": true,
+      "isPT": false,
+      "isCore": true,
+      "star": true
+    },
     {
       "title": "Nicko McBrain, Queensryche, ACCEPT And Phil X Lead 2027 Metal Hall Of Fame Inductees - Noise11",
       "src": "Noise11",
@@ -3326,10 +4328,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "MORTAL SIN Frontman MAT MAURER Confirms Band Will Start Writing New Album Next Year",
@@ -3349,10 +4351,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Amy Lee, Courtney LaPlante, and Poppy Release Official Live Footage of Their Collaboration, “End Of You”",
@@ -3372,10 +4374,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "ACCEPT's WOLF HOFFMANN Responds To UDO DIRKSCHNEIDER's Claim He Was Never Invited To Participate In 50th-Anniversary Album: 'What Else Is He Gonna Say?'",
@@ -3395,10 +4397,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Silly Goose Announce January Shows",
@@ -3418,10 +4420,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "The Barbarians Of California Announce May Headlining Shows",
@@ -3441,10 +4443,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Faith No More To Kickoff Their Live Reunion With Oakland Show Next Week",
@@ -3464,10 +4466,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Nita Strauss Opens Up on Motherhood + the Rock Star Parent Life",
@@ -3487,10 +4489,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "The Obsessed’s New Album “Live Fast, Love Hard, Die Free” Due In March, “Abomination’s Wings” Now Streaming",
@@ -3510,10 +4512,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "RATT's STEPHEN PEARCY On His Relationship With Drummer BOBBY BLOTZER: 'I Talk To Him All The Time To This Day'",
@@ -3533,10 +4535,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Season Of Bloodshed",
@@ -3556,10 +4558,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Madball Announce 2027 Northwest and Canadian Tour with Brick By Brick and Cutthroat",
@@ -3579,10 +4581,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "VENUES Premiere “SHEEN” Music Video",
@@ -3602,10 +4604,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Tim And Eric Star Eric Wareheim Once Played In A Hardcore Punk Band Called Elements Of Need, And Their 1995 Split Record Came From The Afropunk Director’s Label - NewsBreak: Local News & Alerts",
@@ -3625,10 +4627,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": true,
-      "star": true
+      "star": false
     },
     {
       "title": "Slash Featuring Myles Kennedy & The Conspirators Debut New Version Of “Flying Blind” Music Video",
@@ -3648,10 +4650,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "BEARTOOTH's CALEB SHOMO Is Writing New Music Alone In His Basement Again: 'It's Completely A Rebirth'",
@@ -3671,10 +4673,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Calva Louise Launch New Short Film ‘The Wanderer’",
@@ -3694,10 +4696,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Live Video Released For BABYMETAL & Polyphia’s “Sunset Kiss”",
@@ -3717,10 +4719,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "JOURNEY Guitarist NEAL SCHON Says DEEN CASTRONOVO Tendered His Resignation On Night He Was Unable To Finish Show",
@@ -3740,10 +4742,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Metal Hall of Fame to honour Nicko McBrain, Accept and more in 2027 - Chaoszine",
@@ -3763,10 +4765,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Life of Agony Announce First West Coast Tour Dates In A Decade",
@@ -3786,10 +4788,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Official Live Video Released For Amy Lee, Poppy & Courtney LaPlante’s First Performance Of “End Of You”",
@@ -3809,10 +4811,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Only 3 Songs Metallica Haven't Played Live Since the '90s",
@@ -3832,10 +4834,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "SLASH FEATURING MYLES KENNEDY & THE CONSPIRATORS Release Alternate, Live-Action Edit Of 'Flying Blind' Music Video",
@@ -3855,10 +4857,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "The Hunt Sign With Seek And Strike, Premiere “Onslaught” Music Video",
@@ -3965,6 +4967,29 @@
         {
           "name": "Blabbermouth",
           "url": "https://blabbermouth.net/news/whitfield-crane-says-k-k-downings-guest-appearance-on-new-ugly-kid-joe-album-is-insane"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": false,
+      "isCore": false,
+      "star": false
+    },
+    {
+      "title": "Green Lung's Necropolitan Named Metal Hammer Album of the Year for 2026 - Wisevoter",
+      "src": "Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTzdkbjhXaHY1cWdRaFBZV0k3MmVRaER0RnBjOEJTU1RUakcyVjNqOUJIS3lhbFFaR2VGc1diU2FLTkxFUFlZSE02blAxekFjc20ybXBibUZlTlNZYXdSck96ZHVmN1d5MlVGbGllc3VzQTU2cWV6QmhnaGNiSDIyRmxWdGstR2ZTVWo3RHA3dm9sRVR5UjEteXV1bFE?oc=5",
+      "timestamp": "2026-12-10T17:42:00+00:00",
+      "isoDate": "2026-12-10",
+      "date": "10 Dez",
+      "d": "Green Lung's Necropolitan Named Metal Hammer Album of the Year for 2026 Wisevoter",
+      "category": "metal",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTzdkbjhXaHY1cWdRaFBZV0k3MmVRaER0RnBjOEJTU1RUakcyVjNqOUJIS3lhbFFaR2VGc1diU2FLTkxFUFlZSE02blAxekFjc20ybXBibUZlTlNZYXdSck96ZHVmN1d5MlVGbGllc3VzQTU2cWV6QmhnaGNiSDIyRmxWdGstR2ZTVWo3RHA3dm9sRVR5UjEteXV1bFE?oc=5"
         }
       ],
       "status": "official",
@@ -4643,6 +5668,33 @@
       "star": false
     },
     {
+      "title": "Grammy-Nominated Metal Band Wants to Take a Break and Play GTA 6 - VICE",
+      "src": "VICE",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeDlDckd3RTk5eEZaZkVXMzU2blZpRUxnQndwa2t6cTYwYTlISjVYRHctaGF0QUhVSjZXa2NOYnQzeWttWEdwSXJZaUZKbFNDOTBzRy1rS1UtWjk1RTg5SVRVSE14RHc3aW4tM2ZiSE1XSFBqbHFwbV9wQWRBVkJvcnpjbjhuSlVRNXZtUloyR3lQMV9CVWFLVVlLUnJ1dw?oc=5",
+      "timestamp": "2026-12-09T22:21:36+00:00",
+      "isoDate": "2026-12-09",
+      "date": "9 Dez",
+      "d": "Grammy-Nominated Metal Band Wants to Take a Break and Play GTA 6 VICE",
+      "category": "metal",
+      "sources": [
+        {
+          "name": "VICE",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeDlDckd3RTk5eEZaZkVXMzU2blZpRUxnQndwa2t6cTYwYTlISjVYRHctaGF0QUhVSjZXa2NOYnQzeWttWEdwSXJZaUZKbFNDOTBzRy1rS1UtWjk1RTg5SVRVSE14RHc3aW4tM2ZiSE1XSFBqbHFwbV9wQWRBVkJvcnpjbjhuSlVRNXZtUloyR3lQMV9CVWFLVVlLUnJ1dw?oc=5"
+        },
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObmRfMmNaWDhwMHl0Q1VUUElZSm96Z2RkRHM2bTdSOVc4X3lfYnFhdlVTbTRkc3hLYXJHT3BHQnMyR1NtRThpYlNJSjJCaGN0aXZ3YmU1QkRKRUtpai1OSmdVMXR0LWJ2ZnBTdzBKei11SDEzYmJKZ3hKM2lvUjBPeHo3OXl3VUdvM0ZKd2Q4VlFielNGQ2xfSEprWk5FVkdDdEZaejRCU1pjNy1TZU93OXN2Wl9oVjg?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 2,
+      "isBreaking": false,
+      "isPT": false,
+      "isCore": false,
+      "star": true
+    },
+    {
       "title": "SLASH Auctions 15 Guitars From Personal Collection For Mental Health And Suicide Prevention Charities",
       "src": "Blabbermouth",
       "url": "https://blabbermouth.net/news/slash-auctions-15-guitars-from-personal-collection-for-mental-health-and-suicide-prevention-charities",
@@ -4663,6 +5715,29 @@
       "isBreaking": false,
       "isPT": false,
       "isCore": false,
+      "star": false
+    },
+    {
+      "title": "Eleven punk rock acts and one indie skate game: the Grab Your Deck interviews - IDIOTEQ.com",
+      "src": "IDIOTEQ.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFQxdVpaU25CaDUyakhETGQwVElmQU4xbEU1X1huWUVWaXRFZWw0Rmg3aDBWZEpLZkdBeVVWVlBJd2YxNDRMTUo5RHJyUzVZUHpQckxkb3ZkRERFT1NVaFZhVDRhMmU5dlpGOEVXVk9JZ2lzXzFSa0JqSjUzLWYtNG1mekd2UTBPcjEtbHVaXzNnQXFRUUF0UTFDWEthQQ?oc=5",
+      "timestamp": "2026-12-09T21:45:27+00:00",
+      "isoDate": "2026-12-09",
+      "date": "9 Dez",
+      "d": "Eleven punk rock acts and one indie skate game: the Grab Your Deck interviews IDIOTEQ.com",
+      "category": "core",
+      "sources": [
+        {
+          "name": "IDIOTEQ.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFQxdVpaU25CaDUyakhETGQwVElmQU4xbEU1X1huWUVWaXRFZWw0Rmg3aDBWZEpLZkdBeVVWVlBJd2YxNDRMTUo5RHJyUzVZUHpQckxkb3ZkRERFT1NVaFZhVDRhMmU5dlpGOEVXVk9JZ2lzXzFSa0JqSjUzLWYtNG1mekd2UTBPcjEtbHVaXzNnQXFRUUF0UTFDWEthQQ?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": false,
+      "isCore": true,
       "star": false
     },
     {
@@ -4931,29 +6006,6 @@
         {
           "name": "Blabbermouth",
           "url": "https://blabbermouth.net/news/john-corabi-plans-to-begin-writing-new-60s-and-70s-inspired-solo-album-after-the-holidays"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": false,
-      "star": false
-    },
-    {
-      "title": "William Shatner announces 2027 tour with heavy metal band The Uckers - NextMosh",
-      "src": "NextMosh",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMXZudzBNV2xaZjdhQzQ0Ui1Jc2ZhVXBFZ1dHdU5pLV9NQ2E1SEdJSkpFV0trLThlV0JsNUMzRU5EZkhUdThJeDYyZndLdUhpcFBmYzdDUzktQVNKZm4xUHQtWVB5MU8tcDc5X3E3QldXTGpoWHppdVNObks0TkpkTkFRZFlfMWh1XzRzMl9jcG1qSzJm?oc=5",
-      "timestamp": "2026-12-09T17:40:24+00:00",
-      "isoDate": "2026-12-09",
-      "date": "9 Dez",
-      "d": "William Shatner announces 2027 tour with heavy metal band The Uckers NextMosh",
-      "category": "metal",
-      "sources": [
-        {
-          "name": "NextMosh",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMXZudzBNV2xaZjdhQzQ0Ui1Jc2ZhVXBFZ1dHdU5pLV9NQ2E1SEdJSkpFV0trLThlV0JsNUMzRU5EZkhUdThJeDYyZndLdUhpcFBmYzdDUzktQVNKZm4xUHQtWVB5MU8tcDc5X3E3QldXTGpoWHppdVNObks0TkpkTkFRZFlfMWh1XzRzMl9jcG1qSzJm?oc=5"
         }
       ],
       "status": "official",
@@ -5356,29 +6408,6 @@
       "star": false
     },
     {
-      "title": "Vitico, Argentine Heavy Rock Bassist of Riff's 'Ruedas de Metal' and Viticus Frontman, Dies at 78 - That Eric Alper",
-      "src": "That Eric Alper",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWDgzelg1aDZzVTNvanh2NnNWZXY1NGRoMzA5LW9iazhOR18zbkN4WVZkdUlPdGxRemlCdnREdFJNelAtYmNjTFZpNjJaTFZieXVvSHp6cG1mdlgxRmVGSkp2NzMwTHYxekl0eGE5UjVyOVhSeGZmYUdiWDdIdWRpOFFkNmMxR1JvaTRIMmpfMjBRc2lqX3N4UjVWengtYllCcnBTMVJBQzMta1lmNEFCV2VlejVlNHkzWWd0dDA5TWFZakd4S1djcVdBaHh1REk?oc=5",
-      "timestamp": "2026-12-09T13:32:54+00:00",
-      "isoDate": "2026-12-09",
-      "date": "9 Dez",
-      "d": "Vitico, Argentine Heavy Rock Bassist of Riff's 'Ruedas de Metal' and Viticus Frontman, Dies at 78 That Eric Alper",
-      "category": "metal",
-      "sources": [
-        {
-          "name": "That Eric Alper",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWDgzelg1aDZzVTNvanh2NnNWZXY1NGRoMzA5LW9iazhOR18zbkN4WVZkdUlPdGxRemlCdnREdFJNelAtYmNjTFZpNjJaTFZieXVvSHp6cG1mdlgxRmVGSkp2NzMwTHYxekl0eGE5UjVyOVhSeGZmYUdiWDdIdWRpOFFkNmMxR1JvaTRIMmpfMjBRc2lqX3N4UjVWengtYllCcnBTMVJBQzMta1lmNEFCV2VlejVlNHkzWWd0dDA5TWFZakd4S1djcVdBaHh1REk?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": false,
-      "star": false
-    },
-    {
       "title": "Max Diaz Interview — How Nirvana + Motorhead Changed His Life",
       "src": "Loudwire",
       "url": "https://loudwire.com/max-diaz-new-music-interview/",
@@ -5414,29 +6443,6 @@
         {
           "name": "No Echo",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zeF91V0YySmhhdElvRHQzMmhtbndyLWRVaXlob0VFWm9NQ1dGU0EzVlg3dkxsTnNveTlOdHJ1Y2VhbjB2d29lZDkwTmZVY21YNUpGbDhmcFNxNUZRQkFKaVY3bGx0bm12SG10VEZB?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": true,
-      "star": false
-    },
-    {
-      "title": "The Red Aunts Hitting West Coast for 2027 Mini-Tour - V13 Media",
-      "src": "V13 Media",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVS1RTHFLb1gyQ2pJYUUySFU1RzhWTmM0QmFBNkNDa3dUZkZ4QVNrU3JpMklUSTIxZGhPaWlGbUUyVXZNQlo4NEJNSEFwd3JaVEdtdWRvMmZsc0FQbnAyOHQzMjRsYVJlbmtUWGY0eE5WU2xIZlRaMGVUWXR6ZE1XQk5R?oc=5",
-      "timestamp": "2026-12-09T10:18:45+00:00",
-      "isoDate": "2026-12-09",
-      "date": "9 Dez",
-      "d": "The Red Aunts Hitting West Coast for 2027 Mini-Tour V13 Media",
-      "category": "core",
-      "sources": [
-        {
-          "name": "V13 Media",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVS1RTHFLb1gyQ2pJYUUySFU1RzhWTmM0QmFBNkNDa3dUZkZ4QVNrU3JpMklUSTIxZGhPaWlGbUUyVXZNQlo4NEJNSEFwd3JaVEdtdWRvMmZsc0FQbnAyOHQzMjRsYVJlbmtUWGY0eE5WU2xIZlRaMGVUWXR6ZE1XQk5R?oc=5"
         }
       ],
       "status": "official",
@@ -5537,29 +6543,6 @@
       "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": false
-    },
-    {
-      "title": "Ghost Cult Magazine’s Albums Of The Year 2026 – 75-41 - Ghost Cult Magazine",
-      "src": "Ghost Cult Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaUpTOTZ5NjZQcnRadnJWdS1UdWkxTThiNzhoV3lpVE9GWUx4MkF1NWVTT3JqUTBjMzRxS0hnb0cyeVQzQVZyMU9vanVqVy1BcTZ0bk5XNWdnQUxOU0pNVGlNaXVHb21aRDJxZm1ZZGExNXZwZGRCUlJyYjVpOTlNWUpR?oc=5",
-      "timestamp": "2026-12-09T00:27:07+00:00",
-      "isoDate": "2026-12-09",
-      "date": "9 Dez",
-      "d": "Ghost Cult Magazine’s Albums Of The Year 2026 – 75-41 Ghost Cult Magazine",
-      "category": "core",
-      "sources": [
-        {
-          "name": "Ghost Cult Magazine",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaUpTOTZ5NjZQcnRadnJWdS1UdWkxTThiNzhoV3lpVE9GWUx4MkF1NWVTT3JqUTBjMzRxS0hnb0cyeVQzQVZyMU9vanVqVy1BcTZ0bk5XNWdnQUxOU0pNVGlNaXVHb21aRDJxZm1ZZGExNXZwZGRCUlJyYjVpOTlNWUpR?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": true,
       "star": false
     },
     {
@@ -5908,29 +6891,6 @@
       "star": false
     },
     {
-      "title": "Grammy-Nominated Metal Band Wants to Take a Break and Play GTA 6 - VICE",
-      "src": "VICE",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeDlDckd3RTk5eEZaZkVXMzU2blZpRUxnQndwa2t6cTYwYTlISjVYRHctaGF0QUhVSjZXa2NOYnQzeWttWEdwSXJZaUZKbFNDOTBzRy1rS1UtWjk1RTg5SVRVSE14RHc3aW4tM2ZiSE1XSFBqbHFwbV9wQWRBVkJvcnpjbjhuSlVRNXZtUloyR3lQMV9CVWFLVVlLUnJ1dw?oc=5",
-      "timestamp": "2026-12-08T15:51:17+00:00",
-      "isoDate": "2026-12-08",
-      "date": "8 Dez",
-      "d": "Grammy-Nominated Metal Band Wants to Take a Break and Play GTA 6 VICE",
-      "category": "metal",
-      "sources": [
-        {
-          "name": "VICE",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeDlDckd3RTk5eEZaZkVXMzU2blZpRUxnQndwa2t6cTYwYTlISjVYRHctaGF0QUhVSjZXa2NOYnQzeWttWEdwSXJZaUZKbFNDOTBzRy1rS1UtWjk1RTg5SVRVSE14RHc3aW4tM2ZiSE1XSFBqbHFwbV9wQWRBVkJvcnpjbjhuSlVRNXZtUloyR3lQMV9CVWFLVVlLUnJ1dw?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": false,
-      "star": false
-    },
-    {
       "title": "Gatta Morta (Members of Melvins, Butthole Surfers, Big Business) Announce Inaugural 2027 United States Tour",
       "src": "Metal Injection",
       "url": "https://metalinjection.net/tour-dates/gatta-morta-2027-tour-dates",
@@ -6108,29 +7068,6 @@
         {
           "name": "Consequence of Sound",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWGNuYzBiTUttUmhiaW1PMGt2T2JYXzJCZU9vSHNpck5Ddl9oLUwtZGZta0hvaG5SY1RZNVR6THpCeHV3WTh2UXYzTEhLOWo3SnhmY1NadGZPYUpkakpNazc2MTU5RkpTTUt2NWNxVWlBdGxFYnk5UlVrVklQOU00ZVRRT0ZzT214Z005ZktCWE9jRk5k?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": false,
-      "star": false
-    },
-    {
-      "title": "Christian metal guitarist, record producer dies at 67: 'We miss him dearly' - KOCO",
-      "src": "KOCO",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN0RsMzV1SWx1ZzhvRUJEUlpVWTB2d2hEQU9TZXFLRC1wbEhTWFpCQXJuWjhDRlhXdFpwTkdTc1N4ZnNOeG5VYlpmS05XMU1Vc1pzMk81RjhDSEhEOHB2WDdQWWJ0N3l6ZU9pWUZiTm5UYS1QUS1lZTRNTVNGd2xJXzNXQkNkX2JfZlQ2Q3ROQnRlUQ?oc=5",
-      "timestamp": "2026-12-08T13:39:00+00:00",
-      "isoDate": "2026-12-08",
-      "date": "8 Dez",
-      "d": "Christian metal guitarist, record producer dies at 67: 'We miss him dearly' KOCO",
-      "category": "metal",
-      "sources": [
-        {
-          "name": "KOCO",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN0RsMzV1SWx1ZzhvRUJEUlpVWTB2d2hEQU9TZXFLRC1wbEhTWFpCQXJuWjhDRlhXdFpwTkdTc1N4ZnNOeG5VYlpmS05XMU1Vc1pzMk81RjhDSEhEOHB2WDdQWWJ0N3l6ZU9pWUZiTm5UYS1QUS1lZTRNTVNGd2xJXzNXQkNkX2JfZlQ2Q3ROQnRlUQ?oc=5"
         }
       ],
       "status": "official",
@@ -6556,6 +7493,29 @@
       "star": false
     },
     {
+      "title": "A Q&A With Wide Open Country’s Hold My Beer Song Sessions Winner, Jake Wildhorn - NewsBreak: Local News & Alerts",
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSmJDeTdjbnZzeHdqbllVV1F0UUdueGZGa1B1RWtfUFItclNDMzRrWDU0d0dLaEpzR3hNUF8wczVBaW56S3RIa25WVHJKZXBTSWY0NWVJSnFJVWxLWDdsT3BXTDR1aS0xay1Xb3E3VFM5ZXdteFNjTm8xMHh1cHFadllQSnpwaG1Nc0JmS1p4V3Y1Y0ZXTFFnenhFNzk2Zm52UlZqbWdyUGxESjFTSmpiaWUxNzZ0WHFhRFNMd0l3ekNQdzljMGNabmNuekp4UVdWTWxMMUVPSTZMV1E?oc=5",
+      "timestamp": "2026-12-07T17:13:47+00:00",
+      "isoDate": "2026-12-07",
+      "date": "7 Dez",
+      "d": "A Q&A With Wide Open Country’s Hold My Beer Song Sessions Winner, Jake Wildhorn NewsBreak: Local News & Alerts",
+      "category": "metal",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSmJDeTdjbnZzeHdqbllVV1F0UUdueGZGa1B1RWtfUFItclNDMzRrWDU0d0dLaEpzR3hNUF8wczVBaW56S3RIa25WVHJKZXBTSWY0NWVJSnFJVWxLWDdsT3BXTDR1aS0xay1Xb3E3VFM5ZXdteFNjTm8xMHh1cHFadllQSnpwaG1Nc0JmS1p4V3Y1Y0ZXTFFnenhFNzk2Zm52UlZqbWdyUGxESjFTSmpiaWUxNzZ0WHFhRFNMd0l3ekNQdzljMGNabmNuekp4UVdWTWxMMUVPSTZMV1E?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": false,
+      "isCore": false,
+      "star": false
+    },
+    {
       "title": "Limp Bizkit Pay Tribute to Teen Fan Who Died in 2001 Crowd Crush",
       "src": "Loudwire",
       "url": "https://loudwire.com/limp-bizkit-tribute-fan-died-2001-australia/",
@@ -6591,29 +7551,6 @@
         {
           "name": "Revolver",
           "url": "https://www.revolvermag.com/events/limp-bizkit-headline-u-k-edition-of-ozzfest-2027/"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": false,
-      "star": false
-    },
-    {
-      "title": "A Q&A With Wide Open Country’s Hold My Beer Song Sessions Winner, Jake Wildhorn - NewsBreak: Local News & Alerts",
-      "src": "NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSmJDeTdjbnZzeHdqbllVV1F0UUdueGZGa1B1RWtfUFItclNDMzRrWDU0d0dLaEpzR3hNUF8wczVBaW56S3RIa25WVHJKZXBTSWY0NWVJSnFJVWxLWDdsT3BXTDR1aS0xay1Xb3E3VFM5ZXdteFNjTm8xMHh1cHFadllQSnpwaG1Nc0JmS1p4V3Y1Y0ZXTFFnenhFNzk2Zm52UlZqbWdyUGxESjFTSmpiaWUxNzZ0WHFhRFNMd0l3ekNQdzljMGNabmNuekp4UVdWTWxMMUVPSTZMV1E?oc=5",
-      "timestamp": "2026-12-07T16:15:47+00:00",
-      "isoDate": "2026-12-07",
-      "date": "7 Dez",
-      "d": "A Q&A With Wide Open Country’s Hold My Beer Song Sessions Winner, Jake Wildhorn NewsBreak: Local News & Alerts",
-      "category": "metal",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSmJDeTdjbnZzeHdqbllVV1F0UUdueGZGa1B1RWtfUFItclNDMzRrWDU0d0dLaEpzR3hNUF8wczVBaW56S3RIa25WVHJKZXBTSWY0NWVJSnFJVWxLWDdsT3BXTDR1aS0xay1Xb3E3VFM5ZXdteFNjTm8xMHh1cHFadllQSnpwaG1Nc0JmS1p4V3Y1Y0ZXTFFnenhFNzk2Zm52UlZqbWdyUGxESjFTSmpiaWUxNzZ0WHFhRFNMd0l3ekNQdzljMGNabmNuekp4UVdWTWxMMUVPSTZMV1E?oc=5"
         }
       ],
       "status": "official",
@@ -6876,9 +7813,193 @@
       "isPT": false,
       "isCore": true,
       "star": false
+    },
+    {
+      "title": "Five Finger Death Punch at Pula Arena - July 2027 concert - KarloBag.eu",
+      "src": "KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdHU4UlZQN1BWemp0SjN4ZjUzeUNjbXNEOWRNcWhETXNzVl9wdUlmLWlrRFczSFZCWHhNZENKQ0psRklfZWN5TGJyS3dMNk9OMUpkMEtfNU52aHZZN1ZwcS0wck1FU1Bub0V5dFYzMzlLaXFuNVFMb3c4MU1qcTJBZGhUa29yWE1MWW11ZG5aaGJDdUtxWUhOeU95VGtZU2FnUWVoQVRPWjFsVjJDWjVzYmtNRHlLODA?oc=5",
+      "timestamp": "2026-12-07T10:23:14+00:00",
+      "isoDate": "2026-12-07",
+      "date": "7 Dez",
+      "d": "Five Finger Death Punch at Pula Arena - July 2027 concert KarloBag.eu",
+      "category": "metal",
+      "sources": [
+        {
+          "name": "KarloBag.eu",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdHU4UlZQN1BWemp0SjN4ZjUzeUNjbXNEOWRNcWhETXNzVl9wdUlmLWlrRFczSFZCWHhNZENKQ0psRklfZWN5TGJyS3dMNk9OMUpkMEtfNU52aHZZN1ZwcS0wck1FU1Bub0V5dFYzMzlLaXFuNVFMb3c4MU1qcTJBZGhUa29yWE1MWW11ZG5aaGJDdUtxWUhOeU95VGtZU2FnUWVoQVRPWjFsVjJDWjVzYmtNRHlLODA?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": false,
+      "isCore": false,
+      "star": false
     }
   ],
   "buzz": [
+    {
+      "title": "Justice Release Grand Theft Auto VI Original Score Album with The Weeknd & Djo: Stream",
+      "src": "Consequence",
+      "url": "https://consequence.net/2026/12/justice-grand-theft-auto-6-score-release/",
+      "timestamp": "2026-12-11T05:00:31+00:00",
+      "isoDate": "2026-12-11",
+      "date": "11 Dez",
+      "d": "The French electronic duo's first video game score spans more than 50 tracks in all. Justice Release Grand Theft Auto VI Original Score Album with The Weeknd & Djo: Stream Karan Singh",
+      "category": "general",
+      "sources": [
+        {
+          "name": "Consequence",
+          "url": "https://consequence.net/2026/12/justice-grand-theft-auto-6-score-release/"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": true,
+      "isPT": false,
+      "isCore": false,
+      "star": true
+    },
+    {
+      "title": "Mogwai Unearth Previously Unreleased Song “If Not Destroyed: True”: Stream",
+      "src": "Consequence",
+      "url": "https://consequence.net/2026/12/mogwai-if-not-destroyed-true-release/",
+      "timestamp": "2026-12-11T03:21:44+00:00",
+      "isoDate": "2026-12-11",
+      "date": "11 Dez",
+      "d": "Recorded in 2002, the song will appear on the Scottish post-rock band's upcoming compilation, Happy Tears. Mogwai Unearth Previously Unreleased Song “If Not Destroyed: True”: Stream Karan Singh",
+      "category": "general",
+      "sources": [
+        {
+          "name": "Consequence",
+          "url": "https://consequence.net/2026/12/mogwai-if-not-destroyed-true-release/"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": true,
+      "isPT": false,
+      "isCore": false,
+      "star": true
+    },
+    {
+      "title": "Crowder Announces 2027 Grace & Glory Tour Featuring Passion Music, SEU Worship - Gospel Music Association",
+      "src": "Gospel Music Association",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdmRxM3loV21nYURVbk1wb0p5anhMQko5MWhTbUxUU25QRzB2YUp0VTh3TktuYkRwS2h1N1I2SEtYa1lKZXpkN25lTFJtQTJ0c3VuWnFHUElkRGpWOEhBcGxqVnh5ZC1hck96UGVxSzAxSldBeXEtN0pqMTZVUmtyMjAyckRuaU9ydnc2eV9abWwwQzZJOUtCdXA1TENPcHNWXzl6OGhsaw?oc=5",
+      "timestamp": "2026-12-11T03:01:57+00:00",
+      "isoDate": "2026-12-11",
+      "date": "11 Dez",
+      "d": "Crowder Announces 2027 Grace & Glory Tour Featuring Passion Music, SEU Worship Gospel Music Association",
+      "category": "general",
+      "sources": [
+        {
+          "name": "Gospel Music Association",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdmRxM3loV21nYURVbk1wb0p5anhMQko5MWhTbUxUU25QRzB2YUp0VTh3TktuYkRwS2h1N1I2SEtYa1lKZXpkN25lTFJtQTJ0c3VuWnFHUElkRGpWOEhBcGxqVnh5ZC1hck96UGVxSzAxSldBeXEtN0pqMTZVUmtyMjAyckRuaU9ydnc2eV9abWwwQzZJOUtCdXA1TENPcHNWXzl6OGhsaw?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": true,
+      "isPT": false,
+      "isCore": false,
+      "star": true
+    },
+    {
+      "title": "The Simpsons: Hit and Run: Watch the Trailer for the 2003 Video Game Remaster",
+      "src": "Consequence",
+      "url": "https://consequence.net/2026/12/the-simpsons-hit-and-run-video-game-trailer/",
+      "timestamp": "2026-12-11T02:37:19+00:00",
+      "isoDate": "2026-12-11",
+      "date": "11 Dez",
+      "d": "Rumors of a revival began earlier this year. The Simpsons: Hit and Run: Watch the Trailer for the 2003 Video Game Remaster Liz Shannon Miller",
+      "category": "general",
+      "sources": [
+        {
+          "name": "Consequence",
+          "url": "https://consequence.net/2026/12/the-simpsons-hit-and-run-video-game-trailer/"
+        }
+      ],
+      "status": "rumor",
+      "confidence": "medium",
+      "sourceCount": 1,
+      "isBreaking": true,
+      "isPT": false,
+      "isCore": false,
+      "star": true
+    },
+    {
+      "title": "Hilary Duff thanks dedicated fans with return to music for new album, tour that includes SoFlo stop - WSVN",
+      "src": "WSVN",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbC1UTjRnRGJ5SnNlYzFoY3Z6dkhwSjU1Wk5DVXc5MjNSNkxVQlp3aVFLVHpEU3VfaU9hM1hCaVZ2RHJHX18zRzlSTERJX1BTUERRZXRpMEk1RXdCTVZpQURTUjNJMFFkMGZwUHNHbkExMEMyYTJfcUhpZVZEemJubA?oc=5",
+      "timestamp": "2026-12-11T02:25:22+00:00",
+      "isoDate": "2026-12-11",
+      "date": "11 Dez",
+      "d": "Hilary Duff thanks dedicated fans with return to music for new album, tour that includes SoFlo stop WSVN",
+      "category": "general",
+      "sources": [
+        {
+          "name": "WSVN",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbC1UTjRnRGJ5SnNlYzFoY3Z6dkhwSjU1Wk5DVXc5MjNSNkxVQlp3aVFLVHpEU3VfaU9hM1hCaVZ2RHJHX18zRzlSTERJX1BTUERRZXRpMEk1RXdCTVZpQURTUjNJMFFkMGZwUHNHbkExMEMyYTJfcUhpZVZEemJubA?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": true,
+      "isPT": false,
+      "isCore": false,
+      "star": true
+    },
+    {
+      "title": "Korpiklaani Announce New Album Kaarne For April 2027 Release - mxdwn Music",
+      "src": "mxdwn Music",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbkNrZ3RNZ0xaNGpwZXFOaXV5VW14RzdlUWZDOFgxZzZMRnFQM1gtbDZJVTZLZU5aU1ByczYyWjRFd3l3Z1Fib25jdFBNNWs2ZTFXWWVOQ2JuWVl1QXIxLV9jMlB1S0ZZaFRNUzRpa2gxN1phbmtRUzlZSEN3LXJqNmJ2cHRmNHpvYzVPNU1vcTVRdzZUMjBCYkd6YzRqZXBMendz0gGoAUFVX3lxTE0waWtyOUtnN3NwaUd1RE8wSDdEeHY5dHVQcnYyY1liaHpNbUVJM0hSMHFnS2FiX2lXaVVwd3ZsUG8wTldRY0UxVzdiZ2lXQm5kRTVHcFNUcGNEUy1nZFY1b3JQRnhSbXBDTU9tVG9WeTMzdlpuRE9NNUd5NWhXeGhPd2tESEs5TnlWVVpvVHdlMlBpbmc1STAtLXQ4RnhxYWU1cWtZalNacw?oc=5",
+      "timestamp": "2026-12-11T02:20:58+00:00",
+      "isoDate": "2026-12-11",
+      "date": "11 Dez",
+      "d": "Korpiklaani Announce New Album Kaarne For April 2027 Release mxdwn Music",
+      "category": "general",
+      "sources": [
+        {
+          "name": "mxdwn Music",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbkNrZ3RNZ0xaNGpwZXFOaXV5VW14RzdlUWZDOFgxZzZMRnFQM1gtbDZJVTZLZU5aU1ByczYyWjRFd3l3Z1Fib25jdFBNNWs2ZTFXWWVOQ2JuWVl1QXIxLV9jMlB1S0ZZaFRNUzRpa2gxN1phbmtRUzlZSEN3LXJqNmJ2cHRmNHpvYzVPNU1vcTVRdzZUMjBCYkd6YzRqZXBMendz0gGoAUFVX3lxTE0waWtyOUtnN3NwaUd1RE8wSDdEeHY5dHVQcnYyY1liaHpNbUVJM0hSMHFnS2FiX2lXaVVwd3ZsUG8wTldRY0UxVzdiZ2lXQm5kRTVHcFNUcGNEUy1nZFY1b3JQRnhSbXBDTU9tVG9WeTMzdlpuRE9NNUd5NWhXeGhPd2tESEs5TnlWVVpvVHdlMlBpbmc1STAtLXQ4RnhxYWU1cWtZalNacw?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": true,
+      "isPT": false,
+      "isCore": false,
+      "star": true
+    },
+    {
+      "title": "The Weeknd & Michael McDonald Perform Their GTA 6 Songs At The Game Awards, Justice Drop Score Feat. Djo, Boys Noize, & More",
+      "src": "Stereogum",
+      "url": "https://stereogum.com/2535117/the-weeknd-michael-mcdonald-perform-their-gta-6-songs-at-the-game-awards-justice-drop-score-feat-djo-boys-noize-more/news/",
+      "timestamp": "2026-12-11T02:05:00+00:00",
+      "isoDate": "2026-12-11",
+      "date": "11 Dez",
+      "d": "The post The Weeknd & Michael McDonald Perform Their <em>GTA 6</em> Songs At The Game Awards, Justice Drop Score Feat. Djo, Boys Noize, & More appeared first on Stereogum .",
+      "category": "general",
+      "sources": [
+        {
+          "name": "Stereogum",
+          "url": "https://stereogum.com/2535117/the-weeknd-michael-mcdonald-perform-their-gta-6-songs-at-the-game-awards-justice-drop-score-feat-djo-boys-noize-more/news/"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": true,
+      "isPT": false,
+      "isCore": false,
+      "star": true
+    },
     {
       "title": "Lady Gaga Set to Star in The Witcher 4 (The Video Game)",
       "src": "Consequence",
@@ -6915,6 +8036,29 @@
         {
           "name": "Countrytown",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcy1fQUY3VmRwS05teUctZzdRTktnbkNjZktOMmZWbF9iSjJLdTAweVVlNklJamJwUVJNNFZBMVNKZnAyd0hPcXo0T2MxSmNsZ2lCVlk3aVY3LU9qME5vSUF6ZlJiVlJWMHZGNTJwZ19lVGU3S05EM01LYUk1NFZ4VnZubkU2eFVmbl83Zk8zeW5ndVBmdFhPZ2paREtteUFVUzhacDJnT29qUXZoME5v?oc=5"
+        }
+      ],
+      "status": "rumor",
+      "confidence": "low",
+      "sourceCount": 1,
+      "isBreaking": true,
+      "isPT": false,
+      "isCore": false,
+      "star": true
+    },
+    {
+      "title": "Kim Gun-mo Returns With Self-Written Song 10 Years After Reportedly Contemplating Death - 스포츠조선",
+      "src": "스포츠조선",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdXJoWkFFcWowZHBmTmFwRmVoeGxWZUJLX1h1eEdkeFBrRHFEa1lqOUxUSjVFbTNGZzF3bE96aVFnTWxON21BMFktZnhKaEFJRnNLelRiVEVVUmt1X3Q2SEF6TmJROVYzaXZRVFVnOXVnSmUxQlBiMHFxaVpyNEJfZE9Idw?oc=5",
+      "timestamp": "2026-12-11T01:08:04+00:00",
+      "isoDate": "2026-12-11",
+      "date": "11 Dez",
+      "d": "Kim Gun-mo Returns With Self-Written Song 10 Years After Reportedly Contemplating Death 스포츠조선",
+      "category": "general",
+      "sources": [
+        {
+          "name": "스포츠조선",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdXJoWkFFcWowZHBmTmFwRmVoeGxWZUJLX1h1eEdkeFBrRHFEa1lqOUxUSjVFbTNGZzF3bE96aVFnTWxON21BMFktZnhKaEFJRnNLelRiVEVVUmt1X3Q2SEF6TmJROVYzaXZRVFVnOXVnSmUxQlBiMHFxaVpyNEJfZE9Idw?oc=5"
         }
       ],
       "status": "rumor",
@@ -7110,6 +8254,29 @@
       "star": true
     },
     {
+      "title": "J. Cole’s Johannesburg Tour Finale Is Coming to Amazon Music and Select AMC Theatres - Ratings Game Music",
+      "src": "Ratings Game Music",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOejZWVm5fN253cmVaSFE2QkQ5OWpRQUJiZW5rRDJIOFFyLVI3YlppbGZDeXRrQ3FnakFDVVAtaXFaVlg1TFFlWUcyQ2NwVnVpT0N6eTg0RGFGSUdZZ0pxR3dXNXRHRVFhSER3MHhGdHdZQXVPTUxiTEJTUklZYzBQUkRuOXR6aTFQQkRkVDM3RXdUZkk?oc=5",
+      "timestamp": "2026-12-10T23:05:46+00:00",
+      "isoDate": "2026-12-10",
+      "date": "10 Dez",
+      "d": "J. Cole’s Johannesburg Tour Finale Is Coming to Amazon Music and Select AMC Theatres Ratings Game Music",
+      "category": "general",
+      "sources": [
+        {
+          "name": "Ratings Game Music",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOejZWVm5fN253cmVaSFE2QkQ5OWpRQUJiZW5rRDJIOFFyLVI3YlppbGZDeXRrQ3FnakFDVVAtaXFaVlg1TFFlWUcyQ2NwVnVpT0N6eTg0RGFGSUdZZ0pxR3dXNXRHRVFhSER3MHhGdHdZQXVPTUxiTEJTUklZYzBQUkRuOXR6aTFQQkRkVDM3RXdUZkk?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": true,
+      "isPT": false,
+      "isCore": false,
+      "star": true
+    },
+    {
       "title": "Sampa The Great Covers Gorillaz For Like A Version",
       "src": "Stereogum",
       "url": "https://stereogum.com/2534887/sampa-the-great-covers-gorillaz-for-like-a-version/news/",
@@ -7145,29 +8312,6 @@
         {
           "name": "Loudwire",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE96cmZpTkcta2ZwZXg2WHpyQmdlTlR1ak1LXzRXdklhTDFvN1h2bnBvMnlSV3k2dWlMeHBmcTVMeTcyMXhyUXJRblZtVXV0T1lUc2diV1lwNGk0Q3RSSV85N1F6d0E0TG5xWmN6TXNDVEx1QQ?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": true,
-      "isPT": false,
-      "isCore": false,
-      "star": true
-    },
-    {
-      "title": "Vulvarine to release new studio album “Cosmic Coven” on May 7th 2027 - Grande Rock webzine",
-      "src": "Grande Rock webzine",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZmxwOGRNVnN6dXIyMXk3aWhTbVVKa09Sb1E0ampUSElremV2TTVqWVJsRzZkS0gyNjRoMnRwSnJHVDJJdWR5VjV4NnV1bHpQb3ZWbE14YjBoaVF1VWE3NVhqYnhoZ2Jnb2t6QXItMy1iWFJGZG1mNlhkVVMyeTRaZ2V6ZHBfWmFFQnNsbXFoNFRVSkFvYkNtQ3VPSEE?oc=5",
-      "timestamp": "2026-12-10T22:20:36+00:00",
-      "isoDate": "2026-12-10",
-      "date": "10 Dez",
-      "d": "Vulvarine to release new studio album “Cosmic Coven” on May 7th 2027 Grande Rock webzine",
-      "category": "general",
-      "sources": [
-        {
-          "name": "Grande Rock webzine",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZmxwOGRNVnN6dXIyMXk3aWhTbVVKa09Sb1E0ampUSElremV2TTVqWVJsRzZkS0gyNjRoMnRwSnJHVDJJdWR5VjV4NnV1bHpQb3ZWbE14YjBoaVF1VWE3NVhqYnhoZ2Jnb2t6QXItMy1iWFJGZG1mNlhkVVMyeTRaZ2V6ZHBfWmFFQnNsbXFoNFRVSkFvYkNtQ3VPSEE?oc=5"
         }
       ],
       "status": "official",
@@ -7380,10 +8524,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Michael McDonald’s Son Co-Wrote His GTA 6 Song After Childhood Grand Theft Auto Ban",
@@ -7403,10 +8547,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "The Obsessed Announce New Album, Unleash “Abomination’s Wings”: Stream",
@@ -7426,10 +8570,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Lindsey Buckingham Signs to Secretly Canadian for New Solo Album Coming in 2027",
@@ -7449,10 +8593,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Dream Theater Announce New Album Live in Santiago, Unveil “A Rite of Passage”: Stream",
@@ -7472,10 +8616,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Randy Newman Wrote a Song About Taylor Swift",
@@ -7495,10 +8639,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Suriya 49 Locked: Arun Matheswaran to Direct, Anirudh On Board - TrackTollywood",
@@ -7518,10 +8662,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Kelela Reveals How She Found the Sacred Space Between Mosh Pits & Raves on Her New Avatar Tour: ‘I Want You to Be Confused’ - Billboard",
@@ -7541,33 +8685,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
-    },
-    {
-      "title": "Crowder Announces 2027 Grace & Glory Tour Featuring Passion Music, SEU Worship - Gospel Music Association",
-      "src": "Gospel Music Association",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdmRxM3loV21nYURVbk1wb0p5anhMQko5MWhTbUxUU25QRzB2YUp0VTh3TktuYkRwS2h1N1I2SEtYa1lKZXpkN25lTFJtQTJ0c3VuWnFHUElkRGpWOEhBcGxqVnh5ZC1hck96UGVxSzAxSldBeXEtN0pqMTZVUmtyMjAyckRuaU9ydnc2eV9abWwwQzZJOUtCdXA1TENPcHNWXzl6OGhsaw?oc=5",
-      "timestamp": "2026-12-10T19:16:29+00:00",
-      "isoDate": "2026-12-10",
-      "date": "10 Dez",
-      "d": "Crowder Announces 2027 Grace & Glory Tour Featuring Passion Music, SEU Worship Gospel Music Association",
-      "category": "general",
-      "sources": [
-        {
-          "name": "Gospel Music Association",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdmRxM3loV21nYURVbk1wb0p5anhMQko5MWhTbUxUU25QRzB2YUp0VTh3TktuYkRwS2h1N1I2SEtYa1lKZXpkN25lTFJtQTJ0c3VuWnFHUElkRGpWOEhBcGxqVnh5ZC1hck96UGVxSzAxSldBeXEtN0pqMTZVUmtyMjAyckRuaU9ydnc2eV9abWwwQzZJOUtCdXA1TENPcHNWXzl6OGhsaw?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": true,
-      "isPT": false,
-      "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Slash Auctioning Off His Prized Guitars for Charity",
@@ -7587,33 +8708,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
-    },
-    {
-      "title": "Grammy-winning Christian music duo bringing tour to Des Moines - WHO13.com",
-      "src": "WHO13.com",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SdWUteDgyR1J3MnIyYUlra25fYzJSeGQzSHNCVUtkdm1MVzBZNUN6RmkyRGstYm4xSTZ3NDl3UHFXcmNaRW4zekFVWE9RcmhhTDdIQUQwanRlVkJHeXZtSzYtSkZfLTdXUmN5SXh4TdIBdEFVX3lxTFBqM1RsVDNLU0NzUmZkcDhhOFFyU0NmQVZxeDlPbUlEanlEVWRqdFN2RUIxYUhwaGtFZGVmSk5WUVFSNF9MRGhsREsyMnRZUWZuMUxCZldRejlRUndZY3BiOUI2ZHM1OWh2WTlSalBrdktxWi10?oc=5",
-      "timestamp": "2026-12-10T18:52:33+00:00",
-      "isoDate": "2026-12-10",
-      "date": "10 Dez",
-      "d": "Grammy-winning Christian music duo bringing tour to Des Moines WHO13.com",
-      "category": "general",
-      "sources": [
-        {
-          "name": "WHO13.com",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SdWUteDgyR1J3MnIyYUlra25fYzJSeGQzSHNCVUtkdm1MVzBZNUN6RmkyRGstYm4xSTZ3NDl3UHFXcmNaRW4zekFVWE9RcmhhTDdIQUQwanRlVkJHeXZtSzYtSkZfLTdXUmN5SXh4TdIBdEFVX3lxTFBqM1RsVDNLU0NzUmZkcDhhOFFyU0NmQVZxeDlPbUlEanlEVWRqdFN2RUIxYUhwaGtFZGVmSk5WUVFSNF9MRGhsREsyMnRZUWZuMUxCZldRejlRUndZY3BiOUI2ZHM1OWh2WTlSalBrdktxWi10?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": true,
-      "isPT": false,
-      "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Review: Tyla at The Pavilion at Toyota Music Factory - Dallas Observer",
@@ -7633,10 +8731,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Brandi Carlile on Winning an LA Press Club Honor for Her Philanthropic Work, Capping a ‘Best-Ever’ Year That Stretched From the Super Bowl to an All-Requests Tour - Variety",
@@ -7656,10 +8754,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Review: Acclaimed rock band celebrates 40th anniversary in grand style - The Mercury News",
@@ -7679,10 +8777,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Kid Cudi Teases Dance LP “Visions in the Night” Under Rager Alias - FLOOD Magazine",
@@ -7702,10 +8800,10 @@
       "status": "rumor",
       "confidence": "low",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "NURKO Announces Solstice Album Tour For Spring 2027 - EDM Identity",
@@ -7725,10 +8823,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Tibet House to Hold Final Benefit Concert at Carnegie Hall in March 2027",
@@ -7748,10 +8846,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Gripper – “King Of Rats”",
@@ -7812,29 +8910,6 @@
         {
           "name": "mxdwn Music",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX2YtUGFMQ1FaT2ttd3dRUEVldXBtWVZsbWNGV0tmd2RWYzVVbHFtcVNLcThZaGJSTnI3RXA1Y1MyYWUxUUc5emx1WkgyZEE2VmtQcWUxNGJnOFZXMzNtTlFqRkZsX1ptUEl3UzItWEQtT0xLZnltTDNVcHpXNUpDM182NUI0S3BjN0xQTUgtSVpQM3R4b25sdUVpXzdmZ1XSAaQBQVVfeXFMTzdmVldJRUthZ2RwdFB6dEZ4clM1UERiWkN1dHFiRU5yOFNGRnMyalNxM00yN3M0TURab2lYaDEyU3JUaHdFZ3ZDNXBHZWpuajNfX3NIMDJCQnl1Ty1vQU5EdGZaSXczSGFPZkJTOEZJZXpIdTZiclJpZDBrZnZRaWNBWEI1SS1ZZ3ZxQnF1cWZfdlNJYS1RLWJ3bHF4am1JdFRlUGc?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": false,
-      "star": false
-    },
-    {
-      "title": "Laura Itandehui Captivates Brooklyn With Boleros, Rancheras and Love Songs in Her NY Debut: Review",
-      "src": "Consequence",
-      "url": "https://consequence.net/2026/12/laura-itandehui-brooklyn-show-review/",
-      "timestamp": "2026-12-10T18:05:34+00:00",
-      "isoDate": "2026-12-10",
-      "date": "10 Dez",
-      "d": "The Mexican singer-songwriter found beauty in melancholy and joy in uncertainty during an intimate, sold-out performance at Public Records. Laura Itandehui Captivates Brooklyn With Boleros, Rancheras and Love Songs in Her NY Debut: Review Camilla Marchese",
-      "category": "general",
-      "sources": [
-        {
-          "name": "Consequence",
-          "url": "https://consequence.net/2026/12/laura-itandehui-brooklyn-show-review/"
         }
       ],
       "status": "official",
@@ -7908,52 +8983,6 @@
       ],
       "status": "rumor",
       "confidence": "low",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": false,
-      "star": false
-    },
-    {
-      "title": "Olivia Dean Performs Enchanting Tiny Desk Concert: Watch",
-      "src": "Consequence",
-      "url": "https://consequence.net/2026/12/olivia-dean-tiny-desk-concert-watch/",
-      "timestamp": "2026-12-10T17:52:01+00:00",
-      "isoDate": "2026-12-10",
-      "date": "10 Dez",
-      "d": "Dean celebrated a massive year with a soulful, pared-down performance for NPR's Tiny Desk series. Olivia Dean Performs Enchanting Tiny Desk Concert: Watch Paolo Ragusa",
-      "category": "general",
-      "sources": [
-        {
-          "name": "Consequence",
-          "url": "https://consequence.net/2026/12/olivia-dean-tiny-desk-concert-watch/"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": false,
-      "star": false
-    },
-    {
-      "title": "Fathom Reveals 2027 Big Screen Classics Slate, Including The Godfather, Casablanca, and The Lost Boys",
-      "src": "Consequence",
-      "url": "https://consequence.net/2026/12/fathom-2027-re-releases-godfather/",
-      "timestamp": "2026-12-10T17:48:40+00:00",
-      "isoDate": "2026-12-10",
-      "date": "10 Dez",
-      "d": "Star Trek II: The Wrath of Khan, To Kill a Mockingbird, and Poltergeist will also receive special anniversary releases. Fathom Reveals 2027 Big Screen Classics Slate, Including The Godfather, Casablanca, and The Lost Boys Liz Shannon Miller",
-      "category": "general",
-      "sources": [
-        {
-          "name": "Consequence",
-          "url": "https://consequence.net/2026/12/fathom-2027-re-releases-godfather/"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
       "sourceCount": 1,
       "isBreaking": false,
       "isPT": false,
@@ -8099,13 +9128,13 @@
       "star": false
     },
     {
-      "title": "Christopher Wyze and the Tellers Interview – RGM Introducing - rgm : reyt good magazine",
+      "title": "Christopher Wyze and the Tellers Interview - Introducing. - rgm : reyt good magazine",
       "src": "rgm : reyt good magazine",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaVBIcDdIcE1BWDZfcW51X3BpbER0VDFZRG9BXzN5VmRnRVdxT1NCS0JNWFdGa3RweGFianFzcU5ZOUh6SWxtUnFKQzhGUXVhVTJUTTIxNWNfcmVTRkxQYWRrcEt1NVNINmp0azlrSkdYbU5PXy1URzA0QV9uWW5VZkM2dDMxOEtIb01KSHVraGk?oc=5",
       "timestamp": "2026-12-10T17:02:04+00:00",
       "isoDate": "2026-12-10",
       "date": "10 Dez",
-      "d": "Christopher Wyze and the Tellers Interview – RGM Introducing rgm : reyt good magazine",
+      "d": "Christopher Wyze and the Tellers Interview - Introducing. rgm : reyt good magazine",
       "category": "general",
       "sources": [
         {
@@ -8329,6 +9358,29 @@
       "star": false
     },
     {
+      "title": "NewJeans’ Minji Reportedly Offered Lead Role in New Drama, ADOR Responds - OtakuKart",
+      "src": "OtakuKart",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON0xiU2dLbW1uOVFIQ1lPbFdKNTdOeGdLUXVmS1NQcmstVExmTkc4SVEyd3I2WkpUUG5JNGRkRGhMV0tObmtlZzBzSXgxVWRmZ00tY0psQWhQemg5LTZBRU1Xa2g2ZXNFUTJKV2RpTTA0TGpwVHU3elU1eWNHeVFsYUVOODZ3UUdQV19WN2tFcy1NYmNOYmJVYg?oc=5",
+      "timestamp": "2026-12-10T15:46:31+00:00",
+      "isoDate": "2026-12-10",
+      "date": "10 Dez",
+      "d": "NewJeans’ Minji Reportedly Offered Lead Role in New Drama, ADOR Responds OtakuKart",
+      "category": "general",
+      "sources": [
+        {
+          "name": "OtakuKart",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON0xiU2dLbW1uOVFIQ1lPbFdKNTdOeGdLUXVmS1NQcmstVExmTkc4SVEyd3I2WkpUUG5JNGRkRGhMV0tObmtlZzBzSXgxVWRmZ00tY0psQWhQemg5LTZBRU1Xa2g2ZXNFUTJKV2RpTTA0TGpwVHU3elU1eWNHeVFsYUVOODZ3UUdQV19WN2tFcy1NYmNOYmJVYg?oc=5"
+        }
+      ],
+      "status": "rumor",
+      "confidence": "low",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": false,
+      "isCore": false,
+      "star": false
+    },
+    {
       "title": "Flatland Cavalry Just Revealed Its 2027 Tour Plans, Including 14 Dates with Ella Langley - Backstage Country",
       "src": "Backstage Country",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeUNPbHlOUVVENTE2UjdOUmJ5QlFvSFp4UHpnWTc0WTdtNGs2YW9PVTFPakFyTlo4bFAxTGQ4aklJUndpSVRtWnZGN0U2OC1tb1hwcVpVdVhMS2otNlhjbzhzcHJSUlU1ZXNxMEM1SU5wd2p3NjZZLTBOWnl3LUJNbVd5LVNqS0N1VFZuNHNzMUlaYnc4UzhIZ3FORURfVV95VndZNllCZHYzNTd6dXVBTUhJRk9MNFc3OU1mVS1hR3VuUnJORTc0?oc=5",
@@ -8444,29 +9496,6 @@
       "star": false
     },
     {
-      "title": "Ella Langley and Tucker Wetmore Reportedly Split After a Brief Romance: Report - Wide Open Country",
-      "src": "Wide Open Country",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcXJ0YlBJMm8wWVJiMEdvbDJ0bURpc1FPWTBuWk9MYkZxNkw0cTU2SE43TkVjNDluRWVKeklfSVd4b1h5ZXhMd2ZZRThfM1NuTkQxTnRja3hrbzBaVW1kYVJPbUdiazZYeGFlcjhEc0tPRmhLU1lwb0RNQUh5VDF3bTRPWlo2QkoyVlYyTHdCNTJvNmFnS3NMaURPclhBSWdZUEdLU3RhejVLSUg5N1ZF?oc=5",
-      "timestamp": "2026-12-10T14:28:15+00:00",
-      "isoDate": "2026-12-10",
-      "date": "10 Dez",
-      "d": "Ella Langley and Tucker Wetmore Reportedly Split After a Brief Romance: Report Wide Open Country",
-      "category": "general",
-      "sources": [
-        {
-          "name": "Wide Open Country",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcXJ0YlBJMm8wWVJiMEdvbDJ0bURpc1FPWTBuWk9MYkZxNkw0cTU2SE43TkVjNDluRWVKeklfSVd4b1h5ZXhMd2ZZRThfM1NuTkQxTnRja3hrbzBaVW1kYVJPbUdiazZYeGFlcjhEc0tPRmhLU1lwb0RNQUh5VDF3bTRPWlo2QkoyVlYyTHdCNTJvNmFnS3NMaURPclhBSWdZUEdLU3RhejVLSUg5N1ZF?oc=5"
-        }
-      ],
-      "status": "rumor",
-      "confidence": "low",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": false,
-      "star": false
-    },
-    {
       "title": "Adam Lambert on possibility of more Queen shows: “There was no closure”",
       "src": "NME",
       "url": "https://www.nme.com/news/music/adam-lambert-on-possibility-of-more-queen-shows-i-would-love-to-3978466",
@@ -8513,17 +9542,17 @@
       "star": false
     },
     {
-      "title": "Ella Langley and Tucker Wetmore Reportedly Split After Months of Dating - WKML 95.7",
-      "src": "WKML 95.7",
+      "title": "Ella Langley and Tucker Wetmore Reportedly Split After Months of Dating - WKML",
+      "src": "WKML",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZW53U2lpR0tNT2VGLW9jcjljaXljUnNBVnItNXlVdXoxQ0dCV005Vl9oU1A2N1E4UjhJaWFlV0JVRi02LVRnT1g2c2hyanpndWlxblZaclJOMG43RU5ndDQwNE9ZLTdzcGlGZFZySjhsdE04NVJlZ3NwZkEzTnpadTFpUWstTFlEUjlhZFdicWlFXzBpeGdleWRVVVNhQmpveXc?oc=5",
       "timestamp": "2026-12-10T14:09:21+00:00",
       "isoDate": "2026-12-10",
       "date": "10 Dez",
-      "d": "Ella Langley and Tucker Wetmore Reportedly Split After Months of Dating WKML 95.7",
+      "d": "Ella Langley and Tucker Wetmore Reportedly Split After Months of Dating WKML",
       "category": "general",
       "sources": [
         {
-          "name": "WKML 95.7",
+          "name": "WKML",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZW53U2lpR0tNT2VGLW9jcjljaXljUnNBVnItNXlVdXoxQ0dCV005Vl9oU1A2N1E4UjhJaWFlV0JVRi02LVRnT1g2c2hyanpndWlxblZaclJOMG43RU5ndDQwNE9ZLTdzcGlGZFZySjhsdE04NVJlZ3NwZkEzTnpadTFpUWstTFlEUjlhZFdicWlFXzBpeGdleWRVVVNhQmpveXc?oc=5"
         }
       ],
@@ -8548,6 +9577,29 @@
         {
           "name": "Stereogum",
           "url": "https://stereogum.com/2534440/watch-phoebe-bridgers-awesome-kimmel-performance-with-punch-brothers/music/"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": false,
+      "isCore": false,
+      "star": false
+    },
+    {
+      "title": "Rosalía Performs at the Times: ‘¡Boom! Un Concierto Sorpresa’ - The New York Times",
+      "src": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbV9Va2w3VUY3UC1lVzcyYkNKX1JBdEVkMDREckRMdXpiVktIM3ZLUzNKQU5kQTlBZzB3M3RVdUJOYl9WcnlNdkI0cUEwNEFFLUtfN1lFUjVSa1Y2cl9EQ2NjY3Vzb3dkaG5hLXFZVnlVOFNWMGxlS1JLaGlKSEphU2tzXzc?oc=5",
+      "timestamp": "2026-12-10T14:00:08+00:00",
+      "isoDate": "2026-12-10",
+      "date": "10 Dez",
+      "d": "Rosalía Performs at the Times: ‘¡Boom! Un Concierto Sorpresa’ The New York Times",
+      "category": "general",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbV9Va2w3VUY3UC1lVzcyYkNKX1JBdEVkMDREckRMdXpiVktIM3ZLUzNKQU5kQTlBZzB3M3RVdUJOYl9WcnlNdkI0cUEwNEFFLUtfN1lFUjVSa1Y2cl9EQ2NjY3Vzb3dkaG5hLXFZVnlVOFNWMGxlS1JLaGlKSEphU2tzXzc?oc=5"
         }
       ],
       "status": "official",
@@ -9054,29 +10106,6 @@
         {
           "name": "Music Connection Magazine",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYk1oYk9RaFJaVUZDdm5SUE5qYjR0cW9JMm9GeWI5ekM5N1VXUzNfOEZaWW9MRWVxYlRLLXNJdWZjNXgyTGFhQlp5N3BUdmtCYXhDS05icFhfa2VKOXp1UlJKcVJPd3lyM0c2ZFN0Z0FqMFNxSWwzWXE0VTM1Z1U3Y2tvM0c5cDZDUUlTQ0o1aV95VHNER2dUMmNfQQ?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": false,
-      "star": false
-    },
-    {
-      "title": "'George Michael: The Faith Tour' Brilliantly Magnifies the Commercial Peak of a Pop Music Superstar - The Contending",
-      "src": "The Contending",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYlRBamhDTndDOG41eU50cW5PeV8zMDRoSm1VMDQ2QUxmVmpxOUZHUElhblFmZmZBY2NFQjlIcTlRUzVaSTFBcEdDeUNZVHhQS25ZbHk0ckhmM2d1VTFTektaa3lGaUppT2pZU3NBUnhka0h2OTVNeHVpSWtHRnZHVk1sMXl6RVYzdjFqelJLaFhDNmZlSGxOQ2V0aDhyNWliSHpZS1l4SGRVNG5xVE9pQjMzSHlxRFBva3ZFRkNCRng?oc=5",
-      "timestamp": "2026-12-09T22:33:13+00:00",
-      "isoDate": "2026-12-09",
-      "date": "9 Dez",
-      "d": "'George Michael: The Faith Tour' Brilliantly Magnifies the Commercial Peak of a Pop Music Superstar The Contending",
-      "category": "general",
-      "sources": [
-        {
-          "name": "The Contending",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYlRBamhDTndDOG41eU50cW5PeV8zMDRoSm1VMDQ2QUxmVmpxOUZHUElhblFmZmZBY2NFQjlIcTlRUzVaSTFBcEdDeUNZVHhQS25ZbHk0ckhmM2d1VTFTektaa3lGaUppT2pZU3NBUnhka0h2OTVNeHVpSWtHRnZHVk1sMXl6RVYzdjFqelJLaFhDNmZlSGxOQ2V0aDhyNWliSHpZS1l4SGRVNG5xVE9pQjMzSHlxRFBva3ZFRkNCRng?oc=5"
         }
       ],
       "status": "official",
@@ -9686,29 +10715,6 @@
       "star": false
     },
     {
-      "title": "Interview: The Stanley Brothers Tribute Album Celebrates 80 Years Of Bluegrass Music - Wildfire Music + News",
-      "src": "Wildfire Music + News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUVFjVHltSC1WU3pZREdkMHNjOGZTNXJQYlNhbUxsNUJnY1Roc2F6b0Q2YlJoaDRpcFoxZ3U2T1lBb1ZaQXdYUjN0SXhaTktfU1NVdlNoVlBkSkNCUEFabUhNaFRQYjJzS21pbWRvc1otUHRxdGRfUFA1blB0MlBCVHRRTDJmRFBKcE1vVlBOVGpnalExd2g5VERPQ1pnRWpZelpxSXh4a2JZa1FMMEIwU3VKRE1IN2MwTzZTaEpn?oc=5",
-      "timestamp": "2026-12-09T14:00:00+00:00",
-      "isoDate": "2026-12-09",
-      "date": "9 Dez",
-      "d": "Interview: The Stanley Brothers Tribute Album Celebrates 80 Years Of Bluegrass Music Wildfire Music + News",
-      "category": "general",
-      "sources": [
-        {
-          "name": "Wildfire Music + News",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUVFjVHltSC1WU3pZREdkMHNjOGZTNXJQYlNhbUxsNUJnY1Roc2F6b0Q2YlJoaDRpcFoxZ3U2T1lBb1ZaQXdYUjN0SXhaTktfU1NVdlNoVlBkSkNCUEFabUhNaFRQYjJzS21pbWRvc1otUHRxdGRfUFA1blB0MlBCVHRRTDJmRFBKcE1vVlBOVGpnalExd2g5VERPQ1pnRWpZelpxSXh4a2JZa1FMMEIwU3VKRE1IN2MwTzZTaEpn?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": false,
-      "star": false
-    },
-    {
       "title": "Feel Good Tour gives free instruments at 12th annual Music for Christmas event - WDBJ7",
       "src": "WDBJ7",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY2ZvcWQ5UFJzbl8yd3RfRWZUeVdGcGcxU0tKOXM4cTNISU4tVWp2cXI2UFZwVTY4Q3M4dkdILUtRVGJYUnJRd3p6eEM4T0wwYWZNbExfX0MyWW5zSjhEWXNfVDZRU0FDazRNZXE1d080RmlrZFZHR2haMFYtWjN2UXZ0aV9uZUVRcjNQNDNjTHJJdmRzVU5QM1NjNVZ2bVc3a0luU01XbkLSAbwBQVVfeXFMTk12cW55cGZxeHpMUFE3WTNSY3JxSFZKdjAydWgzMFZsMjcyb3NxWWMtdko2NDN4TDVwLS1OMnBoeU4wc3phRXI3YnhHTl9TUDBNZFZ0Rkdra3JoTXJ6TDlXRjhBakZEbHhfTEY4WGxfVW1mUnZySzlxSWZNT2dWVDNqdl9KNTFzUFd0OS16dW1TRUh5Rl9ReGZUTEFVbk4yT1F4UUhVRHJiczVUUmhsNmJBQ01uZ04xZnVBVVc?oc=5",
@@ -9721,6 +10727,29 @@
         {
           "name": "WDBJ7",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY2ZvcWQ5UFJzbl8yd3RfRWZUeVdGcGcxU0tKOXM4cTNISU4tVWp2cXI2UFZwVTY4Q3M4dkdILUtRVGJYUnJRd3p6eEM4T0wwYWZNbExfX0MyWW5zSjhEWXNfVDZRU0FDazRNZXE1d080RmlrZFZHR2haMFYtWjN2UXZ0aV9uZUVRcjNQNDNjTHJJdmRzVU5QM1NjNVZ2bVc3a0luU01XbkLSAbwBQVVfeXFMTk12cW55cGZxeHpMUFE3WTNSY3JxSFZKdjAydWgzMFZsMjcyb3NxWWMtdko2NDN4TDVwLS1OMnBoeU4wc3phRXI3YnhHTl9TUDBNZFZ0Rkdra3JoTXJ6TDlXRjhBakZEbHhfTEY4WGxfVW1mUnZySzlxSWZNT2dWVDNqdl9KNTFzUFd0OS16dW1TRUh5Rl9ReGZUTEFVbk4yT1F4UUhVRHJiczVUUmhsNmJBQ01uZ04xZnVBVVc?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": false,
+      "isCore": false,
+      "star": false
+    },
+    {
+      "title": "Interview: The Stanley Brothers Tribute Album Celebrates 80 Years Of Bluegrass Music - Wildfire Music + News",
+      "src": "Wildfire Music + News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUVFjVHltSC1WU3pZREdkMHNjOGZTNXJQYlNhbUxsNUJnY1Roc2F6b0Q2YlJoaDRpcFoxZ3U2T1lBb1ZaQXdYUjN0SXhaTktfU1NVdlNoVlBkSkNCUEFabUhNaFRQYjJzS21pbWRvc1otUHRxdGRfUFA1blB0MlBCVHRRTDJmRFBKcE1vVlBOVGpnalExd2g5VERPQ1pnRWpZelpxSXh4a2JZa1FMMEIwU3VKRE1IN2MwTzZTaEpn?oc=5",
+      "timestamp": "2026-12-09T14:00:00+00:00",
+      "isoDate": "2026-12-09",
+      "date": "9 Dez",
+      "d": "Interview: The Stanley Brothers Tribute Album Celebrates 80 Years Of Bluegrass Music Wildfire Music + News",
+      "category": "general",
+      "sources": [
+        {
+          "name": "Wildfire Music + News",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUVFjVHltSC1WU3pZREdkMHNjOGZTNXJQYlNhbUxsNUJnY1Roc2F6b0Q2YlJoaDRpcFoxZ3U2T1lBb1ZaQXdYUjN0SXhaTktfU1NVdlNoVlBkSkNCUEFabUhNaFRQYjJzS21pbWRvc1otUHRxdGRfUFA1blB0MlBCVHRRTDJmRFBKcE1vVlBOVGpnalExd2g5VERPQ1pnRWpZelpxSXh4a2JZa1FMMEIwU3VKRE1IN2MwTzZTaEpn?oc=5"
         }
       ],
       "status": "official",
@@ -9799,78 +10828,36 @@
       "isPT": false,
       "isCore": false,
       "star": false
-    },
-    {
-      "title": "Exclusive Interview with Son of Cormack - Illustrate Magazine",
-      "src": "Illustrate Magazine",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNVWhKWVZieU12ZE1MVXU5dkJKZ2F0NWJ1cEVTc0xITjFpQ0FuT1YxNHBqTVBiV0ZRbDd6Sm9ua2x1TGhLV25SWnhBR2Y1QmNFYjIyUlZ3SW5UcDd2cWZYdzdrWXVjNlNVQ0RGT1UzX1VHMXh2dGYzM3pjQQ?oc=5",
-      "timestamp": "2026-12-09T12:21:25+00:00",
-      "isoDate": "2026-12-09",
-      "date": "9 Dez",
-      "d": "Exclusive Interview with Son of Cormack Illustrate Magazine",
-      "category": "general",
-      "sources": [
-        {
-          "name": "Illustrate Magazine",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNVWhKWVZieU12ZE1MVXU5dkJKZ2F0NWJ1cEVTc0xITjFpQ0FuT1YxNHBqTVBiV0ZRbDd6Sm9ua2x1TGhLV25SWnhBR2Y1QmNFYjIyUlZ3SW5UcDd2cWZYdzdrWXVjNlNVQ0RGT1UzX1VHMXh2dGYzM3pjQQ?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": false,
-      "star": false
-    },
-    {
-      "title": "Barack Obama’s Songs of 2026: Tinashe, Ratboys, Kelela",
-      "src": "Pitchfork",
-      "url": "https://pitchfork.com/story/barack-obamas-songs-of-2026-tinashe-ratboys-kelela/",
-      "timestamp": "2026-12-09T11:56:24+00:00",
-      "isoDate": "2026-12-09",
-      "date": "9 Dez",
-      "d": "",
-      "category": "general",
-      "sources": [
-        {
-          "name": "Pitchfork",
-          "url": "https://pitchfork.com/story/barack-obamas-songs-of-2026-tinashe-ratboys-kelela/"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": false,
-      "star": false
-    },
-    {
-      "title": "Max Diaz Interview — How Nirvana + Motorhead Changed His Life - Loudwire",
-      "src": "Loudwire",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzZGJ3V1drdkVrSVotNHU2TDRFbFdoWEEwMG9GUGNySnRaV0hwaUdWLWJ2SEYxcFFwaEVueW9jY3VnZ0Q5MC0xXzJkUTBKOEp6TVdBMGdVaGxYZFhFdk5v?oc=5",
-      "timestamp": "2026-12-09T11:11:16+00:00",
-      "isoDate": "2026-12-09",
-      "date": "9 Dez",
-      "d": "Max Diaz Interview — How Nirvana + Motorhead Changed His Life Loudwire",
-      "category": "general",
-      "sources": [
-        {
-          "name": "Loudwire",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzZGJ3V1drdkVrSVotNHU2TDRFbFdoWEEwMG9GUGNySnRaV0hwaUdWLWJ2SEYxcFFwaEVueW9jY3VnZ0Q5MC0xXzJkUTBKOEp6TVdBMGdVaGxYZFhFdk5v?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": false,
-      "star": false
     }
   ],
   "pt": [
+    {
+      "title": "O Natal português que não foi inventado por Dino d’Santiago - Diário de Notícias",
+      "src": "Diário de Notícias",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeUtkUmx1d2JXTGJvckhDdkNkZnFXVjFjX2tnWENVVkNlQ3ZrMEpEQmNzWnBidnYwS2dMY3JKNEoyU0FxemtvQVhfNUxxc2ZsLVFxSFNtbFdLLXgtU0J4M1hpekkzVGNtU2NhLW1aSkdUeUtlM2kyVDdZUTdnVXJFMEZUdFhxM1F4SVJ0V0F3?oc=5",
+      "timestamp": "2026-12-11T02:43:35+00:00",
+      "isoDate": "2026-12-11",
+      "date": "11 Dez",
+      "d": "O Natal português que não foi inventado por Dino d’Santiago Diário de Notícias",
+      "category": "pt",
+      "sources": [
+        {
+          "name": "Diário de Notícias",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeUtkUmx1d2JXTGJvckhDdkNkZnFXVjFjX2tnWENVVkNlQ3ZrMEpEQmNzWnBidnYwS2dMY3JKNEoyU0FxemtvQVhfNUxxc2ZsLVFxSFNtbFdLLXgtU0J4M1hpekkzVGNtU2NhLW1aSkdUeUtlM2kyVDdZUTdnVXJFMEZUdFhxM1F4SVJ0V0F3?oc=5"
+        },
+        {
+          "name": "SAPO",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTGg4bFhpcVFKNzktWUsxaUF2a2oxQkNReGhNVkVUanlzRllwQ2pkcXJtRmpqQ25yVGlkX25DdXhtaTdxd19fV2RXZ1FVSDBQOUtnSjFROWswRHN6NUxRc2lTTEdXTWplN3RTYTFpc2Nqb3hVR1dFdnZ2UWdSWVhkdER1S0x6d2xpVTZwSElRc2taVnprem5MYmlzanNKcUNBMWxXdGhEdDB0czQ?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 2,
+      "isBreaking": true,
+      "isPT": true,
+      "isCore": false,
+      "star": true
+    },
     {
       "title": "Heavy Duty Fest: Warm-up – Reportagem + Fotos + Aftermovies | 05.12.2026",
       "src": "Caminhos Metálicos",
@@ -9981,33 +10968,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": true,
       "isCore": false,
-      "star": true
-    },
-    {
-      "title": "Nick Cave anuncia terceiro concerto em Lisboa para setembro de 2027 - CA Notícias",
-      "src": "CA Notícias",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUVNQVnZIUGRsRW9md3VqaWhlUS1aLWc1M09MWTMxM3dTeWVkLVpkVWI0M09ZX01fSTZtc3lfN0V0OEV2WG9NMVQ2Qmh0QUxMajN6M3BmeDdtdEt3ODhTdkxTZHA3OE1IOF9MU0FuN3g5WkNicTFzOUFBbXNwbXVKSWwwbjFRdjllS0RzUmN4dmp1OE4w?oc=5",
-      "timestamp": "2026-12-10T19:23:23+00:00",
-      "isoDate": "2026-12-10",
-      "date": "10 Dez",
-      "d": "Nick Cave anuncia terceiro concerto em Lisboa para setembro de 2027 CA Notícias",
-      "category": "pt",
-      "sources": [
-        {
-          "name": "CA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUVNQVnZIUGRsRW9md3VqaWhlUS1aLWc1M09MWTMxM3dTeWVkLVpkVWI0M09ZX01fSTZtc3lfN0V0OEV2WG9NMVQ2Qmh0QUxMajN6M3BmeDdtdEt3ODhTdkxTZHA3OE1IOF9MU0FuN3g5WkNicTFzOUFBbXNwbXVKSWwwbjFRdjllS0RzUmN4dmp1OE4w?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": true,
-      "isPT": true,
-      "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Moonspell + Orquestra Sinfonietta de Lisboa – Reportagem + Fotos + Aftermovie | 05.12.2026",
@@ -10027,10 +10991,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": true,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Festivais Portugal 2027 cartaz: novidades NOS Alive e mais - CA Notícias",
@@ -10068,29 +11032,6 @@
         {
           "name": "SAPO",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbDFjVDJ3TWx2U25SUU5iakpBM045VUpPSzBndXVGVk1kdDNvai1KanI1V3RheVFfQXFwNENTSmFnSk9MMWVUWW5EeTFjRFoxTkY2S2dlT2I3cFJGejZvS2MyRXM0WUFNaFJoMmhtVVhraFJ5NWowaGVUampLdkJlOFRoQlVhcDZFTzlVWHZUZTd0aUNRVXpIOGdaRy1QU2pCYTFPaXpTR2dHMUlkZHdLeElhUldkNTYwdjcxMWxMM2dueS1DTDdFR1lmSF9HcVNadG1nTDh4cVY?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": true,
-      "isCore": false,
-      "star": false
-    },
-    {
-      "title": "Nick Cave e Colin Greenwood anunciam terceiro concerto em Lisboa - SIC Notícias",
-      "src": "SIC Notícias",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaGpnaG02WWNheC1UQmNNQmQ1WUpvSTFNNTJNSHEwTG4tWVRfZ3QtdHlBQWkzTFJOdnVBMldoeFlhajQ5YjRwN0JIYm54TTd6MTdEQ1Fxd1VtSzNtWW1yZ3paRTNLR2VaYzJMUmtfeDBXTjJpUm5hWWp4V2NsLXR6SFJmRW5OaVhfdzR6cHlXUTNXMkxzUlpsOVVITDh1bVhSS1N6SXd4dUthR3Vka0hVX1l3dzJycjJ1RE1SSXdKcw?oc=5",
-      "timestamp": "2026-12-10T16:48:10+00:00",
-      "isoDate": "2026-12-10",
-      "date": "10 Dez",
-      "d": "Nick Cave e Colin Greenwood anunciam terceiro concerto em Lisboa SIC Notícias",
-      "category": "pt",
-      "sources": [
-        {
-          "name": "SIC Notícias",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaGpnaG02WWNheC1UQmNNQmQ1WUpvSTFNNTJNSHEwTG4tWVRfZ3QtdHlBQWkzTFJOdnVBMldoeFlhajQ5YjRwN0JIYm54TTd6MTdEQ1Fxd1VtSzNtWW1yZ3paRTNLR2VaYzJMUmtfeDBXTjJpUm5hWWp4V2NsLXR6SFJmRW5OaVhfdzR6cHlXUTNXMkxzUlpsOVVITDh1bVhSS1N6SXd4dUthR3Vka0hVX1l3dzJycjJ1RE1SSXdKcw?oc=5"
         }
       ],
       "status": "official",
@@ -10206,6 +11147,29 @@
         {
           "name": "Notícias de Coimbra",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbC1vVDd4Tk84M3c0OFBfRzBvZ3Z3ZkRXU2JLNDM0MG5OZnhCMTA3Y2lsOHJtb0NsX0JJall5SUIzQ3ZTYW9WcWhlZXNSQ0g5RU1kYU9hTDhEVnZYVXRtSnpkd0RMYlpGY0tYcWpTdG9mRVg0NHUzLUpOS21YajVVa3luQWV4R0huUzE5T3F5ME5KYzQ3NFJVYVJESnJBZE5EU1dEXzJkdjFPYWJUSG81OWIwcEJBVlFkUjF2WG90ME56UzdrU0p3dGZSX0V1TEdaZXBIOGxldHJtZndr?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": true,
+      "isCore": false,
+      "star": false
+    },
+    {
+      "title": "Há violência e candura nos Summer of Hate, valor certo da nova música portuguesa - Público",
+      "src": "Público",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTERCcE5yemNudUl4ekpncDVLUVpwbklSeFM2WkVmOVljcXJNSlNDTVAzUG5WeUVCM0FTZVlsa0hRS0ExbU43UG1tYU9JSXVIckhXNV9NdGQ5cjRCLUswdlFhTGR0UmN2UF9INEx0Sk9CZXkzeVBTWVJoYW1aLWZyeDNJM1Z5d05SOERjRXBuR1lvUTNFRVVhajhmWmV6OU5wV2J3Zld0M1gtMmR3UXE4Y0tpbkNjNlROZ1JaX2VnanJjaXB1czgweFZHZDg5bHRO?oc=5",
+      "timestamp": "2026-12-10T14:30:00+00:00",
+      "isoDate": "2026-12-10",
+      "date": "10 Dez",
+      "d": "Há violência e candura nos Summer of Hate, valor certo da nova música portuguesa Público",
+      "category": "pt",
+      "sources": [
+        {
+          "name": "Público",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTERCcE5yemNudUl4ekpncDVLUVpwbklSeFM2WkVmOVljcXJNSlNDTVAzUG5WeUVCM0FTZVlsa0hRS0ExbU43UG1tYU9JSXVIckhXNV9NdGQ5cjRCLUswdlFhTGR0UmN2UF9INEx0Sk9CZXkzeVBTWVJoYW1aLWZyeDNJM1Z5d05SOERjRXBuR1lvUTNFRVVhajhmWmV6OU5wV2J3Zld0M1gtMmR3UXE4Y0tpbkNjNlROZ1JaX2VnanJjaXB1czgweFZHZDg5bHRO?oc=5"
         }
       ],
       "status": "official",
@@ -10493,29 +11457,6 @@
       "star": false
     },
     {
-      "title": "Jovem artista portuguesa vence prémio nacional com obra sobre migração e direitos humanos - 24 Notícias",
-      "src": "24 Notícias",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQlFmUW5qd2xma2VibFhCM0M3eE1QdFRELXpkemU4OGtSTW9TN3dyNkVQQ1hreWtLYjRzdzl4dzFzMkpNSE13eU1lem9veEt5MkF2Umc4dzQwTHBSX1l5eTFFSzNpOTV3dHRoUWJIampBQlRMaVk0VThnMnd2R0tBT1o0UjVSQWxGWldpSVdoUmdfY3dLUUE2MlNHRnA4dGl0c1pyd1p1dzJuTGFzSFpxemtJVXFQOFJVS0xqSDZnRXJaNkhkanM5RQ?oc=5",
-      "timestamp": "2026-12-09T17:01:07+00:00",
-      "isoDate": "2026-12-09",
-      "date": "9 Dez",
-      "d": "Jovem artista portuguesa vence prémio nacional com obra sobre migração e direitos humanos 24 Notícias",
-      "category": "pt",
-      "sources": [
-        {
-          "name": "24 Notícias",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQlFmUW5qd2xma2VibFhCM0M3eE1QdFRELXpkemU4OGtSTW9TN3dyNkVQQ1hreWtLYjRzdzl4dzFzMkpNSE13eU1lem9veEt5MkF2Umc4dzQwTHBSX1l5eTFFSzNpOTV3dHRoUWJIampBQlRMaVk0VThnMnd2R0tBT1o0UjVSQWxGWldpSVdoUmdfY3dLUUE2MlNHRnA4dGl0c1pyd1p1dzJuTGFzSFpxemtJVXFQOFJVS0xqSDZnRXJaNkhkanM5RQ?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": true,
-      "isCore": false,
-      "star": false
-    },
-    {
       "title": "\"Queria que existisse uma história por trás de cada detalhe\": assim nasce a coleção de Bárbara Bandeira com a Portugal Jewels - versa - lifestyle",
       "src": "versa - lifestyle",
       "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPTnJocFVvRmlDWC1WdVFOQVI4NlhlMFd0LXBma1JmUktIeWhvV3NoRWFESnlXQnh3YXp0MTM1enZYelpWeWZiYWEwQnZwMEdwUEJWbEtucUZ3Wms0cHpLeEFLaWpZQ3Y3WlZUbnR6T3dEcEpFWXVqVFJBS1ZvMk9aSFJzV2JzYUY4TmRVQ2tHWFpwTU5RSm5wbjZnNGUzeGdmTmJiWXR4QXZTUXhPY0gxaFVOMTlVQkhXcEdWOE9iWDFZX2c5ZkszSmVBRE54R01RcnlrR0txSTljc1FfMEU2RHZkNWdsZXdKeFhONG1yT1l5QUhRdzN2azdfaktybFV6MlBFTXAtTWJ1c1UxVTJVeWh5dkpQeWxmZDBqcXVGcGtDUmxqSW1uTlhvaGdydnpSaHRMRw?oc=5",
@@ -10620,6 +11561,29 @@
         {
           "name": "Público",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNGo0VVlpSnB3XzJ4WmJ6czhKM2xDWUphLWRLM2tGRkF1MEVEOWd6UTJwVTJqbzhTQWtPa3ZXeklXOG4zYXBOcDBJRk1hX3JvcHZ6Z2Zwbkp6U2ZOVXFiUXdUMklJZC0tREh5SXNCcTJoaW04bkNTUXBKNjRtSXp2TmgxYUN3TG1CSlBhSDJPb01zeVZvdGpWR2RnZ29vZk0xV0FqZjFHM2hXLUNCSzNqcEh2LUpZYUpyZk1MbjA1VUhibFE2QkRHd1RiQWdNMVNSZFE?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": true,
+      "isCore": false,
+      "star": false
+    },
+    {
+      "title": "Gulbenkian traz pintura de Vermeer para ser exposta pela primeira vez em Portugal - Expresso",
+      "src": "Expresso",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY3hsai1lNjdrT3pyaThVckI2OHFsRkJYNV8xRzBGMi0tcXRPSzV5SzY0LXRKaVNLS3JxU0hqeFVadzBmUE0tX3RGblZqV0tOUGJXXzVaMTA1Qmg2Y0M0T2pGR3ZWTTA3NTJVT0F4cWszVmxZMjhQdkVleVNjQnlHSUx6MlBDcVRyWlpMMGJNNjdlRU8zQ2t0OGVlS01NSE1NRkVkTXo4ejUzTndlQ1lpV2lPYVFuVEpMQ0JTQmppR0R4dFA5eFEyYg?oc=5",
+      "timestamp": "2026-12-09T12:34:43+00:00",
+      "isoDate": "2026-12-09",
+      "date": "9 Dez",
+      "d": "Gulbenkian traz pintura de Vermeer para ser exposta pela primeira vez em Portugal Expresso",
+      "category": "pt",
+      "sources": [
+        {
+          "name": "Expresso",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY3hsai1lNjdrT3pyaThVckI2OHFsRkJYNV8xRzBGMi0tcXRPSzV5SzY0LXRKaVNLS3JxU0hqeFVadzBmUE0tX3RGblZqV0tOUGJXXzVaMTA1Qmg2Y0M0T2pGR3ZWTTA3NTJVT0F4cWszVmxZMjhQdkVleVNjQnlHSUx6MlBDcVRyWlpMMGJNNjdlRU8zQ2t0OGVlS01NSE1NRkVkTXo4ejUzTndlQ1lpV2lPYVFuVEpMQ0JTQmppR0R4dFA5eFEyYg?oc=5"
         }
       ],
       "status": "official",
@@ -11440,6 +12404,29 @@
       "star": false
     },
     {
+      "title": "Fado e música urbana cruzam-se em concerto português em Paris - BOM DIA - Portugal no Mundo",
+      "src": "BOM DIA - Portugal no Mundo",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQalppOG5KQUZBVmJyYjNxRzEzR0Zzb0tlZmRMd3pIeEExcVF3WGsxbFVZWm1aQURobzB0OTExaFNKcWRkeTh2SzJZdnhVbGhwQnlkRmhiVGFlTE03YTFBMGF4LVI5ZTgwXzRRdXRpNUNGV1dTTG5lZFFFeTEzSlB1cXdFTERsWGs?oc=5",
+      "timestamp": "2026-12-04T22:35:00+00:00",
+      "isoDate": "2026-12-04",
+      "date": "4 Dez",
+      "d": "Fado e música urbana cruzam-se em concerto português em Paris BOM DIA - Portugal no Mundo",
+      "category": "pt",
+      "sources": [
+        {
+          "name": "BOM DIA - Portugal no Mundo",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQalppOG5KQUZBVmJyYjNxRzEzR0Zzb0tlZmRMd3pIeEExcVF3WGsxbFVZWm1aQURobzB0OTExaFNKcWRkeTh2SzJZdnhVbGhwQnlkRmhiVGFlTE03YTFBMGF4LVI5ZTgwXzRRdXRpNUNGV1dTTG5lZFFFeTEzSlB1cXdFTERsWGs?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": true,
+      "isCore": false,
+      "star": false
+    },
+    {
       "title": "Onde ver Islândia vs Portugal na qualificação do Mundial em direto e grátis na TV? - Magazine.HD",
       "src": "Magazine.HD",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMHBFMnRZclZwQ2w2TlR0Y0N1WG5wYlNJci1haDh0LXZ0R2RUUThqT0t3ZHZvNzNhWmVheW5RYTBvMlV3WE1SczdBeGtqUzQ3eV92ME0xUVZTMmk3dmNqSTROekVXUzNsSE84NUtRazNCN09YVDFhOW9meXBVMXhUUzF4c0RYVk1PNzJtc3dPdGVDbVZ1YVRlRlkxbWYxOHRBREpGUmZEYmZCMG5IV2VqZ3ZpWFlzaF9Hbi1QTHl4OWZHMk9rdEIxa19R?oc=5",
@@ -11578,29 +12565,6 @@
       "star": false
     },
     {
-      "title": "Spotify Wrapped 2026 não aparece? O que verificar no Android - AndroidGeek",
-      "src": "AndroidGeek",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Wc2h1QmxLWUZRWEoyMzhnZlRiYm9jaGFyX0lYLWlIUFJPSXZ1VUdEd2hGYVNTQ0lmTU9QSnhCRk5CNkZJVjhTR2k5c3lLY0tudEg4WS1xU0ZFaHFwQzBNOEhFb0pSejQ4emdxWnNEMTI?oc=5",
-      "timestamp": "2026-12-04T10:30:00+00:00",
-      "isoDate": "2026-12-04",
-      "date": "4 Dez",
-      "d": "Spotify Wrapped 2026 não aparece? O que verificar no Android AndroidGeek",
-      "category": "pt",
-      "sources": [
-        {
-          "name": "AndroidGeek",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Wc2h1QmxLWUZRWEoyMzhnZlRiYm9jaGFyX0lYLWlIUFJPSXZ1VUdEd2hGYVNTQ0lmTU9QSnhCRk5CNkZJVjhTR2k5c3lLY0tudEg4WS1xU0ZFaHFwQzBNOEhFb0pSejQ4emdxWnNEMTI?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": true,
-      "isCore": false,
-      "star": false
-    },
-    {
       "title": "Nick Cave & Colin Greenwood em data dupla no Coliseu de Lisboa",
       "src": "Arte Sonora",
       "url": "https://artesonora.pt/nick-cave-colin-greenwood-em-data-dupla-no-coliseu-de-lisboa-bilhetes/",
@@ -11691,32 +12655,32 @@
       "isPT": true,
       "isCore": false,
       "star": false
-    },
+    }
+  ],
+  "mc": [
     {
-      "title": "Festas de Natal - Agenda Cultural de Lisboa",
-      "src": "Agenda Cultural de Lisboa",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWcVptWjNVMElKMEZHeThGRC00clNvSURsd04yb0F3ZWRIanVwTEk4a05MeHJZWTQ1ZDJqcTdVeVdHQ2piMTdFczkxUUFCVmpncVhINTM1Y19YVjJaUFZ0VUNOTFhMV2Jqd2ZTOGh1U1k?oc=5",
-      "timestamp": "2026-12-04T04:40:04+00:00",
-      "isoDate": "2026-12-04",
-      "date": "4 Dez",
-      "d": "Festas de Natal Agenda Cultural de Lisboa",
-      "category": "pt",
+      "title": "The Times-News Events - Bodysnatcher - Burlington Times-News",
+      "src": "Burlington Times-News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOek5tUkdnb05fUk1QdWF1Nm9jamtDNy1veXVEU3Y3M3Y2Z3JvcFdRQUdHNWw2YnU1cTVQVG9HTEhTckJKcE82WE5XLVludHhEQWVwSlZMWTF2RUl3TmFJd0MtWVo1Y19McjV2YnZMaTcwRnpCZUxGR3hWMkhaTmFYSlM1UG00TERrOGRTNGd1Qi05Zw?oc=5",
+      "timestamp": "2026-12-11T02:08:00+00:00",
+      "isoDate": "2026-12-11",
+      "date": "11 Dez",
+      "d": "The Times-News Events - Bodysnatcher Burlington Times-News",
+      "category": "core",
       "sources": [
         {
-          "name": "Agenda Cultural de Lisboa",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWcVptWjNVMElKMEZHeThGRC00clNvSURsd04yb0F3ZWRIanVwTEk4a05MeHJZWTQ1ZDJqcTdVeVdHQ2piMTdFczkxUUFCVmpncVhINTM1Y19YVjJaUFZ0VUNOTFhMV2Jqd2ZTOGh1U1k?oc=5"
+          "name": "Burlington Times-News",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOek5tUkdnb05fUk1QdWF1Nm9jamtDNy1veXVEU3Y3M3Y2Z3JvcFdRQUdHNWw2YnU1cTVQVG9HTEhTckJKcE82WE5XLVludHhEQWVwSlZMWTF2RUl3TmFJd0MtWVo1Y19McjV2YnZMaTcwRnpCZUxGR3hWMkhaTmFYSlM1UG00TERrOGRTNGd1Qi05Zw?oc=5"
         }
       ],
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": true,
-      "isCore": false,
-      "star": false
-    }
-  ],
-  "mc": [
+      "isBreaking": true,
+      "isPT": false,
+      "isCore": true,
+      "star": true
+    },
     {
       "title": "18 of the Biggest Emo Hits Ever from When We Were Young Festival Artists - SiriusXM",
       "src": "SiriusXM",
@@ -11758,10 +12722,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": true,
-      "star": true
+      "star": false
     },
     {
       "title": "Ante Up, Denver DIY punk and hardcore venue, closing in January - Westword",
@@ -11948,6 +12912,29 @@
       "star": false
     },
     {
+      "title": "Eleven punk rock acts and one indie skate game: the Grab Your Deck interviews - IDIOTEQ.com",
+      "src": "IDIOTEQ.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFQxdVpaU25CaDUyakhETGQwVElmQU4xbEU1X1huWUVWaXRFZWw0Rmg3aDBWZEpLZkdBeVVWVlBJd2YxNDRMTUo5RHJyUzVZUHpQckxkb3ZkRERFT1NVaFZhVDRhMmU5dlpGOEVXVk9JZ2lzXzFSa0JqSjUzLWYtNG1mekd2UTBPcjEtbHVaXzNnQXFRUUF0UTFDWEthQQ?oc=5",
+      "timestamp": "2026-12-09T21:45:27+00:00",
+      "isoDate": "2026-12-09",
+      "date": "9 Dez",
+      "d": "Eleven punk rock acts and one indie skate game: the Grab Your Deck interviews IDIOTEQ.com",
+      "category": "core",
+      "sources": [
+        {
+          "name": "IDIOTEQ.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFQxdVpaU25CaDUyakhETGQwVElmQU4xbEU1X1huWUVWaXRFZWw0Rmg3aDBWZEpLZkdBeVVWVlBJd2YxNDRMTUo5RHJyUzVZUHpQckxkb3ZkRERFT1NVaFZhVDRhMmU5dlpGOEVXVk9JZ2lzXzFSa0JqSjUzLWYtNG1mekd2UTBPcjEtbHVaXzNnQXFRUUF0UTFDWEthQQ?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": false,
+      "isCore": true,
+      "star": false
+    },
+    {
       "title": "THE WORD ALIVE Signs With SPINEFARM, Unleashes New Single 'Lethal Dose'",
       "src": "Blabbermouth",
       "url": "https://blabbermouth.net/news/the-word-alive-signs-with-spinefarm-unleashes-new-single-lethal-dose",
@@ -12063,29 +13050,6 @@
       "star": false
     },
     {
-      "title": "The Red Aunts Hitting West Coast for 2027 Mini-Tour - V13 Media",
-      "src": "V13 Media",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVS1RTHFLb1gyQ2pJYUUySFU1RzhWTmM0QmFBNkNDa3dUZkZ4QVNrU3JpMklUSTIxZGhPaWlGbUUyVXZNQlo4NEJNSEFwd3JaVEdtdWRvMmZsc0FQbnAyOHQzMjRsYVJlbmtUWGY0eE5WU2xIZlRaMGVUWXR6ZE1XQk5R?oc=5",
-      "timestamp": "2026-12-09T10:18:45+00:00",
-      "isoDate": "2026-12-09",
-      "date": "9 Dez",
-      "d": "The Red Aunts Hitting West Coast for 2027 Mini-Tour V13 Media",
-      "category": "core",
-      "sources": [
-        {
-          "name": "V13 Media",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVS1RTHFLb1gyQ2pJYUUySFU1RzhWTmM0QmFBNkNDa3dUZkZ4QVNrU3JpMklUSTIxZGhPaWlGbUUyVXZNQlo4NEJNSEFwd3JaVEdtdWRvMmZsc0FQbnAyOHQzMjRsYVJlbmtUWGY0eE5WU2xIZlRaMGVUWXR6ZE1XQk5R?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": true,
-      "star": false
-    },
-    {
       "title": "Pjolterguys: Hunting Season – Album Review - Louder Than War",
       "src": "Louder Than War",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wSUtZWGFUZ0xWdFBOcXdxNjNsSzJMby1rdTVrMUxsWmFpaFRLN0VyN0F0ZFZ0S0xBMXZHcnFacXhESWszUU04LWJfNzRiUGk2dDg0WkNQa2ZGeWFPbnBxNS16djB1dEdwdTVSaXFTcmdkMjY2?oc=5",
@@ -12121,29 +13085,6 @@
         {
           "name": "V13 Media",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0bTJ0elRZX19yRjg2NUROcmhxZnJKUzhoWERJeHZiRjhSRjBFdHB6Q2txNDZveHhKeFBoNWV0azNiVnBFWmFKRWlyN2lqUTRqQ2hqem9GNmo2WUs3R0lKcV9OdkhvR3ZFM2IzNEo2YXNLdXpYVE5jbG93?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": true,
-      "star": false
-    },
-    {
-      "title": "Ghost Cult Magazine’s Albums Of The Year 2026 – 75-41 - Ghost Cult Magazine",
-      "src": "Ghost Cult Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaUpTOTZ5NjZQcnRadnJWdS1UdWkxTThiNzhoV3lpVE9GWUx4MkF1NWVTT3JqUTBjMzRxS0hnb0cyeVQzQVZyMU9vanVqVy1BcTZ0bk5XNWdnQUxOU0pNVGlNaXVHb21aRDJxZm1ZZGExNXZwZGRCUlJyYjVpOTlNWUpR?oc=5",
-      "timestamp": "2026-12-09T00:27:07+00:00",
-      "isoDate": "2026-12-09",
-      "date": "9 Dez",
-      "d": "Ghost Cult Magazine’s Albums Of The Year 2026 – 75-41 Ghost Cult Magazine",
-      "category": "core",
-      "sources": [
-        {
-          "name": "Ghost Cult Magazine",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaUpTOTZ5NjZQcnRadnJWdS1UdWkxTThiNzhoV3lpVE9GWUx4MkF1NWVTT3JqUTBjMzRxS0hnb0cyeVQzQVZyMU9vanVqVy1BcTZ0bk5XNWdnQUxOU0pNVGlNaXVHb21aRDJxZm1ZZGExNXZwZGRCUlJyYjVpOTlNWUpR?oc=5"
         }
       ],
       "status": "official",
@@ -12519,7 +13460,7 @@
         },
         {
           "name": "Times Union",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeFVFNmFHVUFCRkI2YmpJei1ORmxncG5xT1N0NklZb3J0Qi1zeWljeFJ4djBtTll3eXdsb1p1akRfdGZLcFBkR2FqekFKV2RWTktsdWtrekVVMVlYQUtGWENzRUZHY05zc0NPZGRhQmY2OTNqM1l0WGxKcml4cnV5UENVTE1NNWtvRXdXWno3TUVMT1RuWE5lNmdGZDlrRmFsWFpELVFPSVhJa2hURVZWVWVHR1Jod2hmRDhibQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOHlabmxDb2RzUDZiWFExX3pkVUoweWhoZUhGMXJTcE1kZGQ2QkVGM2syVFIzck1tcTlNQ1FoQlhudHJhZ25IbEZra2d0NmF0VmNxVGQ5SWtROEM0czlwY2dQa2plLXhRc21MVzFmZXNpUnJ0b21MM0RmRjhrSkszT0JGX1VFd0M5czdwMkNVUFotT3NLUFRtYU9vTkR0ZFpnb284eU9KVXZSakxyTzdaUzkyLWM1cFBlc0lEWjAya1A?oc=5"
         },
         {
           "name": "Times Union",
@@ -12528,6 +13469,10 @@
         {
           "name": "Times Union",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQjVRcFlfTDh4ajFzY1FYdDRBbjgzQTVUQmtDS204ci1pbHJDMnQ3c1ZVSW1YdTdMUTgtbEMyMVkyTE81S3ZmbUtob0JleWVaZGtacnJNMmczbVNrQ3k2S2NIbUtZak5jS0RRMHhtT0tqWWxONUY2d0dhalYzVVBobl9PeEYtb3JnSlhZMGczMlhSa215d2RIQWUxRXZXRWdzYXRTb2wwV3E3cXdhb3JCTG85cVprUVJ5R3pXbWtPUzBQR1JxMy1OMGNkTQ?oc=5"
+        },
+        {
+          "name": "Times Union",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbzloMW9FaVBFMEdPZUI1WVNud1NkTGFTT1ltZGt4Y1BoT0piQ3ZqdnozYnpYNnB4bVRidXZuWTdFdTVXSGhLc2UzNklraEFlQnY1Wmh6QXNWRTg0V1VrREVpanJzSFowUXU0ZUNvWUJVRWhnQlhvWW5wSWlHdVFhNFhVSGFCVHJObkJPNDJsdXcxQk9QMnloek9NNlFiekZybjhmLTNWZWQzSlAyNzV2OEwzbllEVGo1RjJ2Xw?oc=5"
         },
         {
           "name": "Times Union",
@@ -12890,32 +13835,61 @@
       "isPT": false,
       "isCore": true,
       "star": false
-    },
-    {
-      "title": "Discharge to headline Punk ja Yäk 2027 in Turku - Foro3D",
-      "src": "Foro3D",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTENPeUhFYXN0TnpnekpJQ3NPYkNnQ0V5dzNRNjVXUks4bllCOFFMREk2T1dWVEs1RG5hNlFkeTRSM3RUYUxaMFBweXhHOUE4SVd2ajlfNHNiNUpLWnltYWZ6UTF1azRBeVBfcW00SnhBUXBuYXZuV1c5NzgzckQtRVRwY0dMYVd0cHlOV1Z1dkQzYXM?oc=5",
-      "timestamp": "2026-12-04T08:00:00+00:00",
-      "isoDate": "2026-12-04",
-      "date": "4 Dez",
-      "d": "Discharge to headline Punk ja Yäk 2027 in Turku Foro3D",
-      "category": "core",
-      "sources": [
-        {
-          "name": "Foro3D",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTENPeUhFYXN0TnpnekpJQ3NPYkNnQ0V5dzNRNjVXUks4bllCOFFMREk2T1dWVEs1RG5hNlFkeTRSM3RUYUxaMFBweXhHOUE4SVd2ajlfNHNiNUpLWnltYWZ6UTF1azRBeVBfcW00SnhBUXBuYXZuV1c5NzgzckQtRVRwY0dMYVd0cHlOV1Z1dkQzYXM?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": true,
-      "star": false
     }
   ],
   "rev": [
+    {
+      "b": "Pitchfork",
+      "t": "pb band live 25 at power station",
+      "src": "Pitchfork",
+      "date": "11 Dez",
+      "isoDate": "2026-12-11",
+      "timestamp": "2026-12-11T05:03:00+00:00",
+      "url": "https://pitchfork.com/reviews/albums/panda-bear-pb-band-live-25-at-power-station/",
+      "d": "",
+      "score": "",
+      "cat": "general",
+      "releaseKey": "pitchfork|pb band live 25 at power station"
+    },
+    {
+      "b": "Concern and Simplicity Volume 1",
+      "t": "Original Recordings, 1981–1986",
+      "src": "Pitchfork",
+      "date": "11 Dez",
+      "isoDate": "2026-12-11",
+      "timestamp": "2026-12-11T05:02:00+00:00",
+      "url": "https://pitchfork.com/reviews/albums/lotti-tauber-concern-and-simplicity-volume-1-original-recordings-1981-1986/",
+      "d": "",
+      "score": "",
+      "cat": "general",
+      "releaseKey": "concern and simplicity volume 1|original recordings 19811986"
+    },
+    {
+      "b": "Pitchfork",
+      "t": "Furthermore",
+      "src": "Pitchfork",
+      "date": "11 Dez",
+      "isoDate": "2026-12-11",
+      "timestamp": "2026-12-11T05:01:00+00:00",
+      "url": "https://pitchfork.com/reviews/albums/team-dresch-furthermore/",
+      "d": "",
+      "score": "",
+      "cat": "general",
+      "releaseKey": "pitchfork|furthermore"
+    },
+    {
+      "b": "Pitchfork",
+      "t": "Impossible Moose",
+      "src": "Pitchfork",
+      "date": "11 Dez",
+      "isoDate": "2026-12-11",
+      "timestamp": "2026-12-11T05:00:00+00:00",
+      "url": "https://pitchfork.com/reviews/albums/cute-door-impossible-moose/",
+      "d": "",
+      "score": "",
+      "cat": "general",
+      "releaseKey": "pitchfork|impossible moose"
+    },
     {
       "b": "Void Sector Zero",
       "t": "Dead Space Enigma Review",
@@ -13372,58 +14346,6 @@
       "releaseKey": "pitchfork|lights on"
     },
     {
-      "b": "Pitchfork",
-      "t": "universal will",
-      "src": "Pitchfork",
-      "date": "3 Dez",
-      "isoDate": "2026-12-03",
-      "timestamp": "2026-12-03T05:00:00+00:00",
-      "url": "https://pitchfork.com/reviews/albums/katie-dey-universal-will/",
-      "d": "",
-      "score": "",
-      "cat": "general",
-      "releaseKey": "pitchfork|universal will"
-    },
-    {
-      "b": "Pitchfork",
-      "t": "o\\i",
-      "src": "Pitchfork",
-      "date": "2 Dez",
-      "isoDate": "2026-12-02",
-      "timestamp": "2026-12-02T05:03:00+00:00",
-      "url": "https://pitchfork.com/reviews/albums/peter-gabriel-o-i/",
-      "d": "",
-      "score": "",
-      "cat": "general",
-      "releaseKey": "pitchfork|o i"
-    },
-    {
-      "b": "Pitchfork",
-      "t": "MonstersUnderMyBed",
-      "src": "Pitchfork",
-      "date": "2 Dez",
-      "isoDate": "2026-12-02",
-      "timestamp": "2026-12-02T05:02:00+00:00",
-      "url": "https://pitchfork.com/reviews/albums/tay-k-monstersundermybed/",
-      "d": "",
-      "score": "",
-      "cat": "general",
-      "releaseKey": "pitchfork|monstersundermybed"
-    },
-    {
-      "b": "Pitchfork",
-      "t": "Cloch ‘s Claí",
-      "src": "Pitchfork",
-      "date": "2 Dez",
-      "isoDate": "2026-12-02",
-      "timestamp": "2026-12-02T05:01:00+00:00",
-      "url": "https://pitchfork.com/reviews/albums/tra-phaidin-cloch-s-clai/",
-      "d": "",
-      "score": "",
-      "cat": "general",
-      "releaseKey": "pitchfork|cloch s clai"
-    },
-    {
       "b": "Metal Injection",
       "t": "The Death Metal Legend Who Was Almost Blown Up For Being Kind Of A Jerk",
       "src": "Metal Injection",
@@ -13487,28 +14409,28 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 3,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
       "star": true
     },
     {
-      "title": "Dream Theater announce new live album ‘Living The Dream: Live In Santiago’ - NextMosh",
-      "src": "NextMosh",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ2h2bzBmbDVxR2RCMzVBTFBjbEVIUXl1VEl4SUxvQVVaMm9wMmZkQ0JxbkY5cjFqVVRxcGgtU191Qng4Zk1Haklzc096bnZEZlhNa2xfQTFCSjg4UUhFN2gxckhmYjZxeXQzNDJKLVpfVXFYb1VOMXBJMWVWc1NZSjEwazRDWVcyVkpKVU5IYmo1RTFpa0ZIcA?oc=5",
+      "title": "Dream Theater announce new live album, Living The Dream: Live In Santiago - Kerrang!",
+      "src": "Kerrang!",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTlFtQXN0blJNcW5DTEdNN28xUHFjMkdraE5oWjhiS29TRnZWZGxtSTd3RWlnT0ZrRGpJd1hpNEFzOFNaUXd0VGdfVGJJX29sOUlaNV9wbEdmUjJKM0Z0ZXlNOEpWY3FicXJweDJUcUZmVkNNVzgxRjhCNHE1a2xUdUN0T1lMMllqN0gxZ3V3WGh5d1k5N25ZN3d0VQ?oc=5",
       "timestamp": "2026-12-10T19:46:35+00:00",
       "isoDate": "2026-12-10",
       "date": "10 Dez",
-      "d": "Dream Theater announce new live album ‘Living The Dream: Live In Santiago’ NextMosh",
+      "d": "Dream Theater announce new live album, Living The Dream: Live In Santiago Kerrang!",
       "category": "band",
       "sources": [
         {
-          "name": "NextMosh",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ2h2bzBmbDVxR2RCMzVBTFBjbEVIUXl1VEl4SUxvQVVaMm9wMmZkQ0JxbkY5cjFqVVRxcGgtU191Qng4Zk1Haklzc096bnZEZlhNa2xfQTFCSjg4UUhFN2gxckhmYjZxeXQzNDJKLVpfVXFYb1VOMXBJMWVWc1NZSjEwazRDWVcyVkpKVU5IYmo1RTFpa0ZIcA?oc=5"
-        },
-        {
           "name": "Kerrang!",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTlFtQXN0blJNcW5DTEdNN28xUHFjMkdraE5oWjhiS29TRnZWZGxtSTd3RWlnT0ZrRGpJd1hpNEFzOFNaUXd0VGdfVGJJX29sOUlaNV9wbEdmUjJKM0Z0ZXlNOEpWY3FicXJweDJUcUZmVkNNVzgxRjhCNHE1a2xUdUN0T1lMMllqN0gxZ3V3WGh5d1k5N25ZN3d0VQ?oc=5"
+        },
+        {
+          "name": "NextMosh",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ2h2bzBmbDVxR2RCMzVBTFBjbEVIUXl1VEl4SUxvQVVaMm9wMmZkQ0JxbkY5cjFqVVRxcGgtU191Qng4Zk1Haklzc096bnZEZlhNa2xfQTFCSjg4UUhFN2gxckhmYjZxeXQzNDJKLVpfVXFYb1VOMXBJMWVWc1NZSjEwazRDWVcyVkpKVU5IYmo1RTFpa0ZIcA?oc=5"
         },
         {
           "name": "Theprp.com",
@@ -13518,7 +14440,7 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 3,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
       "star": true
@@ -13541,15 +14463,15 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "DREAM THEATER to release live album, 'Living The Dream: Live In Santiago' - Lambgoat",
       "src": "Lambgoat",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU3ZYbnhZWl9EU01jaGRLc1NSODhMbExDd0xicEc3b3JYNndROFBaNW9UVERRcTVOblUzSTE3WThmMVJSLU0tLVFQOWlLVWNwbU1qakNIdmV2RXdTZlJRVE5sX21FVGNwRFdxSWJ3c3ZKZkVhcGJsQ0RlM1k5RUd3bXJFcnNsWVgza0FyeWFUOWFYUlNGSTBMTW9VNlkzVk9UY1psUXZfVkV0QQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaV9LSUtaWVcxT3FEaFYtLTkxdGNKbzlrMnBiSVJYaGVLeEFMY2NVN0FTV1NkVV9VS2ppWDFINzFMN3FnWEJ5SWw5bDlfY0NqM2o0T2lIUG93dkxKa1JLZ0JHSGY1cVNHQm1SSnBqTnQ4Uks0bFFuUzB2M2NaSHl6U2VDV2pvdXR2Z2FJR0R6bUxnVzk1ekh4MnFlVGVoTHRRZkNOWg?oc=5",
       "timestamp": "2026-12-10T19:10:00+00:00",
       "isoDate": "2026-12-10",
       "date": "10 Dez",
@@ -13558,16 +14480,16 @@
       "sources": [
         {
           "name": "Lambgoat",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU3ZYbnhZWl9EU01jaGRLc1NSODhMbExDd0xicEc3b3JYNndROFBaNW9UVERRcTVOblUzSTE3WThmMVJSLU0tLVFQOWlLVWNwbU1qakNIdmV2RXdTZlJRVE5sX21FVGNwRFdxSWJ3c3ZKZkVhcGJsQ0RlM1k5RUd3bXJFcnNsWVgza0FyeWFUOWFYUlNGSTBMTW9VNlkzVk9UY1psUXZfVkV0QQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaV9LSUtaWVcxT3FEaFYtLTkxdGNKbzlrMnBiSVJYaGVLeEFMY2NVN0FTV1NkVV9VS2ppWDFINzFMN3FnWEJ5SWw5bDlfY0NqM2o0T2lIUG93dkxKa1JLZ0JHSGY1cVNHQm1SSnBqTnQ4Uks0bFFuUzB2M2NaSHl6U2VDV2pvdXR2Z2FJR0R6bUxnVzk1ekh4MnFlVGVoTHRRZkNOWg?oc=5"
         }
       ],
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Dream Theater to Release New Album, 'Living the Dream: Live In Santiago' - Knotfest",
@@ -13582,29 +14504,6 @@
         {
           "name": "Knotfest",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSlZIZERfcEZEdk5ZR1BxdEE1SERRX3pWSUFNQk5QZDc5VHdveVBha0ZtNXptWWpCM1Z3NUxadGFIb3JadkMzczJXdFJnLVNMSGItNU9GZDB3SC1hdUxyQ190aUMtc1FxbHRPdlJvT3FpQnkxZEtNWFhyUWlWcTlzRThNR0s3MDVySU1wZmJVZmRJTnhOR2IyazNyb3VvZm1OWXc?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": false,
-      "star": false
-    },
-    {
-      "title": "The 5 Best Double Albums In Prog Rock History - Grunge",
-      "src": "Grunge",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZW1JMk5uY3g0WGRiaHVfYnhFMHdnM1RIc2dyUXR4UHdBWXk1TDBkMnpGaEZmVURzbFZPeWFJWl9kQ1oySXphMHNpS01DOVE2SnVSZEVNN3dwWDF3ZVRwLS1nSkpSWE0xR09yeXAydVA0YVVuakZGalk3RnA4NVF6YQ?oc=5",
-      "timestamp": "2026-12-10T17:07:00+00:00",
-      "isoDate": "2026-12-10",
-      "date": "10 Dez",
-      "d": "The 5 Best Double Albums In Prog Rock History Grunge",
-      "category": "band",
-      "sources": [
-        {
-          "name": "Grunge",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZW1JMk5uY3g0WGRiaHVfYnhFMHdnM1RIc2dyUXR4UHdBWXk1TDBkMnpGaEZmVURzbFZPeWFJWl9kQ1oySXphMHNpS01DOVE2SnVSZEVNN3dwWDF3ZVRwLS1nSkpSWE0xR09yeXAydVA0YVVuakZGalk3RnA4NVF6YQ?oc=5"
         }
       ],
       "status": "official",
@@ -13674,6 +14573,29 @@
         {
           "name": "Kill The Music",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnhUUXF3eXNlQ2FqVVE1dDNWU1hFVkJYWEtGVlJjM3F5RTNxWFY0dFNxYU9abXJMT3lXaWxBdUhCanRRcnVEWFc0NTM5NmFYQThqSEx1UUVjMEh0ZjUtT3dSbEhpRHdBeEpabWVFWktDVWJPS2tOSl9kb3I0T19Hek9zNWxNSDFDcmtEUTkzY3l5OU96Z0kyblFISndNdnFNdUE?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": false,
+      "isCore": false,
+      "star": false
+    },
+    {
+      "title": "DREAM THEATER Announce Live Album \"Living The Dream: Live In Santiago\", Share Music Video For \"A Rite Of Passage\" - Sonic Perspectives",
+      "src": "Sonic Perspectives",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMWlSM1h4WnQ1ZVBjUEdSSmZLeG5ybnlqNWtDZ3liMFVkbk9LaTlwTkdiQW5aWEFvcUx0OGhMMVM3NG5RUGczQ3YzNTlReVdmelIyWUF5QzZZd01ZMnd2WU10Y0hTSWxJbXNxWHp2UHRXUUNhM2RSQXZFQ2pkY180WllMa1F6WkhwZGo4MnRGZDg2QkJhWFY0bVVkWTFGUXVHdW0tb1JVSnluZjd4TWNVQTJIazJDeXVFRmRLVjE0V1ZmR0FMLTYxT0U3dWpIMDdXVU1aUDA5N3J1TUQ3RmZSQQ?oc=5",
+      "timestamp": "2026-12-10T15:24:20+00:00",
+      "isoDate": "2026-12-10",
+      "date": "10 Dez",
+      "d": "DREAM THEATER Announce Live Album \"Living The Dream: Live In Santiago\", Share Music Video For \"A Rite Of Passage\" Sonic Perspectives",
+      "category": "band",
+      "sources": [
+        {
+          "name": "Sonic Perspectives",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMWlSM1h4WnQ1ZVBjUEdSSmZLeG5ybnlqNWtDZ3liMFVkbk9LaTlwTkdiQW5aWEFvcUx0OGhMMVM3NG5RUGczQ3YzNTlReVdmelIyWUF5QzZZd01ZMnd2WU10Y0hTSWxJbXNxWHp2UHRXUUNhM2RSQXZFQ2pkY180WllMa1F6WkhwZGo4MnRGZDg2QkJhWFY0bVVkWTFGUXVHdW0tb1JVSnluZjd4TWNVQTJIazJDeXVFRmRLVjE0V1ZmR0FMLTYxT0U3dWpIMDdXVU1aUDA5N3J1TUQ3RmZSQQ?oc=5"
         }
       ],
       "status": "official",
@@ -13973,29 +14895,6 @@
         {
           "name": "KarloBag.eu",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV3FFTGs4SzdjMDJmcThYd3dyN1NVVE90NU9jakRvYUdwQU1wbXQyWTVVakxka2FTUFl5WEx4ZFNhclZxRXZFaXBURGVLUlp6MnB5LWM5RklLM1ctZ2ZFUmg0T1NoNVVRNGdwcWVUTWExWjlCOVJBVXhweFRCUHVZUGV2XzhpSlFkMnNMa1ZlNlQ5S3RCd2ZRUHZiT25KTjF4S3RlcDJSTWFjUGMwaGVRMEFGbTFQZXM?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": false,
-      "star": false
-    },
-    {
-      "title": "Dream Theater Prague 2027: Tickets, Venue, Info - Around Prague",
-      "src": "Around Prague",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeF9QX0hINkhpQVUycFM3ZGVTeFd3QTJMVWxLN01pRHo3WkFmbUFuNk9MUzNhWkg3UFk0dWJsUUhNd2JPR0J1NkNibTNTeVp5TU1fR1M2SGZhczY0Vl9ENFY2M1Y1MTV0aUpoTEYtWUhWUms0enQ5Smg0anhjRG9LS19mM3lMNEo4emc?oc=5",
-      "timestamp": "2026-12-04T04:55:55+00:00",
-      "isoDate": "2026-12-04",
-      "date": "4 Dez",
-      "d": "Dream Theater Prague 2027: Tickets, Venue, Info Around Prague",
-      "category": "band",
-      "sources": [
-        {
-          "name": "Around Prague",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeF9QX0hINkhpQVUycFM3ZGVTeFd3QTJMVWxLN01pRHo3WkFmbUFuNk9MUzNhWkg3UFk0dWJsUUhNd2JPR0J1NkNibTNTeVp5TU1fR1M2SGZhczY0Vl9ENFY2M1Y1MTV0aUpoTEYtWUhWUms0enQ5Smg0anhjRG9LS19mM3lMNEo4emc?oc=5"
         }
       ],
       "status": "official",
@@ -14348,6 +15247,29 @@
   "schemaVersion": 3,
   "core": [
     {
+      "title": "The Times-News Events - Bodysnatcher - Burlington Times-News",
+      "src": "Burlington Times-News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOek5tUkdnb05fUk1QdWF1Nm9jamtDNy1veXVEU3Y3M3Y2Z3JvcFdRQUdHNWw2YnU1cTVQVG9HTEhTckJKcE82WE5XLVludHhEQWVwSlZMWTF2RUl3TmFJd0MtWVo1Y19McjV2YnZMaTcwRnpCZUxGR3hWMkhaTmFYSlM1UG00TERrOGRTNGd1Qi05Zw?oc=5",
+      "timestamp": "2026-12-11T02:08:00+00:00",
+      "isoDate": "2026-12-11",
+      "date": "11 Dez",
+      "d": "The Times-News Events - Bodysnatcher Burlington Times-News",
+      "category": "core",
+      "sources": [
+        {
+          "name": "Burlington Times-News",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOek5tUkdnb05fUk1QdWF1Nm9jamtDNy1veXVEU3Y3M3Y2Z3JvcFdRQUdHNWw2YnU1cTVQVG9HTEhTckJKcE82WE5XLVludHhEQWVwSlZMWTF2RUl3TmFJd0MtWVo1Y19McjV2YnZMaTcwRnpCZUxGR3hWMkhaTmFYSlM1UG00TERrOGRTNGd1Qi05Zw?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": true,
+      "isPT": false,
+      "isCore": true,
+      "star": true
+    },
+    {
       "title": "18 of the Biggest Emo Hits Ever from When We Were Young Festival Artists - SiriusXM",
       "src": "SiriusXM",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90YWtIaFBoSlg5RmdrSkVNTEdyU3JxTWcxR21jRkZ4U09uUjhSdGtweWE0WklHdEV1Z1BYTnpTcUp0UmxWdzFGMDJMUXJWSmNPREdBOA?oc=5",
@@ -14388,10 +15310,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": true,
-      "star": true
+      "star": false
     },
     {
       "title": "Ante Up, Denver DIY punk and hardcore venue, closing in January - Westword",
@@ -14578,6 +15500,29 @@
       "star": false
     },
     {
+      "title": "Eleven punk rock acts and one indie skate game: the Grab Your Deck interviews - IDIOTEQ.com",
+      "src": "IDIOTEQ.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFQxdVpaU25CaDUyakhETGQwVElmQU4xbEU1X1huWUVWaXRFZWw0Rmg3aDBWZEpLZkdBeVVWVlBJd2YxNDRMTUo5RHJyUzVZUHpQckxkb3ZkRERFT1NVaFZhVDRhMmU5dlpGOEVXVk9JZ2lzXzFSa0JqSjUzLWYtNG1mekd2UTBPcjEtbHVaXzNnQXFRUUF0UTFDWEthQQ?oc=5",
+      "timestamp": "2026-12-09T21:45:27+00:00",
+      "isoDate": "2026-12-09",
+      "date": "9 Dez",
+      "d": "Eleven punk rock acts and one indie skate game: the Grab Your Deck interviews IDIOTEQ.com",
+      "category": "core",
+      "sources": [
+        {
+          "name": "IDIOTEQ.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFQxdVpaU25CaDUyakhETGQwVElmQU4xbEU1X1huWUVWaXRFZWw0Rmg3aDBWZEpLZkdBeVVWVlBJd2YxNDRMTUo5RHJyUzVZUHpQckxkb3ZkRERFT1NVaFZhVDRhMmU5dlpGOEVXVk9JZ2lzXzFSa0JqSjUzLWYtNG1mekd2UTBPcjEtbHVaXzNnQXFRUUF0UTFDWEthQQ?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": false,
+      "isCore": true,
+      "star": false
+    },
+    {
       "title": "THE WORD ALIVE Signs With SPINEFARM, Unleashes New Single 'Lethal Dose'",
       "src": "Blabbermouth",
       "url": "https://blabbermouth.net/news/the-word-alive-signs-with-spinefarm-unleashes-new-single-lethal-dose",
@@ -14693,29 +15638,6 @@
       "star": false
     },
     {
-      "title": "The Red Aunts Hitting West Coast for 2027 Mini-Tour - V13 Media",
-      "src": "V13 Media",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVS1RTHFLb1gyQ2pJYUUySFU1RzhWTmM0QmFBNkNDa3dUZkZ4QVNrU3JpMklUSTIxZGhPaWlGbUUyVXZNQlo4NEJNSEFwd3JaVEdtdWRvMmZsc0FQbnAyOHQzMjRsYVJlbmtUWGY0eE5WU2xIZlRaMGVUWXR6ZE1XQk5R?oc=5",
-      "timestamp": "2026-12-09T10:18:45+00:00",
-      "isoDate": "2026-12-09",
-      "date": "9 Dez",
-      "d": "The Red Aunts Hitting West Coast for 2027 Mini-Tour V13 Media",
-      "category": "core",
-      "sources": [
-        {
-          "name": "V13 Media",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVS1RTHFLb1gyQ2pJYUUySFU1RzhWTmM0QmFBNkNDa3dUZkZ4QVNrU3JpMklUSTIxZGhPaWlGbUUyVXZNQlo4NEJNSEFwd3JaVEdtdWRvMmZsc0FQbnAyOHQzMjRsYVJlbmtUWGY0eE5WU2xIZlRaMGVUWXR6ZE1XQk5R?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": true,
-      "star": false
-    },
-    {
       "title": "Pjolterguys: Hunting Season – Album Review - Louder Than War",
       "src": "Louder Than War",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wSUtZWGFUZ0xWdFBOcXdxNjNsSzJMby1rdTVrMUxsWmFpaFRLN0VyN0F0ZFZ0S0xBMXZHcnFacXhESWszUU04LWJfNzRiUGk2dDg0WkNQa2ZGeWFPbnBxNS16djB1dEdwdTVSaXFTcmdkMjY2?oc=5",
@@ -14751,29 +15673,6 @@
         {
           "name": "V13 Media",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0bTJ0elRZX19yRjg2NUROcmhxZnJKUzhoWERJeHZiRjhSRjBFdHB6Q2txNDZveHhKeFBoNWV0azNiVnBFWmFKRWlyN2lqUTRqQ2hqem9GNmo2WUs3R0lKcV9OdkhvR3ZFM2IzNEo2YXNLdXpYVE5jbG93?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": true,
-      "star": false
-    },
-    {
-      "title": "Ghost Cult Magazine’s Albums Of The Year 2026 – 75-41 - Ghost Cult Magazine",
-      "src": "Ghost Cult Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaUpTOTZ5NjZQcnRadnJWdS1UdWkxTThiNzhoV3lpVE9GWUx4MkF1NWVTT3JqUTBjMzRxS0hnb0cyeVQzQVZyMU9vanVqVy1BcTZ0bk5XNWdnQUxOU0pNVGlNaXVHb21aRDJxZm1ZZGExNXZwZGRCUlJyYjVpOTlNWUpR?oc=5",
-      "timestamp": "2026-12-09T00:27:07+00:00",
-      "isoDate": "2026-12-09",
-      "date": "9 Dez",
-      "d": "Ghost Cult Magazine’s Albums Of The Year 2026 – 75-41 Ghost Cult Magazine",
-      "category": "core",
-      "sources": [
-        {
-          "name": "Ghost Cult Magazine",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaUpTOTZ5NjZQcnRadnJWdS1UdWkxTThiNzhoV3lpVE9GWUx4MkF1NWVTT3JqUTBjMzRxS0hnb0cyeVQzQVZyMU9vanVqVy1BcTZ0bk5XNWdnQUxOU0pNVGlNaXVHb21aRDJxZm1ZZGExNXZwZGRCUlJyYjVpOTlNWUpR?oc=5"
         }
       ],
       "status": "official",
@@ -15149,7 +16048,7 @@
         },
         {
           "name": "Times Union",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeFVFNmFHVUFCRkI2YmpJei1ORmxncG5xT1N0NklZb3J0Qi1zeWljeFJ4djBtTll3eXdsb1p1akRfdGZLcFBkR2FqekFKV2RWTktsdWtrekVVMVlYQUtGWENzRUZHY05zc0NPZGRhQmY2OTNqM1l0WGxKcml4cnV5UENVTE1NNWtvRXdXWno3TUVMT1RuWE5lNmdGZDlrRmFsWFpELVFPSVhJa2hURVZWVWVHR1Jod2hmRDhibQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOHlabmxDb2RzUDZiWFExX3pkVUoweWhoZUhGMXJTcE1kZGQ2QkVGM2syVFIzck1tcTlNQ1FoQlhudHJhZ25IbEZra2d0NmF0VmNxVGQ5SWtROEM0czlwY2dQa2plLXhRc21MVzFmZXNpUnJ0b21MM0RmRjhrSkszT0JGX1VFd0M5czdwMkNVUFotT3NLUFRtYU9vTkR0ZFpnb284eU9KVXZSakxyTzdaUzkyLWM1cFBlc0lEWjAya1A?oc=5"
         },
         {
           "name": "Times Union",
@@ -15158,6 +16057,10 @@
         {
           "name": "Times Union",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQjVRcFlfTDh4ajFzY1FYdDRBbjgzQTVUQmtDS204ci1pbHJDMnQ3c1ZVSW1YdTdMUTgtbEMyMVkyTE81S3ZmbUtob0JleWVaZGtacnJNMmczbVNrQ3k2S2NIbUtZak5jS0RRMHhtT0tqWWxONUY2d0dhalYzVVBobl9PeEYtb3JnSlhZMGczMlhSa215d2RIQWUxRXZXRWdzYXRTb2wwV3E3cXdhb3JCTG85cVprUVJ5R3pXbWtPUzBQR1JxMy1OMGNkTQ?oc=5"
+        },
+        {
+          "name": "Times Union",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbzloMW9FaVBFMEdPZUI1WVNud1NkTGFTT1ltZGt4Y1BoT0piQ3ZqdnozYnpYNnB4bVRidXZuWTdFdTVXSGhLc2UzNklraEFlQnY1Wmh6QXNWRTg0V1VrREVpanJzSFowUXU0ZUNvWUJVRWhnQlhvWW5wSWlHdVFhNFhVSGFCVHJObkJPNDJsdXcxQk9QMnloek9NNlFiekZybjhmLTNWZWQzSlAyNzV2OEwzbllEVGo1RjJ2Xw?oc=5"
         },
         {
           "name": "Times Union",
@@ -15520,32 +16423,21 @@
       "isPT": false,
       "isCore": true,
       "star": false
-    },
-    {
-      "title": "Discharge to headline Punk ja Yäk 2027 in Turku - Foro3D",
-      "src": "Foro3D",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTENPeUhFYXN0TnpnekpJQ3NPYkNnQ0V5dzNRNjVXUks4bllCOFFMREk2T1dWVEs1RG5hNlFkeTRSM3RUYUxaMFBweXhHOUE4SVd2ajlfNHNiNUpLWnltYWZ6UTF1azRBeVBfcW00SnhBUXBuYXZuV1c5NzgzckQtRVRwY0dMYVd0cHlOV1Z1dkQzYXM?oc=5",
-      "timestamp": "2026-12-04T08:00:00+00:00",
-      "isoDate": "2026-12-04",
-      "date": "4 Dez",
-      "d": "Discharge to headline Punk ja Yäk 2027 in Turku Foro3D",
-      "category": "core",
-      "sources": [
-        {
-          "name": "Foro3D",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTENPeUhFYXN0TnpnekpJQ3NPYkNnQ0V5dzNRNjVXUks4bllCOFFMREk2T1dWVEs1RG5hNlFkeTRSM3RUYUxaMFBweXhHOUE4SVd2ajlfNHNiNUpLWnltYWZ6UTF1azRBeVBfcW00SnhBUXBuYXZuV1c5NzgzckQtRVRwY0dMYVd0cHlOV1Z1dkQzYXM?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": true,
-      "star": false
     }
   ],
   "watch": [
+    {
+      "b": "Critical Fear",
+      "g": "death",
+      "reason": "Novo lançamento detetado numa fonte independente",
+      "release": "Dark Fate",
+      "url": "https://musicbrainz.org/release-group/b47c9625-9d0f-463c-b20d-62127c6d8b35",
+      "sources": [
+        "MusicBrainz",
+        "Alterportal"
+      ],
+      "score": 75
+    },
     {
       "b": "Slain Divine",
       "g": "death",
@@ -15701,17 +16593,6 @@
       "score": 65
     },
     {
-      "b": "Critical Fear",
-      "g": "thrash",
-      "reason": "Novo lançamento detetado numa fonte independente",
-      "release": "Dark Fate",
-      "url": "https://alterportal.net/2026_albums/191077-critical-fear-dark-fate-2026.html",
-      "sources": [
-        "Alterportal"
-      ],
-      "score": 65
-    },
-    {
       "b": "Book of Wyrms",
       "g": "rock",
       "reason": "Novo lançamento detetado numa fonte independente",
@@ -15726,26 +16607,33 @@
   "translations": {},
   "stats": {
     "genres": {
-      "death": 3,
-      "core": 17,
-      "black": 2,
-      "pop": 3,
-      "electro": 3,
-      "rock": 11,
-      "heavy": 16,
-      "folk": 1,
-      "thrash": 1,
-      "indus": 2,
+      "indie": 6,
+      "death": 9,
+      "rock": 19,
+      "core": 39,
+      "black": 4,
+      "pop": 4,
+      "electro": 5,
+      "heavy": 19,
+      "folk": 3,
+      "indus": 4,
       "hiphop": 2,
-      "symph": 1
+      "symph": 1,
+      "thrash": 2,
+      "prog": 2,
+      "doom": 1,
+      "punk": 1,
+      "rnb": 1
     },
     "sources": {
+      "Wisevoter": 3,
+      "Burlington Times-News": 1,
       "Noise11": 1,
-      "Loudwire": 30,
+      "Loudwire": 29,
       "Blabbermouth": 30,
       "Metalhead Zone": 1,
       "SiriusXM": 1,
-      "That Eric Alper": 3,
+      "That Eric Alper": 2,
       "Metal Injection": 25,
       "ThePRP": 10,
       "NewsBreak: Local News & Alerts": 2,
@@ -15756,26 +16644,23 @@
       "Press Telegram": 1,
       "Metal Shout": 1,
       "The Quietus": 1,
-      "KarloBag.eu": 2,
+      "KarloBag.eu": 3,
       "Far Out Magazine": 3,
       "Tempo.co English": 1,
-      "IDIOTEQ.com": 5,
+      "IDIOTEQ.com": 6,
+      "VICE": 3,
       "The Times of India": 1,
-      "NextMosh": 1,
       "No Echo": 2,
       "Exclaim!": 1,
       "Consequence of Sound": 2,
       "Glasgow Times": 1,
-      "V13 Media": 2,
       "Louder Than War": 1,
-      "Ghost Cult Magazine": 1,
-      "VICE": 3,
+      "V13 Media": 1,
       "International Business Times, Singapore Edition": 1,
       "Wikimetal": 1,
       "Metal Wani": 1,
       "MetalSucks": 1,
       "NUVO.net": 1,
-      "KOCO": 1,
       "Thoughts Words Action": 1,
       "PennLive.com": 1,
       "All Music Magazine UK": 1,
@@ -15787,36 +16672,39 @@
       "Disarray Magazine": 1,
       "News On 6": 1,
       "ALT 98.7": 1,
-      "Wide Open Country": 2,
+      "Wide Open Country": 1,
       "Welwyn Hatfield Times": 1,
       "A Journal of Musical ThIngs": 1,
       "Babystep Magazine": 1,
       "Consequence": 15,
+      "Gospel Music Association": 1,
+      "WSVN": 1,
+      "mxdwn Music": 3,
+      "Stereogum": 31,
       "Countrytown": 1,
+      "스포츠조선": 1,
       "Deadline": 1,
       "NME": 10,
       "WATE 6 On Your Side": 1,
-      "Stereogum": 30,
-      "Grande Rock webzine": 1,
-      "Pitchfork": 10,
+      "Ratings Game Music": 2,
+      "Pitchfork": 9,
       "Billboard": 3,
       "TrackTollywood": 1,
-      "Gospel Music Association": 1,
-      "WHO13.com": 1,
       "Dallas Observer": 1,
       "Variety": 1,
       "The Mercury News": 1,
       "FLOOD Magazine": 1,
       "EDM Identity": 1,
-      "mxdwn Music": 2,
       "games.gg": 1,
       "rgm : reyt good magazine": 1,
       "ComicBook.com": 1,
       "Denver Gazette": 1,
       "Hey Poor Player": 1,
+      "OtakuKart": 1,
       "Backstage Country": 1,
       "Rolling Stone": 1,
-      "WKML 95.7": 1,
+      "WKML": 1,
+      "The New York Times": 1,
       "Complex": 1,
       "The Concert Chronicles": 1,
       "Dazed": 1,
@@ -15831,10 +16719,7 @@
       "BroadwayWorld": 2,
       "Anchorage Daily News": 1,
       "Country Chord": 1,
-      "Wisevoter": 1,
-      "Ratings Game Music": 1,
       "Music Connection Magazine": 1,
-      "The Contending": 1,
       "Pollstar News": 1,
       "Distorted Sound Magazine -": 1,
       "WDHA FM": 1,
@@ -15847,11 +16732,10 @@
       "The New Indian Express": 1,
       "Wildfire Music + News": 1,
       "Retro Pop": 1,
-      "iHeart": 1,
-      "Illustrate Magazine": 1
+      "iHeart": 1
     },
-    "official": 275,
-    "rumours": 20
+    "official": 273,
+    "rumours": 22
   },
   "sourceHealth": {
     "releaseSources": 2,
@@ -15859,5 +16743,5 @@
     "searchFeeds": 7,
     "reviewFeeds": 3
   },
-  "lastCheckedAt": "2026-12-11T02:24:51.117096+00:00"
+  "lastCheckedAt": "2026-12-11T05:15:38.105939+00:00"
 }
