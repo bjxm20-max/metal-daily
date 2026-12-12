@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-12",
   "range": "28 Nov – 12 Dez 2026",
-  "generatedAt": "2026-12-12T02:16:26.742325+00:00",
+  "generatedAt": "2026-12-12T05:04:30.990491+00:00",
   "freshAt": "04/07 22:08",
   "fresh": [
     {
@@ -317,6 +317,24 @@
   ],
   "recent": [
     {
+      "b": "Alesti",
+      "t": "Scattered",
+      "g": "electro",
+      "fmt": "Album",
+      "lbl": "Alterportal",
+      "date": "12 Dez",
+      "isoDate": "2026-12-12",
+      "url": "https://alterportal.net/2026_albums/191092-alesti-scattered-2026.html",
+      "d": "Alternative Rock / Modern Rock / Electronic",
+      "sources": [
+        {
+          "name": "Alterportal",
+          "url": "https://alterportal.net/2026_albums/191092-alesti-scattered-2026.html"
+        }
+      ],
+      "alterportal": true
+    },
+    {
       "b": "Warpaint",
       "t": "Artifact",
       "g": "indie",
@@ -411,6 +429,25 @@
       "star": false
     },
     {
+      "b": "Ozzy Osbourne",
+      "t": "Back to the Beginning",
+      "g": "heavy",
+      "fmt": "Live",
+      "lbl": "MusicBrainz",
+      "date": "11 Dez",
+      "isoDate": "2026-12-11",
+      "url": "https://musicbrainz.org/release-group/37192aa8-06b7-4f88-a651-91be154c475d",
+      "d": "metal, english, live",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/37192aa8-06b7-4f88-a651-91be154c475d"
+        }
+      ],
+      "mbid": "37192aa8-06b7-4f88-a651-91be154c475d",
+      "star": false
+    },
+    {
       "b": "One To Blame",
       "t": "Demo 2026",
       "g": "core",
@@ -427,6 +464,25 @@
         }
       ],
       "mbid": "5d7940d0-c0e5-4477-b25c-fa2f393cf1c3",
+      "star": false
+    },
+    {
+      "b": "Newsham",
+      "t": "Sixtee Swing",
+      "g": "electro",
+      "fmt": "EP",
+      "lbl": "MusicBrainz",
+      "date": "11 Dez",
+      "isoDate": "2026-12-11",
+      "url": "https://musicbrainz.org/release-group/12ad2f57-4b13-4c26-83f8-ddd9f6a4530b",
+      "d": "electronic, electro, indie rock",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/12ad2f57-4b13-4c26-83f8-ddd9f6a4530b"
+        }
+      ],
+      "mbid": "12ad2f57-4b13-4c26-83f8-ddd9f6a4530b",
       "star": false
     },
     {
@@ -546,6 +602,25 @@
         }
       ],
       "alterportal": true
+    },
+    {
+      "b": "Ante",
+      "t": "Who's Gonna Save Us?",
+      "g": "core",
+      "fmt": "EP",
+      "lbl": "MusicBrainz",
+      "date": "11 Dez",
+      "isoDate": "2026-12-11",
+      "url": "https://musicbrainz.org/release-group/fb9dd1a7-e080-4aad-85e4-1666265a8774",
+      "d": "hardcore punk, oi, street punk",
+      "sources": [
+        {
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/release-group/fb9dd1a7-e080-4aad-85e4-1666265a8774"
+        }
+      ],
+      "mbid": "fb9dd1a7-e080-4aad-85e4-1666265a8774",
+      "star": false
     },
     {
       "b": "Slain Divine",
@@ -1678,26 +1753,6 @@
       "alterportal": true
     },
     {
-      "b": "MUNI",
-      "t": "GOOD PROBLEMS, Pt. 2",
-      "g": "heavy",
-      "fmt": "Single",
-      "lbl": "MusicBrainz",
-      "date": "4 Dez",
-      "isoDate": "2026-12-04",
-      "url": "https://musicbrainz.org/release-group/a0512b3b-8b06-443e-ac90-209c9973eb43",
-      "d": "",
-      "sources": [
-        {
-          "name": "MusicBrainz",
-          "url": "https://musicbrainz.org/release-group/a0512b3b-8b06-443e-ac90-209c9973eb43"
-        }
-      ],
-      "mbid": "a0512b3b-8b06-443e-ac90-209c9973eb43",
-      "star": false,
-      "country": "PT"
-    },
-    {
       "b": "Mosh Or Die",
       "t": "1985",
       "g": "thrash",
@@ -1790,24 +1845,6 @@
       ],
       "mbid": "0a8b8b06-7942-403f-b161-0bce78ea14a8",
       "star": false
-    },
-    {
-      "b": "Jutes",
-      "t": "Chin Up, Beautiful (Deluxe)",
-      "g": "heavy",
-      "fmt": "Album",
-      "lbl": "Alterportal",
-      "date": "4 Dez",
-      "isoDate": "2026-12-04",
-      "url": "https://alterportal.net/2026_albums/191029-jutes-chin-up-beautiful-deluxe-2026.html",
-      "d": "",
-      "sources": [
-        {
-          "name": "Alterportal",
-          "url": "https://alterportal.net/2026_albums/191029-jutes-chin-up-beautiful-deluxe-2026.html"
-        }
-      ],
-      "alterportal": true
     },
     {
       "b": "Haxprocess",
@@ -2278,29 +2315,27 @@
       ],
       "mbid": "988c7a5a-9f56-48e5-b885-e3372acc0413",
       "star": false
-    },
-    {
-      "b": "ShyScarf",
-      "t": "The Forgotten Score And 5 Years Ago, Pt. 1",
-      "g": "heavy",
-      "fmt": "Album",
-      "lbl": "MusicBrainz",
-      "date": "28 Nov",
-      "isoDate": "2026-11-28",
-      "url": "https://musicbrainz.org/release-group/e07cf4c0-52d6-4e6b-9d61-fe82ecad5035",
-      "d": "",
-      "sources": [
-        {
-          "name": "MusicBrainz",
-          "url": "https://musicbrainz.org/release-group/e07cf4c0-52d6-4e6b-9d61-fe82ecad5035"
-        }
-      ],
-      "mbid": "e07cf4c0-52d6-4e6b-9d61-fe82ecad5035",
-      "star": false,
-      "country": "PT"
     }
   ],
   "alter": [
+    {
+      "b": "Alesti",
+      "t": "Scattered",
+      "g": "electro",
+      "fmt": "Album",
+      "lbl": "Alterportal",
+      "date": "12 Dez",
+      "isoDate": "2026-12-12",
+      "url": "https://alterportal.net/2026_albums/191092-alesti-scattered-2026.html",
+      "d": "Alternative Rock / Modern Rock / Electronic",
+      "sources": [
+        {
+          "name": "Alterportal",
+          "url": "https://alterportal.net/2026_albums/191092-alesti-scattered-2026.html"
+        }
+      ],
+      "alterportal": true
+    },
     {
       "b": "Venues",
       "t": "Sheen",
@@ -3238,24 +3273,6 @@
       "alterportal": true
     },
     {
-      "b": "Jutes",
-      "t": "Chin Up, Beautiful (Deluxe)",
-      "g": "heavy",
-      "fmt": "Album",
-      "lbl": "Alterportal",
-      "date": "4 Dez",
-      "isoDate": "2026-12-04",
-      "url": "https://alterportal.net/2026_albums/191029-jutes-chin-up-beautiful-deluxe-2026.html",
-      "d": "",
-      "sources": [
-        {
-          "name": "Alterportal",
-          "url": "https://alterportal.net/2026_albums/191029-jutes-chin-up-beautiful-deluxe-2026.html"
-        }
-      ],
-      "alterportal": true
-    },
-    {
       "b": "Currents",
       "t": "Lost",
       "g": "core",
@@ -3669,6 +3686,29 @@
       "star": true
     },
     {
+      "title": "18 of the Biggest Emo Hits Ever from When We Were Young Festival Artists - SiriusXM",
+      "src": "SiriusXM",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90YWtIaFBoSlg5RmdrSkVNTEdyU3JxTWcxR21jRkZ4U09uUjhSdGtweWE0WklHdEV1Z1BYTnpTcUp0UmxWdzFGMDJMUXJWSmNPREdBOA?oc=5",
+      "timestamp": "2026-12-12T00:30:22+00:00",
+      "isoDate": "2026-12-12",
+      "date": "12 Dez",
+      "d": "18 of the Biggest Emo Hits Ever from When We Were Young Festival Artists SiriusXM",
+      "category": "core",
+      "sources": [
+        {
+          "name": "SiriusXM",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90YWtIaFBoSlg5RmdrSkVNTEdyU3JxTWcxR21jRkZ4U09uUjhSdGtweWE0WklHdEV1Z1BYTnpTcUp0UmxWdzFGMDJMUXJWSmNPREdBOA?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": true,
+      "isPT": false,
+      "isCore": true,
+      "star": true
+    },
+    {
       "title": "KING'S X's TY TABOR On Paying Dues And Today's 'Flooded' Music Industry: 'Lucky I Grew Up In The Time I Did'",
       "src": "Blabbermouth",
       "url": "https://blabbermouth.net/news/kings-xs-ty-tabor-on-paying-dues-and-todays-flooded-music-industry-lucky-i-grew-up-in-the-time-i-did",
@@ -3732,10 +3772,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "ACEY SLADE On MURDERDOLLS' 2027 Return: 'There Is No Big Overarching Plan'",
@@ -3755,10 +3795,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Powerglove Stream “Temple Of Time” Cover From Their Upcoming ‘The Legend Of Zelda: Ocarina Of Time’ Tribute Album",
@@ -3778,10 +3818,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "TED NUGENT Blasts Artificial Intelligence And Tech Outages, Urges Fans To Disconnect Outdoors: 'A.I. Can Kiss My Ass'",
@@ -3801,10 +3841,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Hollow Front’s “Reflection, Obsession” Music Video Debuts",
@@ -3824,10 +3864,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "6 best new songs right now: 12/11/26",
@@ -3847,10 +3887,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Band Spotlight: L.A. Punk Trio Crisis Actor Talks Limited Hangout - Disarray Magazine",
@@ -3870,10 +3910,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": true,
-      "star": true
+      "star": false
     },
     {
       "title": "Iron Maiden Drummer Nicko McBrain Will Be Inducted Into Metal Hall of Fame on Jan. 27 - Boston's ROCK 92.9",
@@ -3893,10 +3933,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Five Finger Death Punch Score Two More Platinum Single Certifications In The U.S.",
@@ -3916,10 +3956,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Friendship Hall Brings Live Entertainment to Waterbury With Saturday December 12 Grand Opening - The Columbus Dispatch",
@@ -3939,10 +3979,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": true,
-      "star": true
+      "star": false
     },
     {
       "title": "Metallica Inducted Into California Hall of Fame",
@@ -3962,10 +4002,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "The Peak Early 2000s Nü-Metal Soundtrack For ‘Queen Of The Damned’ Is Set For A New Sea Blue Vinyl Pressing",
@@ -3985,10 +4025,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "CANDLEMASS Announces 'Black Diamonds' Expansive Eight-LP Deluxe Vinyl Box Set",
@@ -4008,10 +4048,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Spiritbox Releases Jujutsu Kaisen Collaboration Merch Capsule",
@@ -4031,10 +4071,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "From First To Last Premiere “Everything Ends In Silence” Video",
@@ -4054,10 +4094,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Original FOREIGNER Frontman LOU GRAMM: 'By The End Of March 2027, I'm Going To Hang Up My Mic And My Cord'",
@@ -4077,10 +4117,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Shatner’s Metal Band The \\*uckers Sets 2027 U.S. Tour Dates - 25YearsLaterSite.com",
@@ -4100,10 +4140,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Here's Every Song on the Soundtrack of 'Guitar Hero' Successor 'Stage Tour'",
@@ -4123,10 +4163,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "ADAM DUTKIEWICZ And HOWARD JONES Open Up About Reuniting For BURN ETERNAL's Self-Titled Debut Album",
@@ -4146,10 +4186,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Producer, Etc. Nick Raskulinecz: “I Just Did The New Korn Album”",
@@ -4169,10 +4209,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "I PREVAIL's ERIC VANLERBERGHE Opens Up About Early Scene Resentment, Touring Stress And Protecting His Mental Health",
@@ -4192,10 +4232,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Dark Funeral Finish Recording Their Eighth Studio Album",
@@ -4215,10 +4255,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Sparta Rework Two Of Their Tracks For “Noise Pollution” Release",
@@ -4429,29 +4469,6 @@
       "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": false
-    },
-    {
-      "title": "18 of the Biggest Emo Hits Ever from When We Were Young Festival Artists - SiriusXM",
-      "src": "SiriusXM",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90YWtIaFBoSlg5RmdrSkVNTEdyU3JxTWcxR21jRkZ4U09uUjhSdGtweWE0WklHdEV1Z1BYTnpTcUp0UmxWdzFGMDJMUXJWSmNPREdBOA?oc=5",
-      "timestamp": "2026-12-11T16:20:42+00:00",
-      "isoDate": "2026-12-11",
-      "date": "11 Dez",
-      "d": "18 of the Biggest Emo Hits Ever from When We Were Young Festival Artists SiriusXM",
-      "category": "core",
-      "sources": [
-        {
-          "name": "SiriusXM",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90YWtIaFBoSlg5RmdrSkVNTEdyU3JxTWcxR21jRkZ4U09uUjhSdGtweWE0WklHdEV1Z1BYTnpTcUp0UmxWdzFGMDJMUXJWSmNPREdBOA?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": true,
       "star": false
     },
     {
@@ -4697,29 +4714,6 @@
         {
           "name": "Blabbermouth",
           "url": "https://blabbermouth.net/news/mark-osegueda-its-way-past-time-to-release-a-new-death-angel-full-length-album"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": false,
-      "star": false
-    },
-    {
-      "title": "When Metal Meets the Reels: A Look at Band Themed Online Games and the Licences Behind Them - BraveWords",
-      "src": "BraveWords",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcFNVYnNsY0hDWnQ5dUJqZkFTTU9jQkY2R1MzcEFPWTRTMDRsTmM0cG5malZuY09Wa3dYVUFxZndpQ0VQTjByc3RmM0c4d2hBVmd5RGVRMDFVUGhTNG84TVQzS3VSNUE0dHFNZDRGbDJma3RTZjNUZGo5c1ZEa3RxRGtpSXZWQXNaazZ5QlpBS1EzM0ExTnF1S0tTZnJWRVlsMWFnWVFBbjd5QnBXVG15SU44REJVeXNyTklCNFpHZVg?oc=5",
-      "timestamp": "2026-12-11T14:15:23+00:00",
-      "isoDate": "2026-12-11",
-      "date": "11 Dez",
-      "d": "When Metal Meets the Reels: A Look at Band Themed Online Games and the Licences Behind Them BraveWords",
-      "category": "metal",
-      "sources": [
-        {
-          "name": "BraveWords",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcFNVYnNsY0hDWnQ5dUJqZkFTTU9jQkY2R1MzcEFPWTRTMDRsTmM0cG5malZuY09Wa3dYVUFxZndpQ0VQTjByc3RmM0c4d2hBVmd5RGVRMDFVUGhTNG84TVQzS3VSNUE0dHFNZDRGbDJma3RTZjNUZGo5c1ZEa3RxRGtpSXZWQXNaazZ5QlpBS1EzM0ExTnF1S0tTZnJWRVlsMWFnWVFBbjd5QnBXVG15SU44REJVeXNyTklCNFpHZVg?oc=5"
         }
       ],
       "status": "official",
@@ -5088,6 +5082,29 @@
         {
           "name": "Already Heard",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtYTJVdzRLSXFLN0RMVVcteGt5WmI3bDBTX3JZWWltX3FNVG9NemQwaXBxd2VIU2RoanJlUG85emp0YjRDSWhrUlJ6QjJkcTF5V2hwUUVVWVdWT1pWLTMwY3laQTI5ZVJkdS1B?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": false,
+      "isCore": true,
+      "star": false
+    },
+    {
+      "title": "Joia releases Les hores mortes, their first full-length album - Foro3D",
+      "src": "Foro3D",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN0ZYbXZLTzRienR6VkZwdU1hLWZud0J1VFBYaGRaYXVzT3hNY3czeUJvbXVDcWlXbW9rUUxKMWZVVWRfem9HWjhYa0VXdEpuTW5PVGNveVhEYzVvLVNQbDc4VXhwaURCT1R1VUJMX2FQZ2FhcDEzRTNiVXhYR2ZIdDRpNHhHWnpTbWEtWnBNaVhyX2pSTFNIanVfR3g?oc=5",
+      "timestamp": "2026-12-11T08:21:42+00:00",
+      "isoDate": "2026-12-11",
+      "date": "11 Dez",
+      "d": "Joia releases Les hores mortes, their first full-length album Foro3D",
+      "category": "core",
+      "sources": [
+        {
+          "name": "Foro3D",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN0ZYbXZLTzRienR6VkZwdU1hLWZud0J1VFBYaGRaYXVzT3hNY3czeUJvbXVDcWlXbW9rUUxKMWZVVWRfem9HWjhYa0VXdEpuTW5PVGNveVhEYzVvLVNQbDc4VXhwaURCT1R1VUJMX2FQZ2FhcDEzRTNiVXhYR2ZIdDRpNHhHWnpTbWEtWnBNaVhyX2pSTFNIanVfR3g?oc=5"
         }
       ],
       "status": "official",
@@ -6226,6 +6243,29 @@
       "star": false
     },
     {
+      "title": "War, damaged relationships and growing up in the DFW underground with emo metalcore of timewellspent and For Ivadell - IDIOTEQ.com",
+      "src": "IDIOTEQ.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HMDZWeW9LSjlUa1Z3cFB0T3ZnLW5Mdl9kVm9oT3RjajhiWkkyZmsxVExKeHdNVnp0MHBScDB2OXBoWkUtOFdYLXd2MFRYVGRieGQ2a3p0MHJEQXl3ZWJ0VzNIc3ZkQjZNaGU5YnNXVmlpSm1nVkE?oc=5",
+      "timestamp": "2026-12-09T22:35:51+00:00",
+      "isoDate": "2026-12-09",
+      "date": "9 Dez",
+      "d": "War, damaged relationships and growing up in the DFW underground with emo metalcore of timewellspent and For Ivadell IDIOTEQ.com",
+      "category": "core",
+      "sources": [
+        {
+          "name": "IDIOTEQ.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HMDZWeW9LSjlUa1Z3cFB0T3ZnLW5Mdl9kVm9oT3RjajhiWkkyZmsxVExKeHdNVnp0MHBScDB2OXBoWkUtOFdYLXd2MFRYVGRieGQ2a3p0MHJEQXl3ZWJ0VzNIc3ZkQjZNaGU5YnNXVmlpSm1nVkE?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": false,
+      "isCore": true,
+      "star": false
+    },
+    {
       "title": "Grammy-Nominated Metal Band Wants to Take a Break and Play GTA 6 - VICE",
       "src": "VICE",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeDlDckd3RTk5eEZaZkVXMzU2blZpRUxnQndwa2t6cTYwYTlISjVYRHctaGF0QUhVSjZXa2NOYnQzeWttWEdwSXJZaUZKbFNDOTBzRy1rS1UtWjk1RTg5SVRVSE14RHc3aW4tM2ZiSE1XSFBqbHFwbV9wQWRBVkJvcnpjbjhuSlVRNXZtUloyR3lQMV9CVWFLVVlLUnJ1dw?oc=5",
@@ -7223,18 +7263,18 @@
       "star": false
     },
     {
-      "title": "POISE & Lab Rat To Release Split 7\" On December 11th - Thoughts Words Action",
-      "src": "Thoughts Words Action",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2QUZTbjBoaWJvajhzS3lyNDhpUThNa3ZXVEp2UkZ1cVczV0lhWEFCb2FUWnc2Zzc2Z3BxblBwMVFpZl8xalAzQ1NiRkMtZlQ0alZlbklTay1ERzJiRm5XMzQ5bURqRnBDRmlValMzZXlxZWpicWNB0gF8QVVfeXFMUDNpa0NEREp6QUZLTkdDV3lxTWRxaGxKVWNZU2Q2dnhSbUFHOVU4NFFoWXRKclNjREp0Q0dMaG9GX3dVZFZsanNZMjFKUldwZE5Kc2x3N3FkNUhtT0JncGdQQXJ2eVQ1dnlLUVlYc2lVUzZIOTBudFpFNFhSag?oc=5",
-      "timestamp": "2026-12-08T12:55:07+00:00",
+      "title": "'He is now at peace': Christian metal guitarist and record producer David Zaffiro dies at 67 - KOCO",
+      "src": "KOCO",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN0RsMzV1SWx1ZzhvRUJEUlpVWTB2d2hEQU9TZXFLRC1wbEhTWFpCQXJuWjhDRlhXdFpwTkdTc1N4ZnNOeG5VYlpmS05XMU1Vc1pzMk81RjhDSEhEOHB2WDdQWWJ0N3l6ZU9pWUZiTm5UYS1QUS1lZTRNTVNGd2xJXzNXQkNkX2JfZlQ2Q3ROQnRlUQ?oc=5",
+      "timestamp": "2026-12-08T13:39:00+00:00",
       "isoDate": "2026-12-08",
       "date": "8 Dez",
-      "d": "POISE & Lab Rat To Release Split 7\" On December 11th Thoughts Words Action",
-      "category": "core",
+      "d": "'He is now at peace': Christian metal guitarist and record producer David Zaffiro dies at 67 KOCO",
+      "category": "metal",
       "sources": [
         {
-          "name": "Thoughts Words Action",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2QUZTbjBoaWJvajhzS3lyNDhpUThNa3ZXVEp2UkZ1cVczV0lhWEFCb2FUWnc2Zzc2Z3BxblBwMVFpZl8xalAzQ1NiRkMtZlQ0alZlbklTay1ERzJiRm5XMzQ5bURqRnBDRmlValMzZXlxZWpicWNB0gF8QVVfeXFMUDNpa0NEREp6QUZLTkdDV3lxTWRxaGxKVWNZU2Q2dnhSbUFHOVU4NFFoWXRKclNjREp0Q0dMaG9GX3dVZFZsanNZMjFKUldwZE5Kc2x3N3FkNUhtT0JncGdQQXJ2eVQ1dnlLUVlYc2lVUzZIOTBudFpFNFhSag?oc=5"
+          "name": "KOCO",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN0RsMzV1SWx1ZzhvRUJEUlpVWTB2d2hEQU9TZXFLRC1wbEhTWFpCQXJuWjhDRlhXdFpwTkdTc1N4ZnNOeG5VYlpmS05XMU1Vc1pzMk81RjhDSEhEOHB2WDdQWWJ0N3l6ZU9pWUZiTm5UYS1QUS1lZTRNTVNGd2xJXzNXQkNkX2JfZlQ2Q3ROQnRlUQ?oc=5"
         }
       ],
       "status": "official",
@@ -7242,34 +7282,11 @@
       "sourceCount": 1,
       "isBreaking": false,
       "isPT": false,
-      "isCore": true,
+      "isCore": false,
       "star": false
     }
   ],
   "buzz": [
-    {
-      "title": "7 Things We Learned From Ariana Grande’s ‘The Eternal Sunshine Diaries: The Making of the Tour’ Documentary - Billboard",
-      "src": "Billboard",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc3BUd0tkMVdrQWdSX01yTkVLWDFaaGtEeEoyQVRoNEU4RDE0ZV9CWGpJNUJNdGVpaDhYemdBUFBUcDVYbTFaTEo4bnBBeThyREZzYW9VUDFTMGlWVWhzODQzeDViVUlSRnhVOExmYk1qamlsNWxCSXpoR0NpRUpXYlVweGdQV09FaFREVzcxQktWUTdOcDRmQ1dR?oc=5",
-      "timestamp": "2026-12-12T00:18:32+00:00",
-      "isoDate": "2026-12-12",
-      "date": "12 Dez",
-      "d": "7 Things We Learned From Ariana Grande’s ‘The Eternal Sunshine Diaries: The Making of the Tour’ Documentary Billboard",
-      "category": "general",
-      "sources": [
-        {
-          "name": "Billboard",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc3BUd0tkMVdrQWdSX01yTkVLWDFaaGtEeEoyQVRoNEU4RDE0ZV9CWGpJNUJNdGVpaDhYemdBUFBUcDVYbTFaTEo4bnBBeThyREZzYW9VUDFTMGlWVWhzODQzeDViVUlSRnhVOExmYk1qamlsNWxCSXpoR0NpRUpXYlVweGdQV09FaFREVzcxQktWUTdOcDRmQ1dR?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": true,
-      "isPT": false,
-      "isCore": false,
-      "star": true
-    },
     {
       "title": "Today’s Wordle answer and hints for #2002 on December 12",
       "src": "NME",
@@ -7412,7 +7429,7 @@
       "title": "Left Arm Tan returns on new album release and live KETR session - 88.9 KETR",
       "src": "88.9 KETR",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM25LT3RZd2toYi05dXRaampMcS1SZ0ppRWgyQXU4b09FV0Z3UlpPN05Ba3hXbU55V3pCMWpkQVA5Qkh2eWdpeDJSbk5mak5uaFlHdzB3U18xNUVOcHdld0hsLW5pckl5NVpVVkhKN2phT3I2MFY3NFhPQUJQeng4d0cxYkFLc093Vmc5eVhjNkRvWVhqcHVNT3habGdMQzZZZ3NhYmV4aFFzNFgtVU1veERuTU8?oc=5",
-      "timestamp": "2026-12-11T22:54:42+00:00",
+      "timestamp": "2026-12-11T23:02:32+00:00",
       "isoDate": "2026-12-11",
       "date": "11 Dez",
       "d": "Left Arm Tan returns on new album release and live KETR session 88.9 KETR",
@@ -7633,10 +7650,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Stove God Cooks Announces New Album Release Date, Shares “Stained Ceilings (Part 2)” (Feat. Pusha T)",
@@ -7660,10 +7677,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Maluma & Grupo Niche’s ‘Loco X Volver’ & More: Vote for the Best New Latin Music Release This Week - Billboard",
@@ -7683,10 +7700,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Luis Miguel Adds 6th Date at Estadio GNP Seguros for 2027, Setting a New Personal Record - Billboard",
@@ -7706,10 +7723,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Sharon Osbourne Calls John Legend the “Biggest Piece of S**t” for Apparent Ozzy Diss",
@@ -7729,10 +7746,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "The 5 Best Songs Of The Week",
@@ -7752,10 +7769,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Gotye Sues Doechii",
@@ -7775,10 +7792,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Gotye Sues Doechii Over “Anxiety”",
@@ -7798,10 +7815,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Squirrel Flower Shares Covers Of Bruce Springsteen, Guided By Voices, & More",
@@ -7821,10 +7838,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Shatner’s Metal Band The \\*uckers Sets 2027 U.S. Tour Dates - 25YearsLaterSite.com",
@@ -7844,10 +7861,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Candlemass Announce Black Diamonds 8-LP Box Set of ’80s Material",
@@ -7867,10 +7884,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Janet Jackson Says Justin Timberlake “Was Treated Very Unfairly” After Super Bowl Incident",
@@ -7890,10 +7907,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Watch MIKE Reflect on One-Sided Relationships in “Mt. Misery” Video",
@@ -7913,10 +7930,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "MJ Lenderman Releases Joyless Charity Single “J. Christmas”: Stream",
@@ -7936,10 +7953,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Interview: Kenneth Thomas on Music, Creative Freedom and Finding His Way Back - Rave Jungle",
@@ -7959,10 +7976,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Mick Jagger, Michael Stipe, Eddie Vedder, & More Play Company Holiday Party In Westchester",
@@ -7982,10 +7999,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Stream On This Week: Only Murders Returns, Awkwafina Cooks, and Garfield’s Lamorne Morris Recommends",
@@ -8770,6 +8787,29 @@
       "star": false
     },
     {
+      "title": "lenny voter speaks on the left-handed folk album of 2026 [interview] - EARMILK",
+      "src": "EARMILK",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObXRueEN0WWU1UkhDS3VGN2RqWTBBZk9PVWVuNDc5UEdIVjU2bEtVeVV3VVVETHVma2FTVnVwS3JGVnlETDFrREZPdU5LSDJvM3owT004cGxJOHo0VzRhNGhCQ2Etd0hwdC05ODNQcjJzMkhtWDRTempsYXBfUVhiVzRKUjlNRVo0RTJHNUhOSmdibElhWmpKcGJWOGhXaEFDRDJZV2Fn?oc=5",
+      "timestamp": "2026-12-11T14:46:48+00:00",
+      "isoDate": "2026-12-11",
+      "date": "11 Dez",
+      "d": "lenny voter speaks on the left-handed folk album of 2026 [interview] EARMILK",
+      "category": "general",
+      "sources": [
+        {
+          "name": "EARMILK",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObXRueEN0WWU1UkhDS3VGN2RqWTBBZk9PVWVuNDc5UEdIVjU2bEtVeVV3VVVETHVma2FTVnVwS3JGVnlETDFrREZPdU5LSDJvM3owT004cGxJOHo0VzRhNGhCQ2Etd0hwdC05ODNQcjJzMkhtWDRTempsYXBfUVhiVzRKUjlNRVo0RTJHNUhOSmdibElhWmpKcGJWOGhXaEFDRDJZV2Fn?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": false,
+      "isCore": false,
+      "star": false
+    },
+    {
       "title": "Country music star cancels tour after family emergency - The Independent",
       "src": "The Independent",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSHpuSWZTMDhHY2VXVG5RRlVudDA3OGViTy1ndGJhSkRmMkx4ZmlXSU1QQ0N3RWp2WGFCV2Foc0l2MDMxel9VNVBqRS1YNV9UX1NwWFdSZm5xcmJIQkdMR1NIR2k3OEFEVlR3MFFZOHJFcFd3S3p4RnAySlJOWldvQWRmbDluVExOQ2hUWXptLWdsVWJWZEo1eEZRdnZJdWJDeW1SRkl1Wktsd195OEsw?oc=5",
@@ -8782,6 +8822,29 @@
         {
           "name": "The Independent",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSHpuSWZTMDhHY2VXVG5RRlVudDA3OGViTy1ndGJhSkRmMkx4ZmlXSU1QQ0N3RWp2WGFCV2Foc0l2MDMxel9VNVBqRS1YNV9UX1NwWFdSZm5xcmJIQkdMR1NIR2k3OEFEVlR3MFFZOHJFcFd3S3p4RnAySlJOWldvQWRmbDluVExOQ2hUWXptLWdsVWJWZEo1eEZRdnZJdWJDeW1SRkl1Wktsd195OEsw?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": false,
+      "isCore": false,
+      "star": false
+    },
+    {
+      "title": "ZEROBASEONE Announce First North American Tour, INTO THE V - MELODIC Magazine",
+      "src": "MELODIC Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ201T2RUN25IcWZRZEV2SHZaYWdNQThVcnJYMTg5bVpwb2ZaU3lhdW93UDVmQWdZYndWNDAtd2FNMnE2OVA0MldGX0JIOGdCeGs1MkFYVnlfb0JYaUpucUpJTnM5RmNyNlh3T2dBTzdvUGs0NWcwNHdkUjdBdm5lS1AwMVZxT3F2Q0NETm5QVW5GY1h4aC1pMjJOQ0RpaGlScU5B?oc=5",
+      "timestamp": "2026-12-11T14:24:46+00:00",
+      "isoDate": "2026-12-11",
+      "date": "11 Dez",
+      "d": "ZEROBASEONE Announce First North American Tour, INTO THE V MELODIC Magazine",
+      "category": "general",
+      "sources": [
+        {
+          "name": "MELODIC Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ201T2RUN25IcWZRZEV2SHZaYWdNQThVcnJYMTg5bVpwb2ZaU3lhdW93UDVmQWdZYndWNDAtd2FNMnE2OVA0MldGX0JIOGdCeGs1MkFYVnlfb0JYaUpucUpJTnM5RmNyNlh3T2dBTzdvUGs0NWcwNHdkUjdBdm5lS1AwMVZxT3F2Q0NETm5QVW5GY1h4aC1pMjJOQ0RpaGlScU5B?oc=5"
         }
       ],
       "status": "official",
@@ -8943,6 +9006,29 @@
         {
           "name": "Classic Rock History",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZnpKRk5JRFpMeHU2LUJFaFR6T2UxdE9ndlFFZ2JUdjFLTGZ0eEoyR0w2aDFtczV0Zl8wckh5VHMyb0hFbFhSSzBnTEx0c1dmRmwyN1o4OHlDZ2wyeXhweUVBdWZNUThVTWlnSml6VW54ZjdRQWZoRm01SWhPaTIzenZlaDJVN2g2eXc?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": false,
+      "isCore": false,
+      "star": false
+    },
+    {
+      "title": "Review: A pop star at the peak of his powers comes to life in 'George Michael: The Faith Tour' - Los Angeles Times",
+      "src": "Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZlNsTWtmcmxFVnoweERwVVNSbzVOQkFWbVRCaEdCUjBOVWczTU5YQU91S1JROHdSX3FiTHFIdDExYjhMc2p5UnU1Q05CS1AxYVlOMG1HbWlVLXp0NFdlQlUxN0xzRzdtMmFqMmlwM0x2R1k5LXhlamNFLU9yWWFDbFM3aWV0VTVVOExpN1o5RjA3VnV2SGsyVUJOWFp6ajFoY2d3aGRDZFA3YmRaSEt0RXFn?oc=5",
+      "timestamp": "2026-12-11T11:00:00+00:00",
+      "isoDate": "2026-12-11",
+      "date": "11 Dez",
+      "d": "Review: A pop star at the peak of his powers comes to life in 'George Michael: The Faith Tour' Los Angeles Times",
+      "category": "general",
+      "sources": [
+        {
+          "name": "Los Angeles Times",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZlNsTWtmcmxFVnoweERwVVNSbzVOQkFWbVRCaEdCUjBOVWczTU5YQU91S1JROHdSX3FiTHFIdDExYjhMc2p5UnU1Q05CS1AxYVlOMG1HbWlVLXp0NFdlQlUxN0xzRzdtMmFqMmlwM0x2R1k5LXhlamNFLU9yWWFDbFM3aWV0VTVVOExpN1o5RjA3VnV2SGsyVUJOWFp6ajFoY2d3aGRDZFA3YmRaSEt0RXFn?oc=5"
         }
       ],
       "status": "official",
@@ -9453,29 +9539,6 @@
       ],
       "status": "official",
       "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": false,
-      "star": false
-    },
-    {
-      "title": "UK Watchdog Reportedly Gearing Up Major Inquiry Into Live Nation’s Market Power - TicketNews",
-      "src": "TicketNews",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMkM3bmRXb2xOT0FTa2lSN0ZSM1dGckI4N29SeVpmRWk0dVFiZHhMZFBjREZsR0xTSzJZclpaRnU1bWFTT00ybmJZVHJkcmZvcmotd0NIaFZEOGI2VzlpaHdjbE1ub0lId3NWMjdRS19oMlBrV3ctWFFSMUtjWlhGOVRRRTVrbW95QkNERnJNcTlqcDFCczh0cmo4R2JaRU5WU0Fsd21UaHhzT0NnNkdYck9Ick0?oc=5",
-      "timestamp": "2026-12-10T21:16:13+00:00",
-      "isoDate": "2026-12-10",
-      "date": "10 Dez",
-      "d": "UK Watchdog Reportedly Gearing Up Major Inquiry Into Live Nation’s Market Power TicketNews",
-      "category": "general",
-      "sources": [
-        {
-          "name": "TicketNews",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMkM3bmRXb2xOT0FTa2lSN0ZSM1dGckI4N29SeVpmRWk0dVFiZHhMZFBjREZsR0xTSzJZclpaRnU1bWFTT00ybmJZVHJkcmZvcmotd0NIaFZEOGI2VzlpaHdjbE1ub0lId3NWMjdRS19oMlBrV3ctWFFSMUtjWlhGOVRRRTVrbW95QkNERnJNcTlqcDFCczh0cmo4R2JaRU5WU0Fsd21UaHhzT0NnNkdYck9Ick0?oc=5"
-        }
-      ],
-      "status": "rumor",
-      "confidence": "low",
       "sourceCount": 1,
       "isBreaking": false,
       "isPT": false,
@@ -10081,6 +10144,29 @@
       "star": false
     },
     {
+      "title": "NewJeans’ Minji Reportedly Offered Lead Role in New Drama, ADOR Responds - OtakuKart",
+      "src": "OtakuKart",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON0xiU2dLbW1uOVFIQ1lPbFdKNTdOeGdLUXVmS1NQcmstVExmTkc4SVEyd3I2WkpUUG5JNGRkRGhMV0tObmtlZzBzSXgxVWRmZ00tY0psQWhQemg5LTZBRU1Xa2g2ZXNFUTJKV2RpTTA0TGpwVHU3elU1eWNHeVFsYUVOODZ3UUdQV19WN2tFcy1NYmNOYmJVYg?oc=5",
+      "timestamp": "2026-12-10T15:46:31+00:00",
+      "isoDate": "2026-12-10",
+      "date": "10 Dez",
+      "d": "NewJeans’ Minji Reportedly Offered Lead Role in New Drama, ADOR Responds OtakuKart",
+      "category": "general",
+      "sources": [
+        {
+          "name": "OtakuKart",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON0xiU2dLbW1uOVFIQ1lPbFdKNTdOeGdLUXVmS1NQcmstVExmTkc4SVEyd3I2WkpUUG5JNGRkRGhMV0tObmtlZzBzSXgxVWRmZ00tY0psQWhQemg5LTZBRU1Xa2g2ZXNFUTJKV2RpTTA0TGpwVHU3elU1eWNHeVFsYUVOODZ3UUdQV19WN2tFcy1NYmNOYmJVYg?oc=5"
+        }
+      ],
+      "status": "rumor",
+      "confidence": "low",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": false,
+      "isCore": false,
+      "star": false
+    },
+    {
       "title": "Flatland Cavalry Just Revealed Its 2027 Tour Plans, Including 14 Dates with Ella Langley - Backstage Country",
       "src": "Backstage Country",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeUNPbHlOUVVENTE2UjdOUmJ5QlFvSFp4UHpnWTc0WTdtNGs2YW9PVTFPakFyTlo4bFAxTGQ4aklJUndpSVRtWnZGN0U2OC1tb1hwcVpVdVhMS2otNlhjbzhzcHJSUlU1ZXNxMEM1SU5wd2p3NjZZLTBOWnl3LUJNbVd5LVNqS0N1VFZuNHNzMUlaYnc4UzhIZ3FORURfVV95VndZNllCZHYzNTd6dXVBTUhJRk9MNFc3OU1mVS1hR3VuUnJORTc0?oc=5",
@@ -10194,52 +10280,6 @@
       "isPT": false,
       "isCore": false,
       "star": false
-    },
-    {
-      "title": "The 10 Best Jazz Albums Of 2026",
-      "src": "Stereogum",
-      "url": "https://stereogum.com/2533137/the-10-best-jazz-albums-of-2026/lists/year-in-review/2026-in-review/",
-      "timestamp": "2026-12-10T14:30:36+00:00",
-      "isoDate": "2026-12-10",
-      "date": "10 Dez",
-      "d": "The post The 10 Best Jazz Albums Of 2026 appeared first on Stereogum .",
-      "category": "general",
-      "sources": [
-        {
-          "name": "Stereogum",
-          "url": "https://stereogum.com/2533137/the-10-best-jazz-albums-of-2026/lists/year-in-review/2026-in-review/"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": false,
-      "star": false
-    },
-    {
-      "title": "Ella Langley and Tucker Wetmore Reportedly Split After a Brief Romance: Report - Wide Open Country",
-      "src": "Wide Open Country",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcXJ0YlBJMm8wWVJiMEdvbDJ0bURpc1FPWTBuWk9MYkZxNkw0cTU2SE43TkVjNDluRWVKeklfSVd4b1h5ZXhMd2ZZRThfM1NuTkQxTnRja3hrbzBaVW1kYVJPbUdiazZYeGFlcjhEc0tPRmhLU1lwb0RNQUh5VDF3bTRPWlo2QkoyVlYyTHdCNTJvNmFnS3NMaURPclhBSWdZUEdLU3RhejVLSUg5N1ZF?oc=5",
-      "timestamp": "2026-12-10T14:28:15+00:00",
-      "isoDate": "2026-12-10",
-      "date": "10 Dez",
-      "d": "Ella Langley and Tucker Wetmore Reportedly Split After a Brief Romance: Report Wide Open Country",
-      "category": "general",
-      "sources": [
-        {
-          "name": "Wide Open Country",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcXJ0YlBJMm8wWVJiMEdvbDJ0bURpc1FPWTBuWk9MYkZxNkw0cTU2SE43TkVjNDluRWVKeklfSVd4b1h5ZXhMd2ZZRThfM1NuTkQxTnRja3hrbzBaVW1kYVJPbUdiazZYeGFlcjhEc0tPRmhLU1lwb0RNQUh5VDF3bTRPWlo2QkoyVlYyTHdCNTJvNmFnS3NMaURPclhBSWdZUEdLU3RhejVLSUg5N1ZF?oc=5"
-        }
-      ],
-      "status": "rumor",
-      "confidence": "low",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": false,
-      "star": false
     }
   ],
   "pt": [
@@ -10284,10 +10324,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": true,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Roménia: TVR abre inscrições para o Festival Eurovisão 2027 a 21 de dezembro - ESC PORTUGAL",
@@ -10307,10 +10347,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": true,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Chaosaddiction + Equaleft + Viledög + Sarronco – Reportagem + Aftermovies | 04.12.2026",
@@ -10330,10 +10370,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": true,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Damien Jurado e Alela Diane, nomes fortes da folk dos Estados Unidos, pela primeira vez juntos em Portugal - Expresso",
@@ -10704,52 +10744,6 @@
       "star": false
     },
     {
-      "title": "Rafael Alves: “Não Nascemos Em Vão, Nascemos Para Sermos Nós Mesmos” - ensaio.pt",
-      "src": "ensaio.pt",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRHRqcTRpR28wUEVrc1lqa05VY2N6UG1rbEFNdm9XUDc5SzQwYU93dWFzbmRTWVhRU29leTVsQXpYOUs4dUNwZHBoU3VVa0VpVjR6R3c1YV9xYUxpaWN1QVU1OFFNa3RpUXB0Z0wtY3pOT1pHTWlXWDd2WXI3anlNM0ZvZTByMjl5cy1r?oc=5",
-      "timestamp": "2026-12-10T20:04:38+00:00",
-      "isoDate": "2026-12-10",
-      "date": "10 Dez",
-      "d": "Rafael Alves: “Não Nascemos Em Vão, Nascemos Para Sermos Nós Mesmos” ensaio.pt",
-      "category": "pt",
-      "sources": [
-        {
-          "name": "ensaio.pt",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRHRqcTRpR28wUEVrc1lqa05VY2N6UG1rbEFNdm9XUDc5SzQwYU93dWFzbmRTWVhRU29leTVsQXpYOUs4dUNwZHBoU3VVa0VpVjR6R3c1YV9xYUxpaWN1QVU1OFFNa3RpUXB0Z0wtY3pOT1pHTWlXWDd2WXI3anlNM0ZvZTByMjl5cy1r?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": true,
-      "isCore": false,
-      "star": false
-    },
-    {
-      "title": "Eurovision 2026 Portugal: Bandidos do Cante - \"Rosa\" - Eurovisionworld",
-      "src": "Eurovisionworld",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KVjI1N2xsNkNaUmtQR1FYdzVNUGlfZGNrdEZ2Nlh4eV9IUHFOb24xY1JNcmEwdHdlVjl4SHdDeXA5cWpsOElDdHEybWdzTjNIQTRyeTc5T3hJY014czhSQm93?oc=5",
-      "timestamp": "2026-12-10T19:39:48+00:00",
-      "isoDate": "2026-12-10",
-      "date": "10 Dez",
-      "d": "Eurovision 2026 Portugal: Bandidos do Cante - \"Rosa\" Eurovisionworld",
-      "category": "pt",
-      "sources": [
-        {
-          "name": "Eurovisionworld",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KVjI1N2xsNkNaUmtQR1FYdzVNUGlfZGNrdEZ2Nlh4eV9IUHFOb24xY1JNcmEwdHdlVjl4SHdDeXA5cWpsOElDdHEybWdzTjNIQTRyeTc5T3hJY014czhSQm93?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": true,
-      "isCore": false,
-      "star": false
-    },
-    {
       "title": "Moonspell + Orquestra Sinfonietta de Lisboa – Reportagem + Fotos + Aftermovie | 05.12.2026",
       "src": "Caminhos Metálicos",
       "url": "https://www.caminhosmetalicos.com/reportagens-2026/moonspell-orquestra-sinfonietta-de-lisboa-reportagem-fotos-aftermovie-05-12-2026/",
@@ -10865,6 +10859,52 @@
       "star": false
     },
     {
+      "title": "Angine de Poitrine confirmados no Paredes de Coura 2027 - SÁBADO",
+      "src": "SÁBADO",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS3NUV0VlNHcwMEJQdFA4bkExR01JX3lMMTdfNjQ1TVJVUU5iR3NmWGJrRWNySWRqOEl6bUlOa0dvVW1kN1o2UlFxQzBPcEtfcHc3ejhaUHVmZ1VaZkF6Tms3NUJ0dzF4dVdOMUNEN05zRzBjWlFQOTFyVFhJRkFibUNLcERUQ1BJbmtLUENUVmxCQ0wwUlJrX2F2UHDSAZcBQVVfeXFMTnctNlM0SGZQa3pYbjZ2SVZjYkZsb2k2dXdLTlAtNlNKZm12T3M5NXg0YkJHa05LaVJkam5aeTM1QWsxUllMaHVQY2NvUGJ2NS1UR1VTTDF5QzJVUzNrczJsQWI0SWJaQkdIRTRSdG9STlVscWJDcFY4SHBmalI2My0tYVdtOWpxSlpZeF9OYVlFSXViQndsTQ?oc=5",
+      "timestamp": "2026-12-10T16:19:00+00:00",
+      "isoDate": "2026-12-10",
+      "date": "10 Dez",
+      "d": "Angine de Poitrine confirmados no Paredes de Coura 2027 SÁBADO",
+      "category": "pt",
+      "sources": [
+        {
+          "name": "SÁBADO",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS3NUV0VlNHcwMEJQdFA4bkExR01JX3lMMTdfNjQ1TVJVUU5iR3NmWGJrRWNySWRqOEl6bUlOa0dvVW1kN1o2UlFxQzBPcEtfcHc3ejhaUHVmZ1VaZkF6Tms3NUJ0dzF4dVdOMUNEN05zRzBjWlFQOTFyVFhJRkFibUNLcERUQ1BJbmtLUENUVmxCQ0wwUlJrX2F2UHDSAZcBQVVfeXFMTnctNlM0SGZQa3pYbjZ2SVZjYkZsb2k2dXdLTlAtNlNKZm12T3M5NXg0YkJHa05LaVJkam5aeTM1QWsxUllMaHVQY2NvUGJ2NS1UR1VTTDF5QzJVUzNrczJsQWI0SWJaQkdIRTRSdG9STlVscWJDcFY4SHBmalI2My0tYVdtOWpxSlpZeF9OYVlFSXViQndsTQ?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": true,
+      "isCore": false,
+      "star": false
+    },
+    {
+      "title": "Bruno Mars marca segundo concerto para Lisboa em agosto de 2027 - CNN Portugal",
+      "src": "CNN Portugal",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa2hwZGR0OTZRT3NTbmxvMjlscno1VTViRWZWb2FXYWZrV3kybHo3cFBnSFYwZ0RmSUhfNTBkSFBxMDR1VUNzeUx2eGRBUmk0SXdMMXM2RktEV2xmX1AtSHFMeVdnQU1EeWp6WmF2Z1l6MVhNbkhoeERKWUZ3UTJTRFAzZ3hkMFdNUU5MZVl3eTlIekhCcUlYZG50d1JUZ0JkdEc0SHlRLVFCNkh1Sl80OTM5U1BJYTV0ek5wakgtTkkzNXl1UUx4aHJFdWZaVzQ2eWpyYi1oeGRXUQ?oc=5",
+      "timestamp": "2026-12-10T15:51:57+00:00",
+      "isoDate": "2026-12-10",
+      "date": "10 Dez",
+      "d": "Bruno Mars marca segundo concerto para Lisboa em agosto de 2027 CNN Portugal",
+      "category": "pt",
+      "sources": [
+        {
+          "name": "CNN Portugal",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa2hwZGR0OTZRT3NTbmxvMjlscno1VTViRWZWb2FXYWZrV3kybHo3cFBnSFYwZ0RmSUhfNTBkSFBxMDR1VUNzeUx2eGRBUmk0SXdMMXM2RktEV2xmX1AtSHFMeVdnQU1EeWp6WmF2Z1l6MVhNbkhoeERKWUZ3UTJTRFAzZ3hkMFdNUU5MZVl3eTlIekhCcUlYZG50d1JUZ0JkdEc0SHlRLVFCNkh1Sl80OTM5U1BJYTV0ek5wakgtTkkzNXl1UUx4aHJFdWZaVzQ2eWpyYi1oeGRXUQ?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": true,
+      "isCore": false,
+      "star": false
+    },
+    {
       "title": "Estela Alexandre é a primeira portuguesa escolhida para criar obra que vai percorrer o mundo no Jazz Day Relay - Notícias de Coimbra",
       "src": "Notícias de Coimbra",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbC1vVDd4Tk84M3c0OFBfRzBvZ3Z3ZkRXU2JLNDM0MG5OZnhCMTA3Y2lsOHJtb0NsX0JJall5SUIzQ3ZTYW9WcWhlZXNSQ0g5RU1kYU9hTDhEVnZYVXRtSnpkd0RMYlpGY0tYcWpTdG9mRVg0NHUzLUpOS21YajVVa3luQWV4R0huUzE5T3F5ME5KYzQ3NFJVYVJESnJBZE5EU1dEXzJkdjFPYWJUSG81OWIwcEJBVlFkUjF2WG90ME56UzdrU0p3dGZSX0V1TEdaZXBIOGxldHJtZndr?oc=5",
@@ -10969,6 +11009,29 @@
         {
           "name": "Cultura em Peso",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeC1Kdmo3aHhWLVZtLXlzOGFMZEFlNS1vWWI0OFctZWlwNC1pUDlOVlZHSS1CZlNvb21wNG1KVWpqVS04aXBwa1JyWlpzYlhpYVdHZFVwQm9jNTJqNmJHUzV4Y2RMY19fM01TaHAyUDM3N2l3dFNjQWZzVlJWN1BwODQ1VGwtRWIwQlpEUGFJSDN1QzIyb0E?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": true,
+      "isCore": false,
+      "star": false
+    },
+    {
+      "title": "Angine de Poitrine: a banda que conquistou o mundo confirmada no Paredes de Coura - NiT New in Town",
+      "src": "NiT New in Town",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdExsbTdmLVgxYU8xSlBvZURab1duZjhkQjdZN29DenhVbjJYbHowN0k4VHAtVnpyWVZvTXkxbFMyWHpDdDBNd29mZ3VmQnJiUnhnMVBTYjYzeWxPV3E0OVBpZUN5UUYwc3FWVkhVZDZib0VfZnNPdC1xMFZOdTNGcnZMVTA5VGJSUnVLWFY2eWpON1ZXSUNhekpjNmJtd3VnWGNla0ZRN2xLSTJPcmFJRXZBMzA?oc=5",
+      "timestamp": "2026-12-10T12:06:00+00:00",
+      "isoDate": "2026-12-10",
+      "date": "10 Dez",
+      "d": "Angine de Poitrine: a banda que conquistou o mundo confirmada no Paredes de Coura NiT New in Town",
+      "category": "pt",
+      "sources": [
+        {
+          "name": "NiT New in Town",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdExsbTdmLVgxYU8xSlBvZURab1duZjhkQjdZN29DenhVbjJYbHowN0k4VHAtVnpyWVZvTXkxbFMyWHpDdDBNd29mZ3VmQnJiUnhnMVBTYjYzeWxPV3E0OVBpZUN5UUYwc3FWVkhVZDZib0VfZnNPdC1xMFZOdTNGcnZMVTA5VGJSUnVLWFY2eWpON1ZXSUNhekpjNmJtd3VnWGNla0ZRN2xLSTJPcmFJRXZBMzA?oc=5"
         }
       ],
       "status": "official",
@@ -11153,29 +11216,6 @@
         {
           "name": "El Trapezio",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdDVieEF3YkNVR0pnV2dFU1lnWHJUbEQ1YVpVTURNSGRudFl2T2xxNnAtUFZfX1JWOEhzUFVuVHRfczlDaTVlOXF1WlQ5TzV3Z0IyVGdodHIySGVkaGZiQUY0bGpuV1BZVFRFcTBfZVplYzlqdVJtV2lLUjVuVlE4blp5QWpxc0I0NnF2OVJiY1RzX2pCR3BxMjlmckdaRnNvaFRUa016LUlheVVRNEM0MWtWYWRIeUJSZlhyT2VnMGkwdkE?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": true,
-      "isCore": false,
-      "star": false
-    },
-    {
-      "title": "MORAD anuncia concertos em Portugal na MEO Arena e na Super Bock Arena em 2027 - Infocul",
-      "src": "Infocul",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPakZzN3hRVzBNdDBfS0tFcGJ0aFhPaDFiekpPUGdpQzN2SnljbTl1amt6dzg4cUFUM29ld3I0Y1NQVDg0NkNFSVJxeVpHZjZ6TkppWF82WG9TeElydlRZcVFaUHh5VERSb0o5MlFRQWlEcTZrZTlRN3Zwb3pKWFdZMzU2S3Rrd3VFTTRTRllTd2FMSkdMWjlITVU3Vm44NW8?oc=5",
-      "timestamp": "2026-12-09T19:16:44+00:00",
-      "isoDate": "2026-12-09",
-      "date": "9 Dez",
-      "d": "MORAD anuncia concertos em Portugal na MEO Arena e na Super Bock Arena em 2027 Infocul",
-      "category": "pt",
-      "sources": [
-        {
-          "name": "Infocul",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPakZzN3hRVzBNdDBfS0tFcGJ0aFhPaDFiekpPUGdpQzN2SnljbTl1amt6dzg4cUFUM29ld3I0Y1NQVDg0NkNFSVJxeVpHZjZ6TkppWF82WG9TeElydlRZcVFaUHh5VERSb0o5MlFRQWlEcTZrZTlRN3Zwb3pKWFdZMzU2S3Rrd3VFTTRTRllTd2FMSkdMWjlITVU3Vm44NW8?oc=5"
         }
       ],
       "status": "official",
@@ -11383,19 +11423,15 @@
         {
           "name": "Diário de Notícias",
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeUl6MlB3bTI1clNhNVRRQTJTWk1Qd3F6LWZZYVVkb2tQUUhJdzZmYjZkenViYTQ0MEhBdGxpRVZzOEl6Y0dzTTBUVE5faEtwcGNWWUZmaWhfd0pPZkxMUm4xS2F5NUxxc2Z2aGRUbE9WclJTb2tRVzRYcGplNjlWN1g4VDJSM3BJTUtHejdCVl9FeFlwTl9ZYS1IUU1PZzNkRm9QSVVYX25JSTlLRmd3dGJBc2toaTg3NEQwa1dKVVNlUWo5WVZ1Sms4NklaVXZ3Nk9WSUQyc09WNHg4YWRZNjRRdU92NVRPR1ZJ?oc=5"
-        },
-        {
-          "name": "SAPO",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRTlmdkZGa2czQl9YTFRjU3c1SDRUX2NULV9KVjUxY3FSYUhINVU1d3h1N3ZISk9zR0syVEVRdVJRdFdJRFpydGZwVF9ZSFNUa2RPV1B4MkQ2LU5TQUxSS1dqMGVqV1FYMENXdjd4ejl5ZVRJMDhkU3lQdFdsT3g2MUQ5bjE1dmg4NmFwT2RZdkFpdjhHSlBrMGhtV3NmXzRVdmRZdW1HemdXaEFobC1RRk9PMEI2VnVpZ3JUdFNxUVJRckdYVDJwMER0dUlJWFdndlR0OHRaRnhqVUZsTnplWVhmbnFiR0tFTTBxTE5wVlh3MHJQUHlJeEFleU5zZlZoS1E?oc=5"
         }
       ],
       "status": "official",
       "confidence": "confirmed",
-      "sourceCount": 2,
+      "sourceCount": 1,
       "isBreaking": false,
       "isPT": true,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "Mundial e Ronaldo entre os mais pesquisados no Google em Portugal (vídeo) - RTP Madeira",
@@ -11492,7 +11528,7 @@
     {
       "title": "Quatro anos depois, John Legend de regresso a Portugal para concerto no Ageas Cooljazz - SIC Notícias",
       "src": "SIC Notícias",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbnJkRDUyZS0yLWgweDdkeFRVNk1oWFhVd3RROEFYS28tUHFYSk90SFlGT2FUekZqM0MtM2p3QzNkZmU4cDlfYmoxX05xVVY4RWYwQWI0dUFCMHB6OUZ6QjhYcVNNV0dCekpkeUU0N2NBaU1FTWlUeXpRZTlEUk9GYjJUNWxaSWdaTkNHNVo5R3lSVjdVbGdTSzV5bUZEcHdDclp4Q2RmSDAxWUJnWnBRQU10TU5mTHlScWxYZ0xWeFRnQ1pNb1JieWplYUlTUkZlWmRNY1JDaVpOU3M?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxOMGJZQ1NJRkUwZGc4VnpzOVkzNXg1cHFqYXlsUUYxWWlJZjQ0bzU5el9DUkduYThCVkxCR245OHhDTEd6X0d3RGptSFpPQ1FuOTBvRkRXRjZ2czBzQkVJZGM2MlFQSE9KMmxRVmJBN1VNcnk1TXEzWXd6UVdnRDdkTldEc3ZQUEdiQzVPUkVrYm9fNC0tU1BjQ0F4b2NEcGpuOFdWQTZiRGs0T2Z4RDNIck94N1RKZlAyNGt4b1kyREo4YzBZMXRHX3pOdklmNEZOenJ4Q05OWDFRRFlaanNVclRVOUpCa2VFazhXU0REZmUtUi1rMDZKeFk3cHRzY3lYS0NSTjFwcjlzUURaS0NlSHZFQVM0bzN3LTlQemFBZjF4ZDNadE4wZko0Wkx2a01VZDJKLS1udnlBY2ROZlZPRHdqUTdDTTNJZkFTYlNxMWEwcTVybF8wYjBrcGhZMS1wbE5CVEtNa0owQy1SbU4zSkl1RGRCLVN0ejU4bnZWYTRfdnA4b2xaNThzSDRPMUdnZVpfZ2VTNWhkTUxSaTZoTGxuSGFCaTNjWElsUHRIR3FOTVhtYmZXN1BUN2RhNjJDSm9aTFdpTFJDaGRmV2JGbXBGU1ctOFVxOHliNU02ejBVMTU2YXc?oc=5",
       "timestamp": "2026-12-08T21:48:44+00:00",
       "isoDate": "2026-12-08",
       "date": "8 Dez",
@@ -11501,7 +11537,7 @@
       "sources": [
         {
           "name": "SIC Notícias",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbnJkRDUyZS0yLWgweDdkeFRVNk1oWFhVd3RROEFYS28tUHFYSk90SFlGT2FUekZqM0MtM2p3QzNkZmU4cDlfYmoxX05xVVY4RWYwQWI0dUFCMHB6OUZ6QjhYcVNNV0dCekpkeUU0N2NBaU1FTWlUeXpRZTlEUk9GYjJUNWxaSWdaTkNHNVo5R3lSVjdVbGdTSzV5bUZEcHdDclp4Q2RmSDAxWUJnWnBRQU10TU5mTHlScWxYZ0xWeFRnQ1pNb1JieWplYUlTUkZlWmRNY1JDaVpOU3M?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxOMGJZQ1NJRkUwZGc4VnpzOVkzNXg1cHFqYXlsUUYxWWlJZjQ0bzU5el9DUkduYThCVkxCR245OHhDTEd6X0d3RGptSFpPQ1FuOTBvRkRXRjZ2czBzQkVJZGM2MlFQSE9KMmxRVmJBN1VNcnk1TXEzWXd6UVdnRDdkTldEc3ZQUEdiQzVPUkVrYm9fNC0tU1BjQ0F4b2NEcGpuOFdWQTZiRGs0T2Z4RDNIck94N1RKZlAyNGt4b1kyREo4YzBZMXRHX3pOdklmNEZOenJ4Q05OWDFRRFlaanNVclRVOUpCa2VFazhXU0REZmUtUi1rMDZKeFk3cHRzY3lYS0NSTjFwcjlzUURaS0NlSHZFQVM0bzN3LTlQemFBZjF4ZDNadE4wZko0Wkx2a01VZDJKLS1udnlBY2ROZlZPRHdqUTdDTTNJZkFTYlNxMWEwcTVybF8wYjBrcGhZMS1wbE5CVEtNa0owQy1SbU4zSkl1RGRCLVN0ejU4bnZWYTRfdnA4b2xaNThzSDRPMUdnZVpfZ2VTNWhkTUxSaTZoTGxuSGFCaTNjWElsUHRIR3FOTVhtYmZXN1BUN2RhNjJDSm9aTFdpTFJDaGRmV2JGbXBGU1ctOFVxOHliNU02ejBVMTU2YXc?oc=5"
         }
       ],
       "status": "official",
@@ -11755,6 +11791,29 @@
         {
           "name": "Arte Sonora",
           "url": "https://artesonora.pt/barracuda-regressa-em-dezembro-e-prepara-nova-etapa-na-antiga-tendinha-dos-clerigos/"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": true,
+      "isCore": false,
+      "star": false
+    },
+    {
+      "title": "Músicos clássicos portugueses: Fernando Lopes-Graça - Portugal Resident",
+      "src": "Portugal Resident",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWkxCbGt5dDRMWkxOV0d3SHpnUWpjSjloUW5zY2NGdjZqVWtpQ3pGVUttS2xJazVLdk84clZjRmh4VXFjbWxQUmpHM1NwSW1LTkd1ZVEtR2dnLVFJN2lILWF1cmlQdHNlb0RGZzZuTVR3YkppdHdtQlRnTVlmRGxQTjlZa2VSUlNYbkFUTTVsZWtxakk1dHRCXzQ5V0tlZw?oc=5",
+      "timestamp": "2026-12-07T16:25:46+00:00",
+      "isoDate": "2026-12-07",
+      "date": "7 Dez",
+      "d": "Músicos clássicos portugueses: Fernando Lopes-Graça Portugal Resident",
+      "category": "pt",
+      "sources": [
+        {
+          "name": "Portugal Resident",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWkxCbGt5dDRMWkxOV0d3SHpnUWpjSjloUW5zY2NGdjZqVWtpQ3pGVUttS2xJazVLdk84clZjRmh4VXFjbWxQUmpHM1NwSW1LTkd1ZVEtR2dnLVFJN2lILWF1cmlQdHNlb0RGZzZuTVR3YkppdHdtQlRnTVlmRGxQTjlZa2VSUlNYbkFUTTVsZWtxakk1dHRCXzQ5V0tlZw?oc=5"
         }
       ],
       "status": "official",
@@ -12090,6 +12149,29 @@
   ],
   "mc": [
     {
+      "title": "18 of the Biggest Emo Hits Ever from When We Were Young Festival Artists - SiriusXM",
+      "src": "SiriusXM",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90YWtIaFBoSlg5RmdrSkVNTEdyU3JxTWcxR21jRkZ4U09uUjhSdGtweWE0WklHdEV1Z1BYTnpTcUp0UmxWdzFGMDJMUXJWSmNPREdBOA?oc=5",
+      "timestamp": "2026-12-12T00:30:22+00:00",
+      "isoDate": "2026-12-12",
+      "date": "12 Dez",
+      "d": "18 of the Biggest Emo Hits Ever from When We Were Young Festival Artists SiriusXM",
+      "category": "core",
+      "sources": [
+        {
+          "name": "SiriusXM",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90YWtIaFBoSlg5RmdrSkVNTEdyU3JxTWcxR21jRkZ4U09uUjhSdGtweWE0WklHdEV1Z1BYTnpTcUp0UmxWdzFGMDJMUXJWSmNPREdBOA?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": true,
+      "isPT": false,
+      "isCore": true,
+      "star": true
+    },
+    {
       "title": "Band Spotlight: L.A. Punk Trio Crisis Actor Talks Limited Hangout - Disarray Magazine",
       "src": "Disarray Magazine",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNmNSUldTWWl0ZWhQeE9KS2xCOTZPRmhPLTdpV1ByZE1Cd0dVQ25ldEpjZ2NVSHNjbnJkSUY0dmdFWjRwT3V4eU1ObTUyVVZaY3hSZmQzdDB4ZGF2V2VTeTZacEJUYV82N29XclUtd3AxZ25zYWt0dEJUTjFZOHNkdnJrck1iZlRCOEhqMHpNX3FMWmFsRkoyZFFHM0VnZw?oc=5",
@@ -12107,10 +12189,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": true,
-      "star": true
+      "star": false
     },
     {
       "title": "Friendship Hall Brings Live Entertainment to Waterbury With Saturday December 12 Grand Opening - The Columbus Dispatch",
@@ -12130,10 +12212,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": true,
-      "star": true
+      "star": false
     },
     {
       "title": "RVA Live Music! Good Guys, Punks For Presents, Molt - RVA Mag",
@@ -12148,29 +12230,6 @@
         {
           "name": "RVA Mag",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcm5VcmY4SnF3UWhXMFR1R2duY2hNSzFWM3ZObG1qekViMHZ6S3BJUlR6cEV3Qkt2N2tPVjdRWUtkUTFEWXRQdXJaS1pwVXJyVFdsQ0VWV0NwNnlPdFVuSi01cVNqNEJSSEFPWm13X3VxazdHNUFyQWJFOFBTU0gwaHRFcS1uTHdWeEVRNFdmMzVlOThqUmtEcFY4VUZ6TFE?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": true,
-      "star": false
-    },
-    {
-      "title": "18 of the Biggest Emo Hits Ever from When We Were Young Festival Artists - SiriusXM",
-      "src": "SiriusXM",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90YWtIaFBoSlg5RmdrSkVNTEdyU3JxTWcxR21jRkZ4U09uUjhSdGtweWE0WklHdEV1Z1BYTnpTcUp0UmxWdzFGMDJMUXJWSmNPREdBOA?oc=5",
-      "timestamp": "2026-12-11T16:20:42+00:00",
-      "isoDate": "2026-12-11",
-      "date": "11 Dez",
-      "d": "18 of the Biggest Emo Hits Ever from When We Were Young Festival Artists SiriusXM",
-      "category": "core",
-      "sources": [
-        {
-          "name": "SiriusXM",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90YWtIaFBoSlg5RmdrSkVNTEdyU3JxTWcxR21jRkZ4U09uUjhSdGtweWE0WklHdEV1Z1BYTnpTcUp0UmxWdzFGMDJMUXJWSmNPREdBOA?oc=5"
         }
       ],
       "status": "official",
@@ -12332,6 +12391,29 @@
         {
           "name": "Already Heard",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtYTJVdzRLSXFLN0RMVVcteGt5WmI3bDBTX3JZWWltX3FNVG9NemQwaXBxd2VIU2RoanJlUG85emp0YjRDSWhrUlJ6QjJkcTF5V2hwUUVVWVdWT1pWLTMwY3laQTI5ZVJkdS1B?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": false,
+      "isCore": true,
+      "star": false
+    },
+    {
+      "title": "Joia releases Les hores mortes, their first full-length album - Foro3D",
+      "src": "Foro3D",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN0ZYbXZLTzRienR6VkZwdU1hLWZud0J1VFBYaGRaYXVzT3hNY3czeUJvbXVDcWlXbW9rUUxKMWZVVWRfem9HWjhYa0VXdEpuTW5PVGNveVhEYzVvLVNQbDc4VXhwaURCT1R1VUJMX2FQZ2FhcDEzRTNiVXhYR2ZIdDRpNHhHWnpTbWEtWnBNaVhyX2pSTFNIanVfR3g?oc=5",
+      "timestamp": "2026-12-11T08:21:42+00:00",
+      "isoDate": "2026-12-11",
+      "date": "11 Dez",
+      "d": "Joia releases Les hores mortes, their first full-length album Foro3D",
+      "category": "core",
+      "sources": [
+        {
+          "name": "Foro3D",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN0ZYbXZLTzRienR6VkZwdU1hLWZud0J1VFBYaGRaYXVzT3hNY3czeUJvbXVDcWlXbW9rUUxKMWZVVWRfem9HWjhYa0VXdEpuTW5PVGNveVhEYzVvLVNQbDc4VXhwaURCT1R1VUJMX2FQZ2FhcDEzRTNiVXhYR2ZIdDRpNHhHWnpTbWEtWnBNaVhyX2pSTFNIanVfR3g?oc=5"
         }
       ],
       "status": "official",
@@ -12516,6 +12598,29 @@
         {
           "name": "Far Out Magazine",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLS1rY2ZzQi1Idlh6dFN0bEJkX0hmYzZaaG1rZDQ3ekY3S3ZET1M0TjlIcmRVV2hlOTBReFAzNDNNTE9LZ0kyMTBza3JZTEMxSUJ3eVE2blpJMFUyN08zVThBeWUxbmxIWU95NzlNZ3VvYU9ZeWMxS2pRMGNJZmxfMEdRbmo?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": false,
+      "isCore": true,
+      "star": false
+    },
+    {
+      "title": "War, damaged relationships and growing up in the DFW underground with emo metalcore of timewellspent and For Ivadell - IDIOTEQ.com",
+      "src": "IDIOTEQ.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HMDZWeW9LSjlUa1Z3cFB0T3ZnLW5Mdl9kVm9oT3RjajhiWkkyZmsxVExKeHdNVnp0MHBScDB2OXBoWkUtOFdYLXd2MFRYVGRieGQ2a3p0MHJEQXl3ZWJ0VzNIc3ZkQjZNaGU5YnNXVmlpSm1nVkE?oc=5",
+      "timestamp": "2026-12-09T22:35:51+00:00",
+      "isoDate": "2026-12-09",
+      "date": "9 Dez",
+      "d": "War, damaged relationships and growing up in the DFW underground with emo metalcore of timewellspent and For Ivadell IDIOTEQ.com",
+      "category": "core",
+      "sources": [
+        {
+          "name": "IDIOTEQ.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HMDZWeW9LSjlUa1Z3cFB0T3ZnLW5Mdl9kVm9oT3RjajhiWkkyZmsxVExKeHdNVnp0MHBScDB2OXBoWkUtOFdYLXd2MFRYVGRieGQ2a3p0MHJEQXl3ZWJ0VzNIc3ZkQjZNaGU5YnNXVmlpSm1nVkE?oc=5"
         }
       ],
       "status": "official",
@@ -12780,29 +12885,6 @@
       "star": false
     },
     {
-      "title": "Camorra: Costa Rican Hardcore Veterans Keep It Fast and Pissed Off in New Band - No Echo",
-      "src": "No Echo",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbmxZeTNwTDhLaUFHZnU0MFJyODNQUjhSSGZsSzJ2YklwZGJqS2M0LU9RRnNBQWl3bmx4ZHpvdGx0aVcwTEhZUVpwSy01V19EZ0ZpeDVYTHBVMzNVRU1hM3B2Q0Rvd0V2OGlpdjJldFVSU3hJWFh6a1YtSWlwZm5sYQ?oc=5",
-      "timestamp": "2026-12-08T08:00:00+00:00",
-      "isoDate": "2026-12-08",
-      "date": "8 Dez",
-      "d": "Camorra: Costa Rican Hardcore Veterans Keep It Fast and Pissed Off in New Band No Echo",
-      "category": "core",
-      "sources": [
-        {
-          "name": "No Echo",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbmxZeTNwTDhLaUFHZnU0MFJyODNQUjhSSGZsSzJ2YklwZGJqS2M0LU9RRnNBQWl3bmx4ZHpvdGx0aVcwTEhZUVpwSy01V19EZ0ZpeDVYTHBVMzNVRU1hM3B2Q0Rvd0V2OGlpdjJldFVSU3hJWFh6a1YtSWlwZm5sYQ?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": true,
-      "star": false
-    },
-    {
       "title": "STAGE-DIVING WOMAN DRAGGED ON FLOOR BY FIVE COPS AT MONTEREY PUNK SHOW - Left Coast Right Watch",
       "src": "Left Coast Right Watch",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORC1CZGUyOUhuS1htUngzdVR1YnBjS1NhS3k5SnVmS1FpMDNvNTFtdUJrN3paaTl5QmFFdXRSRTZKbkxtdFIxR1Q0TEZJamxEbXBZanBnTDBpbjVCNmx4YXhmOHdPUGV3R3FvY1JYWS1hN056NTBoLXA4U3VhbVJ6ME81M2c1dWlCNU5PdjF1WHdYcUNMaW4tOG9jLURES1UxR2YtUVdrUzJwdzY0MDNyd01B?oc=5",
@@ -12984,10 +13066,6 @@
         {
           "name": "Times Union",
           "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPT2QzTWRFTzNONG1PWUFSSDFxelk1VEJUTnBWNmFuRzdyTTNTeEMwVWJLZEV0aWd5b0xMQlptS1ZwNnBqRGtSd1RNdFB3N3gxODVUQ3lQNnZtN3ZmU2Y2d3dYUmJEY0hLa3k5WVJBNnBJSG1iMXNhSVVWZVZLRnh3ejBMNk5FOUExbUZFT1pTSlRKbXJOMEZmMXMtT1NfNENIdmlpR0gwT3k4aXAwUGVwbnR3VW9GOFNmbnhOQmtKTWZmZmZNekpWMHRvNVNGLW5zSXYyTTQ4U0NHX1NkTDduWVF6cEdMeDdLbndpb29rZEUzMU1WLUllWUtxcC16RG8xNXRB?oc=5"
-        },
-        {
-          "name": "Times Union",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZl8yTGRCOW9lRlFvRDZRdGJ1a0p6ZHVLM1BKMzkxSTYzZktzN3JMaXZoQjFobjdnd0xKa3NXWHlkRDNheDJZbHVEQzJCX1pXc3MtOFhYR2RSZklLbUg5YjdyRDJiVnNMR3lBeTkzMWd0QU84VEFvM2R3X1JLUm1ONGF0amtPRnBRd3puS3RkNjd6WVRnTkFIZEVDQTVwQnYydm9URlVB?oc=5"
         }
       ],
       "status": "official",
@@ -13218,29 +13296,6 @@
         {
           "name": "awayfromlife.com",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EOGlqMlRjNkIyQnFXTThlMzdmNVllX1p1eFcySmJQYlVXY2ZsRU1iZjVRc1NqNjZsenV0UTlKWVpXRnMtQnV2TGdSSG5Mb2VRcDhhc2g4M2VXanVEdVRaSVFrQ05MZEYx?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": true,
-      "star": false
-    },
-    {
-      "title": "Good Things Festival 2026: Melbourne. Through the Lens (Photographs and Review) - Blunt Magazine",
-      "src": "Blunt Magazine",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb0VsdHZEZFZVUV9WLS1mYm51OHkzelo4bE5GVjRSa3BaZGQwS1p1ZnRrY0VWV0g5NjBSdzdaY1E0UDFxV2Z6ZW9hZUJkLUtIeFAwZHF0STNkNlJUNFhTbEJFekd6OE9QQkJYUHRwZ1lvN05DcHRKZ2FkMWw4SkFrU0lLcEJtMFE?oc=5",
-      "timestamp": "2026-12-05T02:55:29+00:00",
-      "isoDate": "2026-12-05",
-      "date": "5 Dez",
-      "d": "Good Things Festival 2026: Melbourne. Through the Lens (Photographs and Review) Blunt Magazine",
-      "category": "core",
-      "sources": [
-        {
-          "name": "Blunt Magazine",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb0VsdHZEZFZVUV9WLS1mYm51OHkzelo4bE5GVjRSa3BaZGQwS1p1ZnRrY0VWV0g5NjBSdzdaY1E0UDFxV2Z6ZW9hZUJkLUtIeFAwZHF0STNkNlJUNFhTbEJFekd6OE9QQkJYUHRwZ1lvN05DcHRKZ2FkMWw4SkFrU0lLcEJtMFE?oc=5"
         }
       ],
       "status": "official",
@@ -13776,6 +13831,29 @@
   ],
   "dt": [
     {
+      "title": "Hometown Radio Interview: The Holidivas Holiday Cabaret Returns to Zeiders American Dream Theater Dec. 18-20 [AUDIO] - Williamsburg Yorktown Daily",
+      "src": "Williamsburg Yorktown Daily",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNV3d2RHVQNldxbVU5NW5lVkVYWDhESVNhSzdVV2tRakE3ZzlndlZFbkFub1VWVm85QnEtM2EzWUNzbTNUV0pHSjI0cHBuMGhwSFBzbmwwLTdHXzlpUzgzN0stNGt6NkJfREI1Z0RicDNBNzZIdHZGWTVSRTloNDhibkhDUFd5eHRPTVpaNWZlYW9wZHpiSEVEWE1CTFZmMUd1NTRQbU1kWjlhY29Vbzg1MlBpLXkxamRPVm5iZ2I0Y3BJSUlCclkyMjYzNjk2MXF6cnk4QkR4OVFPd0tfbWxxOUxqUWhJWVNvbHg5Z011WQ?oc=5",
+      "timestamp": "2026-12-11T21:00:00+00:00",
+      "isoDate": "2026-12-11",
+      "date": "11 Dez",
+      "d": "Hometown Radio Interview: The Holidivas Holiday Cabaret Returns to Zeiders American Dream Theater Dec. 18-20 [AUDIO] Williamsburg Yorktown Daily",
+      "category": "band",
+      "sources": [
+        {
+          "name": "Williamsburg Yorktown Daily",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNV3d2RHVQNldxbVU5NW5lVkVYWDhESVNhSzdVV2tRakE3ZzlndlZFbkFub1VWVm85QnEtM2EzWUNzbTNUV0pHSjI0cHBuMGhwSFBzbmwwLTdHXzlpUzgzN0stNGt6NkJfREI1Z0RicDNBNzZIdHZGWTVSRTloNDhibkhDUFd5eHRPTVpaNWZlYW9wZHpiSEVEWE1CTFZmMUd1NTRQbU1kWjlhY29Vbzg1MlBpLXkxamRPVm5iZ2I0Y3BJSUlCclkyMjYzNjk2MXF6cnk4QkR4OVFPd0tfbWxxOUxqUWhJWVNvbHg5Z011WQ?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": false,
+      "isCore": false,
+      "star": false
+    },
+    {
       "title": "Dream Theater announce new live album ‘Living The Dream: Live In Santiago’ - Distorted Sound Magazine -",
       "src": "Distorted Sound Magazine -",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPenR3d2RPUncwcWdHSnJORExSV1podk83T2dpWDh0ZUJSTnJ0YzdjYlI1TDYyRzJUc3l0M2RjbGNDcWZJUEtFVlNqOVIwZ2JKb01RV0puaGJJclpxN2pSVHBsczRtTnVVTExlOHE5TmVnUVI1OUQzc202clhqTnJuRjdfRzU1QUxjNFJDeFRFVWxYLVowdENGNkZhRGRGeUEwYzhfcQ?oc=5",
@@ -13925,7 +14003,7 @@
       "title": "Here's Every Song on the Soundtrack of 'Guitar Hero' Successor 'Stage Tour' - Metal Injection",
       "src": "Metal Injection",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdkxOUVVhUS00ZUNsSjVsangtRGxhUTdPcnROTjNDV0x5YUNNWktUci1VeGNpNm1tejZ2dFNwRUxfXzFJZGNRSm9HM3FuMmNTdUdmYWhnS1dDOVB3YzRzdzFpVktKNW10akxBMktmc3JDZ2VfdGJHbm0td1VDUXpZVVVUbTQ1WjQ?oc=5",
-      "timestamp": "2026-12-10T22:13:14+00:00",
+      "timestamp": "2026-12-10T19:52:43+00:00",
       "isoDate": "2026-12-10",
       "date": "10 Dez",
       "d": "Here's Every Song on the Soundtrack of 'Guitar Hero' Successor 'Stage Tour' Metal Injection",
@@ -14340,10 +14418,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": false,
-      "star": true
+      "star": false
     },
     {
       "title": "The 15 Wildest Things We Can’t Believe Happened in Rock + Metal in 2026 - Z94",
@@ -14639,6 +14717,29 @@
   "schemaVersion": 3,
   "core": [
     {
+      "title": "18 of the Biggest Emo Hits Ever from When We Were Young Festival Artists - SiriusXM",
+      "src": "SiriusXM",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90YWtIaFBoSlg5RmdrSkVNTEdyU3JxTWcxR21jRkZ4U09uUjhSdGtweWE0WklHdEV1Z1BYTnpTcUp0UmxWdzFGMDJMUXJWSmNPREdBOA?oc=5",
+      "timestamp": "2026-12-12T00:30:22+00:00",
+      "isoDate": "2026-12-12",
+      "date": "12 Dez",
+      "d": "18 of the Biggest Emo Hits Ever from When We Were Young Festival Artists SiriusXM",
+      "category": "core",
+      "sources": [
+        {
+          "name": "SiriusXM",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90YWtIaFBoSlg5RmdrSkVNTEdyU3JxTWcxR21jRkZ4U09uUjhSdGtweWE0WklHdEV1Z1BYTnpTcUp0UmxWdzFGMDJMUXJWSmNPREdBOA?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": true,
+      "isPT": false,
+      "isCore": true,
+      "star": true
+    },
+    {
       "title": "Band Spotlight: L.A. Punk Trio Crisis Actor Talks Limited Hangout - Disarray Magazine",
       "src": "Disarray Magazine",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNmNSUldTWWl0ZWhQeE9KS2xCOTZPRmhPLTdpV1ByZE1Cd0dVQ25ldEpjZ2NVSHNjbnJkSUY0dmdFWjRwT3V4eU1ObTUyVVZaY3hSZmQzdDB4ZGF2V2VTeTZacEJUYV82N29XclUtd3AxZ25zYWt0dEJUTjFZOHNkdnJrck1iZlRCOEhqMHpNX3FMWmFsRkoyZFFHM0VnZw?oc=5",
@@ -14656,10 +14757,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": true,
-      "star": true
+      "star": false
     },
     {
       "title": "Friendship Hall Brings Live Entertainment to Waterbury With Saturday December 12 Grand Opening - The Columbus Dispatch",
@@ -14679,10 +14780,10 @@
       "status": "official",
       "confidence": "confirmed",
       "sourceCount": 1,
-      "isBreaking": true,
+      "isBreaking": false,
       "isPT": false,
       "isCore": true,
-      "star": true
+      "star": false
     },
     {
       "title": "RVA Live Music! Good Guys, Punks For Presents, Molt - RVA Mag",
@@ -14697,29 +14798,6 @@
         {
           "name": "RVA Mag",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcm5VcmY4SnF3UWhXMFR1R2duY2hNSzFWM3ZObG1qekViMHZ6S3BJUlR6cEV3Qkt2N2tPVjdRWUtkUTFEWXRQdXJaS1pwVXJyVFdsQ0VWV0NwNnlPdFVuSi01cVNqNEJSSEFPWm13X3VxazdHNUFyQWJFOFBTU0gwaHRFcS1uTHdWeEVRNFdmMzVlOThqUmtEcFY4VUZ6TFE?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": true,
-      "star": false
-    },
-    {
-      "title": "18 of the Biggest Emo Hits Ever from When We Were Young Festival Artists - SiriusXM",
-      "src": "SiriusXM",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90YWtIaFBoSlg5RmdrSkVNTEdyU3JxTWcxR21jRkZ4U09uUjhSdGtweWE0WklHdEV1Z1BYTnpTcUp0UmxWdzFGMDJMUXJWSmNPREdBOA?oc=5",
-      "timestamp": "2026-12-11T16:20:42+00:00",
-      "isoDate": "2026-12-11",
-      "date": "11 Dez",
-      "d": "18 of the Biggest Emo Hits Ever from When We Were Young Festival Artists SiriusXM",
-      "category": "core",
-      "sources": [
-        {
-          "name": "SiriusXM",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90YWtIaFBoSlg5RmdrSkVNTEdyU3JxTWcxR21jRkZ4U09uUjhSdGtweWE0WklHdEV1Z1BYTnpTcUp0UmxWdzFGMDJMUXJWSmNPREdBOA?oc=5"
         }
       ],
       "status": "official",
@@ -14881,6 +14959,29 @@
         {
           "name": "Already Heard",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtYTJVdzRLSXFLN0RMVVcteGt5WmI3bDBTX3JZWWltX3FNVG9NemQwaXBxd2VIU2RoanJlUG85emp0YjRDSWhrUlJ6QjJkcTF5V2hwUUVVWVdWT1pWLTMwY3laQTI5ZVJkdS1B?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": false,
+      "isCore": true,
+      "star": false
+    },
+    {
+      "title": "Joia releases Les hores mortes, their first full-length album - Foro3D",
+      "src": "Foro3D",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN0ZYbXZLTzRienR6VkZwdU1hLWZud0J1VFBYaGRaYXVzT3hNY3czeUJvbXVDcWlXbW9rUUxKMWZVVWRfem9HWjhYa0VXdEpuTW5PVGNveVhEYzVvLVNQbDc4VXhwaURCT1R1VUJMX2FQZ2FhcDEzRTNiVXhYR2ZIdDRpNHhHWnpTbWEtWnBNaVhyX2pSTFNIanVfR3g?oc=5",
+      "timestamp": "2026-12-11T08:21:42+00:00",
+      "isoDate": "2026-12-11",
+      "date": "11 Dez",
+      "d": "Joia releases Les hores mortes, their first full-length album Foro3D",
+      "category": "core",
+      "sources": [
+        {
+          "name": "Foro3D",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN0ZYbXZLTzRienR6VkZwdU1hLWZud0J1VFBYaGRaYXVzT3hNY3czeUJvbXVDcWlXbW9rUUxKMWZVVWRfem9HWjhYa0VXdEpuTW5PVGNveVhEYzVvLVNQbDc4VXhwaURCT1R1VUJMX2FQZ2FhcDEzRTNiVXhYR2ZIdDRpNHhHWnpTbWEtWnBNaVhyX2pSTFNIanVfR3g?oc=5"
         }
       ],
       "status": "official",
@@ -15065,6 +15166,29 @@
         {
           "name": "Far Out Magazine",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLS1rY2ZzQi1Idlh6dFN0bEJkX0hmYzZaaG1rZDQ3ekY3S3ZET1M0TjlIcmRVV2hlOTBReFAzNDNNTE9LZ0kyMTBza3JZTEMxSUJ3eVE2blpJMFUyN08zVThBeWUxbmxIWU95NzlNZ3VvYU9ZeWMxS2pRMGNJZmxfMEdRbmo?oc=5"
+        }
+      ],
+      "status": "official",
+      "confidence": "confirmed",
+      "sourceCount": 1,
+      "isBreaking": false,
+      "isPT": false,
+      "isCore": true,
+      "star": false
+    },
+    {
+      "title": "War, damaged relationships and growing up in the DFW underground with emo metalcore of timewellspent and For Ivadell - IDIOTEQ.com",
+      "src": "IDIOTEQ.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HMDZWeW9LSjlUa1Z3cFB0T3ZnLW5Mdl9kVm9oT3RjajhiWkkyZmsxVExKeHdNVnp0MHBScDB2OXBoWkUtOFdYLXd2MFRYVGRieGQ2a3p0MHJEQXl3ZWJ0VzNIc3ZkQjZNaGU5YnNXVmlpSm1nVkE?oc=5",
+      "timestamp": "2026-12-09T22:35:51+00:00",
+      "isoDate": "2026-12-09",
+      "date": "9 Dez",
+      "d": "War, damaged relationships and growing up in the DFW underground with emo metalcore of timewellspent and For Ivadell IDIOTEQ.com",
+      "category": "core",
+      "sources": [
+        {
+          "name": "IDIOTEQ.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HMDZWeW9LSjlUa1Z3cFB0T3ZnLW5Mdl9kVm9oT3RjajhiWkkyZmsxVExKeHdNVnp0MHBScDB2OXBoWkUtOFdYLXd2MFRYVGRieGQ2a3p0MHJEQXl3ZWJ0VzNIc3ZkQjZNaGU5YnNXVmlpSm1nVkE?oc=5"
         }
       ],
       "status": "official",
@@ -15329,29 +15453,6 @@
       "star": false
     },
     {
-      "title": "Camorra: Costa Rican Hardcore Veterans Keep It Fast and Pissed Off in New Band - No Echo",
-      "src": "No Echo",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbmxZeTNwTDhLaUFHZnU0MFJyODNQUjhSSGZsSzJ2YklwZGJqS2M0LU9RRnNBQWl3bmx4ZHpvdGx0aVcwTEhZUVpwSy01V19EZ0ZpeDVYTHBVMzNVRU1hM3B2Q0Rvd0V2OGlpdjJldFVSU3hJWFh6a1YtSWlwZm5sYQ?oc=5",
-      "timestamp": "2026-12-08T08:00:00+00:00",
-      "isoDate": "2026-12-08",
-      "date": "8 Dez",
-      "d": "Camorra: Costa Rican Hardcore Veterans Keep It Fast and Pissed Off in New Band No Echo",
-      "category": "core",
-      "sources": [
-        {
-          "name": "No Echo",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbmxZeTNwTDhLaUFHZnU0MFJyODNQUjhSSGZsSzJ2YklwZGJqS2M0LU9RRnNBQWl3bmx4ZHpvdGx0aVcwTEhZUVpwSy01V19EZ0ZpeDVYTHBVMzNVRU1hM3B2Q0Rvd0V2OGlpdjJldFVSU3hJWFh6a1YtSWlwZm5sYQ?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": true,
-      "star": false
-    },
-    {
       "title": "STAGE-DIVING WOMAN DRAGGED ON FLOOR BY FIVE COPS AT MONTEREY PUNK SHOW - Left Coast Right Watch",
       "src": "Left Coast Right Watch",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORC1CZGUyOUhuS1htUngzdVR1YnBjS1NhS3k5SnVmS1FpMDNvNTFtdUJrN3paaTl5QmFFdXRSRTZKbkxtdFIxR1Q0TEZJamxEbXBZanBnTDBpbjVCNmx4YXhmOHdPUGV3R3FvY1JYWS1hN056NTBoLXA4U3VhbVJ6ME81M2c1dWlCNU5PdjF1WHdYcUNMaW4tOG9jLURES1UxR2YtUVdrUzJwdzY0MDNyd01B?oc=5",
@@ -15533,10 +15634,6 @@
         {
           "name": "Times Union",
           "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPT2QzTWRFTzNONG1PWUFSSDFxelk1VEJUTnBWNmFuRzdyTTNTeEMwVWJLZEV0aWd5b0xMQlptS1ZwNnBqRGtSd1RNdFB3N3gxODVUQ3lQNnZtN3ZmU2Y2d3dYUmJEY0hLa3k5WVJBNnBJSG1iMXNhSVVWZVZLRnh3ejBMNk5FOUExbUZFT1pTSlRKbXJOMEZmMXMtT1NfNENIdmlpR0gwT3k4aXAwUGVwbnR3VW9GOFNmbnhOQmtKTWZmZmZNekpWMHRvNVNGLW5zSXYyTTQ4U0NHX1NkTDduWVF6cEdMeDdLbndpb29rZEUzMU1WLUllWUtxcC16RG8xNXRB?oc=5"
-        },
-        {
-          "name": "Times Union",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZl8yTGRCOW9lRlFvRDZRdGJ1a0p6ZHVLM1BKMzkxSTYzZktzN3JMaXZoQjFobjdnd0xKa3NXWHlkRDNheDJZbHVEQzJCX1pXc3MtOFhYR2RSZklLbUg5YjdyRDJiVnNMR3lBeTkzMWd0QU84VEFvM2R3X1JLUm1ONGF0amtPRnBRd3puS3RkNjd6WVRnTkFIZEVDQTVwQnYydm9URlVB?oc=5"
         }
       ],
       "status": "official",
@@ -15776,32 +15873,20 @@
       "isPT": false,
       "isCore": true,
       "star": false
-    },
-    {
-      "title": "Good Things Festival 2026: Melbourne. Through the Lens (Photographs and Review) - Blunt Magazine",
-      "src": "Blunt Magazine",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb0VsdHZEZFZVUV9WLS1mYm51OHkzelo4bE5GVjRSa3BaZGQwS1p1ZnRrY0VWV0g5NjBSdzdaY1E0UDFxV2Z6ZW9hZUJkLUtIeFAwZHF0STNkNlJUNFhTbEJFekd6OE9QQkJYUHRwZ1lvN05DcHRKZ2FkMWw4SkFrU0lLcEJtMFE?oc=5",
-      "timestamp": "2026-12-05T02:55:29+00:00",
-      "isoDate": "2026-12-05",
-      "date": "5 Dez",
-      "d": "Good Things Festival 2026: Melbourne. Through the Lens (Photographs and Review) Blunt Magazine",
-      "category": "core",
-      "sources": [
-        {
-          "name": "Blunt Magazine",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb0VsdHZEZFZVUV9WLS1mYm51OHkzelo4bE5GVjRSa3BaZGQwS1p1ZnRrY0VWV0g5NjBSdzdaY1E0UDFxV2Z6ZW9hZUJkLUtIeFAwZHF0STNkNlJUNFhTbEJFekd6OE9QQkJYUHRwZ1lvN05DcHRKZ2FkMWw4SkFrU0lLcEJtMFE?oc=5"
-        }
-      ],
-      "status": "official",
-      "confidence": "confirmed",
-      "sourceCount": 1,
-      "isBreaking": false,
-      "isPT": false,
-      "isCore": true,
-      "star": false
     }
   ],
   "watch": [
+    {
+      "b": "Alesti",
+      "g": "electro",
+      "reason": "Novo lançamento detetado numa fonte independente",
+      "release": "Scattered",
+      "url": "https://alterportal.net/2026_albums/191092-alesti-scattered-2026.html",
+      "sources": [
+        "Alterportal"
+      ],
+      "score": 65
+    },
     {
       "b": "Venues",
       "g": "core",
@@ -15967,30 +16052,19 @@
         "Alterportal"
       ],
       "score": 65
-    },
-    {
-      "b": "Harpyie",
-      "g": "folk",
-      "reason": "Novo lançamento detetado numa fonte independente",
-      "release": "Nach uns die Sintflut",
-      "url": "https://alterportal.net/2026_albums/191075-harpyie-nach-uns-die-sintflut-2026.html",
-      "sources": [
-        "Alterportal"
-      ],
-      "score": 65
     }
   ],
   "translations": {},
   "stats": {
     "genres": {
+      "electro": 9,
       "indie": 3,
       "death": 8,
-      "core": 37,
+      "core": 38,
       "rock": 15,
-      "heavy": 18,
+      "heavy": 16,
       "black": 2,
       "pop": 4,
-      "electro": 7,
       "folk": 2,
       "indus": 4,
       "hiphop": 1,
@@ -16002,6 +16076,7 @@
     },
     "sources": {
       "Louder": 3,
+      "SiriusXM": 1,
       "Blabbermouth": 30,
       "ThePRP": 10,
       "Revolver": 8,
@@ -16012,10 +16087,8 @@
       "Metal Injection": 26,
       "25YearsLaterSite.com": 2,
       "RVA Mag": 1,
-      "SiriusXM": 1,
       "PearlJamOnline.it": 1,
-      "Stereogum": 39,
-      "BraveWords": 2,
+      "Stereogum": 38,
       "No Echo": 1,
       "Brighton and Hove News": 1,
       "Daily News Hungary": 1,
@@ -16023,7 +16096,9 @@
       "Chaoszine": 4,
       "Ilosaarirock": 1,
       "HEAVY Magazine": 1,
+      "BraveWords": 1,
       "Already Heard": 1,
+      "Foro3D": 1,
       "Burlington Times-News": 1,
       "Noise11": 1,
       "Metalhead Zone": 1,
@@ -16035,6 +16110,7 @@
       "KarloBag.eu": 1,
       "Far Out Magazine": 3,
       "Tempo.co English": 1,
+      "IDIOTEQ.com": 2,
       "VICE": 2,
       "The Times of India": 1,
       "Exclaim!": 1,
@@ -16045,20 +16121,19 @@
       "POST-TRASH": 1,
       "Willamette Week": 1,
       "The Note": 1,
-      "IDIOTEQ.com": 1,
       "The Gateway Online": 1,
       "Wikimetal": 1,
       "Metal Wani": 1,
       "MetalSucks": 1,
       "NUVO.net": 1,
-      "Thoughts Words Action": 1,
-      "Billboard": 8,
+      "KOCO": 1,
       "NME": 10,
       "Consequence": 15,
       "Pitchfork": 12,
       "88.9 KETR": 1,
       "Hit Parader": 1,
       "Niagara Frontier Publications": 1,
+      "Billboard": 7,
       "KTVH": 1,
       "Rave Jungle": 1,
       "Minute Mirror": 1,
@@ -16069,9 +16144,12 @@
       "Contactmusic.com": 1,
       "Live For Live Music": 1,
       "Indiana Daily Student": 1,
+      "EARMILK": 1,
       "The Independent": 1,
+      "MELODIC Magazine": 1,
       "Big Country News |": 1,
       "Classic Rock History": 1,
+      "Los Angeles Times": 1,
       "Mc Gig Music": 1,
       "Fresh Fiction": 1,
       "Rolling Stone Australia": 1,
@@ -16084,7 +16162,6 @@
       "Deadline": 1,
       "WATE 6 On Your Side": 1,
       "Ratings Game Music": 1,
-      "TicketNews": 1,
       "TrackTollywood": 1,
       "Dallas Observer": 1,
       "The Mercury News": 1,
@@ -16094,12 +16171,12 @@
       "ComicBook.com": 1,
       "Denver Gazette": 1,
       "Hey Poor Player": 1,
+      "OtakuKart": 1,
       "Backstage Country": 1,
-      "Rolling Stone": 1,
-      "Wide Open Country": 1
+      "Rolling Stone": 1
     },
-    "official": 279,
-    "rumours": 7
+    "official": 281,
+    "rumours": 6
   },
   "sourceHealth": {
     "releaseSources": 2,
@@ -16107,5 +16184,5 @@
     "searchFeeds": 7,
     "reviewFeeds": 3
   },
-  "lastCheckedAt": "2026-12-12T02:16:26.742325+00:00"
+  "lastCheckedAt": "2026-12-12T05:04:30.990491+00:00"
 }
