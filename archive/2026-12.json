@@ -200,6 +200,21 @@
     "section": "buzz"
   },
   {
+    "b": "Pitchfork",
+    "t": "Ralf & Florian",
+    "src": "Pitchfork",
+    "date": "13 Dez",
+    "isoDate": "2026-12-13",
+    "timestamp": "2026-12-13T05:00:00+00:00",
+    "url": "https://pitchfork.com/reviews/albums/kraftwerk-ralf-and-florian/",
+    "d": "",
+    "score": "",
+    "cat": "general",
+    "releaseKey": "pitchfork|ralf florian",
+    "kind": "review",
+    "section": "rev"
+  },
+  {
     "title": "Cradle Of Filth’s Dani Filth hits out at black metal gatekeepers - Louder",
     "src": "Louder",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNmhVZjl0SlktQjZMTXY3cFJkaXZBR0UtaW9BWE05ZDRWamZhOWdmNWtrUmNMYWRKWlQyWWF6c0NHcjVKQlZ4TURFRUhzNmVLTWNubk5Na2o3c1FWby1XNllKNlJzQWY2WGliYzlUR3ZLZ2NIOElwVkt6eE9pSTV0b1oxS0dxazZvN190dU56RWRuMzR0eTBTbmxnblh6X2M3Vm5YdWpQVGY?oc=5",
@@ -607,10 +622,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -632,10 +647,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -657,10 +672,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -1257,10 +1272,10 @@
     "status": "rumor",
     "confidence": "low",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -1282,10 +1297,10 @@
     "status": "rumor",
     "confidence": "medium",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -1682,10 +1697,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -2181,10 +2196,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -2281,10 +2296,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -2356,10 +2371,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -2381,10 +2396,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -2437,6 +2452,31 @@
     "star": true,
     "kind": "news",
     "section": "pt"
+  },
+  {
+    "title": "Dave Mustaine Rules Out an EP but Plans to Finish Last MEGADETH Songs - Metal Wani",
+    "src": "Metal Wani",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ1daX3BNVENRVlRnVDQyN2lyajdGeHhyREZGb1hwSUxiM2hCTE9JaDZGeXBGeGlVZnlCNjZDQ1BselF2WVFhRGM0OG5BOGh6OXcyZVczcmw3UTFvYWQtaXd6TEEyUnR0Wkktbjh2ZlJZZWtPVXI5M0RpWEhobjd2Y3A0dW9RRWV3OFAxaUdoNA?oc=5",
+    "timestamp": "2026-12-12T12:05:25+00:00",
+    "isoDate": "2026-12-12",
+    "date": "12 Dez",
+    "d": "Dave Mustaine Rules Out an EP but Plans to Finish Last MEGADETH Songs Metal Wani",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Wani",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ1daX3BNVENRVlRnVDQyN2lyajdGeHhyREZGb1hwSUxiM2hCTE9JaDZGeXBGeGlVZnlCNjZDQ1BselF2WVFhRGM0OG5BOGh6OXcyZVczcmw3UTFvYWQtaXd6TEEyUnR0Wkktbjh2ZlJZZWtPVXI5M0RpWEhobjd2Y3A0dW9RRWV3OFAxaUdoNA?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
   },
   {
     "title": "Nicko McBrain, Queensryche, ACCEPT And Phil X Lead 2027 Metal Hall Of Fame Inductees - Noise11",
@@ -4921,10 +4961,6 @@
       {
         "name": "Stereogum",
         "url": "https://stereogum.com/2536518/stove-god-cooks-announces-new-album-release-date-shares-stained-ceilings-part-2-feat-pusha-t/music/"
-      },
-      {
-        "name": "Stereogum",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQX0RVNDFoQlUyOUdVaXdVYXlGNWFKMTQxbUtDNGJtYkhSdnJLMjNQNEpqV3JfYnl5Ym41WWpFVGQzd2NfVzFiMlZOWDcxRDNqdW9qU3pWc09TRXpsTFlhcEdPUExTcU4xWE9xZzhmdGZrbk1tTW9xS3RFUVlVQ1hiNXdkaTdNYlh0N2tvc2hpV0ctb3BnSE5MRkR2eExlOExsUDN1SUNUVGdfZTl2d1F2YTBEWXBPaXBqQkVROWZKLXpJWHRoWGtv?oc=5"
       }
     ],
     "status": "official",
@@ -8357,6 +8393,56 @@
     "star": false,
     "kind": "news",
     "section": "buzz"
+  },
+  {
+    "title": "10 Extremely Underrated Metal Albums From The 1970s - Metal Injection",
+    "src": "Metal Injection",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVWg5bDR5NUZWTlRzZ0ZKaDJfYVFIUnlmNlNhRm1CNm8zdUNuRkpHTW5WR1NnT0V5V0RDUFJqU25iNkctUkdsQW5mRUFkYko4eWc0bG0wQkpyNXpScHNEdGNnT240ZVlGM3N1QzdlT0I0N1FwdTFIWFhXdkE0YTBZcW9NZUZjME9pSzdITg?oc=5",
+    "timestamp": "2026-12-11T22:15:16+00:00",
+    "isoDate": "2026-12-11",
+    "date": "11 Dez",
+    "d": "10 Extremely Underrated Metal Albums From The 1970s Metal Injection",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVWg5bDR5NUZWTlRzZ0ZKaDJfYVFIUnlmNlNhRm1CNm8zdUNuRkpHTW5WR1NnT0V5V0RDUFJqU25iNkctUkdsQW5mRUFkYko4eWc0bG0wQkpyNXpScHNEdGNnT240ZVlGM3N1QzdlT0I0N1FwdTFIWFhXdkE0YTBZcW9NZUZjME9pSzdITg?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Rock music world rocked by 2 more deaths: List of stars lost in 2026 is up to 130 - MLive.com",
+    "src": "MLive.com",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOWxManBmRk02TkJpamFneUREZDJ2UkpKeFhrUWl6RDZkVTM0ZVh5aWhSaFlseURDa3lMSUF2QnRBX0tGWmxVMUZwMlhONkxBbmxVX0RvaG80NU15ejAyRU5LZU5lQ24wd3Nudk1WRjFqaENfbGVRVkhKcDdwaC0wc0ZCa2lRWWtkRUNOVUxNZVdGR0ZGNlB1ZFhGU1ZGWGp0bF9yMnNuaTl6V0J0RTdCa0ZEb1lQdlZDSG81Qw?oc=5",
+    "timestamp": "2026-12-11T12:00:00+00:00",
+    "isoDate": "2026-12-11",
+    "date": "11 Dez",
+    "d": "Rock music world rocked by 2 more deaths: List of stars lost in 2026 is up to 130 MLive.com",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "MLive.com",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOWxManBmRk02TkJpamFneUREZDJ2UkpKeFhrUWl6RDZkVTM0ZVh5aWhSaFlseURDa3lMSUF2QnRBX0tGWmxVMUZwMlhONkxBbmxVX0RvaG80NU15ejAyRU5LZU5lQ24wd3Nudk1WRjFqaENfbGVRVkhKcDdwaC0wc0ZCa2lRWWtkRUNOVUxNZVdGR0ZGNlB1ZFhGU1ZGWGp0bF9yMnNuaTl6V0J0RTdCa0ZEb1lQdlZDSG81Qw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
   },
   {
     "title": "From hardcore punk to jazz: Darryl Jenifer returns to his jazz musical roots - Far Out Magazine",
@@ -12926,7 +13012,7 @@
     "isoDate": "2026-12-10",
     "date": "10 Dez",
     "d": "95-Year-Old William Shatner’s Metal Band Just Added Even More Tour Dates Loudwire",
-    "category": "general",
+    "category": "metal",
     "sources": [
       {
         "name": "Loudwire",
@@ -12941,7 +13027,7 @@
     "isCore": false,
     "star": false,
     "kind": "news",
-    "section": "buzz"
+    "section": "news"
   },
   {
     "title": "What Happened to Quiet Riot? Kevin DuBrow, Frankie Banali and the Lineups - Metalhead Zone",
@@ -14067,6 +14153,31 @@
     "star": false,
     "kind": "news",
     "section": "pt"
+  },
+  {
+    "title": "Taylor Swift’s 2026 earnings revealed as fortune reaches estimated $2 billion - The Express Tribune",
+    "src": "The Express Tribune",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNREdQN3A2OENUNFdJR05tQm5fa3JnZzlaNFp6N21JODhoa2psajlNRUVoc0FKS3dqQWNqdFRaRmE3dFNoaWJ1R2tPbjFpTFJoMUxSczh4akhZYk9rRkd6eEY4V3ZFQmh6dF9IY3dxMDlwU3NLV2VDdzFrZkhJNzRLQldtVGFKQlpqUFNpMU42Y3llNFNJN21mSmJPSUpHTXpPTEpoYlV0REFwWHAwNThySzdB0gG6AUFVX3lxTE9kbDJ5NTZDVUxuajMtWVotemJsT3lsWVFEdmh4bldJRjZTZkREam56NjIzT1ZrVFpqZXdiZlVHUTVUVl9RbUVaa0JJd0YzXzRmc2ZjM1czMVJTdEFnMnNYbUxkX3U2aWVFcEZIVC1rWEd1THFZV2U2Yzc4NGoxenBUX084N1RzcmRzMEp0QXEwcENfMVotZDZPUnRNYmdQTW5teFF6Y0VXekVkLVVSTzNUQ05HRkVQNGp0Zw?oc=5",
+    "timestamp": "2026-12-10T13:33:40+00:00",
+    "isoDate": "2026-12-10",
+    "date": "10 Dez",
+    "d": "Taylor Swift’s 2026 earnings revealed as fortune reaches estimated $2 billion The Express Tribune",
+    "category": "general",
+    "sources": [
+      {
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNREdQN3A2OENUNFdJR05tQm5fa3JnZzlaNFp6N21JODhoa2psajlNRUVoc0FKS3dqQWNqdFRaRmE3dFNoaWJ1R2tPbjFpTFJoMUxSczh4akhZYk9rRkd6eEY4V3ZFQmh6dF9IY3dxMDlwU3NLV2VDdzFrZkhJNzRLQldtVGFKQlpqUFNpMU42Y3llNFNJN21mSmJPSUpHTXpPTEpoYlV0REFwWHAwNThySzdB0gG6AUFVX3lxTE9kbDJ5NTZDVUxuajMtWVotemJsT3lsWVFEdmh4bldJRjZTZkREam56NjIzT1ZrVFpqZXdiZlVHUTVUVl9RbUVaa0JJd0YzXzRmc2ZjM1czMVJTdEFnMnNYbUxkX3U2aWVFcEZIVC1rWEd1THFZV2U2Yzc4NGoxenBUX084N1RzcmRzMEp0QXEwcENfMVotZDZPUnRNYmdQTW5teFF6Y0VXekVkLVVSTzNUQ05HRkVQNGp0Zw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
   },
   {
     "title": "'Sonic Dissent: 27 Years of Punk and Hardcore at ABC No Rio' (Exclusive Book Excerpt) - No Echo",
@@ -19076,13 +19187,13 @@
     "section": "pt"
   },
   {
-    "title": "Hawaiʻi’s hardcore scene is fighting for sovereignty - Dazed",
+    "title": "How Hawaiʻi’s hardcore scene is turning rage into resistance - Dazed",
     "src": "Dazed",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPckEwdkhkYVpxTGh0ZlZFUjhWaFU4RWlwVFJkRlFxWkVXMXFpb0NCSHUyM0lfbEFpeWhEWlIxbUZtOHh6WEZ0SDRuMlR4UHdNYmpLbjNJMnVSX3UyZ1g0Zk02Sk91aHRSMVVDYXlWMjdfeFA5VnpCbE1RaldRQkJ0Tl9Xa1hRZm9KOUxicG5uVjZwX28yZVBzOWxJWEo3RUZIWmdlNXByRlF2RWh0Tm9ESUg4VE1fUExDUHlqVWI3WQ?oc=5",
     "timestamp": "2026-12-09T12:25:00+00:00",
     "isoDate": "2026-12-09",
     "date": "9 Dez",
-    "d": "Hawaiʻi’s hardcore scene is fighting for sovereignty Dazed",
+    "d": "How Hawaiʻi’s hardcore scene is turning rage into resistance Dazed",
     "category": "core",
     "sources": [
       {
