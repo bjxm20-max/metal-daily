@@ -17,10 +17,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -42,10 +42,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -67,10 +67,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -92,10 +92,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -153,7 +153,7 @@
     "title": "FLO – Leak It - TrendyHipHop",
     "src": "TrendyHipHop",
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jS2oxc1VfekhxWmNmWVIyb2QzVFdoMkpFbU5GQnlSRnZ6ZGhic3c0Ri1BZGFwanZIaEJhcTlNZTZiNlh5cEJTZGNBMG53b3ptUFpYOGtuVWlxa1pH?oc=5",
-    "timestamp": "2026-12-13T01:00:00+00:00",
+    "timestamp": "2026-12-13T07:00:00+00:00",
     "isoDate": "2026-12-13",
     "date": "13 Dez",
     "d": "FLO – Leak It TrendyHipHop",
@@ -213,6 +213,156 @@
     "releaseKey": "pitchfork|ralf florian",
     "kind": "review",
     "section": "rev"
+  },
+  {
+    "title": "18 of the Biggest Emo Hits Ever from When We Were Young Festival Artists - SiriusXM",
+    "src": "SiriusXM",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90YWtIaFBoSlg5RmdrSkVNTEdyU3JxTWcxR21jRkZ4U09uUjhSdGtweWE0WklHdEV1Z1BYTnpTcUp0UmxWdzFGMDJMUXJWSmNPREdBOA?oc=5",
+    "timestamp": "2026-12-13T06:59:17+00:00",
+    "isoDate": "2026-12-13",
+    "date": "13 Dez",
+    "d": "18 of the Biggest Emo Hits Ever from When We Were Young Festival Artists SiriusXM",
+    "category": "core",
+    "sources": [
+      {
+        "name": "SiriusXM",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90YWtIaFBoSlg5RmdrSkVNTEdyU3JxTWcxR21jRkZ4U09uUjhSdGtweWE0WklHdEV1Z1BYTnpTcUp0UmxWdzFGMDJMUXJWSmNPREdBOA?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "The Best Heavy Metal Bands of the 1990s - Ranker",
+    "src": "Ranker",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OcG5LQ2RCbVFDTm1tWVBGczd5RVUxWjI1QTBUUjBFQ0JTMnJqX3FHQnFuNThpaGZWelBsZzJqdEpIMjR1ZXNlTEQ2N2p6dk1BWXl5QzBJNTFyTUVSZ3lVZ3pjZzg?oc=5",
+    "timestamp": "2026-12-13T02:29:45+00:00",
+    "isoDate": "2026-12-13",
+    "date": "13 Dez",
+    "d": "The Best Heavy Metal Bands of the 1990s Ranker",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Ranker",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OcG5LQ2RCbVFDTm1tWVBGczd5RVUxWjI1QTBUUjBFQ0JTMnJqX3FHQnFuNThpaGZWelBsZzJqdEpIMjR1ZXNlTEQ2N2p6dk1BWXl5QzBJNTFyTUVSZ3lVZ3pjZzg?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Concert Review: Young Concert Artists on Tour, with Accordionist Radu Ratoi - Blogcritics",
+    "src": "Blogcritics",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRVQxX2lnZHU5RmJqQ3R0NmxlaDdpOHF5Y0FFZjVvZDFjWFlmS2VxdnRsWFhHb2dQRHBqNXA3YVkzSUlrWThKcG9wbVdmM1FYbHRzanI3M0stUmRaX1F5WmV0bXlKY3NKbFBJaHpaTGFkWlJibnVlUW90Z3VPN3pfa1JwYUZpZkdpQ1NISFcyQlZsejBRSmFOa0l4eC02YzA?oc=5",
+    "timestamp": "2026-12-13T02:09:00+00:00",
+    "isoDate": "2026-12-13",
+    "date": "13 Dez",
+    "d": "Concert Review: Young Concert Artists on Tour, with Accordionist Radu Ratoi Blogcritics",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Blogcritics",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRVQxX2lnZHU5RmJqQ3R0NmxlaDdpOHF5Y0FFZjVvZDFjWFlmS2VxdnRsWFhHb2dQRHBqNXA3YVkzSUlrWThKcG9wbVdmM1FYbHRzanI3M0stUmRaX1F5WmV0bXlKY3NKbFBJaHpaTGFkWlJibnVlUW90Z3VPN3pfa1JwYUZpZkdpQ1NISFcyQlZsejBRSmFOa0l4eC02YzA?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Z! Live Rock Fest 2027: Arch Enemy and 30 Bands - KarloBag.eu",
+    "src": "KarloBag.eu",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLVQzTDlNRXFoUGRORV80cWlkMzRuNDk3R3Fvb1NlbFQ3MFlyRlgyeWdZVU5FOGlqbVF3SFgxZzZ0ems5VU5PNlBtdTlkZTVPbkdZV1BpcXFnTjhpRGp2R3JmWVRuR3hpcmc0ZDJlWkZOcEh0dVZwVkpMX3gxMWJ0NnQ5Ul9LekpqNXd3R0RZQ2M2a0hJOExhSHRUV3p2WUVRVy16RTRFZ25iTERUcHBGM1lXTXFTQQ?oc=5",
+    "timestamp": "2026-12-13T06:13:15+00:00",
+    "isoDate": "2026-12-13",
+    "date": "13 Dez",
+    "d": "Z! Live Rock Fest 2027: Arch Enemy and 30 Bands KarloBag.eu",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "KarloBag.eu",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLVQzTDlNRXFoUGRORV80cWlkMzRuNDk3R3Fvb1NlbFQ3MFlyRlgyeWdZVU5FOGlqbVF3SFgxZzZ0ems5VU5PNlBtdTlkZTVPbkdZV1BpcXFnTjhpRGp2R3JmWVRuR3hpcmc0ZDJlWkZOcEh0dVZwVkpMX3gxMWJ0NnQ5Ul9LekpqNXd3R0RZQ2M2a0hJOExhSHRUV3p2WUVRVy16RTRFZ25iTERUcHBGM1lXTXFTQQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Music Legend, 92, Hospitalized Months After Canceling Tour - The Daily Beast",
+    "src": "The Daily Beast",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZFJiUkIzcjJodzlvQVZRN25HcmVZX3ZmUjF3MHg4cEItZ0lSYnpfVjIyaFVyTDBTT1JNcjM4dXpUZW41ZXVUZlVJRmR3amtsaGl4VVB4TkVFRS04Qi1rMGRtTS1CZzNxTTdvT0JFa1FRMFNWYmo2SFVsWGZ4eWdBUlRYMHZ6WEdSZnp0dWhJQ1FoaU1BeWdCLTMxTEdHQmZFTnc?oc=5",
+    "timestamp": "2026-12-13T06:59:12+00:00",
+    "isoDate": "2026-12-13",
+    "date": "13 Dez",
+    "d": "Music Legend, 92, Hospitalized Months After Canceling Tour The Daily Beast",
+    "category": "general",
+    "sources": [
+      {
+        "name": "The Daily Beast",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZFJiUkIzcjJodzlvQVZRN25HcmVZX3ZmUjF3MHg4cEItZ0lSYnpfVjIyaFVyTDBTT1JNcjM4dXpUZW41ZXVUZlVJRmR3amtsaGl4VVB4TkVFRS04Qi1rMGRtTS1CZzNxTTdvT0JFa1FRMFNWYmo2SFVsWGZ4eWdBUlRYMHZ6WEdSZnp0dWhJQ1FoaU1BeWdCLTMxTEdHQmZFTnc?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "December Hawaiian Music Series: Guided Tour of Waineʻe Graveyard and performance by Leimana Purdy - Maui Now",
+    "src": "Maui Now",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTGZnMEJIdkZDVGJnYUVoRHBHT1hzQVBVcWg4bjd4NnlBS2I5S1BvR3JBYXhRQTRCNHViWVR2TFVrcjFTVEp1SlRKbElBRVhSQ1pOQ2ZzejZIb1A4T2JSRXZncW50ZHg3RVNRWVpDZTdEWUZ6Xzg0MHkzaUREV2lTLVh6OU5qcjhydE5VdGxTZ0Z1WUJyUWxEVjJUUzJNNTlWY0FMMjQ1c2hWZ3I3eERVUy1TZjFSWmpvSWk4NktkRjZDVTY0My14S0tOQjA2UQ?oc=5",
+    "timestamp": "2026-12-13T04:00:00+00:00",
+    "isoDate": "2026-12-13",
+    "date": "13 Dez",
+    "d": "December Hawaiian Music Series: Guided Tour of Waineʻe Graveyard and performance by Leimana Purdy Maui Now",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Maui Now",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTGZnMEJIdkZDVGJnYUVoRHBHT1hzQVBVcWg4bjd4NnlBS2I5S1BvR3JBYXhRQTRCNHViWVR2TFVrcjFTVEp1SlRKbElBRVhSQ1pOQ2ZzejZIb1A4T2JSRXZncW50ZHg3RVNRWVpDZTdEWUZ6Xzg0MHkzaUREV2lTLVh6OU5qcjhydE5VdGxTZ0Z1WUJyUWxEVjJUUzJNNTlWY0FMMjQ1c2hWZ3I3eERVUy1TZjFSWmpvSWk4NktkRjZDVTY0My14S0tOQjA2UQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
   },
   {
     "title": "Cradle Of Filth’s Dani Filth hits out at black metal gatekeepers - Louder",
@@ -288,31 +438,6 @@
     "star": false,
     "kind": "news",
     "section": "pt"
-  },
-  {
-    "title": "18 of the Biggest Emo Hits Ever from When We Were Young Festival Artists - SiriusXM",
-    "src": "SiriusXM",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90YWtIaFBoSlg5RmdrSkVNTEdyU3JxTWcxR21jRkZ4U09uUjhSdGtweWE0WklHdEV1Z1BYTnpTcUp0UmxWdzFGMDJMUXJWSmNPREdBOA?oc=5",
-    "timestamp": "2026-12-12T22:20:50+00:00",
-    "isoDate": "2026-12-12",
-    "date": "12 Dez",
-    "d": "18 of the Biggest Emo Hits Ever from When We Were Young Festival Artists SiriusXM",
-    "category": "core",
-    "sources": [
-      {
-        "name": "SiriusXM",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90YWtIaFBoSlg5RmdrSkVNTEdyU3JxTWcxR21jRkZ4U09uUjhSdGtweWE0WklHdEV1Z1BYTnpTcUp0UmxWdzFGMDJMUXJWSmNPREdBOA?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": true,
-    "isPT": false,
-    "isCore": true,
-    "star": true,
-    "kind": "news",
-    "section": "core"
   },
   {
     "title": "Glasgow is a rock city. Now it's finally getting the festival it deserves - The Herald",
@@ -603,31 +728,6 @@
     "star": false,
     "kind": "news",
     "section": "buzz"
-  },
-  {
-    "title": "The Best Heavy Metal Bands of the 1990s - Ranker",
-    "src": "Ranker",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OcG5LQ2RCbVFDTm1tWVBGczd5RVUxWjI1QTBUUjBFQ0JTMnJqX3FHQnFuNThpaGZWelBsZzJqdEpIMjR1ZXNlTEQ2N2p6dk1BWXl5QzBJNTFyTUVSZ3lVZ3pjZzg?oc=5",
-    "timestamp": "2026-12-12T21:31:44+00:00",
-    "isoDate": "2026-12-12",
-    "date": "12 Dez",
-    "d": "The Best Heavy Metal Bands of the 1990s Ranker",
-    "category": "metal",
-    "sources": [
-      {
-        "name": "Ranker",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OcG5LQ2RCbVFDTm1tWVBGczd5RVUxWjI1QTBUUjBFQ0JTMnJqX3FHQnFuNThpaGZWelBsZzJqdEpIMjR1ZXNlTEQ2N2p6dk1BWXl5QzBJNTFyTUVSZ3lVZ3pjZzg?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": false,
-    "isPT": false,
-    "isCore": false,
-    "star": false,
-    "kind": "news",
-    "section": "news"
   },
   {
     "title": "Paradise Lost Bring Gothic Metal Darkness to Pol’and’Rock Festival 2025 With an Unexpected Bronski Beat Cover - That Eric Alper",
@@ -1301,31 +1401,6 @@
     "isPT": false,
     "isCore": false,
     "star": false,
-    "kind": "news",
-    "section": "buzz"
-  },
-  {
-    "title": "Concert Review: Young Concert Artists on Tour, with Accordionist Radu Ratoi - Blogcritics",
-    "src": "Blogcritics",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRVQxX2lnZHU5RmJqQ3R0NmxlaDdpOHF5Y0FFZjVvZDFjWFlmS2VxdnRsWFhHb2dQRHBqNXA3YVkzSUlrWThKcG9wbVdmM1FYbHRzanI3M0stUmRaX1F5WmV0bXlKY3NKbFBJaHpaTGFkWlJibnVlUW90Z3VPN3pfa1JwYUZpZkdpQ1NISFcyQlZsejBRSmFOa0l4eC02YzA?oc=5",
-    "timestamp": "2026-12-12T20:09:00+00:00",
-    "isoDate": "2026-12-12",
-    "date": "12 Dez",
-    "d": "Concert Review: Young Concert Artists on Tour, with Accordionist Radu Ratoi Blogcritics",
-    "category": "general",
-    "sources": [
-      {
-        "name": "Blogcritics",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRVQxX2lnZHU5RmJqQ3R0NmxlaDdpOHF5Y0FFZjVvZDFjWFlmS2VxdnRsWFhHb2dQRHBqNXA3YVkzSUlrWThKcG9wbVdmM1FYbHRzanI3M0stUmRaX1F5WmV0bXlKY3NKbFBJaHpaTGFkWlJibnVlUW90Z3VPN3pfa1JwYUZpZkdpQ1NISFcyQlZsejBRSmFOa0l4eC02YzA?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": true,
-    "isPT": false,
-    "isCore": false,
-    "star": true,
     "kind": "news",
     "section": "buzz"
   },
@@ -2271,10 +2346,10 @@
     "status": "rumor",
     "confidence": "low",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -2446,10 +2521,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -2477,6 +2552,31 @@
     "star": false,
     "kind": "news",
     "section": "news"
+  },
+  {
+    "title": "Jennifer Lopez atua em Portugal no próximo verão - Renascença",
+    "src": "Renascença",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaUxRcEVSOElCVmE5eEtoeW9YSTVrVlBFam1CRkNENjVBNjczZkh2RExobVZER3dBYU9hYTcycXMzZ21rYzhBSmtaeXp0cTRRTzB0YkMxT1B4azFtdmdEalBVeTQzUkJCdnktZXlYQUZJMkZKM001WXdXSllCWVViR25OQkdCdGFkNVY1Q2dESktjTEFBeDlZUkhZVUczQTlwQndXZi1UQV80YVM1UVHSAZ8BQVVfeXFMUE1fZTZxQ003T2h5aWpnbUhaX0FhelhzYmFIR2FuRGlOYTBocXhOd1FfNW9BYTJ1WkI2Zjlkd1gyeVFaT0xuR0VXazZJQ2UyRllmemJkdDAydjNFS0xySFRkUGJEbWVJRl9iS3pWaXkzb3daY0w1Uktidm1FNTZUX2c0bWJ3V3dNNTNTcDFQWVVKYlc2Q0c2SURxbG1fdDVN?oc=5",
+    "timestamp": "2026-12-12T10:27:00+00:00",
+    "isoDate": "2026-12-12",
+    "date": "12 Dez",
+    "d": "Jennifer Lopez atua em Portugal no próximo verão Renascença",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Renascença",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaUxRcEVSOElCVmE5eEtoeW9YSTVrVlBFam1CRkNENjVBNjczZkh2RExobVZER3dBYU9hYTcycXMzZ21rYzhBSmtaeXp0cTRRTzB0YkMxT1B4azFtdmdEalBVeTQzUkJCdnktZXlYQUZJMkZKM001WXdXSllCWVViR25OQkdCdGFkNVY1Q2dESktjTEFBeDlZUkhZVUczQTlwQndXZi1UQV80YVM1UVHSAZ8BQVVfeXFMUE1fZTZxQ003T2h5aWpnbUhaX0FhelhzYmFIR2FuRGlOYTBocXhOd1FfNW9BYTJ1WkI2Zjlkd1gyeVFaT0xuR0VXazZJQ2UyRllmemJkdDAydjNFS0xySFRkUGJEbWVJRl9iS3pWaXkzb3daY0w1Uktidm1FNTZUX2c0bWJ3V3dNNTNTcDFQWVVKYlc2Q0c2SURxbG1fdDVN?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
   },
   {
     "title": "Nicko McBrain, Queensryche, ACCEPT And Phil X Lead 2027 Metal Hall Of Fame Inductees - Noise11",
@@ -3727,7 +3827,7 @@
     "isoDate": "2026-12-11",
     "date": "11 Dez",
     "d": "Shatner’s Metal Band The \\*uckers Sets 2027 U.S. Tour Dates 25YearsLaterSite.com",
-    "category": "metal",
+    "category": "general",
     "sources": [
       {
         "name": "25YearsLaterSite.com",
@@ -3742,7 +3842,7 @@
     "isCore": false,
     "star": false,
     "kind": "news",
-    "section": "news"
+    "section": "buzz"
   },
   {
     "title": "Here's Every Song on the Soundtrack of 'Guitar Hero' Successor 'Stage Tour'",
@@ -4961,6 +5061,10 @@
       {
         "name": "Stereogum",
         "url": "https://stereogum.com/2536518/stove-god-cooks-announces-new-album-release-date-shares-stained-ceilings-part-2-feat-pusha-t/music/"
+      },
+      {
+        "name": "Stereogum",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQX0RVNDFoQlUyOUdVaXdVYXlGNWFKMTQxbUtDNGJtYkhSdnJLMjNQNEpqV3JfYnl5Ym41WWpFVGQzd2NfVzFiMlZOWDcxRDNqdW9qU3pWc09TRXpsTFlhcEdPUExTcU4xWE9xZzhmdGZrbk1tTW9xS3RFUVlVQ1hiNXdkaTdNYlh0N2tvc2hpV0ctb3BnSE5MRkR2eExlOExsUDN1SUNUVGdfZTl2d1F2YTBEWXBPaXBqQkVROWZKLXpJWHRoWGtv?oc=5"
       }
     ],
     "status": "official",
@@ -8443,6 +8547,156 @@
     "star": false,
     "kind": "news",
     "section": "news"
+  },
+  {
+    "title": "UK Ticket Resale Price Cap Reportedly Pushed Back as Debate Over Consumer Harm Intensifies - TicketNews",
+    "src": "TicketNews",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbXVvbXAwOHlnbGNJV3dEY24tSDNSQXJscmxsSFZpZkR5dzlwVF9mVGVvTEJfa1dMLWwtSnEtWmdrZGFuajVXZlhpT2ZlTUlRbzByT0NsRTk4MUl5eXJFeV9uM3RXNXktcTltRUt4S3dBUmFCSEdCcUhxRjlEOXNSTEhoYndpaHhiQmUtRVFpcHplb1g0WTZGSVQxTnpDY0I0NjRRVnF5cEhZQUZzN19NMzdHdTFBaEJPTkhOeS1pQ3F6VTBa?oc=5",
+    "timestamp": "2026-12-11T21:16:56+00:00",
+    "isoDate": "2026-12-11",
+    "date": "11 Dez",
+    "d": "UK Ticket Resale Price Cap Reportedly Pushed Back as Debate Over Consumer Harm Intensifies TicketNews",
+    "category": "general",
+    "sources": [
+      {
+        "name": "TicketNews",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbXVvbXAwOHlnbGNJV3dEY24tSDNSQXJscmxsSFZpZkR5dzlwVF9mVGVvTEJfa1dMLWwtSnEtWmdrZGFuajVXZlhpT2ZlTUlRbzByT0NsRTk4MUl5eXJFeV9uM3RXNXktcTltRUt4S3dBUmFCSEdCcUhxRjlEOXNSTEhoYndpaHhiQmUtRVFpcHplb1g0WTZGSVQxTnpDY0I0NjRRVnF5cEhZQUZzN19NMzdHdTFBaEJPTkhOeS1pQ3F6VTBa?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Sara release new music video for ‘Kolossit’ - Distorted Sound Magazine -",
+    "src": "Distorted Sound Magazine -",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jdmJQR1dZTDhKb3lVS2syU2FiYXF1X0tYSmNsb21aQ3A3N1ZNYzNKZVJiREtqaUJBS0FEN1preVB2bWZydXBJaTRFamFHOVFmUFk4Y2ZPZHNYd09qalFhTFZlXzFKTFVqUnpzb2ZrbnU4QURzVTRHMWJFS24?oc=5",
+    "timestamp": "2026-12-11T18:21:43+00:00",
+    "isoDate": "2026-12-11",
+    "date": "11 Dez",
+    "d": "Sara release new music video for ‘Kolossit’ Distorted Sound Magazine -",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Distorted Sound Magazine -",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jdmJQR1dZTDhKb3lVS2syU2FiYXF1X0tYSmNsb21aQ3A3N1ZNYzNKZVJiREtqaUJBS0FEN1preVB2bWZydXBJaTRFamFHOVFmUFk4Y2ZPZHNYd09qalFhTFZlXzFKTFVqUnpzb2ZrbnU4QURzVTRHMWJFS24?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Ticketek Parent TEG Reportedly Begins Business Restructure - TicketNews",
+    "src": "TicketNews",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZUpFX1ZfOERRVDd5MWVmMVpOLXVEMGh2RFZnWklFUzBuSFZQazFURHgwNU15Rkx0aGVxSTBSdGxGeU1lYzZCcWszM2ladm1NdmlkR2JqYU1ocFdJSmxXWUdybC1JVTh1azVJU1dqcENzbm1oVEFVcTF6TzBPZnIxYzVTamdwYVhGSGFPOEVhOWFGZkZlVk4yem1n?oc=5",
+    "timestamp": "2026-12-11T18:00:19+00:00",
+    "isoDate": "2026-12-11",
+    "date": "11 Dez",
+    "d": "Ticketek Parent TEG Reportedly Begins Business Restructure TicketNews",
+    "category": "general",
+    "sources": [
+      {
+        "name": "TicketNews",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZUpFX1ZfOERRVDd5MWVmMVpOLXVEMGh2RFZnWklFUzBuSFZQazFURHgwNU15Rkx0aGVxSTBSdGxGeU1lYzZCcWszM2ladm1NdmlkR2JqYU1ocFdJSmxXWUdybC1JVTh1azVJU1dqcENzbm1oVEFVcTF6TzBPZnIxYzVTamdwYVhGSGFPOEVhOWFGZkZlVk4yem1n?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "25-year-old Manganiyar singer Jasmat Khan shot dead after song request dispute in Jodhpur - India Forums",
+    "src": "India Forums",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON0c0Y2NmWV9NSnIzMXVpWW1FOGplUVJNaEhLN256eTBMYklxRVhXOGFSUlVKcEJWYTFkRVdKRHF1M2tEUlBkbnhBb0w4WGpKQnRleGxXa09rWm43OGZZWjQ2N0V2T0x2S21hT3UzTGNGZnZYbldTTnhlM0NYNENmc3QzMFZRV2pwRkpBWUU0UHVRSXdJTmw2MlFjaXlHUGtBYVl4UkdJRjZDSTJvZ0w4SjJ0Y0xUMXFjRGVFN3JDVF9iRlVsc3RadFNIMU4?oc=5",
+    "timestamp": "2026-12-11T17:06:00+00:00",
+    "isoDate": "2026-12-11",
+    "date": "11 Dez",
+    "d": "25-year-old Manganiyar singer Jasmat Khan shot dead after song request dispute in Jodhpur India Forums",
+    "category": "general",
+    "sources": [
+      {
+        "name": "India Forums",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON0c0Y2NmWV9NSnIzMXVpWW1FOGplUVJNaEhLN256eTBMYklxRVhXOGFSUlVKcEJWYTFkRVdKRHF1M2tEUlBkbnhBb0w4WGpKQnRleGxXa09rWm43OGZZWjQ2N0V2T0x2S21hT3UzTGNGZnZYbldTTnhlM0NYNENmc3QzMFZRV2pwRkpBWUU0UHVRSXdJTmw2MlFjaXlHUGtBYVl4UkdJRjZDSTJvZ0w4SjJ0Y0xUMXFjRGVFN3JDVF9iRlVsc3RadFNIMU4?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Country music star cancels tour after family emergency - Yahoo News Singapore",
+    "src": "Yahoo News Singapore",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tbnhKVFpDYkJNN2pvbnI1emtxbm5ZcDZpQ0F2bVNDQm50LVFTZDFzdHlVbGsyRUExSkNnU1YzeDFDMXJJQ1ZIUjFjbmwwY0h1Z1RBalY2QlhuaEJtMUNZVk0tVENsRkpJUWE5QXE1cW5LLS1GYXI1ZUVTeXM?oc=5",
+    "timestamp": "2026-12-11T14:29:05+00:00",
+    "isoDate": "2026-12-11",
+    "date": "11 Dez",
+    "d": "Country music star cancels tour after family emergency Yahoo News Singapore",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Yahoo News Singapore",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tbnhKVFpDYkJNN2pvbnI1emtxbm5ZcDZpQ0F2bVNDQm50LVFTZDFzdHlVbGsyRUExSkNnU1YzeDFDMXJJQ1ZIUjFjbmwwY0h1Z1RBalY2QlhuaEJtMUNZVk0tVENsRkpJUWE5QXE1cW5LLS1GYXI1ZUVTeXM?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Rock legend dies suddenly at 78, one day after announcing 2027 tour - PennLive.com",
+    "src": "PennLive.com",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYXY4SEdvOHdtZExuVThpZDdVNURWLVdNT3BqR3hKQlZseFczQmx1b0dSRlBMbHItTG9QdzBjLXM0YjNNa3lSYzF2dFBsbWZxQWNEUmEtbDZGcEk0SUswbGVYMFl0eFhvUWJDVHpZczEwSGNuQkRvV3hmOVZFTkFuMUxBc1V0UkdBSVFWX0VsdVh3eEtMNTdGay1BS1JfWUVVcGx2bnZESW9NVUg0OHJ0U3hOYXJoMlg1VHfSAc4BQVVfeXFMTU1lcmdsV0JrZk9LTnlEYXBpRm1HVHRONmJqYzBwbTcyVVU3dkRvRjFHdjBTN0VJaXR4ak44V1FMTFpzZEZiZmlaMWNVSkZiX3NoSHdqNUdSdVJFQnBXbzRnSHcxbzBuTEF5dzdGSE9pQ1NOY0M3TmRuSVJWeHZCbTZwZXNEcWcxaE9xRGlEUGtiUHdOeTlEMEtjaUwxVHRTMzYzTk5tYjYyQm1LMWdNWXlVSDFjQVdxcm1zSVlHc3F2c2w1bDBiR2Y3TzdzM3c?oc=5",
+    "timestamp": "2026-12-11T10:00:00+00:00",
+    "isoDate": "2026-12-11",
+    "date": "11 Dez",
+    "d": "Rock legend dies suddenly at 78, one day after announcing 2027 tour PennLive.com",
+    "category": "general",
+    "sources": [
+      {
+        "name": "PennLive.com",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYXY4SEdvOHdtZExuVThpZDdVNURWLVdNT3BqR3hKQlZseFczQmx1b0dSRlBMbHItTG9QdzBjLXM0YjNNa3lSYzF2dFBsbWZxQWNEUmEtbDZGcEk0SUswbGVYMFl0eFhvUWJDVHpZczEwSGNuQkRvV3hmOVZFTkFuMUxBc1V0UkdBSVFWX0VsdVh3eEtMNTdGay1BS1JfWUVVcGx2bnZESW9NVUg0OHJ0U3hOYXJoMlg1VHfSAc4BQVVfeXFMTU1lcmdsV0JrZk9LTnlEYXBpRm1HVHRONmJqYzBwbTcyVVU3dkRvRjFHdjBTN0VJaXR4ak44V1FMTFpzZEZiZmlaMWNVSkZiX3NoSHdqNUdSdVJFQnBXbzRnSHcxbzBuTEF5dzdGSE9pQ1NOY0M3TmRuSVJWeHZCbTZwZXNEcWcxaE9xRGlEUGtiUHdOeTlEMEtjaUwxVHRTMzYzTk5tYjYyQm1LMWdNWXlVSDFjQVdxcm1zSVlHc3F2c2w1bDBiR2Y3TzdzM3c?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
   },
   {
     "title": "From hardcore punk to jazz: Darryl Jenifer returns to his jazz musical roots - Far Out Magazine",
@@ -13012,7 +13266,7 @@
     "isoDate": "2026-12-10",
     "date": "10 Dez",
     "d": "95-Year-Old William Shatner’s Metal Band Just Added Even More Tour Dates Loudwire",
-    "category": "metal",
+    "category": "general",
     "sources": [
       {
         "name": "Loudwire",
@@ -13027,7 +13281,7 @@
     "isCore": false,
     "star": false,
     "kind": "news",
-    "section": "news"
+    "section": "buzz"
   },
   {
     "title": "What Happened to Quiet Riot? Kevin DuBrow, Frankie Banali and the Lineups - Metalhead Zone",
@@ -42742,6 +42996,48 @@
       }
     ],
     "mbid": "b3bc031a-3996-44d3-82aa-76ee661e4576",
+    "star": false,
+    "kind": "release",
+    "section": "recent"
+  },
+  {
+    "b": "Inga Rumpf",
+    "t": "Inga 80 (Live)",
+    "g": "rnb",
+    "fmt": "Live",
+    "lbl": "MusicBrainz",
+    "date": "4 Dez",
+    "isoDate": "2026-12-04",
+    "url": "https://musicbrainz.org/release-group/68cbf919-3799-4156-a2ce-7d83c62c9571",
+    "d": "rock, blues, soul, english, offizielle charts",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/68cbf919-3799-4156-a2ce-7d83c62c9571"
+      }
+    ],
+    "mbid": "68cbf919-3799-4156-a2ce-7d83c62c9571",
+    "star": false,
+    "kind": "release",
+    "section": "recent"
+  },
+  {
+    "b": "Ghost Funk Orchestra",
+    "t": "Yours in the Ranks of Death",
+    "g": "rnb",
+    "fmt": "Album",
+    "lbl": "MusicBrainz",
+    "date": "4 Dez",
+    "isoDate": "2026-12-04",
+    "url": "https://musicbrainz.org/release-group/319206e1-404e-4019-9c91-78763dc19fef",
+    "d": "instrumental, funk, lounge, psychedelic rock, deep funk",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/319206e1-404e-4019-9c91-78763dc19fef"
+      }
+    ],
+    "mbid": "319206e1-404e-4019-9c91-78763dc19fef",
     "star": false,
     "kind": "release",
     "section": "recent"
