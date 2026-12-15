@@ -17,10 +17,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -42,10 +42,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -67,10 +67,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -92,10 +92,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -357,10 +357,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -408,6 +408,102 @@
     "releaseKey": "pitchfork|win win",
     "kind": "review",
     "section": "rev"
+  },
+  {
+    "b": "Liberty & Justice",
+    "t": "Telephone",
+    "g": "core",
+    "fmt": "EP",
+    "lbl": "MusicBrainz",
+    "date": "15 Dez",
+    "isoDate": "2026-12-15",
+    "url": "https://musicbrainz.org/release-group/25f7e604-608b-464c-b500-6bd0976c28a5",
+    "d": "punk, hardcore punk, oi",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/25f7e604-608b-464c-b500-6bd0976c28a5"
+      }
+    ],
+    "mbid": "25f7e604-608b-464c-b500-6bd0976c28a5",
+    "star": false,
+    "kind": "release",
+    "section": "recent"
+  },
+  {
+    "title": "The 20 best games of 2026",
+    "src": "NME",
+    "url": "https://www.nme.com/lists/end-of-year/best-games-2026-3978747",
+    "timestamp": "2026-12-15T08:30:10+00:00",
+    "isoDate": "2026-12-15",
+    "date": "15 Dez",
+    "d": "Is it *that* one? Read on to find out The post The 20 best games of 2026 appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/lists/end-of-year/best-games-2026-3978747"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Giveaway de Natal – Earbuds OPPO Enco Air4 Pro - TechBit",
+    "src": "TechBit",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JR0xGY0VYdlAwYnhUa25nc1hBUDRUMGdtam9DMnBvWTZlWFBRRFozR014b2VPWG5KVV8zZGtSSXR2dzIwcGZHajEwWFJSQTBkY3hSLVkyQkM2dWpHX3RURWdabGgzZ3A2RC1wRi05VUZzdw?oc=5",
+    "timestamp": "2026-12-15T08:23:00+00:00",
+    "isoDate": "2026-12-15",
+    "date": "15 Dez",
+    "d": "Giveaway de Natal – Earbuds OPPO Enco Air4 Pro TechBit",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "TechBit",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JR0xGY0VYdlAwYnhUa25nc1hBUDRUMGdtam9DMnBvWTZlWFBRRFozR014b2VPWG5KVV8zZGtSSXR2dzIwcGZHajEwWFJSQTBkY3hSLVkyQkM2dWpHX3RURWdabGgzZ3A2RC1wRi05VUZzdw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "O Poder Local – 50 anos a democratizar a Cultura em Portugal - Expresso",
+    "src": "Expresso",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORFB0V0Y5SUdLMHdrajF2NVlCQzgtdTJJRmxMNV9xem0zV1gzM1VJalBqa2hkT3ZuS2tYRWJ4RWxqbFZXWGdPRnBtNnNCakVmYTRhM0dOcDNXNTVuM0tSSkpUUmhqRHRnaC1ldEljTjEyYXdKcWtEbDdpYXRUbGZteG9UczNFUngwME4xaWVIYlg4WDUtZXVROVlXMXVRRWRlNGtTOXBtU2RLbDQ?oc=5",
+    "timestamp": "2026-12-15T07:00:00+00:00",
+    "isoDate": "2026-12-15",
+    "date": "15 Dez",
+    "d": "O Poder Local – 50 anos a democratizar a Cultura em Portugal Expresso",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Expresso",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORFB0V0Y5SUdLMHdrajF2NVlCQzgtdTJJRmxMNV9xem0zV1gzM1VJalBqa2hkT3ZuS2tYRWJ4RWxqbFZXWGdPRnBtNnNCakVmYTRhM0dOcDNXNTVuM0tSSkpUUmhqRHRnaC1ldEljTjEyYXdKcWtEbDdpYXRUbGZteG9UczNFUngwME4xaWVIYlg4WDUtZXVROVlXMXVRRWRlNGtTOXBtU2RLbDQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
   },
   {
     "b": "DISPROOF",
@@ -909,10 +1005,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -934,10 +1030,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -1449,7 +1545,7 @@
     "isoDate": "2026-12-14",
     "date": "14 Dez",
     "d": "BLOOD RED THRONE Will Release Five Remastered Death Metal Classics Following Their Recent Signing With Distortion Music Group Sonic Perspectives",
-    "category": "general",
+    "category": "metal",
     "sources": [
       {
         "name": "Sonic Perspectives",
@@ -1464,7 +1560,7 @@
     "isCore": false,
     "star": false,
     "kind": "news",
-    "section": "buzz"
+    "section": "news"
   },
   {
     "title": "Kerry King’s Upcoming “Insurgent” Was Written In Response to U.S. ICE Raids",
@@ -2159,10 +2255,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -2184,10 +2280,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -4518,6 +4614,52 @@
     "star": false,
     "kind": "news",
     "section": "buzz"
+  },
+  {
+    "b": "Blue Simmons",
+    "t": "In the way (of view)",
+    "g": "indie",
+    "fmt": "Single",
+    "lbl": "MusicBrainz",
+    "date": "14 Dez",
+    "isoDate": "2026-12-14",
+    "url": "https://musicbrainz.org/release-group/a11b916e-f989-4c2e-852c-9196ddb7deca",
+    "d": "indie rock",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/a11b916e-f989-4c2e-852c-9196ddb7deca"
+      }
+    ],
+    "mbid": "a11b916e-f989-4c2e-852c-9196ddb7deca",
+    "star": false,
+    "kind": "release",
+    "section": "recent"
+  },
+  {
+    "title": "Avenged Sevenfold absent from GTA 6 soundtrack despite licensing payment and Kerry King's role in music selection - KarloBag.eu",
+    "src": "KarloBag.eu",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORWxINXRJN09oUlE1MEN2dVFpQkRvNktpSEtLNk9kclVpMkxMTkJ4QW1oSjFzMk1PVzVJM0NpT0N4eTFMVG45ckhGby1vSlEta2NFOUhZai16ZWo0SkJoZmN1MUdFR2syWDZDeWhNUU9xQkhXbHRjQVdVdHBVRV9jOFFGNG1GWEJ4TS1DUUUzXzVDVWg2UU92RG1lSUVZeXdiUlF2ZmM0UGd3TkloU3J0M3ZzOFFwUG8?oc=5",
+    "timestamp": "2026-12-14T22:05:52+00:00",
+    "isoDate": "2026-12-14",
+    "date": "14 Dez",
+    "d": "Avenged Sevenfold absent from GTA 6 soundtrack despite licensing payment and Kerry King's role in music selection KarloBag.eu",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "KarloBag.eu",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORWxINXRJN09oUlE1MEN2dVFpQkRvNktpSEtLNk9kclVpMkxMTkJ4QW1oSjFzMk1PVzVJM0NpT0N4eTFMVG45ckhGby1vSlEta2NFOUhZai16ZWo0SkJoZmN1MUdFR2syWDZDeWhNUU9xQkhXbHRjQVdVdHBVRV9jOFFGNG1GWEJ4TS1DUUUzXzVDVWg2UU92RG1lSUVZeXdiUlF2ZmM0UGd3TkloU3J0M3ZzOFFwUG8?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
   },
   {
     "title": "This ’90s Rock Band Blames ‘Beavis and Butt-Head’ for Ruining Its Career: 'It Was a Public Stoning to Death' - VICE",
@@ -11980,10 +12122,6 @@
       {
         "name": "Stereogum",
         "url": "https://stereogum.com/2536518/stove-god-cooks-announces-new-album-release-date-shares-stained-ceilings-part-2-feat-pusha-t/music/"
-      },
-      {
-        "name": "Stereogum",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQX0RVNDFoQlUyOUdVaXdVYXlGNWFKMTQxbUtDNGJtYkhSdnJLMjNQNEpqV3JfYnl5Ym41WWpFVGQzd2NfVzFiMlZOWDcxRDNqdW9qU3pWc09TRXpsTFlhcEdPUExTcU4xWE9xZzhmdGZrbk1tTW9xS3RFUVlVQ1hiNXdkaTdNYlh0N2tvc2hpV0ctb3BnSE5MRkR2eExlOExsUDN1SUNUVGdfZTl2d1F2YTBEWXBPaXBqQkVROWZKLXpJWHRoWGtv?oc=5"
       }
     ],
     "status": "official",
@@ -16327,6 +16465,56 @@
     "section": "core"
   },
   {
+    "title": "The Greatest Showman is reportedly getting a stage musical adaptation - Entertainment.ie",
+    "src": "Entertainment.ie",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY0szU0dCM21ILXNMM08zOXYzRDg5UjFnNmwxTVRZREIzVTl3eHprOTVHWFM4WE1OY2xOWTBTMGNpYzloa2pjUXdzc0xfeGhBbFpURDd6TkJqTGtBYUJoV0N0U2hKcmt5OVZXajEybjNKNk55WTM3dVpVWGt2c2gxTGNKaV9JNGtsVTVaQTZaY3FkRDFtd2dhNlVFYjkwdWpnOF9UVmR3bVllOGNHUlNJYVJIaE9HYzNHZ1pvaQ?oc=5",
+    "timestamp": "2026-12-11T09:17:33+00:00",
+    "isoDate": "2026-12-11",
+    "date": "11 Dez",
+    "d": "The Greatest Showman is reportedly getting a stage musical adaptation Entertainment.ie",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Entertainment.ie",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY0szU0dCM21ILXNMM08zOXYzRDg5UjFnNmwxTVRZREIzVTl3eHprOTVHWFM4WE1OY2xOWTBTMGNpYzloa2pjUXdzc0xfeGhBbFpURDd6TkJqTGtBYUJoV0N0U2hKcmt5OVZXajEybjNKNk55WTM3dVpVWGt2c2gxTGNKaV9JNGtsVTVaQTZaY3FkRDFtd2dhNlVFYjkwdWpnOF9UVmR3bVllOGNHUlNJYVJIaE9HYzNHZ1pvaQ?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Persona 6 Protagonist and Music Revealed By ATLUS - VICE",
+    "src": "VICE",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51MFUwREJyLWRlRnJSSUg2MVZlVGs2Z2V1YmFzUWxzb1NHbzU4RWR3cXhIUzRmNkRlQUluUF9QemZkVVVUNFpmdUNwRzBERDNFLTBqd1h0TlFCb0xzc1dVRkNab1lvM0F6THptZm92NjQ?oc=5",
+    "timestamp": "2026-12-11T03:52:31+00:00",
+    "isoDate": "2026-12-11",
+    "date": "11 Dez",
+    "d": "Persona 6 Protagonist and Music Revealed By ATLUS VICE",
+    "category": "general",
+    "sources": [
+      {
+        "name": "VICE",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51MFUwREJyLWRlRnJSSUg2MVZlVGs2Z2V1YmFzUWxzb1NHbzU4RWR3cXhIUzRmNkRlQUluUF9QemZkVVVUNFpmdUNwRzBERDNFLTBqd1h0TlFCb0xzc1dVRkNab1lvM0F6THptZm92NjQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
     "title": "From hardcore punk to jazz: Darryl Jenifer returns to his jazz musical roots - Far Out Magazine",
     "src": "Far Out Magazine",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLS1rY2ZzQi1Idlh6dFN0bEJkX0hmYzZaaG1rZDQ3ekY3S3ZET1M0TjlIcmRVV2hlOTBReFAzNDNNTE9LZ0kyMTBza3JZTEMxSUJ3eVE2blpJMFUyN08zVThBeWUxbmxIWU95NzlNZ3VvYU9ZeWMxS2pRMGNJZmxfMEdRbmo?oc=5",
@@ -16527,13 +16715,13 @@
     "section": "buzz"
   },
   {
-    "title": "Travis Scott’s GTA 6 Song “Burn This Sh*t Down” Reportedly Gets Music Video Starring Lucia Actor Manni L. Perez - Beebom",
+    "title": "Travis Scott’s GTA 6 Song Reportedly Getting Music Video Starring Lucia Actor Manni L. Perez - Beebom",
     "src": "Beebom",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pUkZ4SUY5T1g3TkRuNmlBeVZuZXN1MXliQkJIbTlER2dqSms5aHRJRnFtQS1sRUtKVVJiOWt6ejJBSjVaNHhEMVVnTHh3NDBGQi1wTGNuLW43VTVhdmNHRkVlT1BzdHg5T2JqTFpn0gFzQVVfeXFMTnRZZ3pSZTdYbWxZdkNsZlVzcm1GUUxKMmxSang4aURUWHZNZnBJbVFzVXBMeDhfeVhGYW5McjBoc25XNW9mRmlNUktJeXNFVno3TDFaQTQxWVVDT1lvdVZaWk5hcTdFRmY3VXR2TXpCY1VOVQ?oc=5",
     "timestamp": "2026-12-10T04:01:49+00:00",
     "isoDate": "2026-12-10",
     "date": "10 Dez",
-    "d": "Travis Scott’s GTA 6 Song “Burn This Sh*t Down” Reportedly Gets Music Video Starring Lucia Actor Manni L. Perez Beebom",
+    "d": "Travis Scott’s GTA 6 Song Reportedly Getting Music Video Starring Lucia Actor Manni L. Perez Beebom",
     "category": "general",
     "sources": [
       {
@@ -17768,7 +17956,7 @@
     "timestamp": "2026-12-10T15:17:40+00:00",
     "isoDate": "2026-12-10",
     "date": "10 Dez",
-    "d": "They’ve unveiled the “PROTOTYPE”",
+    "d": "They've unveiled the \"PROTOTYPE\"",
     "category": "metal",
     "sources": [
       {
@@ -22192,6 +22380,56 @@
     "section": "pt"
   },
   {
+    "title": "Guys, people think Justin Bieber named his son Jack Blues after Selena Gomez song lyrics - The Tab",
+    "src": "The Tab",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVno2T0lvQk1JRzhfV0RaaW1HVWpWZWozTmlfTDNIbkdMUlBqdDlFMlVUWU1oMGh2aWdJRllSZzlFcHl3S2dRNGpoYVdsT0k1UVkzYjBzMm5NOUFzck1TUnB0aWdBY0RZaDh1U0piZGQtRWU1alg0RW1zVGVabFdKa3VRSTZOZzliY2thVEsyOV8ySnRsdWpiZkdKZk04QjZIRzdzTUxXVHNfb3FwZnp2VHg3bmxLeUpVMDY1M0hfeldtM2Q5MjdLSw?oc=5",
+    "timestamp": "2026-12-10T12:01:53+00:00",
+    "isoDate": "2026-12-10",
+    "date": "10 Dez",
+    "d": "Guys, people think Justin Bieber named his son Jack Blues after Selena Gomez song lyrics The Tab",
+    "category": "general",
+    "sources": [
+      {
+        "name": "The Tab",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVno2T0lvQk1JRzhfV0RaaW1HVWpWZWozTmlfTDNIbkdMUlBqdDlFMlVUWU1oMGh2aWdJRllSZzlFcHl3S2dRNGpoYVdsT0k1UVkzYjBzMm5NOUFzck1TUnB0aWdBY0RZaDh1U0piZGQtRWU1alg0RW1zVGVabFdKa3VRSTZOZzliY2thVEsyOV8ySnRsdWpiZkdKZk04QjZIRzdzTUxXVHNfb3FwZnp2VHg3bmxLeUpVMDY1M0hfeldtM2Q5MjdLSw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Padre Guilherme na prisão. Benzeu uma capela e a seguir pôs música para os pecadores - NiT New in Town",
+    "src": "NiT New in Town",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb2RaTGZGbktPSDUyZUQ5TTE5dGNIdXVVQXlYTFZHa2tKNExqS1hRSXlISkJjUmZfYnVwaHo3cmN1eEtNcEU4ZjExQ3l1RVBudEMzeG1vSTF4V0dINldEaDF6NDNROUthSjlDYkZpazhpa2dyR0Z0amFDRFZFdi1sWVNraGlfblpaVF9PR0NGcFM1VGJBRmdMdHlGUDZjbHRCb2s1a3BucHo1U3hGWHg3Xzk5amlSZnpz?oc=5",
+    "timestamp": "2026-12-10T08:00:00+00:00",
+    "isoDate": "2026-12-10",
+    "date": "10 Dez",
+    "d": "Padre Guilherme na prisão. Benzeu uma capela e a seguir pôs música para os pecadores NiT New in Town",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "NiT New in Town",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb2RaTGZGbktPSDUyZUQ5TTE5dGNIdXVVQXlYTFZHa2tKNExqS1hRSXlISkJjUmZfYnVwaHo3cmN1eEtNcEU4ZjExQ3l1RVBudEMzeG1vSTF4V0dINldEaDF6NDNROUthSjlDYkZpazhpa2dyR0Z0amFDRFZFdi1sWVNraGlfblpaVF9PR0NGcFM1VGJBRmdMdHlGUDZjbHRCb2s1a3BucHo1U3hGWHg3Xzk5amlSZnpz?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
     "title": "'Sonic Dissent: 27 Years of Punk and Hardcore at ABC No Rio' (Exclusive Book Excerpt) - No Echo",
     "src": "No Echo",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVE5aUExpeWdYSmczbFVuemR2c0ZNb0hGWm5tQ2VDY2NZam1BbW1zYjdROFg1TVF5QTMxdHJTa1RYNVk1amxLdUZFV3hIcmV5Zkp6QzdJZUg3U0N2R2x6c3p1ZjBXNHRmd2ZqbmxxUTVMTjFUbGlBdWprM1JyMzFEdGpFcw?oc=5",
@@ -23041,7 +23279,7 @@
     "isoDate": "2026-12-09",
     "date": "9 Dez",
     "d": "The 30 Best Metal & Hard Rock Songs of 2026 Consequence of Sound",
-    "category": "core",
+    "category": "metal",
     "sources": [
       {
         "name": "Consequence of Sound",
@@ -23053,10 +23291,10 @@
     "sourceCount": 1,
     "isBreaking": false,
     "isPT": false,
-    "isCore": true,
+    "isCore": false,
     "star": false,
     "kind": "news",
-    "section": "core"
+    "section": "news"
   },
   {
     "title": "ENTER SHIKARI Announces 20th-Anniversary Deluxe Box Set Of 'Take To The Skies' And April 2027 North American Tour",
@@ -25246,19 +25484,15 @@
       {
         "name": "Diário de Notícias",
         "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeUl6MlB3bTI1clNhNVRRQTJTWk1Qd3F6LWZZYVVkb2tQUUhJdzZmYjZkenViYTQ0MEhBdGxpRVZzOEl6Y0dzTTBUVE5faEtwcGNWWUZmaWhfd0pPZkxMUm4xS2F5NUxxc2Z2aGRUbE9WclJTb2tRVzRYcGplNjlWN1g4VDJSM3BJTUtHejdCVl9FeFlwTl9ZYS1IUU1PZzNkRm9QSVVYX25JSTlLRmd3dGJBc2toaTg3NEQwa1dKVVNlUWo5WVZ1Sms4NklaVXZ3Nk9WSUQyc09WNHg4YWRZNjRRdU92NVRPR1ZJ?oc=5"
-      },
-      {
-        "name": "SAPO",
-        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRTlmdkZGa2czQl9YTFRjU3c1SDRUX2NULV9KVjUxY3FSYUhINVU1d3h1N3ZISk9zR0syVEVRdVJRdFdJRFpydGZwVF9ZSFNUa2RPV1B4MkQ2LU5TQUxSS1dqMGVqV1FYMENXdjd4ejl5ZVRJMDhkU3lQdFdsT3g2MUQ5bjE1dmg4NmFwT2RZdkFpdjhHSlBrMGhtV3NmXzRVdmRZdW1HemdXaEFobC1RRk9PMEI2VnVpZ3JUdFNxUVJRckdYVDJwMER0dUlJWFdndlR0OHRaRnhqVUZsTnplWVhmbnFiR0tFTTBxTE5wVlh3MHJQUHlJeEFleU5zZlZoS1E?oc=5"
       }
     ],
     "status": "official",
     "confidence": "confirmed",
-    "sourceCount": 2,
+    "sourceCount": 1,
     "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -26879,35 +27113,6 @@
     "section": "pt"
   },
   {
-    "title": "Grammy-Nominated Metal Band Wants to Take a Break and Play GTA 6 - VICE",
-    "src": "VICE",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeDlDckd3RTk5eEZaZkVXMzU2blZpRUxnQndwa2t6cTYwYTlISjVYRHctaGF0QUhVSjZXa2NOYnQzeWttWEdwSXJZaUZKbFNDOTBzRy1rS1UtWjk1RTg5SVRVSE14RHc3aW4tM2ZiSE1XSFBqbHFwbV9wQWRBVkJvcnpjbjhuSlVRNXZtUloyR3lQMV9CVWFLVVlLUnJ1dw?oc=5",
-    "timestamp": "2026-12-09T22:21:36+00:00",
-    "isoDate": "2026-12-09",
-    "date": "9 Dez",
-    "d": "Grammy-Nominated Metal Band Wants to Take a Break and Play GTA 6 VICE",
-    "category": "metal",
-    "sources": [
-      {
-        "name": "VICE",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeDlDckd3RTk5eEZaZkVXMzU2blZpRUxnQndwa2t6cTYwYTlISjVYRHctaGF0QUhVSjZXa2NOYnQzeWttWEdwSXJZaUZKbFNDOTBzRy1rS1UtWjk1RTg5SVRVSE14RHc3aW4tM2ZiSE1XSFBqbHFwbV9wQWRBVkJvcnpjbjhuSlVRNXZtUloyR3lQMV9CVWFLVVlLUnJ1dw?oc=5"
-      },
-      {
-        "name": "NewsBreak: Local News & Alerts",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObmRfMmNaWDhwMHl0Q1VUUElZSm96Z2RkRHM2bTdSOVc4X3lfYnFhdlVTbTRkc3hLYXJHT3BHQnMyR1NtRThpYlNJSjJCaGN0aXZ3YmU1QkRKRUtpai1OSmdVMXR0LWJ2ZnBTdzBKei11SDEzYmJKZ3hKM2lvUjBPeHo3OXl3VUdvM0ZKd2Q4VlFielNGQ2xfSEprWk5FVkdDdEZaejRCU1pjNy1TZU93OXN2Wl9oVjg?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 2,
-    "isBreaking": false,
-    "isPT": false,
-    "isCore": false,
-    "star": true,
-    "kind": "news",
-    "section": "news"
-  },
-  {
     "title": "Gulbenkian traz pintura de Vermeer para ser exposta pela primeira vez em Portugal - Expresso",
     "src": "Expresso",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY3hsai1lNjdrT3pyaThVckI2OHFsRkJYNV8xRzBGMi0tcXRPSzV5SzY0LXRKaVNLS3JxU0hqeFVadzBmUE0tX3RGblZqV0tOUGJXXzVaMTA1Qmg2Y0M0T2pGR3ZWTTA3NTJVT0F4cWszVmxZMjhQdkVleVNjQnlHSUx6MlBDcVRyWlpMMGJNNjdlRU8zQ2t0OGVlS01NSE1NRkVkTXo4ejUzTndlQ1lpV2lPYVFuVEpMQ0JTQmppR0R4dFA5eFEyYg?oc=5",
@@ -27277,6 +27482,31 @@
     "star": false,
     "kind": "news",
     "section": "pt"
+  },
+  {
+    "title": "Grammy-Nominated Metal Band Wants to Take a Break and Play GTA 6 - VICE",
+    "src": "VICE",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeDlDckd3RTk5eEZaZkVXMzU2blZpRUxnQndwa2t6cTYwYTlISjVYRHctaGF0QUhVSjZXa2NOYnQzeWttWEdwSXJZaUZKbFNDOTBzRy1rS1UtWjk1RTg5SVRVSE14RHc3aW4tM2ZiSE1XSFBqbHFwbV9wQWRBVkJvcnpjbjhuSlVRNXZtUloyR3lQMV9CVWFLVVlLUnJ1dw?oc=5",
+    "timestamp": "2026-12-08T15:51:17+00:00",
+    "isoDate": "2026-12-08",
+    "date": "8 Dez",
+    "d": "Grammy-Nominated Metal Band Wants to Take a Break and Play GTA 6 VICE",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "VICE",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeDlDckd3RTk5eEZaZkVXMzU2blZpRUxnQndwa2t6cTYwYTlISjVYRHctaGF0QUhVSjZXa2NOYnQzeWttWEdwSXJZaUZKbFNDOTBzRy1rS1UtWjk1RTg5SVRVSE14RHc3aW4tM2ZiSE1XSFBqbHFwbV9wQWRBVkJvcnpjbjhuSlVRNXZtUloyR3lQMV9CVWFLVVlLUnJ1dw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
   },
   {
     "title": "Nonpoint Respond To Album Cover & Admat AI Allegations With Receipts",
@@ -28095,7 +28325,7 @@
     "timestamp": "2026-12-08T16:02:17+00:00",
     "isoDate": "2026-12-08",
     "date": "8 Dez",
-    "d": "One more loop from the “Sick”-makers",
+    "d": "One more loop from the \"Sick\"-makers",
     "category": "metal",
     "sources": [
       {
@@ -32943,6 +33173,31 @@
     "star": false,
     "kind": "news",
     "section": "pt"
+  },
+  {
+    "title": "'He is now at peace': Christian metal guitarist and record producer David Zaffiro dies at 67 - KCRA",
+    "src": "KCRA",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLV9Ua240NVFJd1hXNjJYNmh6bTdsZ1pvMnhIdmllbVhCWmptZTNwRGhCWnMzT1VkWF8wRjdaZElGYzdYMHgtWk1UTG1RWnBCRldOWWtNMEFYRm02V29aNlFtcDFYTi0tbWk4NU4tWVZSQlU2ODdRNjZhSk1UUDVSd2VNR2YyeDZYRmMzTjlUM2NKQQ?oc=5",
+    "timestamp": "2026-12-08T13:39:00+00:00",
+    "isoDate": "2026-12-08",
+    "date": "8 Dez",
+    "d": "'He is now at peace': Christian metal guitarist and record producer David Zaffiro dies at 67 KCRA",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "KCRA",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLV9Ua240NVFJd1hXNjJYNmh6bTdsZ1pvMnhIdmllbVhCWmptZTNwRGhCWnMzT1VkWF8wRjdaZElGYzdYMHgtWk1UTG1RWnBCRldOWWtNMEFYRm02V29aNlFtcDFYTi0tbWk4NU4tWVZSQlU2ODdRNjZhSk1UUDVSd2VNR2YyeDZYRmMzTjlUM2NKQQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
   },
   {
     "title": "Portugal Compacto junta-se à celebração dos 30 anos da Compact Records na Póvoa Arena - Glam Magazine",
