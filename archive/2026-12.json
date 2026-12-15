@@ -232,10 +232,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -332,10 +332,10 @@
     "status": "rumor",
     "confidence": "low",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -809,7 +809,7 @@
     "title": "Google Is Preparing Lyria 4 AI Music Model, and Gemini Notebook Could Get a Major Audio Upgrade - Nokiapoweruser",
     "src": "Nokiapoweruser",
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4MDZYSS1JcTY1cWFqbTNwelVyLUkwSGxBQ1FobVBPRWEwTXNSZk5remMxYVNranQ5QkN5a3Fqa1J6TU5pQ1d2d1lQZzZBMG5fcUlzS2xKbDRGM0lBd2UtMUJEWDNrVTQtdllqeV90alZ4clk?oc=5",
-    "timestamp": "2026-12-15T09:50:36+00:00",
+    "timestamp": "2026-12-15T11:50:03+00:00",
     "isoDate": "2026-12-15",
     "date": "15 Dez",
     "d": "Google Is Preparing Lyria 4 AI Music Model, and Gemini Notebook Could Get a Major Audio Upgrade Nokiapoweruser",
@@ -898,10 +898,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -1118,6 +1118,601 @@
       {
         "name": "NiT New in Town",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM2ZXLUlRNk9KVEFhNDI2UW5RalJwbE5fTTVSX2h1MmtNVHQzMnFOYjhJdUgyNW94czhueGpEVFFyVDFpQW84N05IYk1pQ2hBUHVWY2xfSk5iMmJyY0VBdEMyYjNMUTF1WUVJR2I4TWZUUUx0VW8xdTZvVG9KdWltSENoUnlDRzZvOTl3OVRnQUpLTmotQ3JGY3RIRTFsRHoxQXRQQWt6N2RUMm85bnB3?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "b": "Kim Dracula",
+    "t": "They Only Like You (When You're Skinny)",
+    "g": "prog",
+    "fmt": "Single",
+    "lbl": "Alterportal",
+    "date": "15 Dez",
+    "isoDate": "2026-12-15",
+    "url": "https://alterportal.net/alternative/191113-kim-dracula-they-only-like-you-when-youre-skinny-single-2026.html",
+    "d": "Alternative Metal / Nu Metal / Progressive",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/alternative/191113-kim-dracula-they-only-like-you-when-youre-skinny-single-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "title": "The 25 Most Played Songs on Rock Radio in 2026",
+    "src": "Loudwire",
+    "url": "https://loudwire.com/most-played-songs-active-rock-radio-2026/",
+    "timestamp": "2026-12-15T14:42:11+00:00",
+    "isoDate": "2026-12-15",
+    "date": "15 Dez",
+    "d": "Who were the most frequently hitting of the hard hitting bands at active rock radio in 2026? Take a look at the 25 most played songs. Continue reading…",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://loudwire.com/most-played-songs-active-rock-radio-2026/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "MAN MOTELS Return With New Track ‘The Martyr’ - HEAVY Magazine",
+    "src": "HEAVY Magazine",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Na1FfejZfd3JLRktkSERHb3dUS3FEcWJZSUZMb0JBd2N5ODZvWDJDMkJ2OTROd0lNc1pramRLNll1WWVfUzd1RC1FdTN0WG1NQ1RqZGRyT3g3RVlkcF93dk8yZHpmMHZodG1TZU9SanRWOVpyd2RJ?oc=5",
+    "timestamp": "2026-12-15T14:11:25+00:00",
+    "isoDate": "2026-12-15",
+    "date": "15 Dez",
+    "d": "MAN MOTELS Return With New Track ‘The Martyr’ HEAVY Magazine",
+    "category": "core",
+    "sources": [
+      {
+        "name": "HEAVY Magazine",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Na1FfejZfd3JLRktkSERHb3dUS3FEcWJZSUZMb0JBd2N5ODZvWDJDMkJ2OTROd0lNc1pramRLNll1WWVfUzd1RC1FdTN0WG1NQ1RqZGRyT3g3RVlkcF93dk8yZHpmMHZodG1TZU9SanRWOVpyd2RJ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "TOMMY VICTOR On PRONG Being One Of The Pioneers Of Groove And Industrial Metal: 'A Lot Of Kids' Will Think 'I'm Full Of S***'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/tommy-victor-on-prong-being-one-of-the-pioneers-of-groove-and-industrial-metal-a-lot-of-kids-will-think-im-full-of-s",
+    "timestamp": "2026-12-15T14:03:19+00:00",
+    "isoDate": "2026-12-15",
+    "date": "15 Dez",
+    "d": "PRONG founder, guitarist and vocalist Tommy Victor has reflected on his band's foundational role in shaping groove metal, industrial metal, and modern drop-tuned riffing — recalling how New York's late-1980s noise-rock and crossover scenes birthed a sound later embraced by multi-platinum acts like G...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/tommy-victor-on-prong-being-one-of-the-pioneers-of-groove-and-industrial-metal-a-lot-of-kids-will-think-im-full-of-s"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Deep Purple to bring world tour to Croatia - Croatia Week",
+    "src": "Croatia Week",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSkRmeFpWY1E4T0hmeThnSlVkbEFfdE1PeVJkU3BYbUYzT2I2Wi1HWnZUMFZqVTVYOWtrcXNZOTlUeklBdXFEYmlrd1lneno1OUVZUXBfaTltT095Tm5FelpfNmV4QXVVTnZSNEZJRzl0bmxwem1sMjRzd2hUVzVyNGpqVXRmM1VBMS1VdGFiaUYxN1VEd2phcUs0OEFwNG9o?oc=5",
+    "timestamp": "2026-12-15T13:51:05+00:00",
+    "isoDate": "2026-12-15",
+    "date": "15 Dez",
+    "d": "Deep Purple to bring world tour to Croatia Croatia Week",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Croatia Week",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSkRmeFpWY1E4T0hmeThnSlVkbEFfdE1PeVJkU3BYbUYzT2I2Wi1HWnZUMFZqVTVYOWtrcXNZOTlUeklBdXFEYmlrd1lneno1OUVZUXBfaTltT095Tm5FelpfNmV4QXVVTnZSNEZJRzl0bmxwem1sMjRzd2hUVzVyNGpqVXRmM1VBMS1VdGFiaUYxN1VEd2phcUs0OEFwNG9o?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "AIRBOURNE's JOEL O'KEEFFE: AC/DC's BON SCOTT Is 'The Greatest Frontman That Ever Lived'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/airbournes-joel-okeeffe-ac-dcs-bon-scott-is-the-greatest-frontman-that-ever-lived",
+    "timestamp": "2026-12-15T13:26:53+00:00",
+    "isoDate": "2026-12-15",
+    "date": "15 Dez",
+    "d": "AIRBOURNE frontman Joel O'Keeffe has reflected on the life-changing afternoon he first heard late AC/DC vocalist Bon Scott on vinyl in his grandmother's back room — calling Scott \"the greatest frontman that ever lived\" and a \"street poet\" whose untamed spirit still defines rock and roll. Speaking as...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/airbournes-joel-okeeffe-ac-dcs-bon-scott-is-the-greatest-frontman-that-ever-lived"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "AUGUST BURNS RED's JAKE LUHRS On Metalcore Going Mainstream And Staying Authentic: 'I Don't Wanna Change Who I Am'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/august-burns-reds-jake-luhrs-on-metalcore-going-mainstream-and-staying-authentic-i-dont-wanna-change-who-i-am",
+    "timestamp": "2026-12-15T12:57:04+00:00",
+    "isoDate": "2026-12-15",
+    "date": "15 Dez",
+    "d": "AUGUST BURNS RED frontman Jake Luhrs has reflected on metalcore's rise from a tight-knit underground niche into an arena-filling alternative juggernaut — explaining why he celebrates the success of his peers while refusing to compromise AUGUST BURNS RED's identity to chase mainstream trends or bigge...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/august-burns-reds-jake-luhrs-on-metalcore-going-mainstream-and-staying-authentic-i-dont-wanna-change-who-i-am"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "AS I LAY DYING Releases New Single 'Relentless' From Upcoming Self-Titled Album",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/as-i-lay-dying-releases-new-single-relentless-from-upcoming-self-titled-album",
+    "timestamp": "2026-12-15T12:19:33+00:00",
+    "isoDate": "2026-12-15",
+    "date": "15 Dez",
+    "d": "Grammy-nominated metalcore veterans AS I LAY DYING have released a new single, \"Relentless\", lifted from the band's upcoming self-titled studio album, \"As I Lay Dying\", due out February 5, 2027 via Napalm Records. Driven by blistering riffs, thunderous drums, and soaring melodies, \"Relentless\" follo...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/as-i-lay-dying-releases-new-single-relentless-from-upcoming-self-titled-album"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Sophia Stel – “Mistletoe” (Justin Bieber Cover)",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2541590/sophia-stel-mistletoe-justin-bieber-cover/music/",
+    "timestamp": "2026-12-15T14:42:23+00:00",
+    "isoDate": "2026-12-15",
+    "date": "15 Dez",
+    "d": "The post Sophia Stel – “Mistletoe” (Justin Bieber Cover) appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2541590/sophia-stel-mistletoe-justin-bieber-cover/music/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Faye Wong Surprise Releases First Record in 23 Years",
+    "src": "Pitchfork",
+    "url": "https://pitchfork.com/story/faye-wong-surprise-releases-first-record-in-23-years/",
+    "timestamp": "2026-12-15T14:30:27+00:00",
+    "isoDate": "2026-12-15",
+    "date": "15 Dez",
+    "d": "",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Pitchfork",
+        "url": "https://pitchfork.com/story/faye-wong-surprise-releases-first-record-in-23-years/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Awning – “Play Dumb”",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2540877/awning-play-dumb/music/",
+    "timestamp": "2026-12-15T14:17:11+00:00",
+    "isoDate": "2026-12-15",
+    "date": "15 Dez",
+    "d": "The post Awning – “Play Dumb” appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2540877/awning-play-dumb/music/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "The 10 Best Country Albums Of 2026",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2536594/the-10-best-country-albums-of-2026/lists/year-in-review/2026-in-review/",
+    "timestamp": "2026-12-15T14:05:36+00:00",
+    "isoDate": "2026-12-15",
+    "date": "15 Dez",
+    "d": "The post The 10 Best Country Albums Of 2026 appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2536594/the-10-best-country-albums-of-2026/lists/year-in-review/2026-in-review/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Tamia Celebrates Her Return to Music With Plans to Release Christmas and Live Albums - VIBE.com",
+    "src": "VIBE.com",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWHVjek0wd290R1hQOGFUY3BOeW43Q3M0aDdfUmlXdFBGVWQ0cTZ1QnI2XzB1X0RNUkIxNGc0RW1KdUctaV9ZT09GME5EWUNUSm5WT0NxV0xSUnkwYWZRaVdRbmpLSml4d1EzcktTQU02SzRxaWJtTGxHSkxYenMyVk1EOW9GSGxoNEZCT3BIbEZZSDBQNjZ4M3U5aGtVenhTdDdmdVowaVBhem8?oc=5",
+    "timestamp": "2026-12-15T14:00:00+00:00",
+    "isoDate": "2026-12-15",
+    "date": "15 Dez",
+    "d": "Tamia Celebrates Her Return to Music With Plans to Release Christmas and Live Albums VIBE.com",
+    "category": "general",
+    "sources": [
+      {
+        "name": "VIBE.com",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWHVjek0wd290R1hQOGFUY3BOeW43Q3M0aDdfUmlXdFBGVWQ0cTZ1QnI2XzB1X0RNUkIxNGc0RW1KdUctaV9ZT09GME5EWUNUSm5WT0NxV0xSUnkwYWZRaVdRbmpLSml4d1EzcktTQU02SzRxaWJtTGxHSkxYenMyVk1EOW9GSGxoNEZCT3BIbEZZSDBQNjZ4M3U5aGtVenhTdDdmdVowaVBhem8?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Wu-Tang Clan Make Good on Promise to Latin American Fans with Farewell Tour Dates",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/wu-tang-clan-latin-america-farewell-dates/",
+    "timestamp": "2026-12-15T13:03:04+00:00",
+    "isoDate": "2026-12-15",
+    "date": "15 Dez",
+    "d": "The newly inducted Rock & Roll Hall of Famers will bring “The Final Chamber” to four Latin American countries in April 2027. Wu-Tang Clan Make Good on Promise to Latin American Fans with Farewell Tour Dates Pedro Camacho",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/wu-tang-clan-latin-america-farewell-dates/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "‘Saros’ star Rahul Kohli hits out at gamers who hated his casting in the game: “I don’t like the community”",
+    "src": "NME",
+    "url": "https://www.nme.com/news/gaming-news/saros-star-rahul-kohli-hits-out-at-gamers-who-hated-his-casting-in-the-game-i-dont-like-the-community-3978939",
+    "timestamp": "2026-12-15T12:57:26+00:00",
+    "isoDate": "2026-12-15",
+    "date": "15 Dez",
+    "d": "“It takes the fun out of it when you have to justify your existence” The post ‘Saros’ star Rahul Kohli hits out at gamers who hated his casting in the game: “I don’t like the community” appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/gaming-news/saros-star-rahul-kohli-hits-out-at-gamers-who-hated-his-casting-in-the-game-i-dont-like-the-community-3978939"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "‘Fortnite’ exec says AI could make ‘Grand Theft Auto 6’ in just a few months",
+    "src": "NME",
+    "url": "https://www.nme.com/news/gaming-news/fortnite-epic-games-boss-grand-theft-auto-6-remake-ai-gta-astra-3978935",
+    "timestamp": "2026-12-15T12:32:52+00:00",
+    "isoDate": "2026-12-15",
+    "date": "15 Dez",
+    "d": "Rockstar Games spent eight years creating the blockbuster game The post ‘Fortnite’ exec says AI could make ‘Grand Theft Auto 6’ in just a few months appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/gaming-news/fortnite-epic-games-boss-grand-theft-auto-6-remake-ai-gta-astra-3978935"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Gemini Notebook is preparing Immersive Audio Overviews with background music - Android Authority",
+    "src": "Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnhrWl9PbmVVVndlM1lSbDhKNno1MXhLQ096RGlzOVkxRDBPYWRzb2lQZHNhNnFteTJOTTVvVjZyUkRJSnkxMkpUY211ZnhYT0xNTVZCa0RDUG5JM3dSMlNOYTRCWFVtdGdqbUhYdk9NVGppN2VVTXM4dElHMzIza2ZOV0NmWll2ajlQcldXNDN5ZlgyNG9PSUZELUNyZzk1ZlBjaXlTQUY?oc=5",
+    "timestamp": "2026-12-15T12:28:00+00:00",
+    "isoDate": "2026-12-15",
+    "date": "15 Dez",
+    "d": "Gemini Notebook is preparing Immersive Audio Overviews with background music Android Authority",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Android Authority",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnhrWl9PbmVVVndlM1lSbDhKNno1MXhLQ096RGlzOVkxRDBPYWRzb2lQZHNhNnFteTJOTTVvVjZyUkRJSnkxMkpUY211ZnhYT0xNTVZCa0RDUG5JM3dSMlNOYTRCWFVtdGdqbUhYdk9NVGppN2VVTXM4dElHMzIza2ZOV0NmWll2ajlQcldXNDN5ZlgyNG9PSUZELUNyZzk1ZlBjaXlTQUY?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Backlash Against Azealia Banks Goes Global as Chinese Streaming Giants Reportedly Pull Her Music - AOL.com",
+    "src": "AOL.com",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTHpYUEFsZHJhUHZXbTdIM241MnJXbTBsOFIwbW9xZG5vZTBoVWZNcWdMVURDZ1VVb1R4dmotUlZpN09Vdzl2NEZzOVFwNTdZeVN2elRLNndHR2xVSEVtSWZlc1FPenR1b1BtemRwQXdKLTBnNDVLQndNTTBvQnJJc01KNGJTZw?oc=5",
+    "timestamp": "2026-12-15T12:00:00+00:00",
+    "isoDate": "2026-12-15",
+    "date": "15 Dez",
+    "d": "Backlash Against Azealia Banks Goes Global as Chinese Streaming Giants Reportedly Pull Her Music AOL.com",
+    "category": "general",
+    "sources": [
+      {
+        "name": "AOL.com",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTHpYUEFsZHJhUHZXbTdIM241MnJXbTBsOFIwbW9xZG5vZTBoVWZNcWdMVURDZ1VVb1R4dmotUlZpN09Vdzl2NEZzOVFwNTdZeVN2elRLNndHR2xVSEVtSWZlc1FPenR1b1BtemRwQXdKLTBnNDVLQndNTTBvQnJJc01KNGJTZw?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Kami Kehoe - Metal Magazine",
+    "src": "Metal Magazine",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43dTAyaVBLdGMxaGxBcjRZY2xqMEYxN3NpQlNEZTEtSFppMUxjdF8xZ01BclNDWmJBb0hXUTA5NHBNOEpWUW5rVE9DNF9IN09xQlBYaTdla2xEWnlzREI4ODJHSEduWTl6QXducQ?oc=5",
+    "timestamp": "2026-12-15T11:44:20+00:00",
+    "isoDate": "2026-12-15",
+    "date": "15 Dez",
+    "d": "Kami Kehoe Metal Magazine",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Metal Magazine",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43dTAyaVBLdGMxaGxBcjRZY2xqMEYxN3NpQlNEZTEtSFppMUxjdF8xZ01BclNDWmJBb0hXUTA5NHBNOEpWUW5rVE9DNF9IN09xQlBYaTdla2xEWnlzREI4ODJHSEduWTl6QXducQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "To-Do List: A Constellation Concert Series, Christmas market and Water Kickers album release - Post and Courier",
+    "src": "Post and Courier",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ1Y0SWMzYlRoREVUNFdUUkp2RkJ0c3VHZ1lvM1NMYlljaW5RRndMemE5NXZRWTdLMW4yM2pLdmdhR3pMY1NHM1FZVXVjVWg0S2sta1ZJazM5MEt4eEVDSVlONXctVVpWZFJoYjZ5a3pBOWpoaVZjSmRYQ3k0MF9wRnpwZm44RVNaNjZQQTR3cUkwNjlpR1I0VHVmN1JReHBJX19ac2hHbVdlLVUzTEhmVXd3RERINnQ0UUxncm56S241UUZjX3c?oc=5",
+    "timestamp": "2026-12-15T10:00:00+00:00",
+    "isoDate": "2026-12-15",
+    "date": "15 Dez",
+    "d": "To-Do List: A Constellation Concert Series, Christmas market and Water Kickers album release Post and Courier",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Post and Courier",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ1Y0SWMzYlRoREVUNFdUUkp2RkJ0c3VHZ1lvM1NMYlljaW5RRndMemE5NXZRWTdLMW4yM2pLdmdhR3pMY1NHM1FZVXVjVWg0S2sta1ZJazM5MEt4eEVDSVlONXctVVpWZFJoYjZ5a3pBOWpoaVZjSmRYQ3k0MF9wRnpwZm44RVNaNjZQQTR3cUkwNjlpR1I0VHVmN1JReHBJX19ac2hHbVdlLVUzTEhmVXd3RERINnQ0UUxncm56S241UUZjX3c?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Shabazz Palaces Announces Winter 2027 North American Tour Dates - mxdwn Music",
+    "src": "mxdwn Music",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeGxTLTBkRVlZZlBCZzh6Q3ZJMW81cGlkZ0U3aERNSk95cHdRaEx4Q1hqd0tLdXhzNmM2UlY5Y0pycDlqTmZ0RWFTSjdUdzhUYUxLd0VIdTY0TXc5SkxuRFI1NUlSaGVNcG92WmI2RXNSN0xOTUNVa1RqazhvS3ZmWHZGU01BWlF3YWRYS3NMeF9BMTNOYkhHaWlkazl5MWFVQ2YwMkJqb9IBrAFBVV95cUxOZl9XNFlSMHlLWUh6SEoxelpvQWoyc1J6REh1WjNweDV2SGk2SmpmVnBZcGlleTR2bXhqQjZyRjQ3UjFacHlmOXkxcHA4aGhnaDI1SlFVeW1Mb0hKOUwyODBTZ1pyZGxqbFBHMnBraWthMVVKS2U3S1JGenpGcjVUM1VCTF9wNC10dkstMUhwcFFnZ0Rwd1BWWm9FcEE5QWFEX2VDVXlvRkZhSTgt?oc=5",
+    "timestamp": "2026-12-15T02:39:48+00:00",
+    "isoDate": "2026-12-15",
+    "date": "15 Dez",
+    "d": "Shabazz Palaces Announces Winter 2027 North American Tour Dates mxdwn Music",
+    "category": "general",
+    "sources": [
+      {
+        "name": "mxdwn Music",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeGxTLTBkRVlZZlBCZzh6Q3ZJMW81cGlkZ0U3aERNSk95cHdRaEx4Q1hqd0tLdXhzNmM2UlY5Y0pycDlqTmZ0RWFTSjdUdzhUYUxLd0VIdTY0TXc5SkxuRFI1NUlSaGVNcG92WmI2RXNSN0xOTUNVa1RqazhvS3ZmWHZGU01BWlF3YWRYS3NMeF9BMTNOYkhHaWlkazl5MWFVQ2YwMkJqb9IBrAFBVV95cUxOZl9XNFlSMHlLWUh6SEoxelpvQWoyc1J6REh1WjNweDV2SGk2SmpmVnBZcGlleTR2bXhqQjZyRjQ3UjFacHlmOXkxcHA4aGhnaDI1SlFVeW1Mb0hKOUwyODBTZ1pyZGxqbFBHMnBraWthMVVKS2U3S1JGenpGcjVUM1VCTF9wNC10dkstMUhwcFFnZ0Rwd1BWWm9FcEE5QWFEX2VDVXlvRkZhSTgt?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Dos rostos das novelas às vozes da música: recordamos 20 figuras que morreram em 2026 - TVI",
+    "src": "TVI",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVjJfUVdIYXA0YVg3dVF6QUlZZzZ5eDdicDRTNkV6UjlVa1ZUNGhPMk0yRHB3MzJVVjBMWXFzMDl5WTRlWFdudVZVMHZNLTZVekhsZDVKYmNuMTNRRDBaLXBab3dKRFcxUjg2d1daSDFlSXhhNE5tcmVhLVJ0MTBMNF94eFljRXJpREo1RnZyMFVCNk9qUTZqTTlQTTEtbUFpOTAzZllWU0tlc1F0M1JJTGlmdEZ0UGVkNHRsSFNlRnAwYVlHSFNOQnVVOFRyUzIxbW9oZVNGZjJIN0NHTTVkNV9xWFVXNGJKMlE?oc=5",
+    "timestamp": "2026-12-15T13:54:46+00:00",
+    "isoDate": "2026-12-15",
+    "date": "15 Dez",
+    "d": "Dos rostos das novelas às vozes da música: recordamos 20 figuras que morreram em 2026 TVI",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "TVI",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVjJfUVdIYXA0YVg3dVF6QUlZZzZ5eDdicDRTNkV6UjlVa1ZUNGhPMk0yRHB3MzJVVjBMWXFzMDl5WTRlWFdudVZVMHZNLTZVekhsZDVKYmNuMTNRRDBaLXBab3dKRFcxUjg2d1daSDFlSXhhNE5tcmVhLVJ0MTBMNF94eFljRXJpREo1RnZyMFVCNk9qUTZqTTlQTTEtbUFpOTAzZllWU0tlc1F0M1JJTGlmdEZ0UGVkNHRsSFNlRnAwYVlHSFNOQnVVOFRyUzIxbW9oZVNGZjJIN0NHTTVkNV9xWFVXNGJKMlE?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "O espírito natalício chega a Parchal em apoio à Sopa dos Pobres de Portimão - The Portugal News",
+    "src": "The Portugal News",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNmd4SWpnOGZIanMyYUJ3cmlsazZ2MEJUUzNoU2RaYWJvdExPMV9SVE4taDJoMXZZVk5nRFYzbFNBaTZhVGhvZUxLc1llZDNYNWdQNEFXYmpYLVRZTFA4WVN5QjdOdGdhTjl6OFFhN1NpRlFMeVZ4ZkhDNFJzZFdNbHVGOUQtQldic2NQT3RUOHhhS3JpRUlBNXFzaWowZzFLaUV0Y0xMVnRROGtiRmVRYnpzVndfQTZoV3E2anAzc0hGdU5BTHYwdExyYmN2c1pJanpNTg?oc=5",
+    "timestamp": "2026-12-15T13:54:43+00:00",
+    "isoDate": "2026-12-15",
+    "date": "15 Dez",
+    "d": "O espírito natalício chega a Parchal em apoio à Sopa dos Pobres de Portimão The Portugal News",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "The Portugal News",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNmd4SWpnOGZIanMyYUJ3cmlsazZ2MEJUUzNoU2RaYWJvdExPMV9SVE4taDJoMXZZVk5nRFYzbFNBaTZhVGhvZUxLc1llZDNYNWdQNEFXYmpYLVRZTFA4WVN5QjdOdGdhTjl6OFFhN1NpRlFMeVZ4ZkhDNFJzZFdNbHVGOUQtQldic2NQT3RUOHhhS3JpRUlBNXFzaWowZzFLaUV0Y0xMVnRROGtiRmVRYnpzVndfQTZoV3E2anAzc0hGdU5BTHYwdExyYmN2c1pJanpNTg?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "A alegria do Natal chega ao Parchal em apoio à Portimão Soup Kitchen - The Portugal News",
+    "src": "The Portugal News",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT3lHUzJJU1ZNYndLVm1lcWlCbVU4VUUyaGlzZElEcXJwTDhwSnFHLTVYQndONHlyNFlIa3FOMGVaUFF5Q3Z2X25mck93THJaNnJkSHNOblcxeHVqbmNIWWhRWUtaajY3aU5rMmE3Mm11dWFMbWNjaC1PSGFWbWY1MDR0ZGxBWFV6aHNQdEVoTVdaa3hfN2twQ0lVR1hWUHhiUWFIMVdTTjFzSWNWMEhmdUdOSGVJMldjZk1RclBBdVl3bmxLRU0tcnRSVzNzSUVC?oc=5",
+    "timestamp": "2026-12-15T13:44:41+00:00",
+    "isoDate": "2026-12-15",
+    "date": "15 Dez",
+    "d": "A alegria do Natal chega ao Parchal em apoio à Portimão Soup Kitchen The Portugal News",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "The Portugal News",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT3lHUzJJU1ZNYndLVm1lcWlCbVU4VUUyaGlzZElEcXJwTDhwSnFHLTVYQndONHlyNFlIa3FOMGVaUFF5Q3Z2X25mck93THJaNnJkSHNOblcxeHVqbmNIWWhRWUtaajY3aU5rMmE3Mm11dWFMbWNjaC1PSGFWbWY1MDR0ZGxBWFV6aHNQdEVoTVdaa3hfN2twQ0lVR1hWUHhiUWFIMVdTTjFzSWNWMEhmdUdOSGVJMldjZk1RclBBdVl3bmxLRU0tcnRSVzNzSUVC?oc=5"
       }
     ],
     "status": "official",
@@ -4270,7 +4865,7 @@
     "title": "Rosalía Is Bringing the LUX Tour Home With a New Concert Film - Complex",
     "src": "Complex",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQVpwOXZlUkZXbVpXTWNmbTN3c00tMi1Jckx6c3d6MFdvUnh1UThRaEhDZnNlS2ktemhDTk5GV2dBY3FDdEFiQmVJbjlJMzJVWXYwb1Q0NU5oV29BcG5PUGk2WEM2TzVvVWdnWjVYajNxaWdyUTI4bTJIcXcwSUNna013?oc=5",
-    "timestamp": "2026-12-14T13:40:37+00:00",
+    "timestamp": "2026-12-14T13:28:31+00:00",
     "isoDate": "2026-12-14",
     "date": "14 Dez",
     "d": "Rosalía Is Bringing the LUX Tour Home With a New Concert Film Complex",
@@ -4279,19 +4874,15 @@
       {
         "name": "Complex",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQVpwOXZlUkZXbVpXTWNmbTN3c00tMi1Jckx6c3d6MFdvUnh1UThRaEhDZnNlS2ktemhDTk5GV2dBY3FDdEFiQmVJbjlJMzJVWXYwb1Q0NU5oV29BcG5PUGk2WEM2TzVvVWdnWjVYajNxaWdyUTI4bTJIcXcwSUNna013?oc=5"
-      },
-      {
-        "name": "NewsBreak: Local News & Alerts",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdXFxeHFpNm5zSWN2QjZoQVBPcEplbE1XRXc2RUI2a3ZFdE53N0FmOHRvbVdPdVFSMGdrSjU5MGJ3QlJlanN2VUpLTDJySXRuV1dpUWpDbkIwSk1oT0ZKY2I0X1hVaDJ5RHFnblNVSERqdm9vcmZFRmM0VHI2ekVKQzBoUXBZWUMtcmdLSUd1MmljcmF1cGpyVGlPUDVxZk1EaGt2NkJxcUxwRkNfalJSc1NsWGZhYV84LVE4?oc=5"
       }
     ],
     "status": "official",
     "confidence": "confirmed",
-    "sourceCount": 2,
+    "sourceCount": 1,
     "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -5457,6 +6048,131 @@
       {
         "name": "Billboard",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSXgwbGtES1dtZnNELXk4Skx0U0lfZndYUFlqOXZtajE5dFRKNGJEaXBrODk0WmktWTNDa0Z5N0wwdmExWjZGODg2M2dwUC04QWdRNDBmalVyZTdrMmtBMHhlNm9jNWdoR2tpMmttcjR0UG5SU3lWT1NnWE5sT1h5Z09mRWNaNV80TFJ3bkYxS2dFUmNzWWEzdHl1TXJzWXU5Z2pKbEFB?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "A year in noise! The 50 best albums of 2026 - Kerrang!",
+    "src": "Kerrang!",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNc0RoQkNPZnp1dEczb0VOZ1ZCWmNYOWFXRVFXTUlmdTNKWF9WaEd3clA3TTVnLTZTLWdMaUNqNlEtNmJIMFZUcURidTgyQW8yOERsQXN3Z01qUzVzVXZBTmk1LUtiUTVJVktCbGE0bkpkdUFqdEx5RFU5cFQtbURfSTFiYTBaTS1wbVF0cnB5NE1xVnZqUTBZVmJ5Tmw4ZTREeHhNUV9TWlRKWEJzTWdfdGtQWlpXTExLVFdJWU1iOUU4MTkzR3JRVWIzYkt4d1NhWndwempVZU1wT21ucDRtNUZaNmhtR2xGU3ZrUXpaNVY?oc=5",
+    "timestamp": "2026-12-14T12:06:13+00:00",
+    "isoDate": "2026-12-14",
+    "date": "14 Dez",
+    "d": "A year in noise! The 50 best albums of 2026 Kerrang!",
+    "category": "core",
+    "sources": [
+      {
+        "name": "Kerrang!",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNc0RoQkNPZnp1dEczb0VOZ1ZCWmNYOWFXRVFXTUlmdTNKWF9WaEd3clA3TTVnLTZTLWdMaUNqNlEtNmJIMFZUcURidTgyQW8yOERsQXN3Z01qUzVzVXZBTmk1LUtiUTVJVktCbGE0bkpkdUFqdEx5RFU5cFQtbURfSTFiYTBaTS1wbVF0cnB5NE1xVnZqUTBZVmJ5Tmw4ZTREeHhNUV9TWlRKWEJzTWdfdGtQWlpXTExLVFdJWU1iOUU4MTkzR3JRVWIzYkt4d1NhWndwempVZU1wT21ucDRtNUZaNmhtR2xGU3ZrUXpaNVY?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Gabe Stillman – What's Happenin' Now! | Live-in-Studio Album - https://www.thebluesmagazine.com/",
+    "src": "https://www.thebluesmagazine.com/",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqUWdjQ2ZxRlBqbEdaeTliLVZsRGROaVZ2cFRpTVJxZHphTFNRRWpLdHRoamhBVFRvOEpSZklFUkV1b2NVQm4td0g1UTh2blctNERZQjZhUHNYNXNjaXAxVjlUdUJVZzROdWV6WTRYbXhNVFNL?oc=5",
+    "timestamp": "2026-12-14T20:51:25+00:00",
+    "isoDate": "2026-12-14",
+    "date": "14 Dez",
+    "d": "Gabe Stillman – What's Happenin' Now! | Live-in-Studio Album https://www.thebluesmagazine.com/",
+    "category": "general",
+    "sources": [
+      {
+        "name": "https://www.thebluesmagazine.com/",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqUWdjQ2ZxRlBqbEdaeTliLVZsRGROaVZ2cFRpTVJxZHphTFNRRWpLdHRoamhBVFRvOEpSZklFUkV1b2NVQm4td0g1UTh2blctNERZQjZhUHNYNXNjaXAxVjlUdUJVZzROdWV6WTRYbXhNVFNL?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Dream Theater to Release 'Living the Dream: Live in Santiago' Concert Film and Live Album on Feb. 26 - 95.7 BEN FM",
+    "src": "95.7 BEN FM",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbzVrMXoydG4yUXB4MmNKZ3VOaUVjWW1OcHV6cEtxRzNfazFnWUgyN1Q1T0VLdzlQYWhJOTJqQmRYM3M4VWxRbUc2ejRLVWFWOXQtd1dUVlBxNWhkMTZuUzZRTW1kSFdPRS1qaVdjRTBVc2JWQW03WHZOMjhCRDMtaFlyMGhqY1hLSTh5cUVpUVNMZVl2TWhFQ2RoblMtaEp0RWV2dkM0Q2R2WXByWlhubEVobTIyc0Ftc1RHcW1OTkQ4dWYzX19HNw?oc=5",
+    "timestamp": "2026-12-14T18:19:43+00:00",
+    "isoDate": "2026-12-14",
+    "date": "14 Dez",
+    "d": "Dream Theater to Release 'Living the Dream: Live in Santiago' Concert Film and Live Album on Feb. 26 95.7 BEN FM",
+    "category": "general",
+    "sources": [
+      {
+        "name": "95.7 BEN FM",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbzVrMXoydG4yUXB4MmNKZ3VOaUVjWW1OcHV6cEtxRzNfazFnWUgyN1Q1T0VLdzlQYWhJOTJqQmRYM3M4VWxRbUc2ejRLVWFWOXQtd1dUVlBxNWhkMTZuUzZRTW1kSFdPRS1qaVdjRTBVc2JWQW03WHZOMjhCRDMtaFlyMGhqY1hLSTh5cUVpUVNMZVl2TWhFQ2RoblMtaEp0RWV2dkM0Q2R2WXByWlhubEVobTIyc0Ftc1RHcW1OTkQ4dWYzX19HNw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Bonnie Raitt announces spring concert tour that includes her return to Humphreys in San Diego - San Diego Union-Tribune",
+    "src": "San Diego Union-Tribune",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbm5xNjUyczJpNzJ2TzhSbDJCRDV6YkdRMEZfOHJ1ZGpsS0R0Ym4tU0ZWQnNaNFlGbmppZ3poaEN4REJ6YlhNVlNQQWhkN09XS3ZCVXlDYVkwMXpob1lUSERyN3BXdHlFc01IQXVkeWNONE9nR2hmLTVYZ1F0bm1fSUdzaUdHU3VrWmNKazF1U3o0c0Q3UG1GRWFfeFRUTDJ2a2l4OHgtbERsd0hyYXhfN3NQZXhySzZWSHNwSU1rc3dYQlpMSEtmbmZCeVFOdHMxUE40X2tqbFAxQQ?oc=5",
+    "timestamp": "2026-12-14T18:01:11+00:00",
+    "isoDate": "2026-12-14",
+    "date": "14 Dez",
+    "d": "Bonnie Raitt announces spring concert tour that includes her return to Humphreys in San Diego San Diego Union-Tribune",
+    "category": "general",
+    "sources": [
+      {
+        "name": "San Diego Union-Tribune",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbm5xNjUyczJpNzJ2TzhSbDJCRDV6YkdRMEZfOHJ1ZGpsS0R0Ym4tU0ZWQnNaNFlGbmppZ3poaEN4REJ6YlhNVlNQQWhkN09XS3ZCVXlDYVkwMXpob1lUSERyN3BXdHlFc01IQXVkeWNONE9nR2hmLTVYZ1F0bm1fSUdzaUdHU3VrWmNKazF1U3o0c0Q3UG1GRWFfeFRUTDJ2a2l4OHgtbERsd0hyYXhfN3NQZXhySzZWSHNwSU1rc3dYQlpMSEtmbmZCeVFOdHMxUE40X2tqbFAxQQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Rock legend dies suddenly at 78, just one day after announcing new tour - PennLive.com",
+    "src": "PennLive.com",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ3BwSTd5SGN1M1lMdTh0aXF1aEFiS2llNFZfYnctQzNQZUExX256Nm5Uazk1aGlLY01DMjVES0xDZVJkYWlvTm5lcWFrWnJiRkpfQk1UYzRpd25pckRzWEFPQzlOcGVHZmVHY01fMFRUbTBQRU5VRElnN2tOSko0ejRSU293QlIyMzBJcU92eGY2YnhnUERfeTFmSnJwVXR6S0tYekZja1YzRmNwNVJmSHRjQW16cmo2a25JaHZiRdIB0wFBVV95cUxPMDlCTGNndm5tN25MSW1fRVEzUEtRRDlWVkFnR3FjT0t0Y0hDV1ZENnNsdndqTU1WVTJCY25HQTNGdVZYWUJ5dHo0M0txOFVHX3ZweFB5MEJuYnlETVZUd2tpZ2Fjb2l1YTVfbWkxMjdnT0tIX3RLbk85UzAwWFhGNEkwalhDY1RBdkdUSzlLeTlObEhTcXhoUWdaWDB6Q1h6QnctV2V0U0tJTTBDaEJQbTd3a3Z0dm1GcXJQYklRSGo1VW01OGNWMlY2MXlZYUhrMmhN?oc=5",
+    "timestamp": "2026-12-14T15:00:00+00:00",
+    "isoDate": "2026-12-14",
+    "date": "14 Dez",
+    "d": "Rock legend dies suddenly at 78, just one day after announcing new tour PennLive.com",
+    "category": "general",
+    "sources": [
+      {
+        "name": "PennLive.com",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ3BwSTd5SGN1M1lMdTh0aXF1aEFiS2llNFZfYnctQzNQZUExX256Nm5Uazk1aGlLY01DMjVES0xDZVJkYWlvTm5lcWFrWnJiRkpfQk1UYzRpd25pckRzWEFPQzlOcGVHZmVHY01fMFRUbTBQRU5VRElnN2tOSko0ejRSU293QlIyMzBJcU92eGY2YnhnUERfeTFmSnJwVXR6S0tYekZja1YzRmNwNVJmSHRjQW16cmo2a25JaHZiRdIB0wFBVV95cUxPMDlCTGNndm5tN25MSW1fRVEzUEtRRDlWVkFnR3FjT0t0Y0hDV1ZENnNsdndqTU1WVTJCY25HQTNGdVZYWUJ5dHo0M0txOFVHX3ZweFB5MEJuYnlETVZUd2tpZ2Fjb2l1YTVfbWkxMjdnT0tIX3RLbk85UzAwWFhGNEkwalhDY1RBdkdUSzlLeTlObEhTcXhoUWdaWDB6Q1h6QnctV2V0U0tJTTBDaEJQbTd3a3Z0dm1GcXJQYklRSGo1VW01OGNWMlY2MXlZYUhrMmhN?oc=5"
       }
     ],
     "status": "official",
@@ -7936,6 +8652,31 @@
     "star": false,
     "kind": "news",
     "section": "buzz"
+  },
+  {
+    "title": "O Domingo é na Quinta - Agenda Cultural de Lisboa",
+    "src": "Agenda Cultural de Lisboa",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfSU9oMFB3TElIazQxVzREby04ZnB2Zl9Zb21JQWplelo5NS16OHZ3YWd5TVdnd2x5UzVXMXhSVmVIVXo1WFlsbVdscGRDVmc5X1RQOGJKOHE0QW9uRDEzb0lSM2RPeTRwQjkzcTExZw?oc=5",
+    "timestamp": "2026-12-13T08:00:00+00:00",
+    "isoDate": "2026-12-13",
+    "date": "13 Dez",
+    "d": "O Domingo é na Quinta Agenda Cultural de Lisboa",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Agenda Cultural de Lisboa",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfSU9oMFB3TElIazQxVzREby04ZnB2Zl9Zb21JQWplelo5NS16OHZ3YWd5TVdnd2x5UzVXMXhSVmVIVXo1WFlsbVdscGRDVmc5X1RQOGJKOHE0QW9uRDEzb0lSM2RPeTRwQjkzcTExZw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
   },
   {
     "title": "Concert Review: Young Concert Artists on Tour, with Accordionist Radu Ratoi - Blogcritics",
@@ -16792,7 +17533,7 @@
     "title": "Todos os concertos marcados para 2026 e 2027 em Portugal - Expresso",
     "src": "Expresso",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHNyVzZrbTk0eVl6Sk5KR09TNGZkcTdNUTNFRC1GOTFUbm1Ua054cHNPZEFMQXFNNXlsVEwyYnhiUWl0TDRJMExvWEt3ZE96Y21temd4X3p1SEcwcFhhVlpGRDJOLWFIR1NWVmpHbmUwUTF5LWZzS2RQdXNpSWNUWGF3WUF6Vlh4WG5pTUhUZ2FxOXBIRnNHUzJjZnhOTFFrcjhEV0hhMlRTQm5GelE?oc=5",
-    "timestamp": "2026-12-11T09:46:00+00:00",
+    "timestamp": "2026-12-11T09:47:07+00:00",
     "isoDate": "2026-12-11",
     "date": "11 Dez",
     "d": "Todos os concertos marcados para 2026 e 2027 em Portugal Expresso",
@@ -23384,6 +24125,31 @@
     "section": "core"
   },
   {
+    "title": "The 20 Greatest Nu Metal Songs of 2026 - The Nu-Metal Agenda",
+    "src": "The Nu-Metal Agenda",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94aG9peWFKSm1QSndycUlhMVZjTGRaaXZCQmtRVWRkbEZ6SzJmZWt4OTgxSUlHN3Y4ZUNLaDlmWUZBb3NBR3ZHcFIyeE9NdTZtZ1hBRVUxVVZ4R0ZpMnlOeUs0Z2dmcDhEU2hFX0pnekpqeTg?oc=5",
+    "timestamp": "2026-12-10T22:47:22+00:00",
+    "isoDate": "2026-12-10",
+    "date": "10 Dez",
+    "d": "The 20 Greatest Nu Metal Songs of 2026 The Nu-Metal Agenda",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "The Nu-Metal Agenda",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94aG9peWFKSm1QSndycUlhMVZjTGRaaXZCQmtRVWRkbEZ6SzJmZWt4OTgxSUlHN3Y4ZUNLaDlmWUZBb3NBR3ZHcFIyeE9NdTZtZ1hBRVUxVVZ4R0ZpMnlOeUs0Z2dmcDhEU2hFX0pnekpqeTg?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
     "title": "'Sonic Dissent: 27 Years of Punk and Hardcore at ABC No Rio' (Exclusive Book Excerpt) - No Echo",
     "src": "No Echo",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVE5aUExpeWdYSmczbFVuemR2c0ZNb0hGWm5tQ2VDY2NZam1BbW1zYjdROFg1TVF5QTMxdHJTa1RYNVk1amxLdUZFV3hIcmV5Zkp6QzdJZUg3U0N2R2x6c3p1ZjBXNHRmd2ZqbmxxUTVMTjFUbGlBdWprM1JyMzFEdGpFcw?oc=5",
@@ -26438,19 +27204,15 @@
       {
         "name": "Diário de Notícias",
         "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeUl6MlB3bTI1clNhNVRRQTJTWk1Qd3F6LWZZYVVkb2tQUUhJdzZmYjZkenViYTQ0MEhBdGxpRVZzOEl6Y0dzTTBUVE5faEtwcGNWWUZmaWhfd0pPZkxMUm4xS2F5NUxxc2Z2aGRUbE9WclJTb2tRVzRYcGplNjlWN1g4VDJSM3BJTUtHejdCVl9FeFlwTl9ZYS1IUU1PZzNkRm9QSVVYX25JSTlLRmd3dGJBc2toaTg3NEQwa1dKVVNlUWo5WVZ1Sms4NklaVXZ3Nk9WSUQyc09WNHg4YWRZNjRRdU92NVRPR1ZJ?oc=5"
-      },
-      {
-        "name": "SAPO",
-        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRTlmdkZGa2czQl9YTFRjU3c1SDRUX2NULV9KVjUxY3FSYUhINVU1d3h1N3ZISk9zR0syVEVRdVJRdFdJRFpydGZwVF9ZSFNUa2RPV1B4MkQ2LU5TQUxSS1dqMGVqV1FYMENXdjd4ejl5ZVRJMDhkU3lQdFdsT3g2MUQ5bjE1dmg4NmFwT2RZdkFpdjhHSlBrMGhtV3NmXzRVdmRZdW1HemdXaEFobC1RRk9PMEI2VnVpZ3JUdFNxUVJRckdYVDJwMER0dUlJWFdndlR0OHRaRnhqVUZsTnplWVhmbnFiR0tFTTBxTE5wVlh3MHJQUHlJeEFleU5zZlZoS1E?oc=5"
       }
     ],
     "status": "official",
     "confidence": "confirmed",
-    "sourceCount": 2,
+    "sourceCount": 1,
     "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
