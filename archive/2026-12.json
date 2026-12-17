@@ -263,7 +263,7 @@
     "title": "Slipknot’s Clown shares mysterious clips of new music: “Let’s start with this” - NME",
     "src": "NME",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM25vVzdxS0JMM3lqRzlLN3VDV2pOaExaTVVBTkd4Q0IyY1dWYnkyMTlXWXdwR05RNVYzdU01a1ZBaEp6ZERIRS15QlZzQmN2cEw3QnBTVV9nWUczT3RfVFF6eE9jM1dVenFkUS01YjlKdWJCbS0yUGk0VTUxV0FsM1gtYXpCVlUzTU5vZzJRTHliNERlT3dsblM4SE91YkdaR2lacG8xT00tWE11ZXQ0MGtB?oc=5",
-    "timestamp": "2026-12-17T11:16:38+00:00",
+    "timestamp": "2026-12-17T12:42:58+00:00",
     "isoDate": "2026-12-17",
     "date": "17 Dez",
     "d": "Slipknot’s Clown shares mysterious clips of new music: “Let’s start with this” NME",
@@ -302,10 +302,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -638,7 +638,7 @@
     "title": "Beyoncé Reportedly Joining Jay-Z For Super Bowl Halftime Show - NewsBreak: Local News & Alerts",
     "src": "NewsBreak: Local News & Alerts",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUm1SMzJGeGgwRFB4VmdGaGNxNElUVGhkcXlBNnB2eU5BTEVyamdUaUtqRmtlWlZGN0NOaUMyVzE5Rm0yLVo1bFQ3SnFNQk54OE1IdEFfOG9WS2VGeWh2WXpFQW5iVnVneFY1VTBnd2VWVHREM1dqLXVKNl8zdmF0cmc1d3FVRy1RTVRoR1I3SGl0eTFyTTFydVJVNi1RZFpSLVUxSG84clFTRXIxdktvUUxDWWFfelVhYjVGaEFFaXpHWmdTQ0lZ?oc=5",
-    "timestamp": "2026-12-17T08:31:22+00:00",
+    "timestamp": "2026-12-17T08:46:51+00:00",
     "isoDate": "2026-12-17",
     "date": "17 Dez",
     "d": "Beyoncé Reportedly Joining Jay-Z For Super Bowl Halftime Show NewsBreak: Local News & Alerts",
@@ -727,10 +727,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -752,10 +752,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -877,10 +877,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -976,6 +976,980 @@
     "score": "",
     "cat": "general",
     "releaseKey": "pitchfork|my piledriver heart",
+    "kind": "review",
+    "section": "rev"
+  },
+  {
+    "b": "Outlier",
+    "t": "Silent Fright (feat. Justin DeBlieck of Temple Of Shadows / ex-Ice Nine Kills)",
+    "g": "core",
+    "fmt": "Single",
+    "lbl": "Alterportal",
+    "date": "17 Dez",
+    "isoDate": "2026-12-17",
+    "url": "https://alterportal.net/core/191130-outlier-silent-fright-feat-justin-deblieck-of-temple-of-shadows-ex-ice-nine-kills-single-2026.html",
+    "d": "Melodic Metalcore",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/core/191130-outlier-silent-fright-feat-justin-deblieck-of-temple-of-shadows-ex-ice-nine-kills-single-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "b": "Neuroticfish",
+    "t": "Disorder",
+    "g": "pop",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "17 Dez",
+    "isoDate": "2026-12-17",
+    "url": "https://alterportal.net/2026_albums/191132-neuroticfish-disorder-2026.html",
+    "d": "EBM / Futurepop",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/191132-neuroticfish-disorder-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "b": "Fabvl",
+    "t": "Doom (feat. Divide Music)",
+    "g": "rock",
+    "fmt": "Single",
+    "lbl": "Alterportal",
+    "date": "17 Dez",
+    "isoDate": "2026-12-17",
+    "url": "https://alterportal.net/alternative/191131-fabvl-doom-feat-divide-music-single-2026.html",
+    "d": "Alternative Metal",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/alternative/191131-fabvl-doom-feat-divide-music-single-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "b": "Bloodhunter",
+    "t": "Sons of the Abandoned",
+    "g": "death",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "17 Dez",
+    "isoDate": "2026-12-17",
+    "url": "https://alterportal.net/2026_albums/191133-bloodhunter-sons-of-the-abandoned-2026.html",
+    "d": "Melodic Death Metal",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/191133-bloodhunter-sons-of-the-abandoned-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "title": "Did Clown Just Tease 2 Bits of New Slipknot Music?",
+    "src": "Loudwire",
+    "url": "https://loudwire.com/clown-new-clips-music-slipknot/",
+    "timestamp": "2026-12-17T15:27:54+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "Clown shared two clips of ominous music on his social media but it's unclear whether it's new Slipknot material or something else. Continue reading…",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://loudwire.com/clown-new-clips-music-slipknot/"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "medium",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "How Sebastian Bach Became an Early Fan of Metallica",
+    "src": "Loudwire",
+    "url": "https://loudwire.com/sebastian-bach-early-fan-metallica/",
+    "timestamp": "2026-12-17T15:13:38+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "'Kill 'Em All' grabbed Sebastian Bach's attention for one specific reason when he first saw the record. Continue reading…",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://loudwire.com/sebastian-bach-early-fan-metallica/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Disfear Adds Todd Burdette (His Hero Is Gone, Tragedy) and Peter Stjärnvind (ex-Entombed) to Lineup",
+    "src": "Metal Injection",
+    "url": "https://metalinjection.net/news/disfear-todd-burdette-peter-stjarnvind-new-lineup",
+    "timestamp": "2026-12-17T14:59:12+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "They'll be making their debut at next year's Roadburn festival in the Netherlands. The post Disfear Adds Todd Burdette (His Hero Is Gone, Tragedy) and Peter Stjärnvind (ex-Entombed) to Lineup appeared first on Metal Injection .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://metalinjection.net/news/disfear-todd-burdette-peter-stjarnvind-new-lineup"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "HAYWIRE premiere \"Trouble in Paradise\" music video - Lambgoat",
+    "src": "Lambgoat",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSHMyT3F0Nk4wRExVQzZNNWpNWXVha1pQSDJ0OWt2bjNic2M5Njd3MlZqLVh6bllET0R3M09YR3VJR3BjVzFfb3J6NmhjaDBORkxYQjFNNUdsYnFQM2NieEhlcjNzRlVBMFJHZVdrTWFTLUJfcHAzeGg5MnRqdWdCNzNfcnVaTkhU?oc=5",
+    "timestamp": "2026-12-17T14:31:00+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "HAYWIRE premiere \"Trouble in Paradise\" music video Lambgoat",
+    "category": "core",
+    "sources": [
+      {
+        "name": "Lambgoat",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSHMyT3F0Nk4wRExVQzZNNWpNWXVha1pQSDJ0OWt2bjNic2M5Njd3MlZqLVh6bllET0R3M09YR3VJR3BjVzFfb3J6NmhjaDBORkxYQjFNNUdsYnFQM2NieEhlcjNzRlVBMFJHZVdrTWFTLUJfcHAzeGg5MnRqdWdCNzNfcnVaTkhU?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "DISFEAR Announces New Lineup Featuring TRAGEDY's TODD BURDETTE And ENTOMBED's PETER STJÄRNVIND",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/disfear-announces-new-lineup-featuring-tragedys-todd-burdette-and-entombeds-peter-stjarnvind",
+    "timestamp": "2026-12-17T14:26:50+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "Swedish D-beat pioneers DISFEAR have announced a new permanent lineup following the deaths of longtime vocalist Tomas Lindberg and drummer Marcus Andersson, welcoming Todd Burdette (TRAGEDY) on vocals and Peter Stjärnvind (ENTOMBED, KRUX, FACE DOWN) on drums. The revitalized group has also been conf...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/disfear-announces-new-lineup-featuring-tragedys-todd-burdette-and-entombeds-peter-stjarnvind"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "If you remember these 20 band feuds, you're almost certainly a baby boomer - شبكة تواصل الإخبارية",
+    "src": "شبكة تواصل الإخبارية",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hcGlPbFhNTWh2c3ZXc0QwMTZya3dMcVUyY19NRnlqOEVNTkNYMHJjS1BqQ2gwME4xSVIwUElDYnE2SHdQdVNTQ3hQX05oNzNyNTZJ?oc=5",
+    "timestamp": "2026-12-17T14:12:50+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "If you remember these 20 band feuds, you're almost certainly a baby boomer شبكة تواصل الإخبارية",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "شبكة تواصل الإخبارية",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hcGlPbFhNTWh2c3ZXc0QwMTZya3dMcVUyY19NRnlqOEVNTkNYMHJjS1BqQ2gwME4xSVIwUElDYnE2SHdQdVNTQ3hQX05oNzNyNTZJ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Paradise Lost Singer Addresses Retirement Talk + 2027 Tour",
+    "src": "Loudwire",
+    "url": "https://loudwire.com/paradise-lost-splitting-up-social-media-speculation/",
+    "timestamp": "2026-12-17T14:05:47+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "Paradise Lost singer Nick Holmes has addressed the retirement rumors caused by the band's cryptic 2027 tour tease. Continue reading…",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://loudwire.com/paradise-lost-splitting-up-social-media-speculation/"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "medium",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "The 10 Songs Guns N' Roses Haven't Played Live Since the '90s",
+    "src": "Loudwire",
+    "url": "https://loudwire.com/songs-guns-n-roses-not-play-since-1990s/",
+    "timestamp": "2026-12-17T14:05:00+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "There are 10 songs Guns N' Roses haven't played live since at least the '90s from 'GN'R Lies,' 'Use Your Illusion I' and 'Use Your Illusion II.' Continue reading…",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://loudwire.com/songs-guns-n-roses-not-play-since-1990s/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "THE WILDHEARTS Announce New Album 'Northern Spirit'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/the-wildhearts-announce-new-album-northern-spirit",
+    "timestamp": "2026-12-17T13:59:22+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "British rock veterans THE WILDHEARTS have announced their upcoming studio album, \"Northern Spirit\", slated for release in spring 2027 via Snakefarm. Coinciding with the news, the band has unleashed the LP's lead single, \"Motherf**ker In The Sky\", accompanied by an official music video filmed and dir...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/the-wildhearts-announce-new-album-northern-spirit"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "LEE AARON Releases Official Music Video For 'Fight Like A Girl' From Upcoming 'Re-Vamp' Album",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/lee-aaron-releases-official-music-video-for-fight-like-a-girl-from-upcoming-re-vamp-album",
+    "timestamp": "2026-12-17T13:10:07+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "Multi-platinum Canadian rock icon Lee Aaron has premiered the official music video for \"Fight Like A Girl\", the lead single from her upcoming 20th studio album, \"Re-Vamp\". Directed by Frank Gryner and produced by Aaron herself, the clip accompanies a hard-driving track described as blending GREEN DA...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/lee-aaron-releases-official-music-video-for-fight-like-a-girl-from-upcoming-re-vamp-album"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Former IRON MAIDEN Drummer NICKO MCBRAIN To Appear On 2027 Edition Of 70000 TONS OF METAL Cruise",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/former-iron-maiden-drummer-nicko-mcbrain-to-appear-on-2027-edition-of-70000-tons-of-metal-cruise",
+    "timestamp": "2026-12-17T12:50:26+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "Former IRON MAIDEN drummer Nicko McBrain will make his first-ever appearance aboard 70000 Tons Of Metal in 2027, joining 3,000 fans on the high seas from January 14 to January 18, 2027. The cruise sails aboard Royal Caribbean's Freedom Of The Seas from Miami, Florida to Puerto Plata, Dominican Repub...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/former-iron-maiden-drummer-nicko-mcbrain-to-appear-on-2027-edition-of-70000-tons-of-metal-cruise"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Former SODOM Guitarist ANDY BRINGS Launches New Thrash Metal Band MONOCCULT",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/former-sodom-guitarist-andy-brings-launches-new-thrash-metal-band-monoccult",
+    "timestamp": "2026-12-17T12:30:39+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "Former SODOM guitarist and current DOUBLE CRUSH SYNDROME frontman Andy Brings has launched a new thrash metal band called MONOCCULT. For the first time since 1994, Brings is returning to writing and recording original extreme music, kicking things off with the debut single and official music video f...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/former-sodom-guitarist-andy-brings-launches-new-thrash-metal-band-monoccult"
+      },
+      {
+        "name": "BLABBERMOUTH.NET",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ2VEQVRNMzY3ZWpDbzZIU0hfSnJ6SHRxcll0aXd2ZEdmQU1KcUl0QXlDaWU0TXRMMUl4eDJvTFZhVXF3VTdQd3RTQ0M3LWJuSDV5b1dlNjI1cGdYZFVTeEh2NjQ3LTNmYkZDNGh2dWpjd0lrYW44dHNob3VrSXVXbk5kX1F3SFVPU0NJVmltV1BuQ3E5UkhRNXFtZEtpa1pFdTdYYnpuY1Q?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 2,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "On The Run Again: Beyoncé Reportedly Set To Join JAŸ-Z For Super Bowl Halftime Show - Hip-Hop Wired",
+    "src": "Hip-Hop Wired",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QMlRZZ0pqa190OGlVQS1aTmdCamFtMkJ4b3lYbjRzVDJfM21HLW1UMlk2NWdKT213TV81SGctUGZYSFc1YlgxVmxuV2RkekNGQl9JN01zOHlpS3hwWFhZZGlRZVlNNXZIS09wYXZqZGFoSmlhekE?oc=5",
+    "timestamp": "2026-12-17T15:20:33+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "On The Run Again: Beyoncé Reportedly Set To Join JAŸ-Z For Super Bowl Halftime Show Hip-Hop Wired",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Hip-Hop Wired",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QMlRZZ0pqa190OGlVQS1aTmdCamFtMkJ4b3lYbjRzVDJfM21HLW1UMlk2NWdKT213TV81SGctUGZYSFc1YlgxVmxuV2RkekNGQl9JN01zOHlpS3hwWFhZZGlRZVlNNXZIS09wYXZqZGFoSmlhekE?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Promoter Dispute Threatens Shakira’s New Year’s Eve Show and Brazilian Tour Dates",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/shakira-brazil-tour-dates-promoter-dispute/",
+    "timestamp": "2026-12-17T15:04:57+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "Financial disagreements between organizers have cast doubt over the Colombian singer’s return to the country. Promoter Dispute Threatens Shakira’s New Year’s Eve Show and Brazilian Tour Dates Pedro Camacho",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/shakira-brazil-tour-dates-promoter-dispute/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Steve Jones “Raring to Go” After Hospitalization, Will Play Final Two Sex Pistols Featuring Frank Carter Shows",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/steve-jones-final-two-sex-pistols-frank-carter-shows/",
+    "timestamp": "2026-12-17T14:54:28+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "The guitarist was hospitalized earlier this week with an undisclosed medical condition. Steve Jones “Raring to Go” After Hospitalization, Will Play Final Two Sex Pistols Featuring Frank Carter Shows Spencer Kaufman",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/steve-jones-final-two-sex-pistols-frank-carter-shows/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Disfear To Return At Roadburn 2027",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2549815/disfear-to-return-at-roadburn-2027/news/",
+    "timestamp": "2026-12-17T14:42:33+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "The post Disfear To Return At Roadburn 2027 appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2549815/disfear-to-return-at-roadburn-2027/news/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Interview: Dinky Bossetti - NARC. Magazine",
+    "src": "NARC. Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02dlVLODRGMWx1MUlvUHVDVk9HTG5RNm05Wl91dlFVTGE3VlFvVVpBbTZ1MG8tTFVvWG9BU3Z5LUNCMGM0WjhIMGhHMnRwUkp2ZFo0RkFPVHdOS2tKZFZzalVn?oc=5",
+    "timestamp": "2026-12-17T14:35:24+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "Interview: Dinky Bossetti NARC. Magazine",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NARC. Magazine",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02dlVLODRGMWx1MUlvUHVDVk9HTG5RNm05Wl91dlFVTGE3VlFvVVpBbTZ1MG8tTFVvWG9BU3Z5LUNCMGM0WjhIMGhHMnRwUkp2ZFo0RkFPVHdOS2tKZFZzalVn?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Olivia Rodrigo in Las Vegas: Set Times, Opener & Last-Minute Ticket Options",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/olivia-rodrigo-las-vegas-t-mobile-arena-last-minute-tickets-set-times-opener/",
+    "timestamp": "2026-12-17T14:20:11+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "The pop star brings \"The Unraveled Tour\" to Las Vegas for two sold-out shows on December 19th and 20th. Olivia Rodrigo in Las Vegas: Set Times, Opener & Last-Minute Ticket Options Alex Krinsky",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/olivia-rodrigo-las-vegas-t-mobile-arena-last-minute-tickets-set-times-opener/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Queens of the Stone Age and Robbie Williams Lead Genre-Spanning Lineup for Spain’s O Son do Camiño 2027",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/queens-of-the-stone-age-o-son-do-camino-lineup/",
+    "timestamp": "2026-12-17T14:10:01+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "The three-day festival's eighth edition will bring together international rock, pop, Latin music, and electronic acts. Queens of the Stone Age and Robbie Williams Lead Genre-Spanning Lineup for Spain’s O Son do Camiño 2027 Pedro Camacho",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/queens-of-the-stone-age-o-son-do-camino-lineup/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "How Matsuri took over London with eye-popping visuals and killer tunes: “It’s a great event to showcase different talents”",
+    "src": "NME",
+    "url": "https://www.nme.com/features/music-features/how-matsuri-took-over-london-with-eye-popping-visuals-and-killer-tunes-its-a-great-event-to-showcase-different-talents-3979113",
+    "timestamp": "2026-12-17T14:07:51+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "The Japanese festival touched down in Europe for the first time ever, with unforgettable performances from Kyary Pamyu Pamyu, Hitsujibungaku and Otoboke Beaver The post How Matsuri took over London with eye-popping visuals and killer tunes: “It’s a great event to showcase different talents” appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/features/music-features/how-matsuri-took-over-london-with-eye-popping-visuals-and-killer-tunes-its-a-great-event-to-showcase-different-talents-3979113"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Sex Pistols feat. Frank Carter final shows to go ahead with Steve Jones “raring to go” after hospitalisation",
+    "src": "NME",
+    "url": "https://www.nme.com/news/music/sex-pistols-frank-carter-final-shows-to-go-ahead-after-steve-jones-hospitalisation-3979197",
+    "timestamp": "2026-12-17T13:59:38+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "Shows in Portsmouth and Bristol were cancelled when the guitarist was taken to hospital with heart trouble The post Sex Pistols feat. Frank Carter final shows to go ahead with Steve Jones “raring to go” after hospitalisation appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/music/sex-pistols-frank-carter-final-shows-to-go-ahead-after-steve-jones-hospitalisation-3979197"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Kelsey Lu – “Who Knows Where The Time Goes?” (Sandy Denny Cover)",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2549459/kelsey-lu-who-knows-where-the-time-goes-sandy-denny-cover/music/",
+    "timestamp": "2026-12-17T13:57:52+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "The post Kelsey Lu – “Who Knows Where The Time Goes?” (Sandy Denny Cover) appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2549459/kelsey-lu-who-knows-where-the-time-goes-sandy-denny-cover/music/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Beyoncé Will Reportedly Perform With JAY-Z At Super Bowl Halftime Show - 106.7 Lite FM",
+    "src": "106.7 Lite FM",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWkVHOW56TUoxU003VkktejhfZVBpLUVQdDJFM20ydGFLSXJ1bG5tY2xCeXF6UWIwTHN4X3VLalU4d0hNTTBjTW1YdGMybVV4NGlmVEk1RENSeXdmVGxGZFZSNDBpWWFiQkpSUlJKQnJRbE1TWDRmRWhldFd2Q3hWa0hjQ1ZfZ2xNTlV2dXBpWEJPdUZGVDBZUVNYaG1qWXQ3ckcyUHlIWFF1VUZTNjJoY1JqcGNBZw?oc=5",
+    "timestamp": "2026-12-17T13:52:00+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "Beyoncé Will Reportedly Perform With JAY-Z At Super Bowl Halftime Show 106.7 Lite FM",
+    "category": "general",
+    "sources": [
+      {
+        "name": "106.7 Lite FM",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWkVHOW56TUoxU003VkktejhfZVBpLUVQdDJFM20ydGFLSXJ1bG5tY2xCeXF6UWIwTHN4X3VLalU4d0hNTTBjTW1YdGMybVV4NGlmVEk1RENSeXdmVGxGZFZSNDBpWWFiQkpSUlJKQnJRbE1TWDRmRWhldFd2Q3hWa0hjQ1ZfZ2xNTlV2dXBpWEJPdUZGVDBZUVNYaG1qWXQ3ckcyUHlIWFF1VUZTNjJoY1JqcGNBZw?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Mexican Rock Icons Caifanes and Fobia Among Highlights of Vive Latino Spain’s 2027 Lineup",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/vive-latino-spain-2027-lineup-fobia-caifanes/",
+    "timestamp": "2026-12-17T13:24:31+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "The Mexican festival returns to Zaragoza in September with a transatlantic lineup featuring Bunbury, Jorge Drexler, Vetusta Morla, and more. Mexican Rock Icons Caifanes and Fobia Among Highlights of Vive Latino Spain’s 2027 Lineup Pedro Camacho",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/vive-latino-spain-2027-lineup-fobia-caifanes/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Wack 100 Reportedly Arrested on Felony Terroristic Threat Charges, Released on Bond - Complex",
+    "src": "Complex",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ1dld0lXbTJkVG5xY3p0TXl0d2J0MEIwNU1NS3o3QjhmMTk0b211Mk40YU9MS004Zy11ZXBWckRmS1J4amxQc2U4UmowREMySkNyOE54OElXWmgtR1l3d3BOUFYtY3dzc2tzanJuejJQSl9fV0dJQUoyZm9nejRCUVdWSFk4UW9DMjlHZG1BdEs?oc=5",
+    "timestamp": "2026-12-17T13:08:43+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "Wack 100 Reportedly Arrested on Felony Terroristic Threat Charges, Released on Bond Complex",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Complex",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ1dld0lXbTJkVG5xY3p0TXl0d2J0MEIwNU1NS3o3QjhmMTk0b211Mk40YU9MS004Zy11ZXBWckRmS1J4amxQc2U4UmowREMySkNyOE54OElXWmgtR1l3d3BOUFYtY3dzc2tzanJuejJQSl9fV0dJQUoyZm9nejRCUVdWSFk4UW9DMjlHZG1BdEs?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "‘Grand Theft Auto 6’ rap track ‘Fuck These Hoes’ is now available to stream",
+    "src": "NME",
+    "url": "https://www.nme.com/news/gaming-news/grand-theft-auto-6-rap-track-fuck-these-hoes-is-now-available-to-stream-3979194",
+    "timestamp": "2026-12-17T13:04:32+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "The track is performed by fictional duo Real Dimez The post ‘Grand Theft Auto 6’ rap track ‘Fuck These Hoes’ is now available to stream appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/gaming-news/grand-theft-auto-6-rap-track-fuck-these-hoes-is-now-available-to-stream-3979194"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Review: Noted bluesman Tommy Castro's album will be the first release of 2027 from Alligator Records - Toledo Blade",
+    "src": "Toledo Blade",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUEJ2MjVYNk80TmtKUFluMEZGVmZwYlFMZDFyQkhBQXNadENwTHhGVDlQMlRuZklHWjZWNThfaTh3VWRTZWVySGFFaDREZmVQLXZ6TWk5a24tNGd3akdQMVlfRWdzQ1kzUFNVR2hVZDNVNXdDQUxTV2lDRFFGOFA1MWEtMEFPVmRsUDBDck9UcUxSUFk2bDh6RDJzeTdfMEtqaGVZWjAyZnVXbGs5MXEyZzJOZUE1Rk55Q2x1UW1SZk41RVlZdm9rYXNYUDgxbDBxam5hZXVRVUlnZHhiWHR0MWV6RTN5dmd0WXc?oc=5",
+    "timestamp": "2026-12-17T11:28:10+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "Review: Noted bluesman Tommy Castro's album will be the first release of 2027 from Alligator Records Toledo Blade",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Toledo Blade",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUEJ2MjVYNk80TmtKUFluMEZGVmZwYlFMZDFyQkhBQXNadENwTHhGVDlQMlRuZklHWjZWNThfaTh3VWRTZWVySGFFaDREZmVQLXZ6TWk5a24tNGd3akdQMVlfRWdzQ1kzUFNVR2hVZDNVNXdDQUxTV2lDRFFGOFA1MWEtMEFPVmRsUDBDck9UcUxSUFk2bDh6RDJzeTdfMEtqaGVZWjAyZnVXbGs5MXEyZzJOZUE1Rk55Q2x1UW1SZk41RVlZdm9rYXNYUDgxbDBxam5hZXVRVUlnZHhiWHR0MWV6RTN5dmd0WXc?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Beyoncé Will Reportedly Perform Alongside JAY-Z at the Super Bowl LXI Halftime Show - Hypebeast",
+    "src": "Hypebeast",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNclNHcUxfZVFhM2tsUERLczdqQmhValF6TmRJQ1lrZ182UnhSTzFSd1M3ZURsdHd2WmszSnZxQXJxbV9rRmFDVkJLeHZ2RU41VHlJalFRRnlMcWJCaTFGQk9CZ0hubEpjN1hrTGJqTGdNa05ickFSbmZkdnRDSXJzdHJRTFdvRFRseGMycDEzT3BlUktMYW5zZA?oc=5",
+    "timestamp": "2026-12-17T09:56:24+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "Beyoncé Will Reportedly Perform Alongside JAY-Z at the Super Bowl LXI Halftime Show Hypebeast",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Hypebeast",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNclNHcUxfZVFhM2tsUERLczdqQmhValF6TmRJQ1lrZ182UnhSTzFSd1M3ZURsdHd2WmszSnZxQXJxbV9rRmFDVkJLeHZ2RU41VHlJalFRRnlMcWJCaTFGQk9CZ0hubEpjN1hrTGJqTGdNa05ickFSbmZkdnRDSXJzdHJRTFdvRFRseGMycDEzT3BlUktMYW5zZA?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Convidado - A serenidade como acto de resistência num mundo que desaprende a escutar - RFI",
+    "src": "RFI",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVWNKdk9ITEgtejNZU0hsVWJSY1Fqd05PRXM0ZExPenljVHYyQmdpcUs5VmQ1NTVsckFnbFpiSnFRMzNSeV9YQ2Zfd2gxVFE0VXhmNklXcy1PVl9VakJxUWdVSGx6X3otOTFDUHE5YVFmX0xaTE5XWE1YN0xhcFluXzItdzFUV1NvaHZZSGVmUVg0RXM0MVkzSlNtemVQRm9mVU92RXRKOW92XzM5akdHa2xDSnlUNVBYY3YzRHJlYUxQWk5TclNZ?oc=5",
+    "timestamp": "2026-12-17T15:02:45+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "Convidado - A serenidade como acto de resistência num mundo que desaprende a escutar RFI",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "RFI",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVWNKdk9ITEgtejNZU0hsVWJSY1Fqd05PRXM0ZExPenljVHYyQmdpcUs5VmQ1NTVsckFnbFpiSnFRMzNSeV9YQ2Zfd2gxVFE0VXhmNklXcy1PVl9VakJxUWdVSGx6X3otOTFDUHE5YVFmX0xaTE5XWE1YN0xhcFluXzItdzFUV1NvaHZZSGVmUVg0RXM0MVkzSlNtemVQRm9mVU92RXRKOW92XzM5akdHa2xDSnlUNVBYY3YzRHJlYUxQWk5TclNZ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "O jornal do Brasil em Portugal - DN Brasil",
+    "src": "DN Brasil",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMlpPcHlTV1NrZ05OQ3FwV2RCa08zeERaMllUMDk3U0dJN2lGMFh0MFo5TXozN3IxNGxkQzlVajBkMmRjd0pqeTFLRUZ6SWV4UnRudzZWUGUtdUNNb0VMVjZDYmNxaDJKRWJpRzh5Ung4bnM3RzEzX29nTmM2bk5XSGFNQjBFa0NUZjdfcW5DeWlRU2o0WVpzQkdBOWQxX2w0RHlzOVZ6cGJ3WWV1UENqM29WQmVoUVMyY2V0bENGaw?oc=5",
+    "timestamp": "2026-12-17T15:00:00+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "O jornal do Brasil em Portugal DN Brasil",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "DN Brasil",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMlpPcHlTV1NrZ05OQ3FwV2RCa08zeERaMllUMDk3U0dJN2lGMFh0MFo5TXozN3IxNGxkQzlVajBkMmRjd0pqeTFLRUZ6SWV4UnRudzZWUGUtdUNNb0VMVjZDYmNxaDJKRWJpRzh5Ung4bnM3RzEzX29nTmM2bk5XSGFNQjBFa0NUZjdfcW5DeWlRU2o0WVpzQkdBOWQxX2w0RHlzOVZ6cGJ3WWV1UENqM29WQmVoUVMyY2V0bENGaw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Agenda de Concertos de 17 a 19 de dezembro",
+    "src": "Caminhos Metálicos",
+    "url": "https://www.caminhosmetalicos.com/noticias/agenda-de-concertos-de-17-a-19-de-dezembro/",
+    "timestamp": "2026-12-17T13:40:12+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "O conteúdo Agenda de Concertos de 17 a 19 de dezembro aparece primeiro em Caminhos Metálicos .",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Caminhos Metálicos",
+        "url": "https://www.caminhosmetalicos.com/noticias/agenda-de-concertos-de-17-a-19-de-dezembro/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Jazz in Avenida regressa à Avenida da Liberdade com 10 concertos do Hot Clube de Portugal",
+    "src": "Arte Sonora",
+    "url": "https://artesonora.pt/jazz-in-avenida-regressa-a-avenida-da-liberdade-com-10-concertos-do-hot-clube-de-portugal/",
+    "timestamp": "2026-12-17T13:35:07+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "%featured_image% Associação Avenida e Hot Clube de Portugal promovem concertos gratuitos com 28 músicos de jazz na Avenida da Liberdade, em Lisboa.",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Arte Sonora",
+        "url": "https://artesonora.pt/jazz-in-avenida-regressa-a-avenida-da-liberdade-com-10-concertos-do-hot-clube-de-portugal/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Madeira lança primeiro robot humanóide desenvolvido e montado em Portugal - dnoticias.pt",
+    "src": "dnoticias.pt",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXlyTmdwUVBTSGYycGFESUhic203TUNDRU1nRTdpVHBvaXBJYkt6Z1RERGh4eVdIZUZ3RmV2elYwc19haXVvYW5BZUFLY1otRkJOR3M0bVZvVFdBcmNWYXJjNGxPTVRTWTJJX2RXWVgwSGtwSHpPN3ZTQzlvVWxseDNMZjJzNDd4X3pPbDRSQXFJQTB2T0VJSnB5TG02ai1mdlRBV3daMldPODVLaExKTDh1WnByYmtI?oc=5",
+    "timestamp": "2026-12-17T13:09:00+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "Madeira lança primeiro robot humanóide desenvolvido e montado em Portugal dnoticias.pt",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "dnoticias.pt",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXlyTmdwUVBTSGYycGFESUhic203TUNDRU1nRTdpVHBvaXBJYkt6Z1RERGh4eVdIZUZ3RmV2elYwc19haXVvYW5BZUFLY1otRkJOR3M0bVZvVFdBcmNWYXJjNGxPTVRTWTJJX2RXWVgwSGtwSHpPN3ZTQzlvVWxseDNMZjJzNDd4X3pPbDRSQXFJQTB2T0VJSnB5TG02ai1mdlRBV3daMldPODVLaExKTDh1WnByYmtI?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Corpus Christii e Irae celebram na República da Música cinco álbuns essenciais do black metal português",
+    "src": "Arte Sonora",
+    "url": "https://artesonora.pt/corpus-christii-e-irae-celebram-na-republica-da-musica-cinco-albuns-essenciais-do-black-metal-portugues/",
+    "timestamp": "2026-12-17T12:56:29+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "%featured_image% Corpus Christii e Irae sobem ao palco da República da Música, em Lisboa, para celebrar cinco títulos essenciais do black metal português.",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Arte Sonora",
+        "url": "https://artesonora.pt/corpus-christii-e-irae-celebram-na-republica-da-musica-cinco-albuns-essenciais-do-black-metal-portugues/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "“Tive um burro que viveu 27 anos comigo. Andei a passeá-lo por Lisboa e provocou as primeiras eleições livres em Portugal” - Expresso",
+    "src": "Expresso",
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPQWt5VS1nMXJaY3JhSENZZEhfRjFSRFpRQ0dncXdtb1hIdmR6ZnBsWk9UX1h5bjFBVU1pbnJVRGNNS1dVWGFQclM1Y2xKWjE3aFkxUXZnaTlnU1VYRjlZeUFfRnZUWklXeFFzYzUxSkNZT0pvcXpvakFXX2h5NXdBaFh6UXg2ajdLR0wxbXFBYTkwbWduSW1VeHJGZnZHZDdidTNUVUhBUUhKZDJKR1IycVp6MXJ3cmQ4dWhjT0FqSG9odmE5S2l4ZklhY25xT3ZBUC03cC1wOE9IUHl0b0UxbVlEQ0xUTE5SdXRPV0I5SjV0WU9wbm1RR0F2MVlOLUlMTTNiMmJTX0pxRk5v?oc=5",
+    "timestamp": "2026-12-17T06:45:00+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "“Tive um burro que viveu 27 anos comigo. Andei a passeá-lo por Lisboa e provocou as primeiras eleições livres em Portugal” Expresso",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Expresso",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPQWt5VS1nMXJaY3JhSENZZEhfRjFSRFpRQ0dncXdtb1hIdmR6ZnBsWk9UX1h5bjFBVU1pbnJVRGNNS1dVWGFQclM1Y2xKWjE3aFkxUXZnaTlnU1VYRjlZeUFfRnZUWklXeFFzYzUxSkNZT0pvcXpvakFXX2h5NXdBaFh6UXg2ajdLR0wxbXFBYTkwbWduSW1VeHJGZnZHZDdidTNUVUhBUUhKZDJKR1IycVp6MXJ3cmQ4dWhjT0FqSG9odmE5S2l4ZklhY25xT3ZBUC03cC1wOE9IUHl0b0UxbVlEQ0xUTE5SdXRPV0I5SjV0WU9wbm1RR0F2MVlOLUlMTTNiMmJTX0pxRk5v?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "b": "Seid",
+    "t": "Dystopolis Review",
+    "src": "Angry Metal Guy",
+    "date": "17 Dez",
+    "isoDate": "2026-12-17",
+    "timestamp": "2026-12-17T13:17:07+00:00",
+    "url": "https://www.angrymetalguy.com/seid-dystopolis-review/",
+    "d": "\"It has been my honor to write about many fascinating records during my two years here so far, but the ones from my n00b trial period occupy a special place in my heart. Seid 's Hymns to the Norse was the last of these, and now these Swedes are already back wi",
+    "score": "",
+    "cat": "metal",
+    "releaseKey": "seid|dystopolis review",
     "kind": "review",
     "section": "rev"
   },
@@ -1374,7 +2348,7 @@
     "title": "HIM’s Ville Valo has no love for nu metal or ‘fast food’ pop music: “All happy music sucks!” - Louder",
     "src": "Louder",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT29XTk5FUml4aC0taVM1R1VpS1VleDlLREhTZ2tzSHhHbjZwWWlRTGhaS09xZlVyVHAtUFdteE9abTNqZWNSY2JlaFJDUzhfanllekg0UFJIWnA5Q3dOdlpRbkc5MWtZby1XQU8ydGFiaEFYZXBTZVVxUUpvX3J1a1liRXJ3NlYyNk9fVENLV0R6SW5Jc2FoaW5kbThaekZX?oc=5",
-    "timestamp": "2026-12-16T04:00:00+00:00",
+    "timestamp": "2026-12-16T04:02:36+00:00",
     "isoDate": "2026-12-16",
     "date": "16 Dez",
     "d": "HIM’s Ville Valo has no love for nu metal or ‘fast food’ pop music: “All happy music sucks!” Louder",
@@ -5313,10 +6287,10 @@
     "status": "rumor",
     "confidence": "low",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -6152,6 +7126,131 @@
       {
         "name": "Glam Magazine",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdzhFVTNKQ1FvWmNXRE9Nc2IyTXc1MnlNUVRmTjlvWnhqLVlRemxDN1JhNmRfUGRkc0gwYnItVThWbDRPd0JOaTZnLVEyYUI2NVJHb19PZ1EtMzFzUU1yTlFwYUlHWG00YmRoYkMybHBpR20yRHRnSExVSHNTa3drSzRTMVB4ZEh4UFVFem5jWXRsaENGUjRGZWlOcE1oTmhrdkZ0eHFKd3hBRGF4eUVVVEJNdEdKbU0t?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Folk Metal Band Korpiklaani’s Album ‘Kaarne’ Follows A Raven As A Shamanistic Guide - Wildfire Music + News",
+    "src": "Wildfire Music + News",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZlRoU1RMUVNkWm9Ycnp1ZlZEbm8zQ1hTTzRhMktYZnJpQWFUbHpXeURSeTUzUURuWEozR2ZfWlhXa3lWX3d0UmVQcFVVdXhhdVBsR1pZdXdXdm9YaTNDSmpoWElBZm5BVXUyS1pRRVJzX0JGeURiLUpLQXY1WmtHT05hdnBoZE5Ib1l5TUs2aFZVcjNJbWJhZ2dpSGJTa05CRVI3d3k3elpabGhiMHZka0ZkSkhfTkdwYkE?oc=5",
+    "timestamp": "2026-12-16T23:00:00+00:00",
+    "isoDate": "2026-12-16",
+    "date": "16 Dez",
+    "d": "Folk Metal Band Korpiklaani’s Album ‘Kaarne’ Follows A Raven As A Shamanistic Guide Wildfire Music + News",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Wildfire Music + News",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZlRoU1RMUVNkWm9Ycnp1ZlZEbm8zQ1hTTzRhMktYZnJpQWFUbHpXeURSeTUzUURuWEozR2ZfWlhXa3lWX3d0UmVQcFVVdXhhdVBsR1pZdXdXdm9YaTNDSmpoWElBZm5BVXUyS1pRRVJzX0JGeURiLUpLQXY1WmtHT05hdnBoZE5Ib1l5TUs2aFZVcjNJbWJhZ2dpSGJTa05CRVI3d3k3elpabGhiMHZka0ZkSkhfTkdwYkE?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "2026 Holiday Gift Guide: 5 Gifts for Music Lovers & Concertgoers - Disarray Magazine",
+    "src": "Disarray Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeDVnRVlCbjFiRUFqeU54di1ENnA3Q3M3OEQtaXJQX3JuVF9oYkU4Nzl1dzIxelpCLS1oQUxfbDBZMHBLSFZwWkJEVHNFQVM2SmRTNXQzV3RUUFlqZ0RMYXhmdUt6eEZmYlVQWlNfNTItWUJlNGluZU5sdEpqV0xJQk91STM3ZGhkMlFv?oc=5",
+    "timestamp": "2026-12-16T20:19:48+00:00",
+    "isoDate": "2026-12-16",
+    "date": "16 Dez",
+    "d": "2026 Holiday Gift Guide: 5 Gifts for Music Lovers & Concertgoers Disarray Magazine",
+    "category": "core",
+    "sources": [
+      {
+        "name": "Disarray Magazine",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeDVnRVlCbjFiRUFqeU54di1ENnA3Q3M3OEQtaXJQX3JuVF9oYkU4Nzl1dzIxelpCLS1oQUxfbDBZMHBLSFZwWkJEVHNFQVM2SmRTNXQzV3RUUFlqZ0RMYXhmdUt6eEZmYlVQWlNfNTItWUJlNGluZU5sdEpqV0xJQk91STM3ZGhkMlFv?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "The 50 Best Rock Albums of 2026 - Louder",
+    "src": "Louder",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIVzhrVXlmMzNnUzZWTThVUHU5Tl9GYmwxTUdZOEs5WTZHZllTeG5FWDY0N3lvWkp4S1VkQjJGNHd4bmxYdFJ6cm8zZ2lyd0lFQ3hJTnhBSHhzbVB4NVIxN1BOeFluSU5kR29BbTZPNDNCVGdBTmlSQmNwdzdPZw?oc=5",
+    "timestamp": "2026-12-16T10:15:00+00:00",
+    "isoDate": "2026-12-16",
+    "date": "16 Dez",
+    "d": "The 50 Best Rock Albums of 2026 Louder",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Louder",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIVzhrVXlmMzNnUzZWTThVUHU5Tl9GYmwxTUdZOEs5WTZHZllTeG5FWDY0N3lvWkp4S1VkQjJGNHd4bmxYdFJ6cm8zZ2lyd0lFQ3hJTnhBSHhzbVB4NVIxN1BOeFluSU5kR29BbTZPNDNCVGdBTmlSQmNwdzdPZw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Brandi Carlile Asks Fans to Trade Phones for Spontaneity at ‘Burn the Setlist’ Tour - Rolling Stone",
+    "src": "Rolling Stone",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ19ZVDR4ZjgtVkxuQXoxV05PMEZxZjlINGl4X256ZWhwTlg5T0xudXRXYUJNZVh3NXkxR3lTQ0NqRHN4YUg4N1d0ZnItVUxKOExKZTU4ZmF5R3RfWkpTSWJibWdHY1NfUGVEY0J4TkM2ajR6MHVUdGMtM1FJNk9OeDJyZl9OQWcwT0xQN2FHeDFNNFpXQ1hIR0pVOHZadHo2WkpzRjFBbklJWUhU?oc=5",
+    "timestamp": "2026-12-16T22:55:47+00:00",
+    "isoDate": "2026-12-16",
+    "date": "16 Dez",
+    "d": "Brandi Carlile Asks Fans to Trade Phones for Spontaneity at ‘Burn the Setlist’ Tour Rolling Stone",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Rolling Stone",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ19ZVDR4ZjgtVkxuQXoxV05PMEZxZjlINGl4X256ZWhwTlg5T0xudXRXYUJNZVh3NXkxR3lTQ0NqRHN4YUg4N1d0ZnItVUxKOExKZTU4ZmF5R3RfWkpTSWJibWdHY1NfUGVEY0J4TkM2ajR6MHVUdGMtM1FJNk9OeDJyZl9OQWcwT0xQN2FHeDFNNFpXQ1hIR0pVOHZadHo2WkpzRjFBbklJWUhU?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "2026 na Cultura: os 25 melhores álbuns de música do ano - Expresso",
+    "src": "Expresso",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHQ1dFBJZU5KbFcwVF9uV01qdXQ2WmNJTThGdVlpTEUxSmFxWTYyNFJLY0o4WF9weGZxeVMwakJEcGM4ZjFRNFZDcDR2ekg3SXBQWVQ5UDNVTThRZ2xFUWhxUXhySjZuZEJyazJVb29aYzI0TjRzSnQ4T3hIMTBjMUVGTkhjeVo0MktnWnNJRk1EcXNDMlhiY0NJYlpROUQ5LTFV?oc=5",
+    "timestamp": "2026-12-16T15:45:00+00:00",
+    "isoDate": "2026-12-16",
+    "date": "16 Dez",
+    "d": "2026 na Cultura: os 25 melhores álbuns de música do ano Expresso",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Expresso",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHQ1dFBJZU5KbFcwVF9uV01qdXQ2WmNJTThGdVlpTEUxSmFxWTYyNFJLY0o4WF9weGZxeVMwakJEcGM4ZjFRNFZDcDR2ekg3SXBQWVQ5UDNVTThRZ2xFUWhxUXhySjZuZEJyazJVb29aYzI0TjRzSnQ4T3hIMTBjMUVGTkhjeVo0MktnWnNJRk1EcXNDMlhiY0NJYlpROUQ5LTFV?oc=5"
       }
     ],
     "status": "official",
@@ -9956,7 +11055,7 @@
     "title": "Lyle Lovett Announces 19-Date Spring 2027 Tour With His Small Large Band - TicketNews",
     "src": "TicketNews",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56TkFYb2RiRnJFcTQ1QXluODdPdy1MbXE4aGliTFZqQkVQeXFMZkRZNE41SkJYdXRwbmFHMzNaV2tublN1eWZBVWdyS0xCUGdyR0NIcHpOOGpUNkdYb1RxbE1wS3lYdnBHd2JvbElES3Y0Zw?oc=5",
-    "timestamp": "2026-12-15T16:13:02+00:00",
+    "timestamp": "2026-12-15T16:13:13+00:00",
     "isoDate": "2026-12-15",
     "date": "15 Dez",
     "d": "Lyle Lovett Announces 19-Date Spring 2027 Tour With His Small Large Band TicketNews",
@@ -10883,17 +11982,17 @@
     "section": "buzz"
   },
   {
-    "title": "Alabama Shakes Announce Spring 2027 Southern Tour - uDiscoverMusic",
-    "src": "uDiscoverMusic",
+    "title": "Alabama Shakes Announce Spring 2027 Southern Tour - uDiscover Music",
+    "src": "uDiscover Music",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HeDlxMEtXOGR4c2IzYXo0N0pPTklQZlFNWWFYNkRrT0VKY0lpM2hRX3J5Rkozd0RzaGlMNndVT2dCZUhwemlINEZnaHB6NndjSDgzQ1F3d0hySmlwc2NJUVdsZWZodV9DZUdsaGE0TFRINnBuZFdJ?oc=5",
     "timestamp": "2026-12-15T16:52:30+00:00",
     "isoDate": "2026-12-15",
     "date": "15 Dez",
-    "d": "Alabama Shakes Announce Spring 2027 Southern Tour uDiscoverMusic",
+    "d": "Alabama Shakes Announce Spring 2027 Southern Tour uDiscover Music",
     "category": "general",
     "sources": [
       {
-        "name": "uDiscoverMusic",
+        "name": "uDiscover Music",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HeDlxMEtXOGR4c2IzYXo0N0pPTklQZlFNWWFYNkRrT0VKY0lpM2hRX3J5Rkozd0RzaGlMNndVT2dCZUhwemlINEZnaHB6NndjSDgzQ1F3d0hySmlwc2NJUVdsZWZodV9DZUdsaGE0TFRINnBuZFdJ?oc=5"
       }
     ],
@@ -16697,6 +17796,31 @@
       {
         "name": "Yardbarker",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc1o1aTRTWHdHc25XZDdFNjB4WXhfN1B2V254SEdwWWZTMmk2ME04TFNKUzVXVFdXekFzWVJVX19Xa1ZfV1kydGdGR1Zld1Rtd2EtTDNfNWxxb2RpeW9sb0lTZDZpU2pQVFc5YW5EOTNTdmcxV0ptRW8xZlpXbFFPUEJkM05qNWx2R1FxdmJjU1haTUNBcU9HWmZjTjM?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Curse of the drummer debunked — it’s the singer who should worry - The Times",
+    "src": "The Times",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdnZZU1VVSUllTUJOMzlNbllWS0lFRDZrU3JPUEdraWVOSTQ0eEk4NVVQU0hXVzA5SEttVktjcEV2UVVzaER1dW1QWm1sX1ljWU1nLUJDdEx6MjBXc0Q5cm5oOFFmYkdZZFlhU3pUZVNKV0EzMGZhaFpoZENXcE94ajBsSnNEbHJFa0NkSEJJc0ZUQjljVVk5aFRxb1k?oc=5",
+    "timestamp": "2026-12-14T23:30:00+00:00",
+    "isoDate": "2026-12-14",
+    "date": "14 Dez",
+    "d": "Curse of the drummer debunked — it’s the singer who should worry The Times",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "The Times",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdnZZU1VVSUllTUJOMzlNbllWS0lFRDZrU3JPUEdraWVOSTQ0eEk4NVVQU0hXVzA5SEttVktjcEV2UVVzaER1dW1QWm1sX1ljWU1nLUJDdEx6MjBXc0Q5cm5oOFFmYkdZZFlhU3pUZVNKV0EzMGZhaFpoZENXcE94ajBsSnNEbHJFa0NkSEJJc0ZUQjljVVk5aFRxb1k?oc=5"
       }
     ],
     "status": "official",
@@ -28903,6 +30027,31 @@
     "star": false,
     "kind": "release",
     "section": "main"
+  },
+  {
+    "title": "Bill Stevenson Net Worth - Celebrity Net Worth",
+    "src": "Celebrity Net Worth",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVl9uZzFWcVJrRHFmcVhFSmQ3UWJPOUhtUVNQZDBrT3E3NlRCbGhxSG9aZU1vTnR3cVI5R21nTENmeVRYUV9ZeFROOXVCY2tSOXktcFEzc2pRdUwtQkZYTzBVOTlTb1JzSWNRQlloNkhacTdBb0tnNjhRNzBoWl8yRWZucXZzTkEzSmZHTi1QRXBrR2VU?oc=5",
+    "timestamp": "2026-12-11T08:00:00+00:00",
+    "isoDate": "2026-12-11",
+    "date": "11 Dez",
+    "d": "Bill Stevenson Net Worth Celebrity Net Worth",
+    "category": "core",
+    "sources": [
+      {
+        "name": "Celebrity Net Worth",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVl9uZzFWcVJrRHFmcVhFSmQ3UWJPOUhtUVNQZDBrT3E3NlRCbGhxSG9aZU1vTnR3cVI5R21nTENmeVRYUV9ZeFROOXVCY2tSOXktcFEzc2pRdUwtQkZYTzBVOTlTb1JzSWNRQlloNkhacTdBb0tnNjhRNzBoWl8yRWZucXZzTkEzSmZHTi1QRXBrR2VU?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
   },
   {
     "title": "From hardcore punk to jazz: Darryl Jenifer returns to his jazz musical roots - Far Out Magazine",
