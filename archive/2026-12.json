@@ -817,10 +817,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -1109,10 +1109,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -1159,10 +1159,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -1209,10 +1209,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -1234,10 +1234,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -1259,10 +1259,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -1284,10 +1284,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -1309,10 +1309,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -1334,10 +1334,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -1359,10 +1359,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -1638,10 +1638,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -1663,10 +1663,10 @@
     "status": "rumor",
     "confidence": "medium",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -1713,10 +1713,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -1738,10 +1738,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -1774,7 +1774,7 @@
     "title": "Rolling Stones release new music video to mark Keith Richards’ 83rd birthday starring Mick Jagger - The Independent",
     "src": "The Independent",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQzhvZ1NOWUFtR1F5bWk4ZWNlRFZkQ0dHaHIzSDBTamhCWi11b0hvOFgxUHhmUllfQ3lxWTROVmI2czNXVmRUSmZTRjVjMGFaTjZjVFFKeF9uNWlYdkkzV013azRoOGszMEQySHlkU0pDa3NFNlpydUl1WTJMRzBJZ1RtUHVFYURMeGhfd1NEQTM5cWxXVlozNU5DejNQRWF4YUlBczZHdURaOEs4Q1ZXRHRlVHpJUUxTMUktZw?oc=5",
-    "timestamp": "2026-12-18T13:14:00+00:00",
+    "timestamp": "2026-12-18T13:14:06+00:00",
     "isoDate": "2026-12-18",
     "date": "18 Dez",
     "d": "Rolling Stones release new music video to mark Keith Richards’ 83rd birthday starring Mick Jagger The Independent",
@@ -1783,12 +1783,16 @@
       {
         "name": "The Independent",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQzhvZ1NOWUFtR1F5bWk4ZWNlRFZkQ0dHaHIzSDBTamhCWi11b0hvOFgxUHhmUllfQ3lxWTROVmI2czNXVmRUSmZTRjVjMGFaTjZjVFFKeF9uNWlYdkkzV013azRoOGszMEQySHlkU0pDa3NFNlpydUl1WTJMRzBJZ1RtUHVFYURMeGhfd1NEQTM5cWxXVlozNU5DejNQRWF4YUlBczZHdURaOEs4Q1ZXRHRlVHpJUUxTMUktZw?oc=5"
+      },
+      {
+        "name": "Yahoo News Singapore",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeVJyZkpjeGtLZ0E1YkZxS1JzdC01WUc3WHBzaVpwSUdjRy1xR0twX0ZuZWtpRC04OFFBdG84aWNibjhnYzY1Mm9rb3JHTWN3N0FhS01qTEZWUXBiUFJtakRMOXJma0ZKUGxYUkwtSGt1VzlOd05ZUEdnbVg2cklSMQ?oc=5"
       }
     ],
     "status": "official",
     "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": true,
+    "sourceCount": 2,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
     "star": true,
@@ -1813,10 +1817,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -1838,10 +1842,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -1863,10 +1867,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -1963,10 +1967,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -1988,10 +1992,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -2013,10 +2017,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -2038,10 +2042,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -2543,7 +2547,7 @@
     "title": "TOP ALBUMS OV 2026 W/ RELIQUARY TOWER & METAL-AGED MOM! - The Toilet Ov Hell",
     "src": "The Toilet Ov Hell",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWjJ5VDFPRnIxcXMwV0x2VlNmRWNRaTgzbEFiQTZVYVNtZlh6czdmUEtvZW9RREMxNDl1QjBfZ0VXRUpOU3pMTU5IYzVZWVVPczVyZ1BJVzdSbUtuYnktU3JMM21iTHZzZTFKdV9sWmJBM3AzQ3diQmVqTUt4VDRPSXc0Zw?oc=5",
-    "timestamp": "2026-12-18T15:38:18+00:00",
+    "timestamp": "2026-12-18T17:02:51+00:00",
     "isoDate": "2026-12-18",
     "date": "18 Dez",
     "d": "TOP ALBUMS OV 2026 W/ RELIQUARY TOWER & METAL-AGED MOM! The Toilet Ov Hell",
@@ -2632,10 +2636,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -2932,10 +2936,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -3032,10 +3036,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -3065,26 +3069,6 @@
     "section": "pt"
   },
   {
-    "b": "Fallstar",
-    "t": "Please Set Me on Fire",
-    "g": "core",
-    "fmt": "Album",
-    "lbl": "Alterportal",
-    "date": "18 Dez",
-    "isoDate": "2026-12-18",
-    "url": "https://alterportal.net/2026_albums/191061-fallstar-please-set-me-on-fire-2026.html",
-    "d": "Metalcore / Post-Hardcore / Electronic",
-    "sources": [
-      {
-        "name": "Alterportal",
-        "url": "https://alterportal.net/2026_albums/191061-fallstar-please-set-me-on-fire-2026.html"
-      }
-    ],
-    "alterportal": true,
-    "kind": "release",
-    "section": "alter"
-  },
-  {
     "b": "The American Dollar",
     "t": "Graceful Voyager (Teemu Nätynki rework)",
     "g": "electro",
@@ -3103,7 +3087,7 @@
     "mbid": "20ed97e4-9a72-4c1a-8f11-6b84f9f65e95",
     "star": false,
     "kind": "release",
-    "section": "recent"
+    "section": "main"
   },
   {
     "b": "tears please",
@@ -3172,26 +3156,6 @@
     "star": false,
     "kind": "release",
     "section": "recent"
-  },
-  {
-    "b": "Granitader",
-    "t": "Zwischen Natur und Mensch",
-    "g": "black",
-    "fmt": "Album",
-    "lbl": "Alterportal",
-    "date": "18 Dez",
-    "isoDate": "2026-12-18",
-    "url": "https://alterportal.net/2026_albums/191137-granitader-zwischen-natur-und-mensch-2026.html",
-    "d": "Melodic Black Metal / Atmospheric Black Metal",
-    "sources": [
-      {
-        "name": "Alterportal",
-        "url": "https://alterportal.net/2026_albums/191137-granitader-zwischen-natur-und-mensch-2026.html"
-      }
-    ],
-    "alterportal": true,
-    "kind": "release",
-    "section": "alter"
   },
   {
     "b": "Ayyuka",
@@ -3518,7 +3482,7 @@
     "title": "New Hardcore Band Spotlight: Worldpurge - No Echo",
     "src": "No Echo",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPclBlemtVSUR0eUxUUGtUdERUNXJCR0ducHd2TlZOTXVMQzk2LTJUclR5MHNzR19pNG1uSlZ5dkVmNkc2eUs5R3FRc1dZTm9FSVJvbFB6MmFqZ1dPX045aktHWXZkeHZZX0VOa1FVXzNxdzd0REZxenpjZnNvNFpoYkRNdw?oc=5",
-    "timestamp": "2026-12-18T18:22:42+00:00",
+    "timestamp": "2026-12-18T05:08:00+00:00",
     "isoDate": "2026-12-18",
     "date": "18 Dez",
     "d": "New Hardcore Band Spotlight: Worldpurge No Echo",
@@ -3532,10 +3496,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -3782,10 +3746,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -4102,11 +4066,15 @@
       {
         "name": "Consequence",
         "url": "https://consequence.net/2026/12/soulfly-spring-2027-us-tour/"
+      },
+      {
+        "name": "Consequence of Sound",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aQ1dZZ0NWZXdRWndmbmdHcjJ1Rm9SamlwT0tTR0ZndGpCSEMyQmxMTTFIRkFPVUJkUEF4OUE2aFlFMVd2ZmhBX1duTzN4UzVKQTF0NGUybGtuTTRBTUQxMnJval81N0c4RW43Mg?oc=5"
       }
     ],
     "status": "official",
     "confidence": "confirmed",
-    "sourceCount": 1,
+    "sourceCount": 2,
     "isBreaking": true,
     "isPT": false,
     "isCore": false,
@@ -4332,10 +4300,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -4453,6 +4421,642 @@
     "releaseKey": "gladium regis|quest things you might have missed 2026",
     "kind": "review",
     "section": "rev"
+  },
+  {
+    "b": "OUGOLDENCHRIS",
+    "t": "Say Less",
+    "g": "hiphop",
+    "fmt": "Single",
+    "lbl": "MusicBrainz",
+    "date": "18 Dez",
+    "isoDate": "2026-12-18",
+    "url": "https://musicbrainz.org/release-group/f6bdb633-33d1-4e2e-acee-a9666ddffe77",
+    "d": "hip hop, contemporary r&b",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/f6bdb633-33d1-4e2e-acee-a9666ddffe77"
+      }
+    ],
+    "mbid": "f6bdb633-33d1-4e2e-acee-a9666ddffe77",
+    "star": true,
+    "kind": "release",
+    "section": "main"
+  },
+  {
+    "b": "Nomyn",
+    "t": "About You",
+    "g": "electro",
+    "fmt": "Single",
+    "lbl": "MusicBrainz",
+    "date": "18 Dez",
+    "isoDate": "2026-12-18",
+    "url": "https://musicbrainz.org/release-group/1013b07c-6c6a-4e1a-8e0e-78550f01b9ce",
+    "d": "electronic, chillout, ambient, dance, electro",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/1013b07c-6c6a-4e1a-8e0e-78550f01b9ce"
+      }
+    ],
+    "mbid": "1013b07c-6c6a-4e1a-8e0e-78550f01b9ce",
+    "star": false,
+    "kind": "release",
+    "section": "main"
+  },
+  {
+    "title": "Meet 'Rudra': Singapore band fuses vedic chants with aggressive metal - Deccan Herald",
+    "src": "Deccan Herald",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYUZfN1BsVE9BTGJvdGVkS1daa1JVWmtiRjA1MHlNN3RGcmt5ck5vd3pEeUpUSnlDeUJ3WER6NThMSDY1RnFsWWJtODBSWVpEMjNqQVYxd05FM1NLSjlseWNlZC1Jc3BzNWVXZzFIWjdLTmhLdHBlMzFfVV9ybFV1cmVFNVN2bzN2ZmhHRVFpSEZwN2Z6eVZHc0tPc3dEZFA1WS16NEY2Z3k1ZmlOSVlfNkl0UFhyV3N3aFE?oc=5",
+    "timestamp": "2026-12-18T23:00:00+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "Meet 'Rudra': Singapore band fuses vedic chants with aggressive metal Deccan Herald",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Deccan Herald",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYUZfN1BsVE9BTGJvdGVkS1daa1JVWmtiRjA1MHlNN3RGcmt5ck5vd3pEeUpUSnlDeUJ3WER6NThMSDY1RnFsWWJtODBSWVpEMjNqQVYxd05FM1NLSjlseWNlZC1Jc3BzNWVXZzFIWjdLTmhLdHBlMzFfVV9ybFV1cmVFNVN2bzN2ZmhHRVFpSEZwN2Z6eVZHc0tPc3dEZFA1WS16NEY2Z3k1ZmlOSVlfNkl0UFhyV3N3aFE?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "PSYCHO-FRAME Added To Thrown, Guilt Trip & Fromjoy North American Tour",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/18/news/psycho-frame-added-to-thrown-guilt-trip-fromjoy-north-american-tour/",
+    "timestamp": "2026-12-18T22:03:40+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "That previously announced tour will begin in mid-March. The post PSYCHO-FRAME Added To Thrown, Guilt Trip & Fromjoy North American Tour appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/18/news/psycho-frame-added-to-thrown-guilt-trip-fromjoy-north-american-tour/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Saltwound To Call It Quits, Farewell Show Announced",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/18/news/saltwound-to-call-it-quits-farewell-show-announced/",
+    "timestamp": "2026-12-18T21:32:12+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "A newly issued statement spells out the decision. The post Saltwound To Call It Quits, Farewell Show Announced appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/18/news/saltwound-to-call-it-quits-farewell-show-announced/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Neurosis Are “Itching” To Make More New Music: “We’re Super Inspired”",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/18/news/neurosis-are-itching-to-make-more-new-music-were-super-inspired/",
+    "timestamp": "2026-12-18T21:17:54+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "Ya love to hear it. The post Neurosis Are “Itching” To Make More New Music: “We’re Super Inspired” appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/18/news/neurosis-are-itching-to-make-more-new-music-were-super-inspired/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "JOHN BUSH Confirms CATEGORY 7 Is Working On Second Album, Discusses Release Plans For His ELECTRIC SPAGHETTI Project",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/john-bush-confirms-category-7-is-working-on-second-album-discusses-release-plans-for-his-electric-spaghetti-project",
+    "timestamp": "2026-12-18T21:11:38+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "ARMORED SAINT and former ANTHRAX vocalist John Bush has confirmed that his metal supergroup CATEGORY 7 is already underway on a second studio album, while also outlining his ongoing plans to release a debut record from his blues, country, and rock-and-roll side project ELECTRIC SPAGHETTI. Speaking o...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/john-bush-confirms-category-7-is-working-on-second-album-discusses-release-plans-for-his-electric-spaghetti-project"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Rolling Stone’s List Of The Top 20 Metal Albums Of 2026 Has Arrived",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/18/news/rolling-stones-list-of-the-top-20-metal-albums-of-2026-has-arrived/",
+    "timestamp": "2026-12-18T20:58:24+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "A list torn wide open. The post Rolling Stone’s List Of The Top 20 Metal Albums Of 2026 Has Arrived appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/18/news/rolling-stones-list-of-the-top-20-metal-albums-of-2026-has-arrived/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "DRAGONFORCE's HERMAN LI Explains Dual-Vocalist Lineup, Embraces Harsh Vocals On Upcoming Tenth Studio Album",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/dragonforces-herman-li-explains-dual-vocalist-lineup-embraces-harsh-vocals-on-upcoming-tenth-studio-album",
+    "timestamp": "2026-12-18T20:37:11+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "DRAGONFORCE guitarist and co-founder Herman Li has discussed the band's decision to recruit two new vocalists — former ARCH ENEMY frontwoman Alissa White-Gluz and former POWER QUEST singer Alessio Garavello — following Marc Hudson's departure due to tinnitus, while addressing fan pushback over the g...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/dragonforces-herman-li-explains-dual-vocalist-lineup-embraces-harsh-vocals-on-upcoming-tenth-studio-album"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Best hardcore and punk releases of 2026 - MELODIC Magazine",
+    "src": "MELODIC Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRjd6Ml9jNnhuVjAwUWUyR3FwVldYZkJwYWZVR3dPemdGejF6NC03TDlHSFBBRjhVdHJ0X1FnTS1wYUhiY0hfUDkxTDlDNnJDcnZET1NmLTRzYUIyaHhVd0NoMjlNQm9XZXM1VTRMT05heVVqWVN5ai00ZExlenY1Q2V3?oc=5",
+    "timestamp": "2026-12-18T20:29:42+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "Best hardcore and punk releases of 2026 MELODIC Magazine",
+    "category": "core",
+    "sources": [
+      {
+        "name": "MELODIC Magazine",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRjd6Ml9jNnhuVjAwUWUyR3FwVldYZkJwYWZVR3dPemdGejF6NC03TDlHSFBBRjhVdHJ0X1FnTS1wYUhiY0hfUDkxTDlDNnJDcnZET1NmLTRzYUIyaHhVd0NoMjlNQm9XZXM1VTRMT05heVVqWVN5ai00ZExlenY1Q2V3?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Best New Metal Songs This Week: 6 Tracks You Need To Hear, From As I Lay Dying To Kim Dracula - Loaded Radio",
+    "src": "Loaded Radio",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5id3ZJZ2hwTThIb1AwR2NHMjhZcUlSWDRVeldzbzMzMVBwMHluUjVWSHBXbDIxQUlGTXF3T1BfU1BFTXF5cURHcmQ3WkFPUFkwWWRQR00zRlQzelJtcm9LeTEzcTgtZ08xSkI3XzFWYktOS1FYSlBXTVNHWS0?oc=5",
+    "timestamp": "2026-12-18T19:59:33+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "Best New Metal Songs This Week: 6 Tracks You Need To Hear, From As I Lay Dying To Kim Dracula Loaded Radio",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Loaded Radio",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5id3ZJZ2hwTThIb1AwR2NHMjhZcUlSWDRVeldzbzMzMVBwMHluUjVWSHBXbDIxQUlGTXF3T1BfU1BFTXF5cURHcmQ3WkFPUFkwWWRQR00zRlQzelJtcm9LeTEzcTgtZ08xSkI3XzFWYktOS1FYSlBXTVNHWS0?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Thrown Announce 2027 North American Spring Tour with Guilt Trip, Psycho-Frame & Fromjoy",
+    "src": "Metal Injection",
+    "url": "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy",
+    "timestamp": "2026-12-18T19:54:57+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "Starting March 12 in Philly. The post Thrown Announce 2027 North American Spring Tour with Guilt Trip, Psycho-Frame & Fromjoy appeared first on Metal Injection .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
+      },
+      {
+        "name": "Metal Injection",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM1hiNVJTYnh4ZGRtWXJ5SGVYRWNWOHNJT0FnV2RTSVh4cm5BRWRoZ1Npeklka0Y1eGY4YkVvN2dxdmYtWW4wNlhJTGstb2pyZnlTclBTRUpUR2Q4UEhiMjZUREVDaFdrUHhhaE5rY2VzMXBSQzItNVhDTUl6YWZON25RdkdHU3NkN3pwdTMxYzNWZy1PV0o1SFNNQmJXSWtrWDd1X3NHenZuUi16YnNTNVBsdDhfeE1sZHJYQk8zRQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "The Dune: Part Three 4K Limited Steelbook Is Already Available for Pre-order",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/dune-3-4k-limited-edition-steelbook/",
+    "timestamp": "2026-12-18T22:14:37+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "No release date is currently available. The Dune: Part Three 4K Limited Steelbook Is Already Available for Pre-order Liz Shannon Miller",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/dune-3-4k-limited-edition-steelbook/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Beyonce Reportedly Joins Jay Z for Super Bowl LXI Halftime Show - BeritaJejaring.co.id",
+    "src": "BeritaJejaring.co.id",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMzlKNVZJOUpQTGRpN0ZMZmdlQU1QUjNpTjJqSVRQaGs5bG04VFZBMlpkUVg5UDcyaFpTN2g2QnluaWFhMmRmLThGM28zN3pQQXN1b0QxT0djVzNncTBrUUx1WVU2NEY1eEFqZ09LMnN0dm1zS3ZJU2Y3azRpQVpKblBVcTVoTHFoQ2wxa1BQN2JYUzQ1NWZuWm4wcw?oc=5",
+    "timestamp": "2026-12-18T22:01:00+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "Beyonce Reportedly Joins Jay Z for Super Bowl LXI Halftime Show BeritaJejaring.co.id",
+    "category": "general",
+    "sources": [
+      {
+        "name": "BeritaJejaring.co.id",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMzlKNVZJOUpQTGRpN0ZMZmdlQU1QUjNpTjJqSVRQaGs5bG04VFZBMlpkUVg5UDcyaFpTN2g2QnluaWFhMmRmLThGM28zN3pQQXN1b0QxT0djVzNncTBrUUx1WVU2NEY1eEFqZ09LMnN0dm1zS3ZJU2Y3azRpQVpKblBVcTVoTHFoQ2wxa1BQN2JYUzQ1NWZuWm4wcw?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Drake Song From The \"100 Gigs\" Era Leaks Online - HotNewHipHop",
+    "src": "HotNewHipHop",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GSGgta2VSeGJoeEF1bS1LYzI0cV9rVHVEV1lrNnRQVTNzTEpLa3hERnJ4LUhaTEVreHhGUE80UDF1LVZPSFZQZEZsNWFKbms5VmZHMWtjQW12aG5hdzFYZmx1UjYyNTJFY0E4M0tB?oc=5",
+    "timestamp": "2026-12-18T21:50:25+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "Drake Song From The \"100 Gigs\" Era Leaks Online HotNewHipHop",
+    "category": "general",
+    "sources": [
+      {
+        "name": "HotNewHipHop",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GSGgta2VSeGJoeEF1bS1LYzI0cV9rVHVEV1lrNnRQVTNzTEpLa3hERnJ4LUhaTEVreHhGUE80UDF1LVZPSFZQZEZsNWFKbms5VmZHMWtjQW12aG5hdzFYZmx1UjYyNTJFY0E4M0tB?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Interpol Announce New North American Tour Dates",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/interpol-north-american-tour-dates/",
+    "timestamp": "2026-12-18T21:44:16+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "The alt-rockers have expanded their 2027 North American tour with a run of west coast dates in May 2027. Interpol Announce New North American Tour Dates Alex Young",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/interpol-north-american-tour-dates/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Lou Reed to Posthumously Join Songwriters Hall of Fame",
+    "src": "Pitchfork",
+    "url": "https://pitchfork.com/story/lou-reed-to-posthumously-join-songwriters-hall-of-fame/",
+    "timestamp": "2026-12-18T20:46:03+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Pitchfork",
+        "url": "https://pitchfork.com/story/lou-reed-to-posthumously-join-songwriters-hall-of-fame/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Britney Spears Reportedly Plans to Spend Christmas at Louisiana Estate - Realtor.com",
+    "src": "Realtor.com",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMDJoXzJER21PTHVTdTg2Qjhmb2hkSHR2WlRQZ0NoNlB1M20yTWR3bUdnSWt3dUlXUERKQlV6cnYwOEk5ZVRsb0hlZk1sSDI4OGRNSkpEcW9IdHJ2MWxDRFE5TmZRaWtkNkhvdVUyUHpabDFkdFJ4Z3FlRXU2Mm5LZi1ZcXFVb0dOd3V2YVN3NlpaNHdDb3d1Z2RJem4wN2JXVC1J?oc=5",
+    "timestamp": "2026-12-18T18:25:00+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "Britney Spears Reportedly Plans to Spend Christmas at Louisiana Estate Realtor.com",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Realtor.com",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMDJoXzJER21PTHVTdTg2Qjhmb2hkSHR2WlRQZ0NoNlB1M20yTWR3bUdnSWt3dUlXUERKQlV6cnYwOEk5ZVRsb0hlZk1sSDI4OGRNSkpEcW9IdHJ2MWxDRFE5TmZRaWtkNkhvdVUyUHpabDFkdFJ4Z3FlRXU2Mm5LZi1ZcXFVb0dOd3V2YVN3NlpaNHdDb3d1Z2RJem4wN2JXVC1J?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Halestorm Releases Live Video for ‘Freak Like Me,’ Lists 2027 Tour Dates - WRIF Rocks Detroit",
+    "src": "WRIF Rocks Detroit",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV1FIeGRpVTlOc3kzVWU1Nmx6Rzdhcl9sOGsxeE53OXRtWnpTQVpNZ00wZF9UZlVndm9tNnYwQ2RHYjZGNFpsRlN3ZHo2Mzdyd29EY2Q5MzJYemxNZ3kyT2dqczVOaFAzNGl5U2czdV9GTEx0MHA4ZDJCcm1LTno4Yk92bzJvMFJhWmVrYnlVdUdmOGtoOE5lbEdhZ3loNEE?oc=5",
+    "timestamp": "2026-12-18T16:47:25+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "Halestorm Releases Live Video for ‘Freak Like Me,’ Lists 2027 Tour Dates WRIF Rocks Detroit",
+    "category": "general",
+    "sources": [
+      {
+        "name": "WRIF Rocks Detroit",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV1FIeGRpVTlOc3kzVWU1Nmx6Rzdhcl9sOGsxeE53OXRtWnpTQVpNZ00wZF9UZlVndm9tNnYwQ2RHYjZGNFpsRlN3ZHo2Mzdyd29EY2Q5MzJYemxNZ3kyT2dqczVOaFAzNGl5U2czdV9GTEx0MHA4ZDJCcm1LTno4Yk92bzJvMFJhWmVrYnlVdUdmOGtoOE5lbEdhZ3loNEE?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Dragony To Release New Album In March - Metal Underground.com",
+    "src": "Metal Underground.com",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sZHR6VW1IQ2JnMEJlbkxSYWJFLUJ6VnNmRWZPZFo4V2k2NVFla2ZSMDhQb1VoVEZORndfTU16aTNoZkhPYXg1bV9ValR5aXJpQTlaV29tUFUwdG15WWxuUE9mNUFYUU9FT05vNjFZZVg?oc=5",
+    "timestamp": "2026-12-18T14:44:00+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "Dragony To Release New Album In March Metal Underground.com",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Metal Underground.com",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sZHR6VW1IQ2JnMEJlbkxSYWJFLUJ6VnNmRWZPZFo4V2k2NVFla2ZSMDhQb1VoVEZORndfTU16aTNoZkhPYXg1bV9ValR5aXJpQTlaV29tUFUwdG15WWxuUE9mNUFYUU9FT05vNjFZZVg?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "OH MADONNA interview: nostalgia turning into fiction - SIDE-LINE",
+    "src": "SIDE-LINE",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OQUtZVUYtbjBrMTRENEVpMExqY0VtbktlUExwTmVoTi1vcWNOeEFGa2tNOXc2V0paa0M0NHhCMm1KZXNWZk1zdk9uaHFDZ1ZFVzVEdm04Zlp4OGM?oc=5",
+    "timestamp": "2026-12-18T12:18:15+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "OH MADONNA interview: nostalgia turning into fiction SIDE-LINE",
+    "category": "general",
+    "sources": [
+      {
+        "name": "SIDE-LINE",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OQUtZVUYtbjBrMTRENEVpMExqY0VtbktlUExwTmVoTi1vcWNOeEFGa2tNOXc2V0paa0M0NHhCMm1KZXNWZk1zdk9uaHFDZ1ZFVzVEdm04Zlp4OGM?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "RTP2 transmite documentário sobre a vida e obra da violoncelista Guilhermina Suggia",
+    "src": "Arte Sonora",
+    "url": "https://artesonora.pt/rtp2-transmite-documentario-sobre-a-vida-e-obra-da-violoncelista-guilhermina-suggia/",
+    "timestamp": "2026-12-18T22:27:22+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "%featured_image% A RTP2 irá transmitir no final do ano Suggia, documentário de 2018 dedicado à vida e ao percurso artístico de Guilhermina Suggia, uma das mais importantes violoncelistas portuguesas e uma figura pioneira na afirmação das mulheres na música erudita.",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Arte Sonora",
+        "url": "https://artesonora.pt/rtp2-transmite-documentario-sobre-a-vida-e-obra-da-violoncelista-guilhermina-suggia/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "UPV assume secretariado da Rede Portuguesa de Mentoria no Ensino Superior - Viseu Now",
+    "src": "Viseu Now",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaFFDaVBMX1E2WUs0N080T3RwUDFfY2NkZTVUTlk0WGtWZlBRTnZDdVEzUFluTUVHX3VEZDd2YTNmMk1VaHlCeHNjMF9vXzFkUWhSWDYwalM0eXBLSS16a1NRd2d6YnRyS1VvUVVwbkNTamdCRDZzLWotREh2c0c0Z3ZiSWpITXlNcUVQMzJEckdMRXRxQ0pkaExB?oc=5",
+    "timestamp": "2026-12-18T14:46:00+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "UPV assume secretariado da Rede Portuguesa de Mentoria no Ensino Superior Viseu Now",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Viseu Now",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaFFDaVBMX1E2WUs0N080T3RwUDFfY2NkZTVUTlk0WGtWZlBRTnZDdVEzUFluTUVHX3VEZDd2YTNmMk1VaHlCeHNjMF9vXzFkUWhSWDYwalM0eXBLSS16a1NRd2d6YnRyS1VvUVVwbkNTamdCRDZzLWotREh2c0c0Z3ZiSWpITXlNcUVQMzJEckdMRXRxQ0pkaExB?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Thrown Announce 2027 North American Spring Tour with Guilt Trip, Psycho-Frame & Fromjoy - Metal Injection",
+    "src": "Metal Injection",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM1hiNVJTYnh4ZGRtWXJ5SGVYRWNWOHNJT0FnV2RTSVh4cm5BRWRoZ1Npeklka0Y1eGY4YkVvN2dxdmYtWW4wNlhJTGstb2pyZnlTclBTRUpUR2Q4UEhiMjZUREVDaFdrUHhhaE5rY2VzMXBSQzItNVhDTUl6YWZON25RdkdHU3NkN3pwdTMxYzNWZy1PV0o1SFNNQmJXSWtrWDd1X3NHenZuUi16YnNTNVBsdDhfeE1sZHJYQk8zRQ?oc=5",
+    "timestamp": "2026-12-18T19:53:24+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "Thrown Announce 2027 North American Spring Tour with Guilt Trip, Psycho-Frame & Fromjoy Metal Injection",
+    "category": "core",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM1hiNVJTYnh4ZGRtWXJ5SGVYRWNWOHNJT0FnV2RTSVh4cm5BRWRoZ1Npeklka0Y1eGY4YkVvN2dxdmYtWW4wNlhJTGstb2pyZnlTclBTRUpUR2Q4UEhiMjZUREVDaFdrUHhhaE5rY2VzMXBSQzItNVhDTUl6YWZON25RdkdHU3NkN3pwdTMxYzNWZy1PV0o1SFNNQmJXSWtrWDd1X3NHenZuUi16YnNTNVBsdDhfeE1sZHJYQk8zRQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "b": "Fallstar",
+    "t": "Please Set Me on Fire",
+    "g": "core",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "17 Dez",
+    "isoDate": "2026-12-17",
+    "url": "https://alterportal.net/2026_albums/191061-fallstar-please-set-me-on-fire-2026.html",
+    "d": "Metalcore / Post-Hardcore / Electronic",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/191061-fallstar-please-set-me-on-fire-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "b": "Granitader",
+    "t": "Zwischen Natur und Mensch",
+    "g": "black",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "17 Dez",
+    "isoDate": "2026-12-17",
+    "url": "https://alterportal.net/2026_albums/191137-granitader-zwischen-natur-und-mensch-2026.html",
+    "d": "Melodic Black Metal / Atmospheric Black Metal",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/191137-granitader-zwischen-natur-und-mensch-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
   },
   {
     "title": "Gen Z will never be emo Modern subcultures are all aesthetics - UnHerd",
@@ -8955,6 +9559,101 @@
     "section": "recent"
   },
   {
+    "title": "Rockstar confirms March release for Vice City Dreamin’ album tied to GTA 6 - UkrMedia News",
+    "src": "UkrMedia News",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNk1kQXZRNkdoMWZfdVVGa2hYX0dJN01LUENKb3lnaWVwWWpGeE5mb2YwdVJYa0pVQ3FKSE5FbDViOG9qYnQ2czlia19POTZHcmFpYUhxcTctUHlzVzdkU1dWS3NwRlV2LS05NFl5aEJOZzVYdkhzbFVpRnZKN0pZNlp6MzJTZw?oc=5",
+    "timestamp": "2026-12-17T10:37:45+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "Rockstar confirms March release for Vice City Dreamin’ album tied to GTA 6 UkrMedia News",
+    "category": "general",
+    "sources": [
+      {
+        "name": "UkrMedia News",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNk1kQXZRNkdoMWZfdVVGa2hYX0dJN01LUENKb3lnaWVwWWpGeE5mb2YwdVJYa0pVQ3FKSE5FbDViOG9qYnQ2czlia19POTZHcmFpYUhxcTctUHlzVzdkU1dWS3NwRlV2LS05NFl5aEJOZzVYdkhzbFVpRnZKN0pZNlp6MzJTZw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "b": "Shattered Sigh",
+    "t": "Near Exquisite Lasting Anguish",
+    "g": "death",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "17 Dez",
+    "isoDate": "2026-12-17",
+    "url": "https://alterportal.net/2026_albums/191138-shattered-sigh-near-exquisite-lasting-anguish-2026.html",
+    "d": "Melodic Doom Metal / Death Metal",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/191138-shattered-sigh-near-exquisite-lasting-anguish-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "title": "Jack Black pitches a heavy metal rock opera with Céline Dion after Metallica Sphere encounter - Chaoszine",
+    "src": "Chaoszine",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMGdkY0dnNmpXS0Z5UVI3bEtKQUI4emdocWY1ZHd3QlJZdTljRTgyZnA4QU5ZSkFpUnFMRjVKY09hc1U0WmwxVFdGZ052YnhZaUF1WjVkeThDTTZWaUhCOXpKcm9xYnhXVzFhT2ZaZ1owU3JHdWRlcDIyN0NBSUdJSFBmX3NoR2FFbGc2SjZCTUxsLU5Vb3BfZnVpZDFFbGRYcFZjSERYRWt6RXlEbEJUTFVZdEhtakk?oc=5",
+    "timestamp": "2026-12-17T20:10:36+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "Jack Black pitches a heavy metal rock opera with Céline Dion after Metallica Sphere encounter Chaoszine",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Chaoszine",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMGdkY0dnNmpXS0Z5UVI3bEtKQUI4emdocWY1ZHd3QlJZdTljRTgyZnA4QU5ZSkFpUnFMRjVKY09hc1U0WmwxVFdGZ052YnhZaUF1WjVkeThDTTZWaUhCOXpKcm9xYnhXVzFhT2ZaZ1owU3JHdWRlcDIyN0NBSUdJSFBmX3NoR2FFbGc2SjZCTUxsLU5Vb3BfZnVpZDFFbGRYcFZjSERYRWt6RXlEbEJUTFVZdEhtakk?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "BTS Preps ‘ARIRANG’ New Jersey Concert Video With 7 Member Cam Views Per Song - JamBase",
+    "src": "JamBase",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWENfMVdZdWI5T1ZNdkp4U0poZk91MV9ZM0VWLWQ1SFBIRkJSZUEtdmpGOEtlaEpzNG5rTVI0MnVfSnRPNlNOX3dkRGZXMC16dHFXbUhSU2doYVhzMk1jcFpwUTd3ZUY2eXF2OUlSVkIwMkFoLTlwcVlmX0xXQVRiTjlGYkdVcHM?oc=5",
+    "timestamp": "2026-12-17T15:57:00+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "BTS Preps ‘ARIRANG’ New Jersey Concert Video With 7 Member Cam Views Per Song JamBase",
+    "category": "general",
+    "sources": [
+      {
+        "name": "JamBase",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWENfMVdZdWI5T1ZNdkp4U0poZk91MV9ZM0VWLWQ1SFBIRkJSZUEtdmpGOEtlaEpzNG5rTVI0MnVfSnRPNlNOX3dkRGZXMC16dHFXbUhSU2doYVhzMk1jcFpwUTd3ZUY2eXF2OUlSVkIwMkFoLTlwcVlmX0xXQVRiTjlGYkdVcHM?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
     "title": "Today’s Wordle answer and hints for #2006 on December 16",
     "src": "NME",
     "url": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
@@ -10671,31 +11370,6 @@
     "section": "buzz"
   },
   {
-    "title": "Rockstar confirms March release for Vice City Dreamin’ album tied to GTA 6 - UkrMedia News",
-    "src": "UkrMedia News",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNk1kQXZRNkdoMWZfdVVGa2hYX0dJN01LUENKb3lnaWVwWWpGeE5mb2YwdVJYa0pVQ3FKSE5FbDViOG9qYnQ2czlia19POTZHcmFpYUhxcTctUHlzVzdkU1dWS3NwRlV2LS05NFl5aEJOZzVYdkhzbFVpRnZKN0pZNlp6MzJTZw?oc=5",
-    "timestamp": "2026-12-16T14:08:20+00:00",
-    "isoDate": "2026-12-16",
-    "date": "16 Dez",
-    "d": "Rockstar confirms March release for Vice City Dreamin’ album tied to GTA 6 UkrMedia News",
-    "category": "general",
-    "sources": [
-      {
-        "name": "UkrMedia News",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNk1kQXZRNkdoMWZfdVVGa2hYX0dJN01LUENKb3lnaWVwWWpGeE5mb2YwdVJYa0pVQ3FKSE5FbDViOG9qYnQ2czlia19POTZHcmFpYUhxcTctUHlzVzdkU1dWS3NwRlV2LS05NFl5aEJOZzVYdkhzbFVpRnZKN0pZNlp6MzJTZw?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": false,
-    "isPT": false,
-    "isCore": false,
-    "star": false,
-    "kind": "news",
-    "section": "buzz"
-  },
-  {
     "title": "Milton Keynes National Bowl sold to football club",
     "src": "NME",
     "url": "https://www.nme.com/news/music/milton-keynes-national-bowl-sold-to-football-club-3979100",
@@ -11374,7 +12048,7 @@
     "title": "De norte a sul: 9 destinos em Portugal para celebrar a Passagem de Ano 2026/2027 - RFM",
     "src": "RFM",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZnlneUk5cUsxUFFkSXdUUzRuTFZRX1ZsckNGVXRubUlqRE1ja2MxZ04xbXZvY09jakdRY1kydHR5ZmQxZVJ0aXhlZ2MwckdDbFpIN1g0UmJDLTF1YlR2SnZ6M3NzSVNDbVpyZjdYbGptVXRjZGhfQTJuSExkdE9HdW1Ja3FnTkI5Z1laTjlXSTVfbl9vazUtMFVjWWE5WjNtT1dXbk9TSU1aZ0lvd1BV0gG0AUFVX3lxTE1nNzhMVWFVNTVoUWxkenl6czctLS1MRXpCMGktWlFRTG4tTWcyYlRLTDNnV1ZOLXJlekMwTVhTNGdCOFlwbk12TTlzVTNJdjBKWlB0Z0RSSnJZN2pNSWFWYkJWczJ1X2xaY0xyYUJWQk9DdktmdVp4am0wdWJmNlJ5aFViN1UzRnd0T19HUFN0VTJ4UHNyb0xTZzlPajRMRGQ1TzduLUQ4VHZ2U0RrWFNjSXBCdw?oc=5",
-    "timestamp": "2026-12-16T13:59:07+00:00",
+    "timestamp": "2026-12-16T13:10:00+00:00",
     "isoDate": "2026-12-16",
     "date": "16 Dez",
     "d": "De norte a sul: 9 destinos em Portugal para celebrar a Passagem de Ano 2026/2027 RFM",
@@ -25133,6 +25807,31 @@
     "star": false,
     "kind": "news",
     "section": "news"
+  },
+  {
+    "title": "Tribeca Festival Lisboa 2026: cinco dias de cinema, música e grandes convidados passaram pela capital - RFM",
+    "src": "RFM",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNTUxM1dtSTNpWkdtbU5yNmdOcmM2RF9KbjJYc3U3Y0V3RkdoQmJsSXN4alhtUVpjLUFaY1V1Rnh6bjNOYjhuTkgxLVZXZENCSFp1d0FJd2RIRlg2RmJITENBeTZmdlRnQVVWY0cyV0lnVmlPVGFpRlBVTjhSdG13Mi1qVWVZVEk2bmxuSUtvR1c1djhEbUdYRHB2Wkg4RG5wc1lhcjN4Q1ZmbTdlRGhuaUQzS2dxUERIeFV4ZWNxUHdyNmt2U1BqZkhqVdIB0AFBVV95cUxNSERBQjlPMG1BREVGTVFURkNDRzQ3ZnN0Mlh6ZDhkdHJ3Ry1aUnBDa1Z4RjJVLW8yQjhTUDU0STZ3Qy00bEk4SUVwc0dReUxYMHdWaDM3OWZMdWg2TjZ6RlJQMGhxeTdOVU9kTmoxSE1TQUZiaVdZOEQ3S2w1dk5qZzNWVDlWdFY4aEt1UEZUMEdTd0hCUzRkUExzbEdzWEl5M1RrdW1JVTNOWVRuVWlOeTllbXhXaGlOSXVsTWdmaGg1ejVFTFRDTTJpajF1X0R5?oc=5",
+    "timestamp": "2026-12-14T12:39:19+00:00",
+    "isoDate": "2026-12-14",
+    "date": "14 Dez",
+    "d": "Tribeca Festival Lisboa 2026: cinco dias de cinema, música e grandes convidados passaram pela capital RFM",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "RFM",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNTUxM1dtSTNpWkdtbU5yNmdOcmM2RF9KbjJYc3U3Y0V3RkdoQmJsSXN4alhtUVpjLUFaY1V1Rnh6bjNOYjhuTkgxLVZXZENCSFp1d0FJd2RIRlg2RmJITENBeTZmdlRnQVVWY0cyV0lnVmlPVGFpRlBVTjhSdG13Mi1qVWVZVEk2bmxuSUtvR1c1djhEbUdYRHB2Wkg4RG5wc1lhcjN4Q1ZmbTdlRGhuaUQzS2dxUERIeFV4ZWNxUHdyNmt2U1BqZkhqVdIB0AFBVV95cUxNSERBQjlPMG1BREVGTVFURkNDRzQ3ZnN0Mlh6ZDhkdHJ3Ry1aUnBDa1Z4RjJVLW8yQjhTUDU0STZ3Qy00bEk4SUVwc0dReUxYMHdWaDM3OWZMdWg2TjZ6RlJQMGhxeTdOVU9kTmoxSE1TQUZiaVdZOEQ3S2w1dk5qZzNWVDlWdFY4aEt1UEZUMEdTd0hCUzRkUExzbEdzWEl5M1RrdW1JVTNOWVRuVWlOeTllbXhXaGlOSXVsTWdmaGg1ejVFTFRDTTJpajF1X0R5?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
   },
   {
     "title": "This ’90s Rock Band Blames ‘Beavis and Butt-Head’ for Ruining Its Career: 'It Was a Public Stoning to Death' - VICE",
