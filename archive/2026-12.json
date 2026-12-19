@@ -17,10 +17,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -392,10 +392,10 @@
     "status": "rumor",
     "confidence": "medium",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -607,10 +607,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -654,10 +654,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -679,10 +679,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -704,10 +704,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -729,10 +729,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -754,10 +754,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -779,10 +779,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -819,7 +819,7 @@
     "isoDate": "2026-12-19",
     "date": "19 Dez",
     "d": "Rock band reunites for first concert in 10 years: ‘Epic’ Syracuse.com",
-    "category": "metal",
+    "category": "general",
     "sources": [
       {
         "name": "Syracuse.com",
@@ -834,7 +834,7 @@
     "isCore": false,
     "star": false,
     "kind": "news",
-    "section": "news"
+    "section": "buzz"
   },
   {
     "title": "Audiogest abre candidaturas a apoios de 250 mil euros para internacionalizar música portuguesa - pressnet.pt",
@@ -854,10 +854,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -1079,10 +1079,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -1808,6 +1808,301 @@
     "star": true,
     "kind": "news",
     "section": "core"
+  },
+  {
+    "b": "South Arcade",
+    "t": "Welcome 2 The Real World",
+    "g": "heavy",
+    "fmt": "EP",
+    "lbl": "Alterportal",
+    "date": "19 Dez",
+    "isoDate": "2026-12-19",
+    "url": "https://alterportal.net/2026_albums/191146-south-arcade-welcome-2-the-real-world-ep-2026.html",
+    "d": "",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/191146-south-arcade-welcome-2-the-real-world-ep-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "title": "NICKELBACK's MIKE KROEGER Explains Why Band Keeps Politics Out Of Music And Live Shows: 'It's Not Our Place'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/nickelbacks-mike-kroeger-explains-why-band-keeps-politics-out-of-music-and-live-shows-its-not-our-place",
+    "timestamp": "2026-12-19T21:44:37+00:00",
+    "isoDate": "2026-12-19",
+    "date": "19 Dez",
+    "d": "NICKELBACK bassist Mike Kroeger has explained why the Canadian rock giants keep politics out of their music and live shows, saying he prefers the band to serve as an escape from the constant stream of negative news. Speaking with Barbara Caserta of Linea Rock (Radio Lombardia) in Milan on October 2,...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/nickelbacks-mike-kroeger-explains-why-band-keeps-politics-out-of-music-and-live-shows-its-not-our-place"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "SKILLET Frontman JOHN COOPER Opens Up About Keeping His Faith After Church Hurt: 'It Was Very Hard'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/skillet-frontman-john-cooper-opens-up-about-keeping-his-faith-after-church-hurt-it-was-very-hard",
+    "timestamp": "2026-12-19T21:15:42+00:00",
+    "isoDate": "2026-12-19",
+    "date": "19 Dez",
+    "d": "SKILLET vocalist and bassist John Cooper has opened up about navigating spiritual abuse and feeling abandoned by people close to him, explaining how he held on to his faith despite going through a painful period that left him questioning whether he could even step back inside a church. Speaking with...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/skillet-frontman-john-cooper-opens-up-about-keeping-his-faith-after-church-hurt-it-was-very-hard"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "EVANESCENCE's AMY LEE Predicts 'Pendulum Swing' Back To Human Creativity Amid A.I. Overload",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/evanescences-amy-lee-predicts-pendulum-swing-back-to-human-creativity-amid-a-i-overload",
+    "timestamp": "2026-12-19T20:39:28+00:00",
+    "isoDate": "2026-12-19",
+    "date": "19 Dez",
+    "d": "EVANESCENCE frontwoman Amy Lee has shared her optimism that the current flood of A.I.-generated content and online misinformation will ultimately spark an \"artistic renaissance,\" driving audiences back toward authentic, human-made art and live music. Speaking backstage with Alex Grey of Rocked at th...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/evanescences-amy-lee-predicts-pendulum-swing-back-to-human-creativity-amid-a-i-overload"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "RUSH Promises 'Huge Production' For 2027 Las Vegas Sphere Shows: 'We Have Almost Daily Meetings About It'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/rush-promises-huge-production-for-2027-las-vegas-sphere-shows-we-have-almost-daily-meetings-about-it",
+    "timestamp": "2026-12-19T20:15:45+00:00",
+    "isoDate": "2026-12-19",
+    "date": "19 Dez",
+    "d": "RUSH bassist/vocalist Geddy Lee, guitarist Alex Lifeson and touring drummer Anika Nilles have sat down for a candid interview with CBC News: The National's Ian Hanomansing — filmed onstage between shows in Edmonton — reflecting on their massive 50-year retrospective tour, the challenges of preparing...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/rush-promises-huge-production-for-2027-las-vegas-sphere-shows-we-have-almost-daily-meetings-about-it"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Italian post-punks PER ASPERAX on finding a crowd in Taranto and the fear of turning into your parents - IDIOTEQ.com",
+    "src": "IDIOTEQ.com",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GcDlZbVdWeG9hNXlYNk5GRWVhYW9HaXI3S1hXZTZmUUJzUVRuUVc2ZHpJSFJLb3B1OTZnZU04S0gxdndLVDllZXdFRFBvaHNTQzNzSW5kVXRUd0NuclczcQ?oc=5",
+    "timestamp": "2026-12-19T16:32:09+00:00",
+    "isoDate": "2026-12-19",
+    "date": "19 Dez",
+    "d": "Italian post-punks PER ASPERAX on finding a crowd in Taranto and the fear of turning into your parents IDIOTEQ.com",
+    "category": "core",
+    "sources": [
+      {
+        "name": "IDIOTEQ.com",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GcDlZbVdWeG9hNXlYNk5GRWVhYW9HaXI3S1hXZTZmUUJzUVRuUVc2ZHpJSFJLb3B1OTZnZU04S0gxdndLVDllZXdFRFBvaHNTQzNzSW5kVXRUd0NuclczcQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Mick Mars Loses Legal Battle Against Mötley Crüe, Ordered To Pay Nearly $250,000 - Metal Addicts",
+    "src": "Metal Addicts",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOEJGSkQ2aEhfbFVGYVMzZWpNVDh4UjV6UXBEblo4cmRfY0N1U1AzODhGcHJaelE2aDVQX05INWRHVGdKcEY1UDQ1SDN1LWtrdi0zNXhabS1ZekM2WTJtdEl4YWNSaHdDQTVuN1RBVmtzRDNSQnFNNnZTcDg4NUhzbm1GM1VrTHNWM2thVE1pNGVCQ21PV241X3BiZmtpMG5GUERRaW9n?oc=5",
+    "timestamp": "2026-12-19T08:57:00+00:00",
+    "isoDate": "2026-12-19",
+    "date": "19 Dez",
+    "d": "Mick Mars Loses Legal Battle Against Mötley Crüe, Ordered To Pay Nearly $250,000 Metal Addicts",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Addicts",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOEJGSkQ2aEhfbFVGYVMzZWpNVDh4UjV6UXBEblo4cmRfY0N1U1AzODhGcHJaelE2aDVQX05INWRHVGdKcEY1UDQ1SDN1LWtrdi0zNXhabS1ZekM2WTJtdEl4YWNSaHdDQTVuN1RBVmtzRDNSQnFNNnZTcDg4NUhzbm1GM1VrTHNWM2thVE1pNGVCQ21PV241X3BiZmtpMG5GUERRaW9n?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Taylor Swift Album Rumour Has Fans Asking If New Music Really Arrives Next Year — But Has She Actually Announced Anything at All? - www.mcgoo.com.au",
+    "src": "www.mcgoo.com.au",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPOFBvc3VyNmRhVUZCQVNCS2ljUWh2a3NhU1NsTGp1UXlQYTVJWHhJdllUcFFrLVpUNzM5RXNKSUNkNmxlNk5wV3pqMW5Bcml1NUI4ajAyYkI3Nms0SEI4Zy1Sc3h3blZHODYwYVJ2WFhMSXRfVFNxbmljVGJNQlFIdVluSkx5OU5BMFM0ZTl6SjhIYUNVaUVPd1BtOGNEaVhudTNPSjM2NTVPTXdrME5GM2ZiMEcyaGdkSm9HOFAxWUZvdFFiaGcxNGdrU2xMSkRjRkk3MlpmRlJXcXI2UDJGdi1DUHFscFk?oc=5",
+    "timestamp": "2026-12-19T22:26:55+00:00",
+    "isoDate": "2026-12-19",
+    "date": "19 Dez",
+    "d": "Taylor Swift Album Rumour Has Fans Asking If New Music Really Arrives Next Year — But Has She Actually Announced Anything at All? www.mcgoo.com.au",
+    "category": "general",
+    "sources": [
+      {
+        "name": "www.mcgoo.com.au",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPOFBvc3VyNmRhVUZCQVNCS2ljUWh2a3NhU1NsTGp1UXlQYTVJWHhJdllUcFFrLVpUNzM5RXNKSUNkNmxlNk5wV3pqMW5Bcml1NUI4ajAyYkI3Nms0SEI4Zy1Sc3h3blZHODYwYVJ2WFhMSXRfVFNxbmljVGJNQlFIdVluSkx5OU5BMFM0ZTl6SjhIYUNVaUVPd1BtOGNEaVhudTNPSjM2NTVPTXdrME5GM2ZiMEcyaGdkSm9HOFAxWUZvdFFiaGcxNGdrU2xMSkRjRkk3MlpmRlJXcXI2UDJGdi1DUHFscFk?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Alex Isley Talks Family Legacy & Singing Mariah Carey’s ‘Vision of Love’ at Age 3 Before Forging ‘My Own Path’ - Billboard",
+    "src": "Billboard",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZElTaDJ3MUlqUXRPNUFSVlRwUEFLVDNGMGJQWndZSnNWXzRwSzJIRjdWN0trT1ZRVXNaSDdDNzQwSTJlM01iQ01XMW1CUmcwNVZJLXFjTFUxWlZmU0VDX3c5NHNiSTVQVVU3WUxoa2U1NHRwLTZUbUpoVHB3N2hHZUNXMnZodnVHRGFlQ180bjJmeExPOHVZMmJVY19nQnBNWDFpRjVUNFlBckU?oc=5",
+    "timestamp": "2026-12-19T21:46:55+00:00",
+    "isoDate": "2026-12-19",
+    "date": "19 Dez",
+    "d": "Alex Isley Talks Family Legacy & Singing Mariah Carey’s ‘Vision of Love’ at Age 3 Before Forging ‘My Own Path’ Billboard",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Billboard",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZElTaDJ3MUlqUXRPNUFSVlRwUEFLVDNGMGJQWndZSnNWXzRwSzJIRjdWN0trT1ZRVXNaSDdDNzQwSTJlM01iQ01XMW1CUmcwNVZJLXFjTFUxWlZmU0VDX3c5NHNiSTVQVVU3WUxoa2U1NHRwLTZUbUpoVHB3N2hHZUNXMnZodnVHRGFlQ180bjJmeExPOHVZMmJVY19nQnBNWDFpRjVUNFlBckU?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Rosalía Is Bringing the LUX Tour Home With a New Concert Film - Yahoo",
+    "src": "Yahoo",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa0dNcy1GYlJlemZNbmd3aGg2dnVOeVM1eXFkVWJnWDhwUnN1OVhRVjZKeHJYeXUzMF9VbmY2dGcyM0l0U2R5akpVV1g3S0F6VUxuV09YSEREcTBkYXNOT19HbnBkaTBSTC1iMFZiaVZTMFdzQndQNkxWRGJqYzR4dG56ZXRhZENMRlVDdFZQWV94WUxfWjU2OWcwSXMwS1Zod2xoc3p3?oc=5",
+    "timestamp": "2026-12-19T13:28:31+00:00",
+    "isoDate": "2026-12-19",
+    "date": "19 Dez",
+    "d": "Rosalía Is Bringing the LUX Tour Home With a New Concert Film Yahoo",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa0dNcy1GYlJlemZNbmd3aGg2dnVOeVM1eXFkVWJnWDhwUnN1OVhRVjZKeHJYeXUzMF9VbmY2dGcyM0l0U2R5akpVV1g3S0F6VUxuV09YSEREcTBkYXNOT19HbnBkaTBSTC1iMFZiaVZTMFdzQndQNkxWRGJqYzR4dG56ZXRhZENMRlVDdFZQWV94WUxfWjU2OWcwSXMwS1Zod2xoc3p3?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Encontrar uma ligação através das palavras e da música - The Portugal News",
+    "src": "The Portugal News",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR3dybnRoZWpyTGNCUlRtWlo3dWFsdXhxOXh6TzFEeGVQTjNCMkF2TzJqNndJMlZlN1NqZm5ENW5KX3E2a0tMX1FOLU43UlJjay10U1dtWFdZZWJhUkt2MDZPNHJIdmRFRm53VXFPV1lhTUJhcVAxVjBGazNMUnJtSzNVVi16UUprSFZmOVRyMnFYNDFoQXNYRDREcFp4OEdpbXdlbDZ3Z0R3Vk5zYkpMYnlGVUNrSHlw?oc=5",
+    "timestamp": "2026-12-19T19:26:48+00:00",
+    "isoDate": "2026-12-19",
+    "date": "19 Dez",
+    "d": "Encontrar uma ligação através das palavras e da música The Portugal News",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "The Portugal News",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR3dybnRoZWpyTGNCUlRtWlo3dWFsdXhxOXh6TzFEeGVQTjNCMkF2TzJqNndJMlZlN1NqZm5ENW5KX3E2a0tMX1FOLU43UlJjay10U1dtWFdZZWJhUkt2MDZPNHJIdmRFRm53VXFPV1lhTUJhcVAxVjBGazNMUnJtSzNVVi16UUprSFZmOVRyMnFYNDFoQXNYRDREcFp4OEdpbXdlbDZ3Z0R3Vk5zYkpMYnlGVUNrSHlw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Strymon La Brea: A saturação de fita do Deco em pedal analógico, do crunch ao fuzz",
+    "src": "Arte Sonora",
+    "url": "https://artesonora.pt/strymon-la-brea-a-saturacao-de-fita-do-deco-ganha-um-pedal-so-para-si-100-analogico-e-capaz-de-ir-do-crunch-ao-fuzz/",
+    "timestamp": "2026-12-19T19:20:50+00:00",
+    "isoDate": "2026-12-19",
+    "date": "19 Dez",
+    "d": "%featured_image% O La Brea é o terceiro pedal da Series A, a linha totalmente analógica da Strymon, e pega no lado de saturação do Deco para o transformar num drive independente. Tem três knobs, dois switches, alimentação interna a 24 V e um controlo de dry para manteres sempre a definição.",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Arte Sonora",
+        "url": "https://artesonora.pt/strymon-la-brea-a-saturacao-de-fita-do-deco-ganha-um-pedal-so-para-si-100-analogico-e-capaz-de-ir-do-crunch-ao-fuzz/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
   },
   {
     "title": "The New Rock + Metal Albums Out This Week",
@@ -2973,10 +3268,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -6629,13 +6924,13 @@
     "section": "buzz"
   },
   {
-    "title": "Britney Spears Reportedly Plans to Spend Christmas at Louisiana Estate - Realtor.com",
+    "title": "Britney Spears Reportedly Plans To Spend Christmas at Louisiana Estate - Realtor.com",
     "src": "Realtor.com",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMDJoXzJER21PTHVTdTg2Qjhmb2hkSHR2WlRQZ0NoNlB1M20yTWR3bUdnSWt3dUlXUERKQlV6cnYwOEk5ZVRsb0hlZk1sSDI4OGRNSkpEcW9IdHJ2MWxDRFE5TmZRaWtkNkhvdVUyUHpabDFkdFJ4Z3FlRXU2Mm5LZi1ZcXFVb0dOd3V2YVN3NlpaNHdDb3d1Z2RJem4wN2JXVC1J?oc=5",
     "timestamp": "2026-12-18T18:25:00+00:00",
     "isoDate": "2026-12-18",
     "date": "18 Dez",
-    "d": "Britney Spears Reportedly Plans to Spend Christmas at Louisiana Estate Realtor.com",
+    "d": "Britney Spears Reportedly Plans To Spend Christmas at Louisiana Estate Realtor.com",
     "category": "general",
     "sources": [
       {
@@ -6842,7 +7137,7 @@
     "title": "The 10 Greatest Sludge Bands of All Time - Metal Injection",
     "src": "Metal Injection",
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVT0pfVmJSaF9YR2JJc1ZTLTZ2bXlmV3BCYk84Z0daakM1SG5WLWVRVXFNT3hFaXNhMWdubjQ3WlpITkJSNWVEMWwtUTUzR0lMQ1NOWWh2YnlTeWc0d0xSbWxBU1JDVU5DQ2YzUW9hU2tUQlk?oc=5",
-    "timestamp": "2026-12-18T18:46:58+00:00",
+    "timestamp": "2026-12-18T17:56:06+00:00",
     "isoDate": "2026-12-18",
     "date": "18 Dez",
     "d": "The 10 Greatest Sludge Bands of All Time Metal Injection",
@@ -7355,6 +7650,139 @@
     "star": false,
     "kind": "news",
     "section": "news"
+  },
+  {
+    "title": "27 Rock + Metal Bands Who Disbanded (And 15 Who Reunited) in 2026",
+    "src": "Loudwire",
+    "url": "https://loudwire.com/rock-metal-bands-disbanded-reunited-2026/",
+    "timestamp": "2026-12-18T00:32:50+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "The departures and returns of some of the biggest names in rock in metal in 2026. Continue reading…",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://loudwire.com/rock-metal-bands-disbanded-reunited-2026/"
+      },
+      {
+        "name": "Loudwire",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TRE9hd1lfSGJCb1BqSFh1UG9tUjNNcU52TUNSbnFJWXNYUnVtNGY1cnl1cXgxU0VEdkdZVWNpMkV2Z0lxaWNkVVlOSE15NlQxSlQxUXNaTkxHMEd6ZDJUakQ2QzFxN1V3MnZkeDFyTQ?oc=5"
+      },
+      {
+        "name": "NewsBreak: Local News & Alerts",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSHRiSFZmUUt6azdZVWNQM3U3NWVxeVRXcnFVZmVReWpFejBDVWRSSTRKNUF2eUloXy1JRHFDbkZLeDB6ZmlaUWNOWmhQQ3B4X3ZrNGV2bFl6VXUwSl9xNmhEalZKa3ctc012Q3RqT1NnQmJvLWprNGpQdG9mWXFVbXpvVVh6NGEyLXFrdXNBSlBJTVBPWF9NS2V6ekhGcnVMSXJNcS11d2UxaHZoa0tMX0hpOGpPV0t1?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 2,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "PSYCHOSEXUAL (Ex-FIVE FINGER DEATH PUNCH) Re-Launches Band With New Single \"Devil From Hell\" - Metal Injection",
+    "src": "Metal Injection",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVEoxbHRqcGU2Ri1fSXVzRTh2QTdtVXBiajBCSzRRejFaS09tSkN4dHF6Vlo4bWhaUzBmUS1BaUQ5RG5YUDAzSlNCQzIzQWtyc2ZnX19pdkVBcE4xVml5N0E2a05hT0hmNXQ4bjlQdXlqSFVNYWJaZEpLT3loTDBGT3NZc1FwS1RQZXRzQTdIV01CM1hMU1lnVTdRN1BvWVFqTzdIdGNiNExqcHppTkRLYWRhdXpWb1FHaExNUkY1MXY2aGM?oc=5",
+    "timestamp": "2026-12-18T18:29:55+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "PSYCHOSEXUAL (Ex-FIVE FINGER DEATH PUNCH) Re-Launches Band With New Single \"Devil From Hell\" Metal Injection",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVEoxbHRqcGU2Ri1fSXVzRTh2QTdtVXBiajBCSzRRejFaS09tSkN4dHF6Vlo4bWhaUzBmUS1BaUQ5RG5YUDAzSlNCQzIzQWtyc2ZnX19pdkVBcE4xVml5N0E2a05hT0hmNXQ4bjlQdXlqSFVNYWJaZEpLT3loTDBGT3NZc1FwS1RQZXRzQTdIV01CM1hMU1lnVTdRN1BvWVFqTzdIdGNiNExqcHppTkRLYWRhdXpWb1FHaExNUkY1MXY2aGM?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "8 Best Animal-Fronted Metal Bands - Metal Injection",
+    "src": "Metal Injection",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RX3BHa2FVZlZNX2p1MmE2aUktX3BFOUt2ajZGaXhXWXpUX3BUQ3BwYzh0UDhfXzkxeUV6dDk1WVpGNGNiRFA4RnBsb21JbnFKd19UTHNicUhSOGNkR1ZFclNDZzZzWXV1REIxemxZc1V1ZzBU?oc=5",
+    "timestamp": "2026-12-18T18:15:42+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "8 Best Animal-Fronted Metal Bands Metal Injection",
+    "category": "core",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RX3BHa2FVZlZNX2p1MmE2aUktX3BFOUt2ajZGaXhXWXpUX3BUQ3BwYzh0UDhfXzkxeUV6dDk1WVpGNGNiRFA4RnBsb21JbnFKd19UTHNicUhSOGNkR1ZFclNDZzZzWXV1REIxemxZc1V1ZzBU?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Lauren Talley Announces Release of Walls (Part Two) - Singing News Magazine",
+    "src": "Singing News Magazine",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdkdyRzJ0WWJYcUdyeWJlZlZlMDhOSzhyNTh5c1RaaU4zdEJJbEU0a0RSUWRSMTVZdVVWMjBvZldGQkR4em4xWkVIX2tBOHhzTTR6Mnl1STNGbExueEI2dXpsd1djTUJTWGxXZC10c2RIRndnNklmX2huM0JiSFJtU1ZSd2dadw?oc=5",
+    "timestamp": "2026-12-18T21:05:41+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "Lauren Talley Announces Release of Walls (Part Two) Singing News Magazine",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Singing News Magazine",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdkdyRzJ0WWJYcUdyeWJlZlZlMDhOSzhyNTh5c1RaaU4zdEJJbEU0a0RSUWRSMTVZdVVWMjBvZldGQkR4em4xWkVIX2tBOHhzTTR6Mnl1STNGbExueEI2dXpsd1djTUJTWGxXZC10c2RIRndnNklmX2huM0JiSFJtU1ZSd2dadw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Audiogest abre candidaturas a apoio à internacionalização de música editada em Portugal - RTP",
+    "src": "RTP",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOGktWlI1MWJvSnBvSDk3b2l2WkRXMXVacE1TVkNHTWNUTjI5OUQ4ZjRid1FDMTVmUGpLSzNjc0lNb3F5TGQzT2xpdXNjbVhUaVlYY1pQcWNuU1NuNlY5RnFSM0VaQzdIMHJHR2tKZFN3OU1JRGNiRGRnaUdYWFNjNllpTUpiOGtMbDJSTk94WUdEQ01Gbl93eHdIYVczOFlqY3lOai1RcTZySTM5am1hX054Tmo4VGVvV3hWS0V3UUF1Qlc3YXZlXzNhcEY?oc=5",
+    "timestamp": "2026-12-18T18:45:19+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "Audiogest abre candidaturas a apoio à internacionalização de música editada em Portugal RTP",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "RTP",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOGktWlI1MWJvSnBvSDk3b2l2WkRXMXVacE1TVkNHTWNUTjI5OUQ4ZjRid1FDMTVmUGpLSzNjc0lNb3F5TGQzT2xpdXNjbVhUaVlYY1pQcWNuU1NuNlY5RnFSM0VaQzdIMHJHR2tKZFN3OU1JRGNiRGRnaUdYWFNjNllpTUpiOGtMbDJSTk94WUdEQ01Gbl93eHdIYVczOFlqY3lOai1RcTZySTM5am1hX054Tmo4VGVvV3hWS0V3UUF1Qlc3YXZlXzNhcEY?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
   },
   {
     "title": "OH MADONNA interview: nostalgia turning into fiction - SIDE-LINE",
@@ -9998,35 +10426,6 @@
     "section": "news"
   },
   {
-    "title": "27 Rock + Metal Bands Who Disbanded (And 15 Who Reunited) in 2026",
-    "src": "Loudwire",
-    "url": "https://loudwire.com/rock-metal-bands-disbanded-reunited-2026/",
-    "timestamp": "2026-12-17T18:39:54+00:00",
-    "isoDate": "2026-12-17",
-    "date": "17 Dez",
-    "d": "The departures and returns of some of the biggest names in rock in metal in 2026. Continue reading…",
-    "category": "metal",
-    "sources": [
-      {
-        "name": "Loudwire",
-        "url": "https://loudwire.com/rock-metal-bands-disbanded-reunited-2026/"
-      },
-      {
-        "name": "Loudwire",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TRE9hd1lfSGJCb1BqSFh1UG9tUjNNcU52TUNSbnFJWXNYUnVtNGY1cnl1cXgxU0VEdkdZVWNpMkV2Z0lxaWNkVVlOSE15NlQxSlQxUXNaTkxHMEd6ZDJUakQ2QzFxN1V3MnZkeDFyTQ?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": false,
-    "isPT": false,
-    "isCore": false,
-    "star": false,
-    "kind": "news",
-    "section": "news"
-  },
-  {
     "title": "SOCIAL DISTORTION's MIKE NESS Reflects On Tonsil Cancer Battle: 'I Found Myself Bargaining With God'",
     "src": "Blabbermouth",
     "url": "https://blabbermouth.net/news/social-distortions-mike-ness-reflects-on-tonsil-cancer-battle-i-found-myself-bargaining-with-god",
@@ -12026,6 +12425,31 @@
     "star": false,
     "kind": "news",
     "section": "buzz"
+  },
+  {
+    "title": "Grunge | Music, Nirvana, Pearl Jam, Seattle, & Bands - Britannica",
+    "src": "Britannica",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EU0s0MEZGR0lSNmdPQWRzMVpmVms1dFBBakk2VWZFUW9tU3NWT0V3T0FVRjMzY2dxc21OaXNHX0tsNTFtU3g2bUt3bzdjTmNsc3NPRFBB?oc=5",
+    "timestamp": "2026-12-17T08:00:00+00:00",
+    "isoDate": "2026-12-17",
+    "date": "17 Dez",
+    "d": "Grunge | Music, Nirvana, Pearl Jam, Seattle, & Bands Britannica",
+    "category": "core",
+    "sources": [
+      {
+        "name": "Britannica",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EU0s0MEZGR0lSNmdPQWRzMVpmVms1dFBBakk2VWZFUW9tU3NWT0V3T0FVRjMzY2dxc21OaXNHX0tsNTFtU3g2bUt3bzdjTmNsc3NPRFBB?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
   },
   {
     "title": "Relive the year in Latin music, from Bad Bunny's Super Bowl to Shakira's world record - USA Today",
@@ -14297,7 +14721,7 @@
     "title": "De norte a sul: 9 destinos em Portugal para celebrar a Passagem de Ano 2026/2027 - RFM",
     "src": "RFM",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZnlneUk5cUsxUFFkSXdUUzRuTFZRX1ZsckNGVXRubUlqRE1ja2MxZ04xbXZvY09jakdRY1kydHR5ZmQxZVJ0aXhlZ2MwckdDbFpIN1g0UmJDLTF1YlR2SnZ6M3NzSVNDbVpyZjdYbGptVXRjZGhfQTJuSExkdE9HdW1Ja3FnTkI5Z1laTjlXSTVfbl9vazUtMFVjWWE5WjNtT1dXbk9TSU1aZ0lvd1BV0gG0AUFVX3lxTE1nNzhMVWFVNTVoUWxkenl6czctLS1MRXpCMGktWlFRTG4tTWcyYlRLTDNnV1ZOLXJlekMwTVhTNGdCOFlwbk12TTlzVTNJdjBKWlB0Z0RSSnJZN2pNSWFWYkJWczJ1X2xaY0xyYUJWQk9DdktmdVp4am0wdWJmNlJ5aFViN1UzRnd0T19HUFN0VTJ4UHNyb0xTZzlPajRMRGQ1TzduLUQ4VHZ2U0RrWFNjSXBCdw?oc=5",
-    "timestamp": "2026-12-16T13:10:00+00:00",
+    "timestamp": "2026-12-16T08:00:00+00:00",
     "isoDate": "2026-12-16",
     "date": "16 Dez",
     "d": "De norte a sul: 9 destinos em Portugal para celebrar a Passagem de Ano 2026/2027 RFM",
@@ -23206,31 +23630,6 @@
     "section": "pt"
   },
   {
-    "title": "PSYCHOSEXUAL (Ex-FIVE FINGER DEATH PUNCH) Re-Launches Band With New Single \"Devil From Hell\" - Metal Injection",
-    "src": "Metal Injection",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVEoxbHRqcGU2Ri1fSXVzRTh2QTdtVXBiajBCSzRRejFaS09tSkN4dHF6Vlo4bWhaUzBmUS1BaUQ5RG5YUDAzSlNCQzIzQWtyc2ZnX19pdkVBcE4xVml5N0E2a05hT0hmNXQ4bjlQdXlqSFVNYWJaZEpLT3loTDBGT3NZc1FwS1RQZXRzQTdIV01CM1hMU1lnVTdRN1BvWVFqTzdIdGNiNExqcHppTkRLYWRhdXpWb1FHaExNUkY1MXY2aGM?oc=5",
-    "timestamp": "2026-12-15T18:34:48+00:00",
-    "isoDate": "2026-12-15",
-    "date": "15 Dez",
-    "d": "PSYCHOSEXUAL (Ex-FIVE FINGER DEATH PUNCH) Re-Launches Band With New Single \"Devil From Hell\" Metal Injection",
-    "category": "metal",
-    "sources": [
-      {
-        "name": "Metal Injection",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVEoxbHRqcGU2Ri1fSXVzRTh2QTdtVXBiajBCSzRRejFaS09tSkN4dHF6Vlo4bWhaUzBmUS1BaUQ5RG5YUDAzSlNCQzIzQWtyc2ZnX19pdkVBcE4xVml5N0E2a05hT0hmNXQ4bjlQdXlqSFVNYWJaZEpLT3loTDBGT3NZc1FwS1RQZXRzQTdIV01CM1hMU1lnVTdRN1BvWVFqTzdIdGNiNExqcHppTkRLYWRhdXpWb1FHaExNUkY1MXY2aGM?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": false,
-    "isPT": false,
-    "isCore": false,
-    "star": false,
-    "kind": "news",
-    "section": "news"
-  },
-  {
     "b": "DISPROOF",
     "t": "Рокот",
     "g": "core",
@@ -30749,6 +31148,31 @@
     "star": false,
     "kind": "news",
     "section": "news"
+  },
+  {
+    "title": "Jennifer Lopez em Portugal: Tudo sobre o concerto no Estádio de Alvalade e os preços dos bilhetes - Magazine.HD",
+    "src": "Magazine.HD",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU1kydFJ3clk3aDFhUGdfbFBmMkRIS1o5aGVrQjlxUk9WeFczN1I0a09BRG85R0pqRXJocVlmY1o2bVdMOTRCZkRCTkhPSkpDVmdiQ09mVHJiZERnNnZTbjBTQ0J3SGQzTjRkQ1N0bEZmTFZKUWRFX29EXzcycE1aWjdkYldWRG5FRnduR1BwM2VlVjlZampfNzJCcWVlWW1tTlRDU2xGeE40RXM?oc=5",
+    "timestamp": "2026-12-13T10:55:10+00:00",
+    "isoDate": "2026-12-13",
+    "date": "13 Dez",
+    "d": "Jennifer Lopez em Portugal: Tudo sobre o concerto no Estádio de Alvalade e os preços dos bilhetes Magazine.HD",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Magazine.HD",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU1kydFJ3clk3aDFhUGdfbFBmMkRIS1o5aGVrQjlxUk9WeFczN1I0a09BRG85R0pqRXJocVlmY1o2bVdMOTRCZkRCTkhPSkpDVmdiQ09mVHJiZERnNnZTbjBTQ0J3SGQzTjRkQ1N0bEZmTFZKUWRFX29EXzcycE1aWjdkYldWRG5FRnduR1BwM2VlVjlZampfNzJCcWVlWW1tTlRDU2xGeE40RXM?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
   },
   {
     "title": "Concert Review: Young Concert Artists on Tour, with Accordionist Radu Ratoi - Blogcritics",
@@ -38299,7 +38723,7 @@
     "date": "11 Dez",
     "isoDate": "2026-12-11",
     "url": "https://musicbrainz.org/release-group/37192aa8-06b7-4f88-a651-91be154c475d",
-    "d": "metal, english, live",
+    "d": "metal, english, live, offizielle charts",
     "sources": [
       {
         "name": "MusicBrainz",
@@ -38760,31 +39184,6 @@
     "country": "PT",
     "kind": "release",
     "section": "recent"
-  },
-  {
-    "title": "8 Best Animal-Fronted Metal Bands - Metal Injection",
-    "src": "Metal Injection",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RX3BHa2FVZlZNX2p1MmE2aUktX3BFOUt2ajZGaXhXWXpUX3BUQ3BwYzh0UDhfXzkxeUV6dDk1WVpGNGNiRFA4RnBsb21JbnFKd19UTHNicUhSOGNkR1ZFclNDZzZzWXV1REIxemxZc1V1ZzBU?oc=5",
-    "timestamp": "2026-12-11T18:33:56+00:00",
-    "isoDate": "2026-12-11",
-    "date": "11 Dez",
-    "d": "8 Best Animal-Fronted Metal Bands Metal Injection",
-    "category": "metal",
-    "sources": [
-      {
-        "name": "Metal Injection",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RX3BHa2FVZlZNX2p1MmE2aUktX3BFOUt2ajZGaXhXWXpUX3BUQ3BwYzh0UDhfXzkxeUV6dDk1WVpGNGNiRFA4RnBsb21JbnFKd19UTHNicUhSOGNkR1ZFclNDZzZzWXV1REIxemxZc1V1ZzBU?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": false,
-    "isPT": false,
-    "isCore": false,
-    "star": false,
-    "kind": "news",
-    "section": "news"
   },
   {
     "title": "ESSENCE Fest Reportedly Heading to Atlanta in 2027 - Streetz 94.5",
