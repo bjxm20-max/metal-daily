@@ -17,10 +17,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -142,10 +142,10 @@
     "status": "rumor",
     "confidence": "low",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -267,10 +267,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -663,6 +663,371 @@
     "star": true,
     "kind": "news",
     "section": "pt"
+  },
+  {
+    "title": "Al Tase3: The Lebanese Band Finding Common Ground Between Metal & Oud - SceneNoise",
+    "src": "SceneNoise",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSFdnMnVoa0pkVDJlTS1VLWJkOHNSVWtobjFYTklyc2NxNmg3enZpdkZuaVF1Ml8yd2lNWXFNSWNsejkzM1FyT1ZSRkYtdG5GYmw3NHpSb0pKZ2NPdGZ2cXdpQ29CLVd4UDhxTDdqejdVZy1LWHFaSUlVZ2ZpakRfeUM5T1poSFFpQXltcUNaMzE3NkhDdDdNcFhlRUtQaDQ?oc=5",
+    "timestamp": "2026-12-20T07:52:43+00:00",
+    "isoDate": "2026-12-20",
+    "date": "20 Dez",
+    "d": "Al Tase3: The Lebanese Band Finding Common Ground Between Metal & Oud SceneNoise",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "SceneNoise",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSFdnMnVoa0pkVDJlTS1VLWJkOHNSVWtobjFYTklyc2NxNmg3enZpdkZuaVF1Ml8yd2lNWXFNSWNsejkzM1FyT1ZSRkYtdG5GYmw3NHpSb0pKZ2NPdGZ2cXdpQ29CLVd4UDhxTDdqejdVZy1LWHFaSUlVZ2ZpakRfeUM5T1poSFFpQXltcUNaMzE3NkhDdDdNcFhlRUtQaDQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "b": "Struck",
+    "t": "Born From the Things You Ignore",
+    "g": "core",
+    "fmt": "EP",
+    "lbl": "MusicBrainz",
+    "date": "20 Dez",
+    "isoDate": "2026-12-20",
+    "url": "https://musicbrainz.org/release-group/702f9748-2b52-4bb7-afb8-2889612b724f",
+    "d": "hardcore punk",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/702f9748-2b52-4bb7-afb8-2889612b724f"
+      }
+    ],
+    "mbid": "702f9748-2b52-4bb7-afb8-2889612b724f",
+    "star": true,
+    "kind": "release",
+    "section": "recent"
+  },
+  {
+    "title": "TWISTED SISTER's JAY JAY FRENCH On ROCK AND ROLL HALL OF FAME Snub: 'We're Not Politically Cool Enough To The People Who Vote'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/twisted-sisters-jay-jay-french-on-rock-and-roll-hall-of-fame-snub-were-not-politically-cool-enough-to-the-people-who-vote",
+    "timestamp": "2026-12-20T15:51:57+00:00",
+    "isoDate": "2026-12-20",
+    "date": "20 Dez",
+    "d": "TWISTED SISTER founding guitarist and manager Jay Jay French has once again addressed the band's absence from the Rock And Roll Hall Of Fame, attributing the snub to politics and saying the group has \"never been cool\" to the institution's voters despite its massive commercial and live legacy. Speaki...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/twisted-sisters-jay-jay-french-on-rock-and-roll-hall-of-fame-snub-were-not-politically-cool-enough-to-the-people-who-vote"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Tom Morello and Sepultura's Andreas Kisser Set to Play Brazilian President Lula's Inauguration",
+    "src": "Metal Injection",
+    "url": "https://metalinjection.net/news/tom-morello-and-sepulturas-andreas-kisser-set-to-play-brazilian-president-lulas-inauguration",
+    "timestamp": "2026-12-20T15:48:58+00:00",
+    "isoDate": "2026-12-20",
+    "date": "20 Dez",
+    "d": "Tom Morello of Rage Against The Machine and Audioslave and longtime Sepultura guitarist Andreas Kisser have been confirmed for \"Festival do Brasil,\" the free cultural celebration accompanying Brazilian President Luiz […] The post Tom Morello and Sepultura's Andreas Kisser Set to Play Brazilian President Lula's Inaugura",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://metalinjection.net/news/tom-morello-and-sepulturas-andreas-kisser-set-to-play-brazilian-president-lulas-inauguration"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "ZEBRA's RANDY JACKSON Looks Back On His KISS Audition: 'I Was Flattered To Get The Call'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/zebras-randy-jackson-looks-back-on-his-kiss-audition-i-was-flattered-to-get-the-call",
+    "timestamp": "2026-12-20T15:07:07+00:00",
+    "isoDate": "2026-12-20",
+    "date": "20 Dez",
+    "d": "ZEBRA vocalist and guitarist Randy Jackson has reflected on the time he was flown out to Los Angeles to audition for KISS following the departure of original lead guitarist Ace Frehley, admitting that in hindsight he probably wasn't the right fit for the band's theatrical makeup and stage persona. S...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/zebras-randy-jackson-looks-back-on-his-kiss-audition-i-was-flattered-to-get-the-call"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Geddy Lee Details 'Huge Production' for Rush's 2027 Sphere Shows",
+    "src": "Loudwire",
+    "url": "https://loudwire.com/geddy-lee-companies-huge-production-rush-2027-sphere-shows/",
+    "timestamp": "2026-12-20T15:02:48+00:00",
+    "isoDate": "2026-12-20",
+    "date": "20 Dez",
+    "d": "\"[W]e have to reimagine a lot of [our] songs and utilize the opportunity of the Sphere,\" Lee adds. Continue reading…",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://loudwire.com/geddy-lee-companies-huge-production-rush-2027-sphere-shows/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Santallica - An Emo, Pop Punk, & Metalcore Christmas - NewsBreak: Local News & Alerts",
+    "src": "NewsBreak: Local News & Alerts",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU1RsUzJoVzQ0aXdtdjNtaTVxYUpKMUZleURvMjRGbmc3RC0wblNEaXFsV3NZMHRhZnk5akZzYkRrOHJ6VTJ0RmxyMFkwN3ozSjEtY0UzSjJjVjFvdzc4dE1NaVR0WE4wRm5FeTFkY1YtUzlmMkd6QjBaNC11VTg2VHg4X29XNDJjcmVLRDNDWnpGV3ItczRKS0Y4NEhmQWh3X1QzM3BB?oc=5",
+    "timestamp": "2026-12-20T04:05:42+00:00",
+    "isoDate": "2026-12-20",
+    "date": "20 Dez",
+    "d": "Santallica - An Emo, Pop Punk, & Metalcore Christmas NewsBreak: Local News & Alerts",
+    "category": "core",
+    "sources": [
+      {
+        "name": "NewsBreak: Local News & Alerts",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU1RsUzJoVzQ0aXdtdjNtaTVxYUpKMUZleURvMjRGbmc3RC0wblNEaXFsV3NZMHRhZnk5akZzYkRrOHJ6VTJ0RmxyMFkwN3ozSjEtY0UzSjJjVjFvdzc4dE1NaVR0WE4wRm5FeTFkY1YtUzlmMkd6QjBaNC11VTg2VHg4X29XNDJjcmVLRDNDWnpGV3ItczRKS0Y4NEhmQWh3X1QzM3BB?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Fievel Is Glauque Is Done",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2574012/fievel-is-glauque-is-done/news/",
+    "timestamp": "2026-12-20T16:19:34+00:00",
+    "isoDate": "2026-12-20",
+    "date": "20 Dez",
+    "d": "The post Fievel Is Glauque Is Done appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2574012/fievel-is-glauque-is-done/news/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "The Chainsmokers’ Drew Taggart Hit in Head by Drone at Indian Music Festival",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/the-chainsmokers-guy-hit-by-drone/",
+    "timestamp": "2026-12-20T16:12:01+00:00",
+    "isoDate": "2026-12-20",
+    "date": "20 Dez",
+    "d": "\"You guys just flew a drone into my head!\" The Chainsmokers’ Drew Taggart Hit in Head by Drone at Indian Music Festival Alex Young",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/the-chainsmokers-guy-hit-by-drone/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "How Beavis and Butt-Head Slacked Their Way to the White House in Do America",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/how-beavis-and-butt-head-slacked-their-way-to-the-white-house-in-do-america/",
+    "timestamp": "2026-12-20T15:50:06+00:00",
+    "isoDate": "2026-12-20",
+    "date": "20 Dez",
+    "d": "A look back at America's unlikeliest hit comedy two decades later ... and stuff. How Beavis and Butt-Head Slacked Their Way to the White House in Do America Dominick Suzanne-Mayer",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/how-beavis-and-butt-head-slacked-their-way-to-the-white-house-in-do-america/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Eem Triplin Anonymously Appears On Local News Talking About Dunesday",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2573949/eem-triplin-anonymously-appears-on-local-news-talking-about-dunesday/news/",
+    "timestamp": "2026-12-20T15:09:06+00:00",
+    "isoDate": "2026-12-20",
+    "date": "20 Dez",
+    "d": "The post Eem Triplin Anonymously Appears On Local News Talking About Dunesday appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2573949/eem-triplin-anonymously-appears-on-local-news-talking-about-dunesday/news/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Beyoncé Reportedly Set To Join Jay-Z On The Super Bowl LXI Halftime Stage - Capital FM Africa",
+    "src": "Capital FM Africa",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSVlCMDBSdHhzaElyejFrWWNXWmFMY0t4TThoem9fNzRmMnoyd2VXS3V2RVhJNHVpVWZWT3VuU3BvQUE5WWxESXR1NmhnOHMwWWtNcHZXY3ZDWTd1dlZPZC05WmlLNTR4YXBmdTRJSVdQT1JMYS05UlFQNHA0eFo5Nzc1WWIzazdpSTNiX0dGaVlzTVpDWWFqRUJaMHlWVmND?oc=5",
+    "timestamp": "2026-12-20T14:10:37+00:00",
+    "isoDate": "2026-12-20",
+    "date": "20 Dez",
+    "d": "Beyoncé Reportedly Set To Join Jay-Z On The Super Bowl LXI Halftime Stage Capital FM Africa",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Capital FM Africa",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSVlCMDBSdHhzaElyejFrWWNXWmFMY0t4TThoem9fNzRmMnoyd2VXS3V2RVhJNHVpVWZWT3VuU3BvQUE5WWxESXR1NmhnOHMwWWtNcHZXY3ZDWTd1dlZPZC05WmlLNTR4YXBmdTRJSVdQT1JMYS05UlFQNHA0eFo5Nzc1WWIzazdpSTNiX0dGaVlzTVpDWWFqRUJaMHlWVmND?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "It was ignored on release. But this might be the most influential album of all time - Classical-Music.com",
+    "src": "Classical-Music.com",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtS2NLaVpJUjJiR1p1VE1rWUxCdWVrMUt2WnJ6N1VUdXk1UkRZMUFMOGhsekx1TDRFbDZybTNfZ2l3bFlOdXNrc1B4Unl2cHRCeW9EeXp6a0xLOVRpSVVkYVNBZEFQWmdLbXVuQ05ueXNqdw?oc=5",
+    "timestamp": "2026-12-20T13:13:58+00:00",
+    "isoDate": "2026-12-20",
+    "date": "20 Dez",
+    "d": "It was ignored on release. But this might be the most influential album of all time Classical-Music.com",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Classical-Music.com",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtS2NLaVpJUjJiR1p1VE1rWUxCdWVrMUt2WnJ6N1VUdXk1UkRZMUFMOGhsekx1TDRFbDZybTNfZ2l3bFlOdXNrc1B4Unl2cHRCeW9EeXp6a0xLOVRpSVVkYVNBZEFQWmdLbXVuQ05ueXNqdw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Popular rock band makes major lineup change: ‘Life is full of chapters’ - Syracuse.com",
+    "src": "Syracuse.com",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPclVzbC1KbnZQTk44SVpTdE9jT0dudkEtMkFObk4yUkd0WGNIcXYwa1FuQnNCeWxDU05FOWJ5WDlrRUhWUGxWZlpYekQ5NUlSbUNubFcyaExWcEYwdkxoTnJGZUNTdDdzWks3Mk1WdDNnMVVLeUJmMHZ4bTBraV91UkhTcmNMbHhpSkVxTXN1d2JyZk9LZTJ5SjRpSzFnQURRVFlzWTZoV1hnWlN2enZfQ0lHX25GYmduUnB2OdIB0AFBVV95cUxPSWZxQy1tcUYzMjdIZi04OE1CNlZFVTNNdHFEamtqYkNXWV90SDR3cEZHd2NoSGtnNnpMVkJMYWY4al9uZHBnblNmSFppN0hlZzYyUDUxUk8wQk9oYmtjTG9LcEo5TjhGRGtaRWZoamZnUEFZM2dPTjR3Rk9UbkVmMnhHRXNSNVNjMGhtU0lJRFVCS192WWR0bUx0Z1ZZVVJnaXpJMllna1BORDBaMklvWmF3N3JIMmdSVjBxbUlsMEJNbmRMVElxVzlVTTdOODZq?oc=5",
+    "timestamp": "2026-12-20T11:43:00+00:00",
+    "isoDate": "2026-12-20",
+    "date": "20 Dez",
+    "d": "Popular rock band makes major lineup change: ‘Life is full of chapters’ Syracuse.com",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Syracuse.com",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPclVzbC1KbnZQTk44SVpTdE9jT0dudkEtMkFObk4yUkd0WGNIcXYwa1FuQnNCeWxDU05FOWJ5WDlrRUhWUGxWZlpYekQ5NUlSbUNubFcyaExWcEYwdkxoTnJGZUNTdDdzWks3Mk1WdDNnMVVLeUJmMHZ4bTBraV91UkhTcmNMbHhpSkVxTXN1d2JyZk9LZTJ5SjRpSzFnQURRVFlzWTZoV1hnWlN2enZfQ0lHX25GYmduUnB2OdIB0AFBVV95cUxPSWZxQy1tcUYzMjdIZi04OE1CNlZFVTNNdHFEamtqYkNXWV90SDR3cEZHd2NoSGtnNnpMVkJMYWY4al9uZHBnblNmSFppN0hlZzYyUDUxUk8wQk9oYmtjTG9LcEo5TjhGRGtaRWZoamZnUEFZM2dPTjR3Rk9UbkVmMnhHRXNSNVNjMGhtU0lJRFVCS192WWR0bUx0Z1ZZVVJnaXpJMllna1BORDBaMklvWmF3N3JIMmdSVjBxbUlsMEJNbmRMVElxVzlVTTdOODZq?oc=5"
+      },
+      {
+        "name": "SILive.com",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWFZNZFV1WnR3RHd2MHp4Z3pxczFueHpPQ09qaGJvUGkyMm05ODB4dUFqOFpZRHRpTXNSQTFhcFIyTWVJSkFrTWFlVzlXS1pkNkN2OE5tZnZHYS05UEJEeF9lcHhrT3d0aVVUSWd4dHlEUkE4TTlVbDcxTmVIdXVPVnlYZ0FhSVFDR1ppOEJzVVZ0dG8wcno3azZxcHdFMmtqWUxyMnE2VVNNaUJMbTdxVXRCQ1BYbThwUnc?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 2,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "b": "Venomous Echoes",
+    "t": "Ŋvęŧş: Violator of Mater [Things You Might Have Missed 2026]",
+    "src": "Angry Metal Guy",
+    "date": "20 Dez",
+    "isoDate": "2026-12-20",
+    "timestamp": "2026-12-20T15:16:05+00:00",
+    "url": "https://www.angrymetalguy.com/venomous-echoes-nvets-violator-of-mater-things-you-might-have-missed-2026/",
+    "d": "\" Venomous Echoes , the Ohioan one-man black metal machine, is quickly becoming a prolific, exciting prospect within the more discordant, atmospheric side of black metal. With four full-length albums in as many years, each showing marked improvements over the ",
+    "score": "",
+    "cat": "metal",
+    "releaseKey": "venomous echoes|ves violator of mater things you might have missed 2026",
+    "kind": "review",
+    "section": "rev"
   },
   {
     "b": "Zardonic",
@@ -1355,7 +1720,7 @@
     "title": "Rock band reunites for first concert in 10 years: ‘Epic’ - Syracuse.com",
     "src": "Syracuse.com",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM3loSHVidlJ1YUtHN2VlQTM4OEgxdEpCaE1EN2JVVElITnN4V0NsQlZDbzB2TU5PUktTYUJnUklwOHJWUzFRdmJXQzVPX243MzhWdkNBZmVEMzJVZE5JUjVXY2lWd3dkMXBWV2hORndtNVF2a3NqcW9BRzI0cTNGdEE0QTh5dHh2dnQ4TlNnVXZRVkFoV3BkYjhLMV93Tl9iWlZDUjBjR3bSAbwBQVVfeXFMTjF5a0hTUmp1Qmlub1pEb2hrNUx0U3BOTmNENWctSWt6TjhlcjBXQTNVcVdGbFJOZXgybG85aXZ4QTJFN3o3YVFRRG9jcE9jcDU0X01qeWFyUk93UFFicEFtdFhINXJlSmJOV21zZkpsXzlsNjFXUzZ5cW5pd2lvUEZ4NUFrV2JLdVRqdXVYX2JzTjE4UmY4a3Vqbl94S1REeElSeXhKQXdJYkwzSVUtLTdnZGFpMFZwaWpkZW0?oc=5",
-    "timestamp": "2026-12-19T10:12:00+00:00",
+    "timestamp": "2026-12-19T10:25:00+00:00",
     "isoDate": "2026-12-19",
     "date": "19 Dez",
     "d": "Rock band reunites for first concert in 10 years: ‘Epic’ Syracuse.com",
@@ -2153,7 +2518,7 @@
     "title": "Michael Nesmith Reportedly Called I’m A Believer No Hit Before The Monkees Took Neil Diamond’s Song To Number One And Sold Over 10 Million Copies Worldwide - NewsBreak: Local News & Alerts",
     "src": "NewsBreak: Local News & Alerts",
     "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOYVBhZWplaXJCWnc5NXFWTDFOaXhRZGdCT0ltMTV2OXloYm56X3haemNhR1h5Q3BJSXVDX2xnUU4ycXpSLWNjVmRhaVA0WjJnMUpkZ29XVXFKbENwXzVKX0thdlQ1LTF6UHNaUW1uMWFDVGZ2RnZWTlkxb1p5dzlpV2J6c000aHBkSFhUM0RMNEw3T3YxZnRWdnVGTG1KLS1PSkVILUpUUlRTdDBJU245bV9reWlWXzBiQllhT1FtYWRGNnJNelJhTElEblZrWnF3S0ZLM0dsYVRORTlzbjdLYjdRYy1ubFpEQkszLWpTbGJ3VDBUOGk3NnBvX3NQNTRMb08xRDFDNUN4RHdvVXl2YmhJLTlBM0dqOXRBUFZOcm1hU2laR2lIRVZmbU9mWHo5ZjI1WFNTcWd2U1poV1owWC1aV04?oc=5",
-    "timestamp": "2026-12-19T17:24:10+00:00",
+    "timestamp": "2026-12-19T18:20:34+00:00",
     "isoDate": "2026-12-19",
     "date": "19 Dez",
     "d": "Michael Nesmith Reportedly Called I’m A Believer No Hit Before The Monkees Took Neil Diamond’s Song To Number One And Sold Over 10 Million Copies Worldwide NewsBreak: Local News & Alerts",
@@ -6130,7 +6495,7 @@
       }
     ],
     "mbid": "91855cb0-a96e-4f4e-8a19-eb611e6253bf",
-    "star": false,
+    "star": true,
     "kind": "release",
     "section": "recent"
   },
@@ -6148,15 +6513,10 @@
       {
         "name": "MusicBrainz",
         "url": "https://musicbrainz.org/release-group/6d344913-89bc-4957-9093-0369cd8173f4"
-      },
-      {
-        "name": "Alterportal",
-        "url": "https://alterportal.net/alternative/191124-smash-into-pieces-a-world-so-cold-single-2026.html"
       }
     ],
     "mbid": "6d344913-89bc-4957-9093-0369cd8173f4",
     "star": false,
-    "alterportal": true,
     "kind": "release",
     "section": "recent"
   },
@@ -8582,7 +8942,7 @@
     "isoDate": "2026-12-18",
     "date": "18 Dez",
     "d": "8 Best Animal-Fronted Metal Bands Metal Injection",
-    "category": "core",
+    "category": "metal",
     "sources": [
       {
         "name": "Metal Injection",
@@ -8594,10 +8954,10 @@
     "sourceCount": 1,
     "isBreaking": false,
     "isPT": false,
-    "isCore": true,
+    "isCore": false,
     "star": false,
     "kind": "news",
-    "section": "core"
+    "section": "news"
   },
   {
     "title": "Lauren Talley Announces Release of Walls (Part Two) - Singing News Magazine",
@@ -8848,6 +9208,106 @@
     "star": false,
     "kind": "news",
     "section": "core"
+  },
+  {
+    "title": "The 20 Most Popular Hardcore Bands in the World: 2027 - The Metalverse",
+    "src": "The Metalverse",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1scEtYMWkwWjFNc0Rabk9zUEhDd3N4cU9mT3FHNzFmR0hid0NWMExVeElTQzFEUHlaVFZ3US16elVMMzNLRUFOQy1iUUNYSzFUX0FFbS1OR0h1Nkp4SWFVRnhPN0lOa1dibUE?oc=5",
+    "timestamp": "2026-12-18T08:00:00+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "The 20 Most Popular Hardcore Bands in the World: 2027 The Metalverse",
+    "category": "core",
+    "sources": [
+      {
+        "name": "The Metalverse",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1scEtYMWkwWjFNc0Rabk9zUEhDd3N4cU9mT3FHNzFmR0hid0NWMExVeElTQzFEUHlaVFZ3US16elVMMzNLRUFOQy1iUUNYSzFUX0FFbS1OR0h1Nkp4SWFVRnhPN0lOa1dibUE?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Black Flag - Britannica",
+    "src": "Britannica",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LcUxmM2R0MjB0cVlQd3l2bmJPY1BHYjZlWFFkMnR2ZjQwcGIzbndEZ3M5S2RNV0dya01XQ2NyMzVWdjFXVDhXZ3Bfb085U3RIMzhiZDRB?oc=5",
+    "timestamp": "2026-12-18T08:00:00+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "Black Flag Britannica",
+    "category": "core",
+    "sources": [
+      {
+        "name": "Britannica",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LcUxmM2R0MjB0cVlQd3l2bmJPY1BHYjZlWFFkMnR2ZjQwcGIzbndEZ3M5S2RNV0dya01XQ2NyMzVWdjFXVDhXZ3Bfb085U3RIMzhiZDRB?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Soulfly Announce Spring 2027 US Tour with Nailbomb and Incite - Consequence of Sound",
+    "src": "Consequence of Sound",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aQ1dZZ0NWZXdRWndmbmdHcjJ1Rm9SamlwT0tTR0ZndGpCSEMyQmxMTTFIRkFPVUJkUEF4OUE2aFlFMVd2ZmhBX1duTzN4UzVKQTF0NGUybGtuTTRBTUQxMnJval81N0c4RW43Mg?oc=5",
+    "timestamp": "2026-12-18T18:05:09+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "Soulfly Announce Spring 2027 US Tour with Nailbomb and Incite Consequence of Sound",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence of Sound",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aQ1dZZ0NWZXdRWndmbmdHcjJ1Rm9SamlwT0tTR0ZndGpCSEMyQmxMTTFIRkFPVUJkUEF4OUE2aFlFMVd2ZmhBX1duTzN4UzVKQTF0NGUybGtuTTRBTUQxMnJval81N0c4RW43Mg?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Interview: Dan Reed and Tommy Thayer have a new band, Shogun Mojo - Yahoo",
+    "src": "Yahoo",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQjh6aEdtRlpuSzZSS1I1eWZjQ3ZjUDVTY0d5SUJHRzJGWTF4dHNQSGU0cElkN1VzbWNycUlQaFRLLTBwZ2w5dUxtWlZQSlNZNS1BSEZia29xQlVneXlTMmE3SDVvS2tNNHZqT1BxRDRTeXZJWXM4UkpwSGdFa1dDcGFSOGxIUjZhTUpLMlFXbXFIaU9feUtCYWZDM09LMkQtZEhTeDhROVVnSjRs?oc=5",
+    "timestamp": "2026-12-18T02:10:00+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "Interview: Dan Reed and Tommy Thayer have a new band, Shogun Mojo Yahoo",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQjh6aEdtRlpuSzZSS1I1eWZjQ3ZjUDVTY0d5SUJHRzJGWTF4dHNQSGU0cElkN1VzbWNycUlQaFRLLTBwZ2w5dUxtWlZQSlNZNS1BSEZia29xQlVneXlTMmE3SDVvS2tNNHZqT1BxRDRTeXZJWXM4UkpwSGdFa1dDcGFSOGxIUjZhTUpLMlFXbXFIaU9feUtCYWZDM09LMkQtZEhTeDhROVVnSjRs?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
   },
   {
     "title": "OH MADONNA interview: nostalgia turning into fiction - SIDE-LINE",
@@ -13312,7 +13772,7 @@
       }
     ],
     "mbid": "85ccedf4-7ae1-4138-972c-720f8807dd27",
-    "star": false,
+    "star": true,
     "kind": "release",
     "section": "recent"
   },
@@ -19346,6 +19806,27 @@
     "star": false,
     "kind": "news",
     "section": "pt"
+  },
+  {
+    "b": "Negative Existence",
+    "t": "Patogenesi dei Negative Existence [Referto psichiatrico di un concerto]",
+    "g": "punk",
+    "fmt": "Album",
+    "lbl": "MusicBrainz",
+    "date": "16 Dez",
+    "isoDate": "2026-12-16",
+    "url": "https://musicbrainz.org/release-group/1b140983-bbf9-4fed-9492-6f8b2130e224",
+    "d": "experimental, no wave, : post-punk",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/1b140983-bbf9-4fed-9492-6f8b2130e224"
+      }
+    ],
+    "mbid": "1b140983-bbf9-4fed-9492-6f8b2130e224",
+    "star": false,
+    "kind": "release",
+    "section": "recent"
   },
   {
     "title": "RHEA RAJ 커뮤니티 포스트 - if we hit 10,000 Rhe - Weverse",
@@ -35300,7 +35781,7 @@
       }
     ],
     "mbid": "8a83b320-1255-4564-94e4-d61fb7eb4633",
-    "star": false,
+    "star": true,
     "kind": "release",
     "section": "recent"
   },
@@ -39629,7 +40110,7 @@
       }
     ],
     "mbid": "5d7940d0-c0e5-4477-b25c-fa2f393cf1c3",
-    "star": false,
+    "star": true,
     "kind": "release",
     "section": "recent"
   },
@@ -39671,7 +40152,7 @@
       }
     ],
     "mbid": "01467b9c-e1bd-440c-a35e-5c5d9278311f",
-    "star": false,
+    "star": true,
     "kind": "release",
     "section": "recent"
   },
@@ -40114,31 +40595,6 @@
     "section": "buzz"
   },
   {
-    "title": "Al Tase3: The Lebanese Band Finding Common Ground Between Metal & Oud - SceneNoise",
-    "src": "SceneNoise",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSFdnMnVoa0pkVDJlTS1VLWJkOHNSVWtobjFYTklyc2NxNmg3enZpdkZuaVF1Ml8yd2lNWXFNSWNsejkzM1FyT1ZSRkYtdG5GYmw3NHpSb0pKZ2NPdGZ2cXdpQ29CLVd4UDhxTDdqejdVZy1LWHFaSUlVZ2ZpakRfeUM5T1poSFFpQXltcUNaMzE3NkhDdDdNcFhlRUtQaDQ?oc=5",
-    "timestamp": "2026-12-11T22:51:58+00:00",
-    "isoDate": "2026-12-11",
-    "date": "11 Dez",
-    "d": "Al Tase3: The Lebanese Band Finding Common Ground Between Metal & Oud SceneNoise",
-    "category": "metal",
-    "sources": [
-      {
-        "name": "SceneNoise",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSFdnMnVoa0pkVDJlTS1VLWJkOHNSVWtobjFYTklyc2NxNmg3enZpdkZuaVF1Ml8yd2lNWXFNSWNsejkzM1FyT1ZSRkYtdG5GYmw3NHpSb0pKZ2NPdGZ2cXdpQ29CLVd4UDhxTDdqejdVZy1LWHFaSUlVZ2ZpakRfeUM5T1poSFFpQXltcUNaMzE3NkhDdDdNcFhlRUtQaDQ?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": false,
-    "isPT": false,
-    "isCore": false,
-    "star": false,
-    "kind": "news",
-    "section": "news"
-  },
-  {
     "b": "Close Quarters",
     "t": "Truly Unruly",
     "g": "core",
@@ -40155,7 +40611,7 @@
       }
     ],
     "mbid": "63a6549c-e403-4cea-bea3-a1c8bad514b3",
-    "star": false,
+    "star": true,
     "kind": "release",
     "section": "recent"
   },
@@ -40197,7 +40653,7 @@
       }
     ],
     "mbid": "8dd2fd32-4842-4fa5-a64e-fe43371a6a5d",
-    "star": false,
+    "star": true,
     "kind": "release",
     "section": "recent"
   },
@@ -52223,7 +52679,7 @@
       }
     ],
     "mbid": "b9251ff3-befd-4149-b1ed-998685f05287",
-    "star": false,
+    "star": true,
     "kind": "release",
     "section": "recent"
   },
@@ -58740,6 +59196,27 @@
     "section": "news"
   },
   {
+    "b": "Bathroom Flowers",
+    "t": "Shootin' up!",
+    "g": "punk",
+    "fmt": "Album",
+    "lbl": "MusicBrainz",
+    "date": "8 Dez",
+    "isoDate": "2026-12-08",
+    "url": "https://musicbrainz.org/release-group/7c315021-b6b8-4ceb-a4ff-40ac15c18520",
+    "d": "post punk, psycho punk, psycho dark",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/7c315021-b6b8-4ceb-a4ff-40ac15c18520"
+      }
+    ],
+    "mbid": "7c315021-b6b8-4ceb-a4ff-40ac15c18520",
+    "star": false,
+    "kind": "release",
+    "section": "recent"
+  },
+  {
     "title": "Portugal Compacto junta-se à celebração dos 30 anos da Compact Records na Póvoa Arena - Glam Magazine",
     "src": "Glam Magazine",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRlh0VnBQdC14bkxYcExqcFd6aEtySEI4TnB5OFpfY2UzWDBVVWk5ZXB1MjVjb3VqTjhGQ0h6cGhuVlFKcmI2akw2eFFlbThoRmZ2V3c2MGVIdGEtV3NlX2JaVWFrWS1jQ0NRRDhuNFNiM2VSTUV3TkpuVmh1QU04TUZIM0xwM3ZKYUJuNF9RSmNmY3BDSlljbkMzS0VyS0ZHd25nRzI3ekM4VTZwbXI1Qw?oc=5",
@@ -64058,31 +64535,6 @@
     "star": false,
     "kind": "news",
     "section": "news"
-  },
-  {
-    "title": "The 20 Most Popular Hardcore Bands in the World: 2026 - The Metalverse",
-    "src": "The Metalverse",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1scEtYMWkwWjFNc0Rabk9zUEhDd3N4cU9mT3FHNzFmR0hid0NWMExVeElTQzFEUHlaVFZ3US16elVMMzNLRUFOQy1iUUNYSzFUX0FFbS1OR0h1Nkp4SWFVRnhPN0lOa1dibUE?oc=5",
-    "timestamp": "2026-12-07T08:00:00+00:00",
-    "isoDate": "2026-12-07",
-    "date": "7 Dez",
-    "d": "The 20 Most Popular Hardcore Bands in the World: 2026 The Metalverse",
-    "category": "core",
-    "sources": [
-      {
-        "name": "The Metalverse",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1scEtYMWkwWjFNc0Rabk9zUEhDd3N4cU9mT3FHNzFmR0hid0NWMExVeElTQzFEUHlaVFZ3US16elVMMzNLRUFOQy1iUUNYSzFUX0FFbS1OR0h1Nkp4SWFVRnhPN0lOa1dibUE?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": false,
-    "isPT": false,
-    "isCore": true,
-    "star": false,
-    "kind": "news",
-    "section": "core"
   },
   {
     "title": "Influential Metal Singer, Who Was the Former Church of Satan Leader, Dead at 74 - NewsBreak: Local News & Alerts",
