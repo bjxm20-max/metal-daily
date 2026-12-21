@@ -212,10 +212,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -262,10 +262,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -591,10 +591,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -616,10 +616,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -641,10 +641,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -891,10 +891,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -916,10 +916,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -941,10 +941,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -966,10 +966,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -991,10 +991,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -1016,10 +1016,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -1600,10 +1600,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -2525,6 +2525,700 @@
     "releaseKey": "converge|love is not enough hum of hurt things you might have missed 2026",
     "kind": "review",
     "section": "rev"
+  },
+  {
+    "b": "We Came As Romans",
+    "t": "Two-Way Mirror",
+    "g": "core",
+    "fmt": "Single",
+    "lbl": "Alterportal",
+    "date": "21 Dez",
+    "isoDate": "2026-12-21",
+    "url": "https://alterportal.net/alternative/191149-we-came-as-romans-two-way-mirror-single-2026.html",
+    "d": "Alternative Metal / Metalcore / Electronic",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/alternative/191149-we-came-as-romans-two-way-mirror-single-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "b": "Hakita",
+    "t": "All Light Is Golden in the Eyes of Oxen (For Clayton Counts)",
+    "g": "prog",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "21 Dez",
+    "isoDate": "2026-12-21",
+    "url": "https://alterportal.net/2026_albums/191150-hakita-all-light-is-golden-in-the-eyes-of-oxen-for-clayton-counts-2026.html",
+    "d": "Post-Metal / Drone / Ambient / Experimental Rock",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/191150-hakita-all-light-is-golden-in-the-eyes-of-oxen-for-clayton-counts-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "title": "Hardcore Punk Band Reunites With Original Frontman After 15 Years Apart - VICE",
+    "src": "VICE",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbjBEOGZPajMtTDh6YldyTHdvYVJiTDZCOF9xMG9aM0dkbmdkbzlVbmRmVVhRYU11dnpNakRHSC1paFlpdDIySXBVM0dYZmh2bFIySzdlSGNkcnNWVXRaNUtHZW1jYzNONWNYOE1tYWRfYnFEUWw5bDZ0ZkowNTdMTmhKTGd0N0FiVjZ4czVOdWMyR3Juc0pzOTBlMEQtT0JBMnFzQk5vSQ?oc=5",
+    "timestamp": "2026-12-21T20:42:49+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "Hardcore Punk Band Reunites With Original Frontman After 15 Years Apart VICE",
+    "category": "core",
+    "sources": [
+      {
+        "name": "VICE",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbjBEOGZPajMtTDh6YldyTHdvYVJiTDZCOF9xMG9aM0dkbmdkbzlVbmRmVVhRYU11dnpNakRHSC1paFlpdDIySXBVM0dYZmh2bFIySzdlSGNkcnNWVXRaNUtHZW1jYzNONWNYOE1tYWRfYnFEUWw5bDZ0ZkowNTdMTmhKTGd0N0FiVjZ4czVOdWMyR3Juc0pzOTBlMEQtT0JBMnFzQk5vSQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Eighteen Visions’ Debut Album “Yesterday Is Time Killed” Receives Wide Digital Release",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/21/news/eighteen-visions-debut-album-yesterday-is-time-killed-receives-wide-digital-release/",
+    "timestamp": "2026-12-21T20:33:16+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "After word of its recent vinyl release. The post Eighteen Visions’ Debut Album “Yesterday Is Time Killed” Receives Wide Digital Release appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/21/news/eighteen-visions-debut-album-yesterday-is-time-killed-receives-wide-digital-release/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Dates Leak Out For Rumored Helmet, Shadows Fall, Darkest Hour & BRAT Tour",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/21/news/dates-leak-out-for-rumored-helmet-shadows-fall-darkest-hour-brat-tour/",
+    "timestamp": "2026-12-21T20:12:32+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "A pair of shows this spring have cropped up. The post Dates Leak Out For Rumored Helmet, Shadows Fall, Darkest Hour & BRAT Tour appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/21/news/dates-leak-out-for-rumored-helmet-shadows-fall-darkest-hour-brat-tour/"
+      },
+      {
+        "name": "Theprp.com",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSHd2UWZFalJUTEVuZFBwLVdxQmFPOXQtM2tpY2JWYjJWTGpZUUpkNTlfZUx6N2g2dlFjV2tra0IyM2tndGYxVzVWalh6cENwc1BmN2tBSVFlSEVtREFIdG43c2FIeTA5SnRVSUREcUVzYzlGeDdaVk84Wk40ZHJzMURZM1FsWm10TXZZeG5BV0VoZThLWi1VRHI3Q0g0LUR0ek9HT3Q2ai1kbnRLakE?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "medium",
+    "sourceCount": 2,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Downthesun Vocalist Anthony “Satone” Stevens Has Passed Away",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/21/news/downthesun-vocalist-anthony-satone-stevens-has-passed-away/",
+    "timestamp": "2026-12-21T20:04:34+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "R.I.P.. The post Downthesun Vocalist Anthony “Satone” Stevens Has Passed Away appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/21/news/downthesun-vocalist-anthony-satone-stevens-has-passed-away/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Former DIO Guitarist TRACY G Says He Has Never Been Invited To Participate In DIO Tribute Events",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/former-dio-guitarist-tracy-g-says-he-has-never-been-invited-to-participate-in-dio-tribute-events",
+    "timestamp": "2026-12-21T19:58:14+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "Former DIO guitarist Tracy \"G\" Grijalva has opened up about his lack of involvement in official Ronnie James Dio tribute events, his feelings on the controversial Dio hologram, and his current work re-recording classic 1990s DIO material with his new Brazilian vocalist, Fabiano Negri. Speaking with...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/former-dio-guitarist-tracy-g-says-he-has-never-been-invited-to-participate-in-dio-tribute-events"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Blood For Blood To Tour Europe This Summer",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/21/news/blood-for-blood-to-tour-europe-this-summer/",
+    "timestamp": "2026-12-21T19:55:33+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "A 10-date trek playing festivals and more. The post Blood For Blood To Tour Europe This Summer appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/21/news/blood-for-blood-to-tour-europe-this-summer/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "David Ellefson Recalls the 'Most Favorable' Era of Megadeth + Why",
+    "src": "Loudwire",
+    "url": "https://loudwire.com/david-ellefson-megadeth-90s-era/",
+    "timestamp": "2026-12-21T19:31:22+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "David Ellefson thinks Megadeth's '90s era was one of their most favorable because they acted more collaboratively and were sober. Continue reading…",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://loudwire.com/david-ellefson-megadeth-90s-era/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Alpha Wolf Tease Apparent Recent Studio Time",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/21/news/alpha-wolf-tease-apparent-recent-studio-time/",
+    "timestamp": "2026-12-21T19:26:40+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "Will there be a new alpha? The post Alpha Wolf Tease Apparent Recent Studio Time appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/21/news/alpha-wolf-tease-apparent-recent-studio-time/"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "medium",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "YNGWIE MALMSTEEN Says His Ferraris Are An Essential Part Of His Creative Process: It's Gotta Pass The 'Ferrari Test'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/yngwie-malmsteen-says-his-ferraris-are-an-essential-part-of-his-creative-process-its-gotta-pass-the-ferrari-test",
+    "timestamp": "2026-12-21T19:17:58+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "Legendary Swedish guitarist Yngwie Malmsteen has revealed that his longtime obsession with Ferraris isn't just a passion project away from music — it has become a vital part of how he evaluates and refines his recordings. Speaking with Full Metal Jackie on the December 20, 2026 episode of KLOS's \"Wh...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/yngwie-malmsteen-says-his-ferraris-are-an-essential-part-of-his-creative-process-its-gotta-pass-the-ferrari-test"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Dream Theater Eyeing Fall 2027 Release For Their Next Studio Album",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/21/news/dream-theater-eyeing-fall-2027-release-for-their-next-studio-album/",
+    "timestamp": "2026-12-21T19:07:51+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "Just ahead of their European/UK tour kickoff. The post Dream Theater Eyeing Fall 2027 Release For Their Next Studio Album appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/21/news/dream-theater-eyeing-fall-2027-release-for-their-next-studio-album/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "The Smashing Pumpkins Enlist My Chemical Romance’s Frank Iero For ‘Dick Clark’s New Year’s Rockin’ Eve’ Performance",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/21/news/the-smashing-pumpkins-enlist-my-chemical-romances-frank-iero-for-dick-clarks-new-years-rockin-eve-performance/",
+    "timestamp": "2026-12-21T18:58:24+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "They won't be playing Times Square though. The post The Smashing Pumpkins Enlist My Chemical Romance’s Frank Iero For ‘Dick Clark’s New Year’s Rockin’ Eve’ Performance appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/21/news/the-smashing-pumpkins-enlist-my-chemical-romances-frank-iero-for-dick-clarks-new-years-rockin-eve-performance/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Smashing Pumpkins to Play 'New Year's Rockin' Eve' With Guest",
+    "src": "Loudwire",
+    "url": "https://loudwire.com/smashing-pumpkins-new-years-rockin-eve-2027-frank-iero/",
+    "timestamp": "2026-12-21T18:55:00+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "Smashing Pumpkins will ring in the New Year on 'Dick Clark's New Year's Rockin' Eve with Ryan Seacrest' with a special guest guitarist. Continue reading…",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://loudwire.com/smashing-pumpkins-new-years-rockin-eve-2027-frank-iero/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "AMORPHIS's TOMI KOIVUSAARI On Making 'Borderland' With Producer JACOB HANSEN: 'The Good Spirit In The Studio Is All That Matters'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/amorphiss-tomi-koivusaari-on-making-borderland-with-producer-jacob-hansen-the-good-spirit-in-the-studio-is-all-that-matters",
+    "timestamp": "2026-12-21T18:48:13+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "AMORPHIS guitarist Tomi Koivusaari has opened up about the making of the Finnish metal veterans' 15th studio album, \"Borderland\", detailing why the band chose to switch to Danish producer Jacob Hansen after three consecutive records with Jens Bogren — and why they remain focused on pushing their sou...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/amorphiss-tomi-koivusaari-on-making-borderland-with-producer-jacob-hansen-the-good-spirit-in-the-studio-is-all-that-matters"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Faith No More's Mike Patton - Late NHL Goalie Drank Band's Beer",
+    "src": "Loudwire",
+    "url": "https://loudwire.com/faith-no-more-mike-patton-nhl-antti-niemi/",
+    "timestamp": "2026-12-21T18:46:00+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "Mike Patton's friendship with the late goalie also allowed him to take the ice during practice with the San Jose Sharks. Continue reading…",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://loudwire.com/faith-no-more-mike-patton-nhl-antti-niemi/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Smashing Pumpkins Set to Play ‘Dick Clark's New Year's Rockin' Eve 2027’ With My Chemical Romance’s Frank Iero",
+    "src": "Metal Injection",
+    "url": "https://metalinjection.net/news/smashing-pumpkins-new-years-rockin-eve-2027-frank-iero",
+    "timestamp": "2026-12-21T17:57:33+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "Subbing in for James Iha and Kiki Wong. The post Smashing Pumpkins Set to Play ‘Dick Clark's New Year's Rockin' Eve 2027’ With My Chemical Romance’s Frank Iero appeared first on Metal Injection .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://metalinjection.net/news/smashing-pumpkins-new-years-rockin-eve-2027-frank-iero"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Mike Patton Mourns Sudden Passing of Former NHL Goalie Antti Niemi",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/mike-patton-mourns-former-nhl-goalie-antti-niemi/",
+    "timestamp": "2026-12-21T20:04:03+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "The Faith No More frontman befriended the hockey player years ago. Mike Patton Mourns Sudden Passing of Former NHL Goalie Antti Niemi Spencer Kaufman",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/mike-patton-mourns-former-nhl-goalie-antti-niemi/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Jason Momoa Calls “Back to the Beginning” One of the Greatest Moments of His Life",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/jason-momoa-back-to-the-beginning-greatest-moment/",
+    "timestamp": "2026-12-21T19:40:15+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "The Dune: Part Three star says only the birth of his children top his hosting gig at the final Ozzy and Black Sabbath concert. Jason Momoa Calls “Back to the Beginning” One of the Greatest Moments of His Life Langdon Hickman",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/jason-momoa-back-to-the-beginning-greatest-moment/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "YOASOBI’s SUPER PLANET Tour Turns Bedtime Fantasies Into Cosmic Spectacle at Tokyo Dome: Concert Recap - Billboard",
+    "src": "Billboard",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZlhaSlRLaE1iTGU3d3V2XzVtdzZhbE9NRjJDbUJvYm9ocml4czh2aWFZbHRReUFDbzdMTVdjUVlLUll2SWFZYkQxYTI0c241N0RsMTJleGZ1dHg0Y3ZteEVDUGZVVjFJaUVpb0VxRHFtZVQ5ZXZ0d3JkeHZwNERiUDg5UjlrS1FkTUNLZ3pfd2VEcC1qajkwTlFWZVdTdW82MEFNMVR0MnM?oc=5",
+    "timestamp": "2026-12-21T18:45:12+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "YOASOBI’s SUPER PLANET Tour Turns Bedtime Fantasies Into Cosmic Spectacle at Tokyo Dome: Concert Recap Billboard",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Billboard",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZlhaSlRLaE1iTGU3d3V2XzVtdzZhbE9NRjJDbUJvYm9ocml4czh2aWFZbHRReUFDbzdMTVdjUVlLUll2SWFZYkQxYTI0c241N0RsMTJleGZ1dHg0Y3ZteEVDUGZVVjFJaUVpb0VxRHFtZVQ5ZXZ0d3JkeHZwNERiUDg5UjlrS1FkTUNLZ3pfd2VEcC1qajkwTlFWZVdTdW82MEFNMVR0MnM?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "popfree Drops Tour-Footage Video for Emo Anthem “All I Can Remember” - MNPR Magazine",
+    "src": "MNPR Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZGJCU01BTTRqdUtuWC1VUkNwWXRxdnFIT0dQNWZrdjZYNlh3eExaaENBV1RzT09TaU9heEZzNlhNYjVnZ3UxN252TGhsdkcwREZkeDNvTE05R01jVktLYnNQZHo4S2tKaXVFUTRsa19CaGJKZ2lFSWxVWkJ3YXVmcUx3?oc=5",
+    "timestamp": "2026-12-21T18:36:54+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "popfree Drops Tour-Footage Video for Emo Anthem “All I Can Remember” MNPR Magazine",
+    "category": "general",
+    "sources": [
+      {
+        "name": "MNPR Magazine",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZGJCU01BTTRqdUtuWC1VUkNwWXRxdnFIT0dQNWZrdjZYNlh3eExaaENBV1RzT09TaU9heEZzNlhNYjVnZ3UxN252TGhsdkcwREZkeDNvTE05R01jVktLYnNQZHo4S2tKaXVFUTRsa19CaGJKZ2lFSWxVWkJ3YXVmcUx3?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Music Legend Reportedly Suffers Steep Decline in Health - www.suggest.com",
+    "src": "www.suggest.com",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOG1WWFZXbVpzOFR5cUN4V1lUOEpJZXdkazhJQV84d2ZZVUNNeHhMb2lSUDFUTzhOYS1VMkNUTmZ1bEtfb3hqQVdHMWFSLXZ0Q1g0TGNaNHBleGNGWkE1WlBySHhjdzNlVTlFaXBLVnl4UTBHRFJsZzEtaXN0MHNEX3dsUlhOVVIyZlRZaVJkMl9XZw?oc=5",
+    "timestamp": "2026-12-21T18:22:32+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "Music Legend Reportedly Suffers Steep Decline in Health www.suggest.com",
+    "category": "general",
+    "sources": [
+      {
+        "name": "www.suggest.com",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOG1WWFZXbVpzOFR5cUN4V1lUOEpJZXdkazhJQV84d2ZZVUNNeHhMb2lSUDFUTzhOYS1VMkNUTmZ1bEtfb3hqQVdHMWFSLXZ0Q1g0TGNaNHBleGNGWkE1WlBySHhjdzNlVTlFaXBLVnl4UTBHRFJsZzEtaXN0MHNEX3dsUlhOVVIyZlRZaVJkMl9XZw?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Sorry Release New Mixtape ‘Ass’ - Clash Magazine",
+    "src": "Clash Magazine",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBneFBveGVVLXRUTWk0QTBUR1pvWjlEM2xhQWdndURUMEYyM000SzBMRlBoaXdZME03dnE4bWQ3TVNpNnFIS2htM0dwaFh6N3JwZnpNSU4xSWR3YTlDcEJsc2RZbHN5OFVrUGJLakE0SQ?oc=5",
+    "timestamp": "2026-12-21T15:28:48+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "Sorry Release New Mixtape ‘Ass’ Clash Magazine",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Clash Magazine",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBneFBveGVVLXRUTWk0QTBUR1pvWjlEM2xhQWdndURUMEYyM000SzBMRlBoaXdZME03dnE4bWQ3TVNpNnFIS2htM0dwaFh6N3JwZnpNSU4xSWR3YTlDcEJsc2RZbHN5OFVrUGJLakE0SQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "A Place To Bury Strangers regressam a Portugal para concerto no Porto e em Lisboa",
+    "src": "Arte Sonora",
+    "url": "https://artesonora.pt/a-place-to-bury-strangers-regressam-a-portugal-para-concerto-no-porto-e-em-lisboa/",
+    "timestamp": "2026-12-21T16:17:43+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "%featured_image% A Place To Bury Strangers levam o seu bailarico em Abril à Casa Capitão, em Lisboa e ao RCA - Radioclube Agramonte, no Porto. Os bilhetes já estão à venda.",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Arte Sonora",
+        "url": "https://artesonora.pt/a-place-to-bury-strangers-regressam-a-portugal-para-concerto-no-porto-e-em-lisboa/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "The Flaming Lips ao vivo em Lisboa em setembro de 2027",
+    "src": "Arte Sonora",
+    "url": "https://artesonora.pt/the-flaming-lips-ao-vivo-em-lisboa-em-setembro-de-2027/",
+    "timestamp": "2026-12-21T15:32:39+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "%featured_image% A histórica banda norte-americana liderada por Wayne Coyne, The Flaming Lips, atua no LAV a 21 de setembro de 2027.",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Arte Sonora",
+        "url": "https://artesonora.pt/the-flaming-lips-ao-vivo-em-lisboa-em-setembro-de-2027/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Vodafone Paredes de Coura 2027: Courtney Barnett, Bassvictim, Protomartyr entre os novos nomes adicionados ao cartaz",
+    "src": "Arte Sonora",
+    "url": "https://artesonora.pt/vodafone-paredes-de-coura-2027-courtney-barnett-bassvictim-protomartyr-entre-os-novos-nomes-adicionados-ao-cartaz/",
+    "timestamp": "2026-12-21T12:52:13+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "%featured_image% Há novidades no cartaz do Vodafone Paredes de Coura. Courtney Barnett, Bassvictim, Protomartyr, This Is Lorelei, Adult DVD e Mão Morta confirmados para o Vodafone Paredes de Coura 2027!",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Arte Sonora",
+        "url": "https://artesonora.pt/vodafone-paredes-de-coura-2027-courtney-barnett-bassvictim-protomartyr-entre-os-novos-nomes-adicionados-ao-cartaz/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Luísa Sobral e B Fachada e Cinematic Improvising Quartet entre os nomes confirmados no Microsons Palmela 2027",
+    "src": "Arte Sonora",
+    "url": "https://artesonora.pt/luisa-sobral-e-b-fachada-e-cinematic-improvising-quartet-entre-os-nomes-confirmados-no-microsons-palmela-2027/",
+    "timestamp": "2026-12-21T12:04:57+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "%featured_image% O Microsons regressa a Palmela entre os dias 28 e 31 de janeiro de 2027, com uma programação alargada a quatro dias e que reforça a ligação entre a música e o cinema.",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Arte Sonora",
+        "url": "https://artesonora.pt/luisa-sobral-e-b-fachada-e-cinematic-improvising-quartet-entre-os-nomes-confirmados-no-microsons-palmela-2027/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Antes e depois do espetáculo, os UHF sentaram-se à mesa deste restaurante em Oliveira do Hospital - Notícias de Coimbra",
+    "src": "Notícias de Coimbra",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWDNBa1Bpd3BwUVA5eVQ3ZG9wTE5kdlAyMjdoTjlXNnp6ejJWS3NfN0JfTjh0WXhTUFZ6ZGdWMEdpckcydXdTZHBLaVlBMWctS0xGM2VPNzZzU3ZvZ0JUOXY1QzBGTEc0T0RrY0NURlNwLUFUbEVZbkk2bkZTeDBmZDYtWWtweDlVeVM2Vi1WNGp2S09SYjlJdDZLemFRYlZxa1VYV2JkRjY2UzZydTVaejNkNXNGMWFqdmpmTlNyU0l6RTZSUDBreElR?oc=5",
+    "timestamp": "2026-12-21T10:37:49+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "Antes e depois do espetáculo, os UHF sentaram-se à mesa deste restaurante em Oliveira do Hospital Notícias de Coimbra",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Notícias de Coimbra",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWDNBa1Bpd3BwUVA5eVQ3ZG9wTE5kdlAyMjdoTjlXNnp6ejJWS3NfN0JfTjh0WXhTUFZ6ZGdWMEdpckcydXdTZHBLaVlBMWctS0xGM2VPNzZzU3ZvZ0JUOXY1QzBGTEc0T0RrY0NURlNwLUFUbEVZbkk2bkZTeDBmZDYtWWtweDlVeVM2Vi1WNGp2S09SYjlJdDZLemFRYlZxa1VYV2JkRjY2UzZydTVaejNkNXNGMWFqdmpmTlNyU0l6RTZSUDBreElR?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
   },
   {
     "title": "18 of the Biggest Emo Hits Ever from When We Were Young Festival Artists - SiriusXM",
@@ -4319,6 +5013,81 @@
       {
         "name": "Polígrafo",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVjFfdlo2bFN0czloY2xqWjl4S0M1dFY1SGdWWEt1anpoVEgwRWxnV1l3d1pka0RQdkFDTkMxY3p6Znd2bmN1ZUFvYnZnOWI3MEt1bFVqSExINnJHYzBiWXZxZk9tOGdhbDJSOHcxRVY1TkxURk44UkZLZjFvWTVJSVZSRWYtaFRQc3NONDBnZ3RXNU9FLURmR3QwUkppakxQTURKOTZmdkVCVDNpRDVxOXY4VmJFZw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Every Faith No More album ranked from worst to best - Louder",
+    "src": "Louder",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLU1OelViMTQ0Rk5XSFdDbkRCZlY0dXZlV3pwQTR4WG9STFhjM0J6SGNGTy1qcHl3MzQ2ZVhVSlY5cW5fZ3BEZG1Pb3kxdVV0MHVHRm13a1ViYmlJdkFDZXZ1UTNLLW4tOEcybTVvcGI2VGVvcHpmWkZZUHlHT1FILQ?oc=5",
+    "timestamp": "2026-12-20T01:00:00+00:00",
+    "isoDate": "2026-12-20",
+    "date": "20 Dez",
+    "d": "Every Faith No More album ranked from worst to best Louder",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Louder",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLU1OelViMTQ0Rk5XSFdDbkRCZlY0dXZlV3pwQTR4WG9STFhjM0J6SGNGTy1qcHl3MzQ2ZVhVSlY5cW5fZ3BEZG1Pb3kxdVV0MHVHRm13a1ViYmlJdkFDZXZ1UTNLLW4tOEcybTVvcGI2VGVvcHpmWkZZUHlHT1FILQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Fotoreportagem | Os Quatro e Meia: Entre afetos e melodias num Olga Cadaval esgotado",
+    "src": "Arte Sonora",
+    "url": "https://artesonora.pt/os-quatro-e-meia-entre-afetos-e-melodias-num-olga-cadaval-esgotado/",
+    "timestamp": "2026-12-20T23:27:12+00:00",
+    "isoDate": "2026-12-20",
+    "date": "20 Dez",
+    "d": "%featured_image% Na noite de 18 de dezembro, Os Quatro e Meia levaram a sua “Tour Interior” a um Centro Cultural Olga Cadaval completamente esgotado, em Sintra, numa viagem musical pelas pequenas e grandes inquietações do quotidiano, onde a simplicidade das palavras encontra a riqueza dos arranjos instrumentais.",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Arte Sonora",
+        "url": "https://artesonora.pt/os-quatro-e-meia-entre-afetos-e-melodias-num-olga-cadaval-esgotado/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Os pratos Zildjian guardados a sete chaves para os artistas chegam agora às baterias eletrónicas Alesis",
+    "src": "Arte Sonora",
+    "url": "https://artesonora.pt/os-pratos-zildjian-guardados-a-sete-chaves-para-os-artistas-chegam-agora-as-baterias-eletronicas-alesis/",
+    "timestamp": "2026-12-20T23:12:00+00:00",
+    "isoDate": "2026-12-20",
+    "date": "20 Dez",
+    "d": "%featured_image% A Zildjian e a Alesis anunciaram uma parceria que leva o som dos pratos Zildjian às baterias eletrónicas Alesis Strata e ao software BFD. O primeiro pacote de sons, o Zildjian Session Mix Vol. 1, já está disponível, e as duas marcas garantem que isto é só o começo.",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Arte Sonora",
+        "url": "https://artesonora.pt/os-pratos-zildjian-guardados-a-sete-chaves-para-os-artistas-chegam-agora-as-baterias-eletronicas-alesis/"
       }
     ],
     "status": "official",
@@ -6939,6 +7708,31 @@
     "star": false,
     "kind": "news",
     "section": "buzz"
+  },
+  {
+    "title": "The 15 Most Popular Deathcore Bands In 2027 (According to Spotify) - The Metalverse",
+    "src": "The Metalverse",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56YlJIRXpaUFRiR29wckloT1A3cGgxdlYyWGtDVkZBXzc1YUlXNzY1TlRXYVJ5NDJVb2ZlbDRZaGt1dmkxQWlSMDhVb3l6clhEQktidExLZXJTNkstT0NlaU9sN01XRTVwOXZUaE0xSURhQ21ONm1YTVFR?oc=5",
+    "timestamp": "2026-12-19T08:00:00+00:00",
+    "isoDate": "2026-12-19",
+    "date": "19 Dez",
+    "d": "The 15 Most Popular Deathcore Bands In 2027 (According to Spotify) The Metalverse",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "The Metalverse",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56YlJIRXpaUFRiR29wckloT1A3cGgxdlYyWGtDVkZBXzc1YUlXNzY1TlRXYVJ5NDJVb2ZlbDRZaGt1dmkxQWlSMDhVb3l6clhEQktidExLZXJTNkstT0NlaU9sN01XRTVwOXZUaE0xSURhQ21ONm1YTVFR?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
   },
   {
     "title": "The New Rock + Metal Albums Out This Week",
@@ -13457,6 +14251,56 @@
     "star": false,
     "kind": "news",
     "section": "news"
+  },
+  {
+    "title": "“Heartbroken”: Sex Pistols cancel final dates of their (final?) tour - MusicRadar",
+    "src": "MusicRadar",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZml0WVpZUEEwcnpnakxEZlIzOUZ5aHM5QjlLcEp3cjNjYmwtWF9Hdzl6WTdLNnhSVVNxYWx5TFM5d3l1VkZIRGh4ZDBCdTlmUUUwdFRvcjdCLUFqOGFuNGlIYVBHdG0yM3ltTVRXM0I2RWQ4amkxMnJOcmF4ZHhzQ3NKNHlYTjItcGFEMTMwdWtlU2p1VWV1TkdYcHVDU0NWSzNoZmJWcHNCY05OY1ExM2paYw?oc=5",
+    "timestamp": "2026-12-18T16:57:40+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "“Heartbroken”: Sex Pistols cancel final dates of their (final?) tour MusicRadar",
+    "category": "general",
+    "sources": [
+      {
+        "name": "MusicRadar",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZml0WVpZUEEwcnpnakxEZlIzOUZ5aHM5QjlLcEp3cjNjYmwtWF9Hdzl6WTdLNnhSVVNxYWx5TFM5d3l1VkZIRGh4ZDBCdTlmUUUwdFRvcjdCLUFqOGFuNGlIYVBHdG0yM3ltTVRXM0I2RWQ4amkxMnJOcmF4ZHhzQ3NKNHlYTjItcGFEMTMwdWtlU2p1VWV1TkdYcHVDU0NWSzNoZmJWcHNCY05OY1ExM2paYw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Lakeshore Records to Release MORD I MØRKET Soundtrack Music by Jeppe Kaas and Halfdan E - BroadwayWorld",
+    "src": "BroadwayWorld",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcWVBSjFVUmt1dFZ1UzROR1R5UE8ybU03TnBkdFdNU2FjTTJGQzU0R1dTM3JJZ2ZFYnBIX0FtamtVaG9kdU5uNU12akhmcTZoSUU2czJRd1dxbVlvck5oQjhYTk9wenVxNEFralpsQTNZeXFSZEtfWDN1R3pxV1d6ZWgtUGNPU3dFbFd3RkhBRkZDN1J3VHNJekh3bXJsaWdtTC11YWVmUW9sWHh1aEJycGpSdjNiS2RBZHFZWXM3MTlpRlRMWVB6elJtc2M4OEhVSk9TcnJ3?oc=5",
+    "timestamp": "2026-12-18T16:38:18+00:00",
+    "isoDate": "2026-12-18",
+    "date": "18 Dez",
+    "d": "Lakeshore Records to Release MORD I MØRKET Soundtrack Music by Jeppe Kaas and Halfdan E BroadwayWorld",
+    "category": "general",
+    "sources": [
+      {
+        "name": "BroadwayWorld",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcWVBSjFVUmt1dFZ1UzROR1R5UE8ybU03TnBkdFdNU2FjTTJGQzU0R1dTM3JJZ2ZFYnBIX0FtamtVaG9kdU5uNU12akhmcTZoSUU2czJRd1dxbVlvck5oQjhYTk9wenVxNEFralpsQTNZeXFSZEtfWDN1R3pxV1d6ZWgtUGNPU3dFbFd3RkhBRkZDN1J3VHNJekh3bXJsaWdtTC11YWVmUW9sWHh1aEJycGpSdjNiS2RBZHFZWXM3MTlpRlRMWVB6elJtc2M4OEhVSk9TcnJ3?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
   },
   {
     "title": "OH MADONNA interview: nostalgia turning into fiction - SIDE-LINE",
@@ -20595,7 +21439,7 @@
     "title": "De norte a sul: 9 destinos em Portugal para celebrar a Passagem de Ano 2026/2027 - RFM",
     "src": "RFM",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZnlneUk5cUsxUFFkSXdUUzRuTFZRX1ZsckNGVXRubUlqRE1ja2MxZ04xbXZvY09jakdRY1kydHR5ZmQxZVJ0aXhlZ2MwckdDbFpIN1g0UmJDLTF1YlR2SnZ6M3NzSVNDbVpyZjdYbGptVXRjZGhfQTJuSExkdE9HdW1Ja3FnTkI5Z1laTjlXSTVfbl9vazUtMFVjWWE5WjNtT1dXbk9TSU1aZ0lvd1BV0gG0AUFVX3lxTE1nNzhMVWFVNTVoUWxkenl6czctLS1MRXpCMGktWlFRTG4tTWcyYlRLTDNnV1ZOLXJlekMwTVhTNGdCOFlwbk12TTlzVTNJdjBKWlB0Z0RSSnJZN2pNSWFWYkJWczJ1X2xaY0xyYUJWQk9DdktmdVp4am0wdWJmNlJ5aFViN1UzRnd0T19HUFN0VTJ4UHNyb0xTZzlPajRMRGQ1TzduLUQ4VHZ2U0RrWFNjSXBCdw?oc=5",
-    "timestamp": "2026-12-16T08:00:00+00:00",
+    "timestamp": "2026-12-16T13:59:07+00:00",
     "isoDate": "2026-12-16",
     "date": "16 Dez",
     "d": "De norte a sul: 9 destinos em Portugal para celebrar a Passagem de Ano 2026/2027 RFM",
@@ -34510,6 +35354,31 @@
       {
         "name": "Festas e Romarias em Portugal",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsRDhhdnFKUk9ocmFMQjd2OFpfeUlQa1BEMkFyckpLMXVDamRPRmowTHRNU2tFOXVOeG90ZTU0M3pGOFZiYXozSWJoUGtydzlUcmhlY042NVAxbzh3VHdkZ1FSM1JSREY0dDZQZENHUjFGN2NwTWhuVHEteS0?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Calema anunciam 19 concertos em seis países antes de duas noites na MEO Arena - FLUXMEDIA",
+    "src": "FLUXMEDIA",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZbTRKdW02RDF0Y2RmSEgweXl6ME9FdGg2S25GcDRlUVFna3hnd2lxTDFubERuZGRUem02akxjaFdNdjJNTUJBS0RqMkQ1NHRvNHp2U0RyN2J2YmJRTVJGQzhJdHdsNjl1Q0ZWRko5Z3Z4cHVwZGc?oc=5",
+    "timestamp": "2026-12-14T22:49:40+00:00",
+    "isoDate": "2026-12-14",
+    "date": "14 Dez",
+    "d": "Calema anunciam 19 concertos em seis países antes de duas noites na MEO Arena FLUXMEDIA",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "FLUXMEDIA",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZbTRKdW02RDF0Y2RmSEgweXl6ME9FdGg2S25GcDRlUVFna3hnd2lxTDFubERuZGRUem02akxjaFdNdjJNTUJBS0RqMkQ1NHRvNHp2U0RyN2J2YmJRTVJGQzhJdHdsNjl1Q0ZWRko5Z3Z4cHVwZGc?oc=5"
       }
     ],
     "status": "official",
