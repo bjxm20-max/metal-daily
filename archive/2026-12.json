@@ -100,26 +100,6 @@
     "section": "news"
   },
   {
-    "b": "VA",
-    "t": "Alterportal HITS Industrial Vol. 54",
-    "g": "indus",
-    "fmt": "Album",
-    "lbl": "Alterportal",
-    "date": "23 Dez",
-    "isoDate": "2026-12-23",
-    "url": "https://alterportal.net/industrial/191159-va-alterportal-hits-industrial-vol-54-2026.html",
-    "d": "Industrial Rock / EBM / Dark Electro / Futurepop / Industrial Metal",
-    "sources": [
-      {
-        "name": "Alterportal",
-        "url": "https://alterportal.net/industrial/191159-va-alterportal-hits-industrial-vol-54-2026.html"
-      }
-    ],
-    "alterportal": true,
-    "kind": "release",
-    "section": "alter"
-  },
-  {
     "title": "How to Watch Zakk Wylde Play Guitar at NFL Christmas Game",
     "src": "Loudwire",
     "url": "https://loudwire.com/zakk-wylde-national-anthem-nfl-seahawks-rams-christmas/",
@@ -137,10 +117,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -162,10 +142,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -187,10 +167,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -287,10 +267,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -312,10 +292,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -337,10 +317,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -362,10 +342,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -462,10 +442,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -612,10 +592,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -712,10 +692,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -737,10 +717,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -762,10 +742,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -1377,10 +1357,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -1413,7 +1393,7 @@
     "title": "A RFM faz 40 anos: crescemos contigo e continuamos a sonhar juntos - RFM",
     "src": "RFM",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOXBSbnp1TWMwam5BSzRMdFhpLXVmTnc3RWdSYVN6b1JhQW13YXlXbjFQZFFocUV4Wlc4VFNzN0g0YkYyX19DanpFVS1BSnBUTDA5RE5NMWhrZHdDRzYyeHRKUjhUNFI5MzZqMVBKWmJpblJFRTZhWk5QWEpaYWlOUUR1N0o1LWw1VXV1LVdrbjJJYklBcldlRlVwVkZOQdIBowFBVV95cUxPcm44WDRqbFVJNUdEUW5nM2N5aWlfWFd3ZWZrUVFCOXZJRENYVGVvRTNRaTVsQkNxSF9GTHY0RDM2LURpakhJeXJhTVowM1l6MXR5bkwwVnpnX245dU82dmY0ekdUNHRrYmN6Ti1kMzlNSVVZYUNYVm5jSU5fU3JDeG5NMEg1dVpRLWswOC1RNGx6TDM5V0trY3lPS0lhMjIwS3Fj?oc=5",
-    "timestamp": "2026-12-23T14:51:00+00:00",
+    "timestamp": "2026-12-23T14:53:00+00:00",
     "isoDate": "2026-12-23",
     "date": "23 Dez",
     "d": "A RFM faz 40 anos: crescemos contigo e continuamos a sonhar juntos RFM",
@@ -1502,10 +1482,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -2028,7 +2008,7 @@
     "title": "Travis Scott teams up with ‘GTA 6’ Lucia actor for ‘Burn This Shit Down’ music video",
     "src": "NME",
     "url": "https://www.nme.com/news/gaming-news/travis-scott-gta-6-lucia-actor-manni-perez-burn-this-shit-down-music-video-3979830",
-    "timestamp": "2026-12-23T16:41:52+00:00",
+    "timestamp": "2026-12-23T19:41:52+00:00",
     "isoDate": "2026-12-23",
     "date": "23 Dez",
     "d": "The pair return to Vice City The post Travis Scott teams up with ‘GTA 6’ Lucia actor for ‘Burn This Shit Down’ music video appeared first on NME .",
@@ -2217,12 +2197,572 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "FLO – Leak It - TrendyHipHop",
+    "src": "TrendyHipHop",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jS2oxc1VfekhxWmNmWVIyb2QzVFdoMkpFbU5GQnlSRnZ6ZGhic3c0Ri1BZGFwanZIaEJhcTlNZTZiNlh5cEJTZGNBMG53b3ptUFpYOGtuVWlxa1pH?oc=5",
+    "timestamp": "2026-12-23T00:00:00+00:00",
+    "isoDate": "2026-12-23",
+    "date": "23 Dez",
+    "d": "FLO – Leak It TrendyHipHop",
+    "category": "general",
+    "sources": [
+      {
+        "name": "TrendyHipHop",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jS2oxc1VfekhxWmNmWVIyb2QzVFdoMkpFbU5GQnlSRnZ6ZGhic3c0Ri1BZGFwanZIaEJhcTlNZTZiNlh5cEJTZGNBMG53b3ptUFpYOGtuVWlxa1pH?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "THE SMASHING PUMPKINS' BILLY CORGAN Predicts Rise Of 'The Oliver Stones, Scorseses And Fellinis Of A.I.'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/the-smashing-pumpkins-billy-corgan-predicts-rise-of-the-oliver-stones-scorseses-and-fellinis-of-a-i",
+    "timestamp": "2026-12-23T20:33:52+00:00",
+    "isoDate": "2026-12-23",
+    "date": "23 Dez",
+    "d": "THE SMASHING PUMPKINS frontman Billy Corgan has offered a nuanced take on artificial intelligence and modern digital culture, arguing that while society is currently drowning in \"A.I. slop\" and facing a \"boring age\" of artistic deprivation, dedicated creators will eventually master the technology to...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/the-smashing-pumpkins-billy-corgan-predicts-rise-of-the-oliver-stones-scorseses-and-fellinis-of-a-i"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "AS I LAY DYING's TIM LAMBESIS Addresses Conflicted Fans, Says People Have Stopped 'Using Their Ears To Listen To Music'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/as-i-lay-dyings-tim-lambesis-addresses-conflicted-fans-says-people-have-stopped-using-their-ears-to-listen-to-music",
+    "timestamp": "2026-12-23T20:04:50+00:00",
+    "isoDate": "2026-12-23",
+    "date": "23 Dez",
+    "d": "AS I LAY DYING frontman Tim Lambesis has addressed longtime listeners who remain conflicted about reconnecting with the band, acknowledging why some still struggle with his 2013 criminal conviction while arguing that too many modern listeners allow public perception and \"moral superiority\" to overri...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/as-i-lay-dyings-tim-lambesis-addresses-conflicted-fans-says-people-have-stopped-using-their-ears-to-listen-to-music"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Mother Rucker Interview: Florida Punk, Jazz and Chaos - Disarray Magazine",
+    "src": "Disarray Magazine",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZDdHbm5kRVJLNHhPNEVNVm5zenpWYzA0TVpMUW8zcGZGV2FWeWJGbldVMkVfV2gtc2JTeG9GamNMSmJTOVVoZmhHZUpnT0NoS2d3LXFOdS0yaXJNcmZldzAyRGdTYzI2S3ItbUJkb29zdFB2eWxmSGh0MVl2UWxSMA?oc=5",
+    "timestamp": "2026-12-23T19:49:30+00:00",
+    "isoDate": "2026-12-23",
+    "date": "23 Dez",
+    "d": "Mother Rucker Interview: Florida Punk, Jazz and Chaos Disarray Magazine",
+    "category": "core",
+    "sources": [
+      {
+        "name": "Disarray Magazine",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZDdHbm5kRVJLNHhPNEVNVm5zenpWYzA0TVpMUW8zcGZGV2FWeWJGbldVMkVfV2gtc2JTeG9GamNMSmJTOVVoZmhHZUpnT0NoS2d3LXFOdS0yaXJNcmZldzAyRGdTYzI2S3ItbUJkb29zdFB2eWxmSGh0MVl2UWxSMA?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "DARK FUNERAL's LORD AHRIMAN And CHAQ MOL Call Upcoming Eighth Album 'A Step Into The Future'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/dark-funerals-lord-ahriman-and-chaq-mol-call-upcoming-eighth-album-a-step-into-the-future",
+    "timestamp": "2026-12-23T19:44:48+00:00",
+    "isoDate": "2026-12-23",
+    "date": "23 Dez",
+    "d": "DARK FUNERAL guitarists Lord Ahriman and Chaq Mol have offered an in-depth look at the musical direction, songwriting process and release timeline behind the Swedish black metal veterans' forthcoming eighth studio album — a record that has since wrapped tracking ahead of an expected 2027 release via...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/dark-funerals-lord-ahriman-and-chaq-mol-call-upcoming-eighth-album-a-step-into-the-future"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "27 Songs Cut From Kerry King's GTA 6 Metal Radio Station - The Mosh Network",
+    "src": "The Mosh Network",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OLXJnQXZtaVFXaUVyVFBHY3BxQkVsbzRtd3ZCR1NnNXNMajl3QU1XajZjUzVPdEdQR1VvaHFOYlVrT3d5QjJxaldYcWpCUGdJakdwRENEQThfNnh0VWZDaldsV0lxWDdKLWxHZEF4Wnplc2JXZ3c?oc=5",
+    "timestamp": "2026-12-23T19:39:10+00:00",
+    "isoDate": "2026-12-23",
+    "date": "23 Dez",
+    "d": "27 Songs Cut From Kerry King's GTA 6 Metal Radio Station The Mosh Network",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "The Mosh Network",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OLXJnQXZtaVFXaUVyVFBHY3BxQkVsbzRtd3ZCR1NnNXNMajl3QU1XajZjUzVPdEdQR1VvaHFOYlVrT3d5QjJxaldYcWpCUGdJakdwRENEQThfNnh0VWZDaldsV0lxWDdKLWxHZEF4Wnplc2JXZ3c?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Carcass Drummer Daniel Wilding Mourns His Mother After Stepping Down From Touring To Be With Her During Her Final Months",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/23/news/carcass-drummer-daniel-wilding-mourns-his-mother-after-stepping-down-from-touring-to-be-with-her-during-her-final-months/",
+    "timestamp": "2026-12-23T19:09:45+00:00",
+    "isoDate": "2026-12-23",
+    "date": "23 Dez",
+    "d": "Condolences. The post Carcass Drummer Daniel Wilding Mourns His Mother After Stepping Down From Touring To Be With Her During Her Final Months appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/23/news/carcass-drummer-daniel-wilding-mourns-his-mother-after-stepping-down-from-touring-to-be-with-her-during-her-final-months/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Gibson TV Release The Second Volume Of Their Tony Iommi Documentary",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/23/news/gibson-tv-release-the-second-volume-of-their-tony-iommi-documentary/",
+    "timestamp": "2026-12-23T18:59:21+00:00",
+    "isoDate": "2026-12-23",
+    "date": "23 Dez",
+    "d": "A new 45-minute dive into the heavy metal architect's life and times in music. The post Gibson TV Release The Second Volume Of Their Tony Iommi Documentary appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/23/news/gibson-tv-release-the-second-volume-of-their-tony-iommi-documentary/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "CARCASS Drummer DANIEL WILDING Mourns Death Of His Mother: 'She Supported Me And My Music My Entire Life'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/carcass-drummer-daniel-wilding-mourns-death-of-his-mother-she-supported-me-and-my-music-my-entire-life",
+    "timestamp": "2026-12-23T18:47:59+00:00",
+    "isoDate": "2026-12-23",
+    "date": "23 Dez",
+    "d": "CARCASS drummer Daniel Wilding has revealed that his mother passed away a few weeks ago following a multi-year battle with cancer, explaining why he stepped away from touring and why the band postponed shows earlier this year. Wilding shared the news in a heartfelt statement on social media on Wedne...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/carcass-drummer-daniel-wilding-mourns-death-of-his-mother-she-supported-me-and-my-music-my-entire-life"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "How Chat Pile Decide What To Play Next Without A Setlist",
+    "src": "Loudwire",
+    "url": "https://loudwire.com/chat-pile-no-setlists/",
+    "timestamp": "2026-12-23T18:42:32+00:00",
+    "isoDate": "2026-12-23",
+    "date": "23 Dez",
+    "d": "Chat Pile lets the crowd and their own tired legs call the shots instead of using setlists during live shows. Continue reading…",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://loudwire.com/chat-pile-no-setlists/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "We Came As Romans Release Their Version of Loathe’s “Two-Way Mirror”",
+    "src": "Metal Injection",
+    "url": "https://metalinjection.net/new-music/we-came-as-romans-release-their-version-of-loathes-two-way-mirror",
+    "timestamp": "2026-12-23T18:06:48+00:00",
+    "isoDate": "2026-12-23",
+    "date": "23 Dez",
+    "d": "And it's a pretty damn good cover. The post We Came As Romans Release Their Version of Loathe’s “Two-Way Mirror” appeared first on Metal Injection .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://metalinjection.net/new-music/we-came-as-romans-release-their-version-of-loathes-two-way-mirror"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Starset Unleashes Brand New Music Video for “p a p e r m a c h e”",
+    "src": "Metal Injection",
+    "url": "https://metalinjection.net/new-music/starset-unleash-brand-new-music-video-for-p-a-p-e-r-m-a-c-h-e",
+    "timestamp": "2026-12-23T17:33:04+00:00",
+    "isoDate": "2026-12-23",
+    "date": "23 Dez",
+    "d": "Directed by Jeb Hardwick. The post Starset Unleashes Brand New Music Video for “p a p e r m a c h e” appeared first on Metal Injection .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://metalinjection.net/new-music/starset-unleash-brand-new-music-video-for-p-a-p-e-r-m-a-c-h-e"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Gig Review : The Pretty Reckless @ Barrowland, Glasgow - Metal Planet Music",
+    "src": "Metal Planet Music",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY19Jcy1FMDRUNWRTdVJrbkpqcjRoLXRYTldXX1BEZUhlQUEzb0ZJSUduaE9UdW9mZWgyMjBGT0N3RzIwMFBUNEI0WExWTXdpWHhacUF4SzdPVmYxRzZwanplTy03cUxmRjdPWnVWbnJJa0V0cDNpVlNMcEYxMS1KMVdPS2t2dzRQQ04yRjA1cGI?oc=5",
+    "timestamp": "2026-12-23T17:13:22+00:00",
+    "isoDate": "2026-12-23",
+    "date": "23 Dez",
+    "d": "Gig Review : The Pretty Reckless @ Barrowland, Glasgow Metal Planet Music",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Planet Music",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY19Jcy1FMDRUNWRTdVJrbkpqcjRoLXRYTldXX1BEZUhlQUEzb0ZJSUduaE9UdW9mZWgyMjBGT0N3RzIwMFBUNEI0WExWTXdpWHhacUF4SzdPVmYxRzZwanplTy03cUxmRjdPWnVWbnJJa0V0cDNpVlNMcEYxMS1KMVdPS2t2dzRQQ04yRjA1cGI?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "\"We assumed everyone would know it was us, but the rumour started it was going to be the Foo Fighters. The tent was packed.\" Black Sabbath, Beastie Boys and busted vans: How Cancer Bats survived over 20 years as Canada's",
+    "src": "Louder",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMkUySGt4OG53THlRa1ROQTFmejhaekJUaGNsR0NnMjhPLVNnRTIycHlHWVVNa2I4ZmVUQTlkSThxd3JOV25Mb3FISUVKSFhGNWM2RDYtVVlkSDAyNW1jUnFDekg1anlIQ2NFSHp5VzJuMjV0WkdMUURRYjVESXd6ZVFYd04zdGNVVFZManIxem90bmNVNWpj?oc=5",
+    "timestamp": "2026-12-23T17:00:00+00:00",
+    "isoDate": "2026-12-23",
+    "date": "23 Dez",
+    "d": "\"We assumed everyone would know it was us, but the rumour started it was going to be the Foo Fighters. The tent was packed.\" Black Sabbath, Beastie Boys and busted vans: How Cancer Bats survived over 20 years as Canada's greatest hardcore band Louder",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Louder",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMkUySGt4OG53THlRa1ROQTFmejhaekJUaGNsR0NnMjhPLVNnRTIycHlHWVVNa2I4ZmVUQTlkSThxd3JOV25Mb3FISUVKSFhGNWM2RDYtVVlkSDAyNW1jUnFDekg1anlIQ2NFSHp5VzJuMjV0WkdMUURRYjVESXd6ZVFYd04zdGNVVFZManIxem90bmNVNWpj?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "The Killers’ Dave Keuning to Undergo Heart Surgery Next Week",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/the-killers-dave-keuning-heart-surgery/",
+    "timestamp": "2026-12-23T20:45:36+00:00",
+    "isoDate": "2026-12-23",
+    "date": "23 Dez",
+    "d": "The guitarist has suffered a truly brutal 2026, following a stroke and his home being burglarized. The Killers’ Dave Keuning to Undergo Heart Surgery Next Week Liz Shannon Miller",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/the-killers-dave-keuning-heart-surgery/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Tom Cruise’s Digger Available for Pre-Order Now on 4K Ultra HD",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/digger-4k-ultra-hd-pre-order-tom-cruise/",
+    "timestamp": "2026-12-23T20:02:00+00:00",
+    "isoDate": "2026-12-23",
+    "date": "23 Dez",
+    "d": "Alejandro G. Iñárritu's wild satire is a favorite of Neil Young's. Tom Cruise’s Digger Available for Pre-Order Now on 4K Ultra HD Liz Shannon Miller",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/digger-4k-ultra-hd-pre-order-tom-cruise/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Avengers: Doomsday Director on the MCU: “These Are Kids’ Movies”",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/avengers-doomsday-joe-russo-kids-movies/",
+    "timestamp": "2026-12-23T19:16:27+00:00",
+    "isoDate": "2026-12-23",
+    "date": "23 Dez",
+    "d": "Joe Russo does say he's glad adults watch the billion-dollar-earning comic book blockbusters. Avengers: Doomsday Director on the MCU: “These Are Kids’ Movies” Liz Shannon Miller",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/avengers-doomsday-joe-russo-kids-movies/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "GTA 6 Leak Suggests Over 500 Songs May Have Been Cut, Including 117 Potentially Missing From Vice City FM - International Business Times UK",
+    "src": "International Business Times UK",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0WFgySHNMel9zTFFTaU1UMzV0SG1RZEdjS2REVVRkQXFEaFlqb2RmRndhTlU4WEVneG9lWmdVcFFic2VTeWNYV0kybjI3anhrUlRDTVhpYktUaU8zTXZybEpiM2loRjM4anNFbVpRaWh3Rl8yQ05KTHVINA?oc=5",
+    "timestamp": "2026-12-23T13:20:26+00:00",
+    "isoDate": "2026-12-23",
+    "date": "23 Dez",
+    "d": "GTA 6 Leak Suggests Over 500 Songs May Have Been Cut, Including 117 Potentially Missing From Vice City FM International Business Times UK",
+    "category": "general",
+    "sources": [
+      {
+        "name": "International Business Times UK",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0WFgySHNMel9zTFFTaU1UMzV0SG1RZEdjS2REVVRkQXFEaFlqb2RmRndhTlU4WEVneG9lWmdVcFFic2VTeWNYV0kybjI3anhrUlRDTVhpYktUaU8zTXZybEpiM2loRjM4anNFbVpRaWh3Rl8yQ05KTHVINA?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Rumo ao Sul Episódio 41 - de 23 dez 2026 - RTP",
+    "src": "RTP",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qWTdvYzE4SFVteFdaenhjaDN3cWZxbXZJak8wdmJNVWdiVFF4QVc4MjFsTWNLajJOTUdid3RmUFhyRFhOZl9sWXZXempicWVaSkxMWmdtUTZnNnlDSEk4?oc=5",
+    "timestamp": "2026-12-23T19:39:46+00:00",
+    "isoDate": "2026-12-23",
+    "date": "23 Dez",
+    "d": "Rumo ao Sul Episódio 41 - de 23 dez 2026 RTP",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "RTP",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qWTdvYzE4SFVteFdaenhjaDN3cWZxbXZJak8wdmJNVWdiVFF4QVc4MjFsTWNLajJOTUdid3RmUFhyRFhOZl9sWXZXempicWVaSkxMWmdtUTZnNnlDSEk4?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
     "isBreaking": true,
     "isPT": true,
     "isCore": false,
     "star": true,
     "kind": "news",
     "section": "pt"
+  },
+  {
+    "title": "“O Universo da Música – História, Teoria e Emoção”: Paulo Lima cria em Viseu um audiolivro para aproximar a música de todos",
+    "src": "Arte Sonora",
+    "url": "https://artesonora.pt/o-universo-da-musica-historia-teoria-e-emocao-paulo-lima-cria-em-viseu-um-audiolivro-para-aproximar-a-musica-de-todos/",
+    "timestamp": "2026-12-23T16:47:19+00:00",
+    "isoDate": "2026-12-23",
+    "date": "23 Dez",
+    "d": "%featured_image% Em produção nos Estúdios Produsom, \"O Universo da Música - História, Teoria e Emoção\" usa a tecnologia e o som para ensinar música de forma simples e acessível a todas as gerações.",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Arte Sonora",
+        "url": "https://artesonora.pt/o-universo-da-musica-historia-teoria-e-emocao-paulo-lima-cria-em-viseu-um-audiolivro-para-aproximar-a-musica-de-todos/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "A RFM faz 40 anos dia 1 de janeiro! Estás de Parabéns! - RFM",
+    "src": "RFM",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRkJJcnFiVE0yOEhZN0d5eG83aUUzQ3hac2x3NFZWY2tqMW5QUGNZbzNtZEJPa2ZRSlpQcGZKbEZXUDdYaTJaNWRYYkJaQ0NqZUdmX28xY3NDWm1mUlgtZHZwakdrTTN3RzRtWF9DbXFZcUI2UGJPY3JremtmOFlSbTRSTzdEWktHOUFV0gGQAUFVX3lxTE1hVm9rMXItUmtwVGFrRFJmUEVOYjEwU1BIaVFkWEczUnBiTU9RWFhnZWljOXMyZGY5SnNPWFdBSmpQX0FIVUR0Umh4aFZkczNPWFRZZWhmSk03dWZSQk5NS3Jpd0Y5UFpfSC1reUdFM0NUNDJabElDSVRLNWxQdE5FalZHT2xOUUdmeW0tZ1hrMA?oc=5",
+    "timestamp": "2026-12-23T15:17:40+00:00",
+    "isoDate": "2026-12-23",
+    "date": "23 Dez",
+    "d": "A RFM faz 40 anos dia 1 de janeiro! Estás de Parabéns! RFM",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "RFM",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRkJJcnFiVE0yOEhZN0d5eG83aUUzQ3hac2x3NFZWY2tqMW5QUGNZbzNtZEJPa2ZRSlpQcGZKbEZXUDdYaTJaNWRYYkJaQ0NqZUdmX28xY3NDWm1mUlgtZHZwakdrTTN3RzRtWF9DbXFZcUI2UGJPY3JremtmOFlSbTRSTzdEWktHOUFV0gGQAUFVX3lxTE1hVm9rMXItUmtwVGFrRFJmUEVOYjEwU1BIaVFkWEczUnBiTU9RWFhnZWljOXMyZGY5SnNPWFdBSmpQX0FIVUR0Umh4aFZkczNPWFRZZWhmSk03dWZSQk5NS3Jpd0Y5UFpfSC1reUdFM0NUNDJabElDSVRLNWxQdE5FalZHT2xOUUdmeW0tZ1hrMA?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "b": "homewrecker.",
+    "t": "Never knowing when, but knowing this will end [Things You Might Have Missed 2026]",
+    "src": "Angry Metal Guy",
+    "date": "23 Dez",
+    "isoDate": "2026-12-23",
+    "timestamp": "2026-12-23T19:46:53+00:00",
+    "url": "https://www.angrymetalguy.com/homewrecker-never-knowing-when-but-knowing-this-will-end-things-you-might-have-missed-2026/",
+    "d": "\"Let's set the record straight right now. homewrecker. are self-described as real f**got metalcore, so if you have a problem with us queers, you better fuck right the fuck off outta here, or I will sick the Sponge of Doom on you. With that out of the way, many",
+    "score": "",
+    "cat": "metal",
+    "releaseKey": "homewrecker|never knowing when but knowing this will end things you might have missed 2026",
+    "kind": "review",
+    "section": "rev"
+  },
+  {
+    "b": "VA",
+    "t": "Alterportal HITS Industrial Vol. 54",
+    "g": "indus",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "22 Dez",
+    "isoDate": "2026-12-22",
+    "url": "https://alterportal.net/industrial/191159-va-alterportal-hits-industrial-vol-54-2026.html",
+    "d": "Industrial Rock / EBM / Dark Electro / Futurepop / Industrial Metal",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/industrial/191159-va-alterportal-hits-industrial-vol-54-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
   },
   {
     "title": "Music Legend Reportedly Suffers Steep Decline in Health - Gossip Cop",
@@ -6224,6 +6764,81 @@
       {
         "name": "Expresso",
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU3hIMFlKb0swajBiQVhjVUdqUkRxcG5VdGpfci1Yek4yUjNSUm1LR3p0M2UwS3oyMlNaelNQOTZ2YXkxUTJrdldNR2I3MWpmenJYR25HS2NJRFVKOTZFUVN1OHUwQk1XeHpIc3lpeWJVSDRjV1dEUE1BeGVEd1o3cjQ0dXBxWGNjbkdhblFwLVRweEJvWTB4Q1lIaGpVNjQtdXBvR3dMTjNIOVhITnc?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Frost Children and Kim Petras release collaborative EP - Paste Magazine",
+    "src": "Paste Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaVBqeWFvamZkRWNmdElncnJxX1VVSkpFMTVEMUpuTG4xUVJSXzdmNVlodG1NV2J5VHFDWXQtaE44SjltSFViaFRocFF0V2lkNG5aTnA0VTVsTDB0MjQ4MDByYWwwMnc5M2pnVTdzb2VPdXZ0TkVUUUE4SkJPRnlBRWhyUTdvLTRWUDdmd0N4TFFMX00tcFlHWHhUeFRRd3dhS19n?oc=5",
+    "timestamp": "2026-12-22T18:27:00+00:00",
+    "isoDate": "2026-12-22",
+    "date": "22 Dez",
+    "d": "Frost Children and Kim Petras release collaborative EP Paste Magazine",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Paste Magazine",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaVBqeWFvamZkRWNmdElncnJxX1VVSkpFMTVEMUpuTG4xUVJSXzdmNVlodG1NV2J5VHFDWXQtaE44SjltSFViaFRocFF0V2lkNG5aTnA0VTVsTDB0MjQ4MDByYWwwMnc5M2pnVTdzb2VPdXZ0TkVUUUE4SkJPRnlBRWhyUTdvLTRWUDdmd0N4TFFMX00tcFlHWHhUeFRRd3dhS19n?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Superstardom was always the Neighbourhood’s plan. It just took an algorithm to get the band here - Los Angeles Times",
+    "src": "Los Angeles Times",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPc2Z5YXhZTThmVWczX3B2TmZZbmR3TFhvaGdxMC1SVDJibWhqTXdHdkRrZTZZR3NtM09xS2duZURfM0MxZDNlV3ZRRmtSVUhRWkNkUWl3YmdqNDdfSnJhR0ZiZ3FIVEhxdThlX1BDTXdqeWdGb3hXTlpaWXpIalBlWGI4WTR4QUxlaXFndTdxRlpGT3pkRG43TDRvZDlFaG9aWVVTMVNCVjhFSG5EYzBYTTIzcXo2SmpzNklkRldpcWJlNDJ0aEs1dHVzaWVxb0doaFlkNkkxSEVTX0NiUlk1b2hndw?oc=5",
+    "timestamp": "2026-12-22T11:00:00+00:00",
+    "isoDate": "2026-12-22",
+    "date": "22 Dez",
+    "d": "Superstardom was always the Neighbourhood’s plan. It just took an algorithm to get the band here Los Angeles Times",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Los Angeles Times",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPc2Z5YXhZTThmVWczX3B2TmZZbmR3TFhvaGdxMC1SVDJibWhqTXdHdkRrZTZZR3NtM09xS2duZURfM0MxZDNlV3ZRRmtSVUhRWkNkUWl3YmdqNDdfSnJhR0ZiZ3FIVEhxdThlX1BDTXdqeWdGb3hXTlpaWXpIalBlWGI4WTR4QUxlaXFndTdxRlpGT3pkRG43TDRvZDlFaG9aWVVTMVNCVjhFSG5EYzBYTTIzcXo2SmpzNklkRldpcWJlNDJ0aEs1dHVzaWVxb0doaFlkNkkxSEVTX0NiUlk1b2hndw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Armnatt confirmada no festival The Seven Hills of Hell — Portugal - Cultura em Peso",
+    "src": "Cultura em Peso",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX3R4VkU5MWwzOFdQVkFYSHBqWTVjMlcyQWVHdE02eE4wSGlPdzJySEdWaW5hVEY4VmQ1VGRzT21LWUZGNVJpckZ1a0JFUTJRanF4Q2VwR192elU5SWFMUW00RkppR3ZFYzgyY0t0SWltOUdKVG01Rnh0VEhSMFJnZEVHWEFPcXlNZ3RMNk9xbWVyLUFi?oc=5",
+    "timestamp": "2026-12-22T16:40:59+00:00",
+    "isoDate": "2026-12-22",
+    "date": "22 Dez",
+    "d": "Armnatt confirmada no festival The Seven Hills of Hell — Portugal Cultura em Peso",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Cultura em Peso",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX3R4VkU5MWwzOFdQVkFYSHBqWTVjMlcyQWVHdE02eE4wSGlPdzJySEdWaW5hVEY4VmQ1VGRzT21LWUZGNVJpckZ1a0JFUTJRanF4Q2VwR192elU5SWFMUW00RkppR3ZFYzgyY0t0SWltOUdKVG01Rnh0VEhSMFJnZEVHWEFPcXlNZ3RMNk9xbWVyLUFi?oc=5"
       }
     ],
     "status": "official",
@@ -10826,6 +11441,131 @@
     "section": "pt"
   },
   {
+    "title": "NICK PIERCE Breaks Silence On AS I LAY DYING, Says TIM LAMBESIS Blew His Second Chance: \"I Trusted The Wrong Guy\" - Metal Injection",
+    "src": "Metal Injection",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNXQ5MHhkWjJabnZrQ2R5WEFTWkZUR1VVVGhqWUVTSXJaN01uSmJVQWIxWnI4eGJ3SjI1TFU0WWc3WTU5dENGVlBZdFVtWnZpemF3dDBSUFV2dmg5SnBMRFh5azJNdkNnOGlRYjB5QjJPYnlmcW9SSVV5MWtuMTRNM2J2RkRNYll4Q21CcUNCWWMxYTZYNHpHeXFMT3pKU3VCazZxR0doSjRMSkp0YUtDMFNCRFFaWDBOMUpJZ0RYSUNsb1ZTLTRrRFVYWFVkblliOXdRX3ZsX2I?oc=5",
+    "timestamp": "2026-12-21T19:50:35+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "NICK PIERCE Breaks Silence On AS I LAY DYING, Says TIM LAMBESIS Blew His Second Chance: \"I Trusted The Wrong Guy\" Metal Injection",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNXQ5MHhkWjJabnZrQ2R5WEFTWkZUR1VVVGhqWUVTSXJaN01uSmJVQWIxWnI4eGJ3SjI1TFU0WWc3WTU5dENGVlBZdFVtWnZpemF3dDBSUFV2dmg5SnBMRFh5azJNdkNnOGlRYjB5QjJPYnlmcW9SSVV5MWtuMTRNM2J2RkRNYll4Q21CcUNCWWMxYTZYNHpHeXFMT3pKU3VCazZxR0doSjRMSkp0YUtDMFNCRFFaWDBOMUpJZ0RYSUNsb1ZTLTRrRFVYWFVkblliOXdRX3ZsX2I?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Os concertos em Lisboa a não perder em 2027 - Time Out Lisboa",
+    "src": "Time Out Lisboa",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1b01NOS1iT1BIYjRKamZMeFJrTG44cFB6ZWI1WUx3Y3hra3RwN1ZScFlZa0I2bFo4YUxjUUxxXzNCbzZrSTNyWnpYR21rYzBaRlk4Y1U5b3RSckN5cTJCMzhMVFZ1UmxqeEpZbDRPeDlSU1FZWGxlLU91emtIcnM?oc=5",
+    "timestamp": "2026-12-21T08:00:00+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "Os concertos em Lisboa a não perder em 2027 Time Out Lisboa",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Time Out Lisboa",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1b01NOS1iT1BIYjRKamZMeFJrTG44cFB6ZWI1WUx3Y3hra3RwN1ZScFlZa0I2bFo4YUxjUUxxXzNCbzZrSTNyWnpYR21rYzBaRlk4Y1U5b3RSckN5cTJCMzhMVFZ1UmxqeEpZbDRPeDlSU1FZWGxlLU91emtIcnM?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Dates Leak Out For Rumored Helmet, Shadows Fall, Darkest Hour & BRAT Tour - Theprp.com",
+    "src": "Theprp.com",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSHd2UWZFalJUTEVuZFBwLVdxQmFPOXQtM2tpY2JWYjJWTGpZUUpkNTlfZUx6N2g2dlFjV2tra0IyM2tndGYxVzVWalh6cENwc1BmN2tBSVFlSEVtREFIdG43c2FIeTA5SnRVSUREcUVzYzlGeDdaVk84Wk40ZHJzMURZM1FsWm10TXZZeG5BV0VoZThLWi1VRHI3Q0g0LUR0ek9HT3Q2ai1kbnRLakE?oc=5",
+    "timestamp": "2026-12-21T20:12:32+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "Dates Leak Out For Rumored Helmet, Shadows Fall, Darkest Hour & BRAT Tour Theprp.com",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Theprp.com",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSHd2UWZFalJUTEVuZFBwLVdxQmFPOXQtM2tpY2JWYjJWTGpZUUpkNTlfZUx6N2g2dlFjV2tra0IyM2tndGYxVzVWalh6cENwc1BmN2tBSVFlSEVtREFIdG43c2FIeTA5SnRVSUREcUVzYzlGeDdaVk84Wk40ZHJzMURZM1FsWm10TXZZeG5BV0VoZThLWi1VRHI3Q0g0LUR0ek9HT3Q2ai1kbnRLakE?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Phoebe Bridgers on Her Triumphant, Phone-Free 2026 Return - Rolling Stone",
+    "src": "Rolling Stone",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSDBaSUQzSUM3ZDlqcnJWUHE0NGNySmZiblhBY28xM1RUR1FuMmtQZElDZENsYmw4dGhPWmdrRG42U0JCQWRmMnRFUlFEdGkyeEkxbElMb0Z3aWl6cmNpNE9FajM2T1pkcUNNVkdTMm9hby03RTRSb1BXeDQtby1meWozdFdMbVpYcE1GUnhtenNRSnJodUIySW0wMGJWVFZ4VExZN3J2XzQ?oc=5",
+    "timestamp": "2026-12-21T15:00:00+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "Phoebe Bridgers on Her Triumphant, Phone-Free 2026 Return Rolling Stone",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Rolling Stone",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSDBaSUQzSUM3ZDlqcnJWUHE0NGNySmZiblhBY28xM1RUR1FuMmtQZElDZENsYmw4dGhPWmdrRG42U0JCQWRmMnRFUlFEdGkyeEkxbElMb0Z3aWl6cmNpNE9FajM2T1pkcUNNVkdTMm9hby03RTRSb1BXeDQtby1meWozdFdMbVpYcE1GUnhtenNRSnJodUIySW0wMGJWVFZ4VExZN3J2XzQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Gallows Reunite with Frank Carter, Release Two Songs and Announce Comeback Show - Consequence of Sound",
+    "src": "Consequence of Sound",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56dEtDUHZoQm1ydVBRbHh2RUNmWHFJam1PVmkyVFZ0UVpTQjhqTzA4aHl0ajZsMlJiWUttaU1KQmtzdXhybE5GMXVmNHl3Zi1FNVJqWC1EZ0xDS0gzMVhzY0hUREQ5ODRjZkVrZTB3?oc=5",
+    "timestamp": "2026-12-21T14:47:49+00:00",
+    "isoDate": "2026-12-21",
+    "date": "21 Dez",
+    "d": "Gallows Reunite with Frank Carter, Release Two Songs and Announce Comeback Show Consequence of Sound",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence of Sound",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56dEtDUHZoQm1ydVBRbHh2RUNmWHFJam1PVmkyVFZ0UVpTQjhqTzA4aHl0ajZsMlJiWUttaU1KQmtzdXhybE5GMXVmNHl3Zi1FNVJqWC1EZ0xDS0gzMVhzY0hUREQ5ODRjZkVrZTB3?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
     "title": "18 of the Biggest Emo Hits Ever from When We Were Young Festival Artists - SiriusXM",
     "src": "SiriusXM",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90YWtIaFBoSlg5RmdrSkVNTEdyU3JxTWcxR21jRkZ4U09uUjhSdGtweWE0WklHdEV1Z1BYTnpTcUp0UmxWdzFGMDJMUXJWSmNPREdBOA?oc=5",
@@ -11407,7 +12147,7 @@
       }
     ],
     "mbid": "702f9748-2b52-4bb7-afb8-2889612b724f",
-    "star": false,
+    "star": true,
     "kind": "release",
     "section": "recent"
   },
@@ -15361,31 +16101,6 @@
     "section": "news"
   },
   {
-    "title": "NICK PIERCE Breaks Silence On AS I LAY DYING, Says TIM LAMBESIS Blew His Second Chance: \"I Trusted The Wrong Guy\" - Metal Injection",
-    "src": "Metal Injection",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNXQ5MHhkWjJabnZrQ2R5WEFTWkZUR1VVVGhqWUVTSXJaN01uSmJVQWIxWnI4eGJ3SjI1TFU0WWc3WTU5dENGVlBZdFVtWnZpemF3dDBSUFV2dmg5SnBMRFh5azJNdkNnOGlRYjB5QjJPYnlmcW9SSVV5MWtuMTRNM2J2RkRNYll4Q21CcUNCWWMxYTZYNHpHeXFMT3pKU3VCazZxR0doSjRMSkp0YUtDMFNCRFFaWDBOMUpJZ0RYSUNsb1ZTLTRrRFVYWFVkblliOXdRX3ZsX2I?oc=5",
-    "timestamp": "2026-12-18T17:59:37+00:00",
-    "isoDate": "2026-12-18",
-    "date": "18 Dez",
-    "d": "NICK PIERCE Breaks Silence On AS I LAY DYING, Says TIM LAMBESIS Blew His Second Chance: \"I Trusted The Wrong Guy\" Metal Injection",
-    "category": "metal",
-    "sources": [
-      {
-        "name": "Metal Injection",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNXQ5MHhkWjJabnZrQ2R5WEFTWkZUR1VVVGhqWUVTSXJaN01uSmJVQWIxWnI4eGJ3SjI1TFU0WWc3WTU5dENGVlBZdFVtWnZpemF3dDBSUFV2dmg5SnBMRFh5azJNdkNnOGlRYjB5QjJPYnlmcW9SSVV5MWtuMTRNM2J2RkRNYll4Q21CcUNCWWMxYTZYNHpHeXFMT3pKU3VCazZxR0doSjRMSkp0YUtDMFNCRFFaWDBOMUpJZ0RYSUNsb1ZTLTRrRFVYWFVkblliOXdRX3ZsX2I?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": false,
-    "isPT": false,
-    "isCore": false,
-    "star": false,
-    "kind": "news",
-    "section": "news"
-  },
-  {
     "title": "Thrown Announce 2027 North American Spring Tour with Guilt Trip, Psycho-Frame & Fromjoy",
     "src": "Metal Injection",
     "url": "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy",
@@ -17588,31 +18303,6 @@
     ],
     "status": "official",
     "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": false,
-    "isPT": false,
-    "isCore": false,
-    "star": false,
-    "kind": "news",
-    "section": "buzz"
-  },
-  {
-    "title": "FLO – Leak It - TrendyHipHop",
-    "src": "TrendyHipHop",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jS2oxc1VfekhxWmNmWVIyb2QzVFdoMkpFbU5GQnlSRnZ6ZGhic3c0Ri1BZGFwanZIaEJhcTlNZTZiNlh5cEJTZGNBMG53b3ptUFpYOGtuVWlxa1pH?oc=5",
-    "timestamp": "2026-12-18T00:00:00+00:00",
-    "isoDate": "2026-12-18",
-    "date": "18 Dez",
-    "d": "FLO – Leak It TrendyHipHop",
-    "category": "general",
-    "sources": [
-      {
-        "name": "TrendyHipHop",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jS2oxc1VfekhxWmNmWVIyb2QzVFdoMkpFbU5GQnlSRnZ6ZGhic3c0Ri1BZGFwanZIaEJhcTlNZTZiNlh5cEJTZGNBMG53b3ptUFpYOGtuVWlxa1pH?oc=5"
-      }
-    ],
-    "status": "rumor",
-    "confidence": "low",
     "sourceCount": 1,
     "isBreaking": false,
     "isPT": false,
@@ -26572,7 +27262,7 @@
       }
     ],
     "mbid": "85ccedf4-7ae1-4138-972c-720f8807dd27",
-    "star": false,
+    "star": true,
     "kind": "release",
     "section": "recent"
   },
@@ -26939,31 +27629,6 @@
       {
         "name": "Portugal Resident",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPem9iT3MxN0tHZEZ3SDExT3VhRV9wMTlrYjBuZTRjYmRJdlhqbGNTZTB4amxkNC1ZRHJqM29GaDg5d1o3YnhKcENJbkF6ZlA1VFNjOUZ5UHFVV1dVNzBPbUhCbW12RkFteGEtOG9wUTlCVFdUVXR3T0tOQXA2bk1xanc3NUIyWlpQTm9HWllsX05KUG90YlFETjJtaWlxcktsNk0w?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": false,
-    "isPT": true,
-    "isCore": false,
-    "star": false,
-    "kind": "news",
-    "section": "pt"
-  },
-  {
-    "title": "Os concertos em Lisboa a não perder em 2027 - Time Out Lisboa",
-    "src": "Time Out Lisboa",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1b01NOS1iT1BIYjRKamZMeFJrTG44cFB6ZWI1WUx3Y3hra3RwN1ZScFlZa0I2bFo4YUxjUUxxXzNCbzZrSTNyWnpYR21rYzBaRlk4Y1U5b3RSckN5cTJCMzhMVFZ1UmxqeEpZbDRPeDlSU1FZWGxlLU91emtIcnM?oc=5",
-    "timestamp": "2026-12-17T08:00:00+00:00",
-    "isoDate": "2026-12-17",
-    "date": "17 Dez",
-    "d": "Os concertos em Lisboa a não perder em 2027 Time Out Lisboa",
-    "category": "pt",
-    "sources": [
-      {
-        "name": "Time Out Lisboa",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1b01NOS1iT1BIYjRKamZMeFJrTG44cFB6ZWI1WUx3Y3hra3RwN1ZScFlZa0I2bFo4YUxjUUxxXzNCbzZrSTNyWnpYR21rYzBaRlk4Y1U5b3RSckN5cTJCMzhMVFZ1UmxqeEpZbDRPeDlSU1FZWGxlLU91emtIcnM?oc=5"
       }
     ],
     "status": "official",
@@ -48852,7 +49517,7 @@
       }
     ],
     "mbid": "8a83b320-1255-4564-94e4-d61fb7eb4633",
-    "star": false,
+    "star": true,
     "kind": "release",
     "section": "recent"
   },
@@ -53181,7 +53846,7 @@
       }
     ],
     "mbid": "5d7940d0-c0e5-4477-b25c-fa2f393cf1c3",
-    "star": false,
+    "star": true,
     "kind": "release",
     "section": "recent"
   },
@@ -53223,7 +53888,7 @@
       }
     ],
     "mbid": "01467b9c-e1bd-440c-a35e-5c5d9278311f",
-    "star": false,
+    "star": true,
     "kind": "release",
     "section": "recent"
   },
@@ -53657,7 +54322,7 @@
       }
     ],
     "mbid": "63a6549c-e403-4cea-bea3-a1c8bad514b3",
-    "star": false,
+    "star": true,
     "kind": "release",
     "section": "recent"
   },
@@ -53699,7 +54364,7 @@
       }
     ],
     "mbid": "8dd2fd32-4842-4fa5-a64e-fe43371a6a5d",
-    "star": false,
+    "star": true,
     "kind": "release",
     "section": "recent"
   },
@@ -65743,7 +66408,7 @@
       }
     ],
     "mbid": "b9251ff3-befd-4149-b1ed-998685f05287",
-    "star": false,
+    "star": true,
     "kind": "release",
     "section": "recent"
   },
