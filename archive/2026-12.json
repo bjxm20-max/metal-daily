@@ -92,10 +92,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -167,10 +167,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -466,10 +466,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -491,10 +491,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -1066,10 +1066,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -1091,10 +1091,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -1116,10 +1116,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -1141,10 +1141,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -1166,10 +1166,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -1541,10 +1541,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -1566,10 +1566,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -1591,10 +1591,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -1616,10 +1616,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -1641,10 +1641,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -1666,10 +1666,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -1691,10 +1691,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -1762,6 +1762,1030 @@
     "releaseKey": "pitchfork|hotel room",
     "kind": "review",
     "section": "rev"
+  },
+  {
+    "b": "Ewiniar",
+    "t": "Fractured Harmony",
+    "g": "heavy",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "28 Dez",
+    "isoDate": "2026-12-28",
+    "url": "https://alterportal.net/2026_albums/191180-ewiniar-fractured-harmony-2026.html",
+    "d": "Стиль:",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/191180-ewiniar-fractured-harmony-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "title": "Looking Ahead: A Release Calendar of Upcoming Albums in 2027 - Billboard",
+    "src": "Billboard",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWTltcnJqRWpzLTJIdUNrYXJQWEtLTkg3NVBGQl9qbEZybllOWnNBTHF5UUx6MTBoMG4wOWN1aDk4Z0l0c3pFVnM3MEJQeDVqWHp4eThYaF9WR0lCbFlnMUczblJoS2l0bnlEdFhza0QyeG52bWVvWHZLX195X2g1eVNnR3hRLXZ5UjExRk9NUQ?oc=5",
+    "timestamp": "2026-12-28T16:40:22+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "Looking Ahead: A Release Calendar of Upcoming Albums in 2027 Billboard",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Billboard",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWTltcnJqRWpzLTJIdUNrYXJQWEtLTkg3NVBGQl9qbEZybllOWnNBTHF5UUx6MTBoMG4wOWN1aDk4Z0l0c3pFVnM3MEJQeDVqWHp4eThYaF9WR0lCbFlnMUczblJoS2l0bnlEdFhza0QyeG52bWVvWHZLX195X2g1eVNnR3hRLXZ5UjExRk9NUQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "b": "로이킴",
+    "t": "두번째 시그널 OST, Part 6",
+    "g": "heavy",
+    "fmt": "Single",
+    "lbl": "MusicBrainz",
+    "date": "28 Dez",
+    "isoDate": "2026-12-28",
+    "url": "https://musicbrainz.org/release-group/672598ee-ec56-4dd4-b6e1-11dcfb37479f",
+    "d": "",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/672598ee-ec56-4dd4-b6e1-11dcfb37479f"
+      }
+    ],
+    "mbid": "672598ee-ec56-4dd4-b6e1-11dcfb37479f",
+    "star": false,
+    "country": "PT",
+    "kind": "release",
+    "section": "recent"
+  },
+  {
+    "b": "Wocket Launcher",
+    "t": "The Beasts Beyond The Beds & Baths",
+    "g": "core",
+    "fmt": "Album",
+    "lbl": "MusicBrainz",
+    "date": "28 Dez",
+    "isoDate": "2026-12-28",
+    "url": "https://musicbrainz.org/release-group/9f0d2631-53bc-45a6-8ddb-bfb16370d6f5",
+    "d": "deathcore",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/9f0d2631-53bc-45a6-8ddb-bfb16370d6f5"
+      }
+    ],
+    "mbid": "9f0d2631-53bc-45a6-8ddb-bfb16370d6f5",
+    "star": false,
+    "kind": "release",
+    "section": "recent"
+  },
+  {
+    "b": "Vislumbres",
+    "t": "Estelas",
+    "g": "indie",
+    "fmt": "Single",
+    "lbl": "MusicBrainz",
+    "date": "28 Dez",
+    "isoDate": "2026-12-28",
+    "url": "https://musicbrainz.org/release-group/dd1155ce-506c-4a78-a5cf-5db9455535a1",
+    "d": "shoegaze, indie rock, indie, midigaze",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/dd1155ce-506c-4a78-a5cf-5db9455535a1"
+      }
+    ],
+    "mbid": "dd1155ce-506c-4a78-a5cf-5db9455535a1",
+    "star": false,
+    "kind": "release",
+    "section": "recent"
+  },
+  {
+    "b": "Uncle Acid & the Deadbeats",
+    "t": "Shapes of Midnight",
+    "g": "doom",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "28 Dez",
+    "isoDate": "2026-12-28",
+    "url": "https://alterportal.net/2026_albums/191188-uncle-acid-amp-the-deadbeats-shapes-of-midnight-2026.html",
+    "d": "Hard Rock / Psychedelic Rock / Stoner Rock",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/191188-uncle-acid-amp-the-deadbeats-shapes-of-midnight-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "b": "Disfear",
+    "t": "The Last Nail",
+    "g": "punk",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "28 Dez",
+    "isoDate": "2026-12-28",
+    "url": "https://alterportal.net/2026_albums/191189-disfear-the-last-nail-2026.html",
+    "d": "D-beat / Crust Punk / Death 'n' Roll",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/191189-disfear-the-last-nail-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "title": "BIOHAZARD's EVAN SEINFELD Announces Self-Development Book 'I Am A Man', Details 2027 Launch Of Solo Project SHED MY SKIN",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/biohazards-evan-seinfeld-announces-self-development-book-i-am-a-man-details-2027-launch-of-solo-project-shed-my-skin",
+    "timestamp": "2026-12-28T18:49:55+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "BIOHAZARD founding bassist and vocalist Evan Seinfeld is stepping into the publishing arena with the release of his new self-development book, \"I Am A Man\", which arrives this week in print and digital editions following five years of writing and personal reinvention in Tulum, Mexico. Speaking durin...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/biohazards-evan-seinfeld-announces-self-development-book-i-am-a-man-details-2027-launch-of-solo-project-shed-my-skin"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "God Forbid & All That Remains Members Speak On Liberalism & Conservatism In Metal",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/28/news/god-forbid-all-that-remains-members-speak-on-liberalism-conservatism-in-metal/",
+    "timestamp": "2026-12-28T18:21:18+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "Sparked by Zakk Wylde's recent shred-laden take on the U.S. national anthem. The post God Forbid & All That Remains Members Speak On Liberalism & Conservatism In Metal appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/28/news/god-forbid-all-that-remains-members-speak-on-liberalism-conservatism-in-metal/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Thrice Planning Studio Time In 2027",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/28/news/thrice-planning-studio-time-in-2027/",
+    "timestamp": "2026-12-28T18:00:55+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "A new horizon. The post Thrice Planning Studio Time In 2027 appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/28/news/thrice-planning-studio-time-in-2027/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Mark Morton Celebrates 8 Years of Sobriety: “Ask For Help. You’re Worth It.”",
+    "src": "Metal Injection",
+    "url": "https://metalinjection.net/news/mark-morton-celebrates-8-years-of-sobriety-ask-for-help-youre-worth-it",
+    "timestamp": "2026-12-28T18:00:45+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "\"If you are struggling with addiction, please know that a whole new life is possible for you.\" The post Mark Morton Celebrates 8 Years of Sobriety: “Ask For Help. You’re Worth It.” appeared first on Metal Injection .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://metalinjection.net/news/mark-morton-celebrates-8-years-of-sobriety-ask-for-help-youre-worth-it"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "POISON's RIKKI ROCKETT Slams Social Media Negativity And A.I.-Generated Content: 'Let's Get Back To Real Music, Real Pictures And Real Conversations'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/poisons-rikki-rockett-slams-social-media-negativity-and-a-i-generated-content-lets-get-back-to-real-music-real-pictures-and-real-conversations",
+    "timestamp": "2026-12-28T17:55:29+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "POISON drummer Rikki Rockett has shared a blunt year-end message weighing his future on social media — particularly Facebook — while blasting online hostility, bots, political antagonism and the growing flood of A.I.-generated content across both social media and the music world. In a lengthy post p...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/poisons-rikki-rockett-slams-social-media-negativity-and-a-i-generated-content-lets-get-back-to-real-music-real-pictures-and-real-conversations"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Pro-Shot Footage Of Sepultura’s 2026 ‘Wacken Open Air’ Set Released",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/28/news/pro-shot-footage-of-sepulturas-2026-wacken-open-air-set-released/",
+    "timestamp": "2026-12-28T17:32:22+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "Filmed this past July. The post Pro-Shot Footage Of Sepultura’s 2026 ‘Wacken Open Air’ Set Released appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/28/news/pro-shot-footage-of-sepulturas-2026-wacken-open-air-set-released/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "VIXEN's BRITT LIGHTNING And SiriusXM's TOMMY LONDON Talk Formation Of THE JETSETTERS, Recent Singles And Spring 2027 Debut Album",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/vixens-britt-lightning-and-siriusxms-tommy-london-talk-formation-of-the-jetsetters-recent-singles-and-spring-2027-debut-album",
+    "timestamp": "2026-12-28T17:09:42+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "SiriusXM radio personality and former THE DIRTY PEARLS frontman Tommy London and VIXEN lead guitarist Britt Lightning have opened up about how their coast-to-coast relationship sparked their high-energy rock outfit THE JETSETTERS, detailing the stories behind their first two singles and outlining pl...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/vixens-britt-lightning-and-siriusxms-tommy-london-talk-formation-of-the-jetsetters-recent-singles-and-spring-2027-debut-album"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "THE TRACY G GROUP Releases Cover Of DIO's 'Evilution'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/the-tracy-g-group-releases-cover-of-dios-evilution",
+    "timestamp": "2026-12-28T16:28:08+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "Former DIO guitarist Tracy \"G\" Grijalva has unveiled a new version of the classic DIO track \"Evilution\" recorded with his band THE TRACY G GROUP. Released via YouTube on December 28, 2026, the five-minute, 18-second recording is accompanied by an official lyric video edited by Brazilian vocalist Fab...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/the-tracy-g-group-releases-cover-of-dios-evilution"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Lamb of God's Mark Morton Reflects on 8 Years of Sobriety",
+    "src": "Loudwire",
+    "url": "https://loudwire.com/lamb-of-god-mark-morton-8-years-sobriety/",
+    "timestamp": "2026-12-28T16:00:14+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "The Lamb of God guitarist reflects on his early struggle with sobriety and what it feels like eight years into being sober. Continue reading…",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://loudwire.com/lamb-of-god-mark-morton-8-years-sobriety/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "WHIPLASH's TONY PORTARO On Producing 'Roar' Himself: 'I Had Complete Control Of Every Note'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/whiplashs-tony-portaro-on-producing-roar-himself-i-had-complete-control-of-every-note",
+    "timestamp": "2026-12-28T15:44:57+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "New Jersey thrash metal veterans WHIPLASH are closing out 2026 behind \"Roar\", their eighth studio album and first full-length since 2009's \"Unborn Again\" — and founding guitarist and vocalist Tony Portaro says taking complete creative control from the initial riffs through the finished production ma...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/whiplashs-tony-portaro-on-producing-roar-himself-i-had-complete-control-of-every-note"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Gig Review: Polyphia + Perturbator + RJ Pasin – O2 Academy, Birmingham - Metal Planet Music",
+    "src": "Metal Planet Music",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdlFkaldzZW9OUHBESW5BMV95dEZXQ2xTWUF5LU9lMk5xeGs0ZVBTV1ZVWHJBZU5hZXhNZGFVQ0RNVzN4QkJ3QUpXRFZ4LTBlNmJkYmVDLUdBellFR2ROa0VGekdFYmwwaVhUOHFyMkNCZGNTSEw1d3VKOGY5RTI5bXdvX1ZYMWpCblBicVkySHpIb1JSTHFaSzgyeThzQWhmV1E?oc=5",
+    "timestamp": "2026-12-28T14:33:04+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "Gig Review: Polyphia + Perturbator + RJ Pasin – O2 Academy, Birmingham Metal Planet Music",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Planet Music",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdlFkaldzZW9OUHBESW5BMV95dEZXQ2xTWUF5LU9lMk5xeGs0ZVBTV1ZVWHJBZU5hZXhNZGFVQ0RNVzN4QkJ3QUpXRFZ4LTBlNmJkYmVDLUdBellFR2ROa0VGekdFYmwwaVhUOHFyMkNCZGNTSEw1d3VKOGY5RTI5bXdvX1ZYMWpCblBicVkySHpIb1JSTHFaSzgyeThzQWhmV1E?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "The History of H8000 Hardcore: From Belgium to the World - No Echo",
+    "src": "No Echo",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpbENPUWdfYVZyNzk2QlNfWlJ4cTRrOTNhUW1EY3F6VnF1U0lCQUtaN014OExSU196TGEzMm8xY1phLU5qUVV6VXpmX3R3M0Y0emthOHlVNGVrckdD?oc=5",
+    "timestamp": "2026-12-28T05:10:00+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "The History of H8000 Hardcore: From Belgium to the World No Echo",
+    "category": "core",
+    "sources": [
+      {
+        "name": "No Echo",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpbENPUWdfYVZyNzk2QlNfWlJ4cTRrOTNhUW1EY3F6VnF1U0lCQUtaN014OExSU196TGEzMm8xY1phLU5qUVV6VXpmX3R3M0Y0emthOHlVNGVrckdD?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Basement Rats in the Flying Circus - www.riotur.rio",
+    "src": "www.riotur.rio",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HVDlfbUhqZU1TMkE4RHJZRTZwNXRZQjBHM1JlYXByMS1MeHJFckVtQ0RfaWRFdU1HUGdES0lHVmEybWJULU5FbjlWR0RyVGE4VmN4N1RiXzJTUkFuUFpCaDlUUGs5OXRUTE9TcDdqUFU?oc=5",
+    "timestamp": "2026-12-28T04:55:43+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "Basement Rats in the Flying Circus www.riotur.rio",
+    "category": "core",
+    "sources": [
+      {
+        "name": "www.riotur.rio",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HVDlfbUhqZU1TMkE4RHJZRTZwNXRZQjBHM1JlYXByMS1MeHJFckVtQ0RfaWRFdU1HUGdES0lHVmEybWJULU5FbjlWR0RyVGE4VmN4N1RiXzJTUkFuUFpCaDlUUGs5OXRUTE9TcDdqUFU?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Ethel Cain Slams Lana Del Rey Over Rumored ‘All About Ethel’ Diss Song: ‘Most Embarrassing Thing I’ve Ever Heard’ - Billboard",
+    "src": "Billboard",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaTZiTFRBeHpneGt5LTltUkNVaFZ5MnVOcjBVbjMtYVNDbXA3SGhXX3pPVE5ySVQ5TDN1cVZTQ29SUjdpQ0p0UW1Md0JiaWQ0aEFGUHVxb29xbU56SFkzQkJKVnVWYmdBTmY5UnJqMV9nNHpEdVN1cHdaNkptaTVkVGlDU1ZDdzkwb2NKbWJWUVVHemdMM2RmWEJaQlR6VkJ3ZkNmSW44N2w3UQ?oc=5",
+    "timestamp": "2026-12-28T18:51:07+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "Ethel Cain Slams Lana Del Rey Over Rumored ‘All About Ethel’ Diss Song: ‘Most Embarrassing Thing I’ve Ever Heard’ Billboard",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Billboard",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaTZiTFRBeHpneGt5LTltUkNVaFZ5MnVOcjBVbjMtYVNDbXA3SGhXX3pPVE5ySVQ5TDN1cVZTQ29SUjdpQ0p0UW1Md0JiaWQ0aEFGUHVxb29xbU56SFkzQkJKVnVWYmdBTmY5UnJqMV9nNHpEdVN1cHdaNkptaTVkVGlDU1ZDdzkwb2NKbWJWUVVHemdMM2RmWEJaQlR6VkJ3ZkNmSW44N2w3UQ?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Hip-Hop Artists Reportedly Dropping Albums In 2027 - HotNewHipHop",
+    "src": "HotNewHipHop",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OYnJFMUNlbEZnWGwxUjhmOWFmYUhHckxnTy1pU1cyc19adHRpQ0s5LWdMUkxhc21FUldsdGh6WEctVHM1S1RqU3E4WVlQaGloSXp2X0kyN2VHUFI3RGx1aG15OEQ3VTRrcGhjYmt1X0VTelE3?oc=5",
+    "timestamp": "2026-12-28T18:31:06+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "Hip-Hop Artists Reportedly Dropping Albums In 2027 HotNewHipHop",
+    "category": "general",
+    "sources": [
+      {
+        "name": "HotNewHipHop",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OYnJFMUNlbEZnWGwxUjhmOWFmYUhHckxnTy1pU1cyc19adHRpQ0s5LWdMUkxhc21FUldsdGh6WEctVHM1S1RqU3E4WVlQaGloSXp2X0kyN2VHUFI3RGx1aG15OEQ3VTRrcGhjYmt1X0VTelE3?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Pre-Release Album Experience with Dom Flemons & Vania Kinard - Austin Weekly News",
+    "src": "Austin Weekly News",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYkdSUFVGcDNFb3JWU0RUWTd6UmdmRWFlLUxDTmpEclowbWN0enh2RUxOTXFDTF9yVUVJTzVtUmNzN1JuUFhva3hZRmdidHVlQ0NvaG9tSm8za000LWljNWI5SDNTeWlwUm9FR0RmMGpTRkVfb1BOOGM1Y3NDWG5UMHF4aDhEZWl0d1B2aUVVNmlCbjBqSmdIV1B6ZFdzb29zdlRKMUMwT2x2RG9BSjZXS0phc3NRYWtreGxmNW43QVFxQjdIcjFMSGpfRQ?oc=5",
+    "timestamp": "2026-12-28T18:28:10+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "Pre-Release Album Experience with Dom Flemons & Vania Kinard Austin Weekly News",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Austin Weekly News",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYkdSUFVGcDNFb3JWU0RUWTd6UmdmRWFlLUxDTmpEclowbWN0enh2RUxOTXFDTF9yVUVJTzVtUmNzN1JuUFhva3hZRmdidHVlQ0NvaG9tSm8za000LWljNWI5SDNTeWlwUm9FR0RmMGpTRkVfb1BOOGM1Y3NDWG5UMHF4aDhEZWl0d1B2aUVVNmlCbjBqSmdIV1B6ZFdzb29zdlRKMUMwT2x2RG9BSjZXS0phc3NRYWtreGxmNW43QVFxQjdIcjFMSGpfRQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Shakira’s Troubled Brazilian Tour Moves Forward Despite Two Concert Cancellations",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/shakira-brazilian-tour-moves-forward/",
+    "timestamp": "2026-12-28T17:46:54+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "Preparations for the singer’s January concerts are underway following weeks of contractual and logistical uncertainty. Shakira’s Troubled Brazilian Tour Moves Forward Despite Two Concert Cancellations Pedro Camacho",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/shakira-brazilian-tour-moves-forward/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Reggaeton Star Ozuna Smashes Porsche with Baseball Bat During Long-Awaited Puerto Rico Homecoming: Watch",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/ozuna-smashes-porsche-puerto-rico-concert/",
+    "timestamp": "2026-12-28T17:22:11+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "The Puerto Rican singer pulled off the unusual stunt during his career-spanning “Sempiterno” concert in San Juan. Reggaeton Star Ozuna Smashes Porsche with Baseball Bat During Long-Awaited Puerto Rico Homecoming: Watch Pedro Camacho",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/ozuna-smashes-porsche-puerto-rico-concert/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "A Modder Made Godzilla a Playable Character in GTA 6",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/a-modder-made-godzilla-a-playable-characer-in-gta-6/",
+    "timestamp": "2026-12-28T17:17:16+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "Jason ain't got nothin' on me. A Modder Made Godzilla a Playable Character in GTA 6 Ben Kaye",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/a-modder-made-godzilla-a-playable-characer-in-gta-6/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Anika Nilles Gives Rundown of Her RUSH Drum Kit, Keeps Neil Peart’s Sticks Nearby at Every Show",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/anika-nilles-rush-drum-kit-neil-pearts-sticks/",
+    "timestamp": "2026-12-28T17:17:06+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "She gives a full rundown to Modern Drummer going over her multi-piece kit required to play RUSH's complex musical arrangements. Anika Nilles Gives Rundown of Her RUSH Drum Kit, Keeps Neil Peart’s Sticks Nearby at Every Show Langdon Hickman",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/anika-nilles-rush-drum-kit-neil-pearts-sticks/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Frank Ocean sparks fresh comeback frenzy with surprise music release after years away - The Express Tribune",
+    "src": "The Express Tribune",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdGJOelNoYTZXcWhXVzMtWmNJaWYxM2xQRjl5dnRodGpmbGl6a3VsSC10TGhaVHM3d1lLdGMyYUNhZXBQRTIxcnlUQlNPRWQzRWx0VEhhajZCd203ZmJJYXNjLWRQS3BPdzU3dWdsdE1rcHhlODNPTDQwSUxNZThaZU5vWDJQbGEyTHBtU3VVWWtHTlFHaEk5U1BWWUdkT3MxWm5qRjlLRC1PcjBad25DSGlXQlNyV0RERVR1Tklwcw?oc=5",
+    "timestamp": "2026-12-28T17:04:27+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "Frank Ocean sparks fresh comeback frenzy with surprise music release after years away The Express Tribune",
+    "category": "general",
+    "sources": [
+      {
+        "name": "The Express Tribune",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdGJOelNoYTZXcWhXVzMtWmNJaWYxM2xQRjl5dnRodGpmbGl6a3VsSC10TGhaVHM3d1lLdGMyYUNhZXBQRTIxcnlUQlNPRWQzRWx0VEhhajZCd203ZmJJYXNjLWRQS3BPdzU3dWdsdE1rcHhlODNPTDQwSUxNZThaZU5vWDJQbGEyTHBtU3VVWWtHTlFHaEk5U1BWWUdkT3MxWm5qRjlLRC1PcjBad25DSGlXQlNyV0RERVR1Tklwcw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Sons Of Silver Release Three Distinct Takes On “Fire Between Us” Including Stripped-Down Acoustic & Intimate Piano Versions - Wildfire Music + News",
+    "src": "Wildfire Music + News",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSk5Bei1CZ1Q4UHN6MUVPR0hCVnBPOWI3cjgyQkx5QTExM1poeVo0QVVERU5vcGtBMlp2N2FZT2tPekhiQnp4X0tnSjV1b1lZSGI3QzN6YmFZelNsT3VzX3hvWVZUQnZWaWNUaTFoNExvVk9TYlZrT2w1b2tpQWZsMzB0RFBtanllWEpnSEZ1cWFVU3R6UmdGSzlFbEFRMlM5NjZNSkNLZkpKdVlMR29xckFrVlR1aHZhUFFPYmxPUWxCaGpNTlNDZnZWYU40TGloR0VwMUw3bGRoRlFFSDNJX01nMTlqaGI5OGNULUZn?oc=5",
+    "timestamp": "2026-12-28T17:00:00+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "Sons Of Silver Release Three Distinct Takes On “Fire Between Us” Including Stripped-Down Acoustic & Intimate Piano Versions Wildfire Music + News",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Wildfire Music + News",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSk5Bei1CZ1Q4UHN6MUVPR0hCVnBPOWI3cjgyQkx5QTExM1poeVo0QVVERU5vcGtBMlp2N2FZT2tPekhiQnp4X0tnSjV1b1lZSGI3QzN6YmFZelNsT3VzX3hvWVZUQnZWaWNUaTFoNExvVk9TYlZrT2w1b2tpQWZsMzB0RFBtanllWEpnSEZ1cWFVU3R6UmdGSzlFbEFRMlM5NjZNSkNLZkpKdVlMR29xckFrVlR1aHZhUFFPYmxPUWxCaGpNTlNDZnZWYU40TGloR0VwMUw3bGRoRlFFSDNJX01nMTlqaGI5OGNULUZn?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Face Yourself Release “Ungrateful” Music Video And New Independent Single - The Mosh Network",
+    "src": "The Mosh Network",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yaG9qVjdLUVF0VENjR3RiWUNCMHFGWmxXTENvNXVmM2VPUjA4Sm9MRXBjZlJ2d2NZcGRUZjBwSGlIcjNfS1d1NXN6a0tXX0VNZVJ2bEw2TkE0NTRxVnFydUVPU3FkN1hzQU1GYWVWUVhMUQ?oc=5",
+    "timestamp": "2026-12-28T16:49:57+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "Face Yourself Release “Ungrateful” Music Video And New Independent Single The Mosh Network",
+    "category": "general",
+    "sources": [
+      {
+        "name": "The Mosh Network",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yaG9qVjdLUVF0VENjR3RiWUNCMHFGWmxXTENvNXVmM2VPUjA4Sm9MRXBjZlJ2d2NZcGRUZjBwSGlIcjNfS1d1NXN6a0tXX0VNZVJ2bEw2TkE0NTRxVnFydUVPU3FkN1hzQU1GYWVWUVhMUQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Future Sued by Ex-Girlfriend Alleging Rape and Domestic Violence",
+    "src": "Pitchfork",
+    "url": "https://pitchfork.com/story/future-sued-by-ex-girlfriend-alleging-rape-and-domestic-violence/",
+    "timestamp": "2026-12-28T16:47:56+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Pitchfork",
+        "url": "https://pitchfork.com/story/future-sued-by-ex-girlfriend-alleging-rape-and-domestic-violence/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Biggest concerts coming to Cincinnati in 2027 (so far) - Cincinnati Enquirer",
+    "src": "Cincinnati Enquirer",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTUdwOF9laWQxdEhFYnNiOG5sOHVLdHE0N3M2bUZJaE9xd2NTVDdMckVycF80RkVfWnNsRWJvejVfZWFqN3JHa2QwS3J6VExNUU5zQ2dZQkVVeHdWWDNkRk9FN1VxeS04UzlMNGdCWG1YUnpweXJjUUMzbklhbnJIUHFpNjRlS0hBU1pCeklVZjFuQ1dIS0ROdVdtLWNFRFpVMEZFbDJzd2JRc3NLMU4tRVAyT3dYS1lJMnNueUUzaEJlUzN6ZVNXQ2ozQWZvVVpGVnhrNml3?oc=5",
+    "timestamp": "2026-12-28T16:44:00+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "Biggest concerts coming to Cincinnati in 2027 (so far) Cincinnati Enquirer",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Cincinnati Enquirer",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTUdwOF9laWQxdEhFYnNiOG5sOHVLdHE0N3M2bUZJaE9xd2NTVDdMckVycF80RkVfWnNsRWJvejVfZWFqN3JHa2QwS3J6VExNUU5zQ2dZQkVVeHdWWDNkRk9FN1VxeS04UzlMNGdCWG1YUnpweXJjUUMzbklhbnJIUHFpNjRlS0hBU1pCeklVZjFuQ1dIS0ROdVdtLWNFRFpVMEZFbDJzd2JRc3NLMU4tRVAyT3dYS1lJMnNueUUzaEJlUzN6ZVNXQ2ozQWZvVVpGVnhrNml3?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "At least 21 people killed in crowd crush ahead of Tiakola concert in Cameroon",
+    "src": "NME",
+    "url": "https://www.nme.com/news/music/at-least-21-people-killed-in-crowd-crush-ahead-of-tiakola-concert-in-cameroon-3979978",
+    "timestamp": "2026-12-28T16:35:32+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "The French-Congolese rapper has cancelled the remainder of his African tour, while the concert’s organisers have been detained The post At least 21 people killed in crowd crush ahead of Tiakola concert in Cameroon appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/music/at-least-21-people-killed-in-crowd-crush-ahead-of-tiakola-concert-in-cameroon-3979978"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Ethel Cain Responds To Lana Del Rey’s Alleged Full Diss Track",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2655744/ethel-cain-responds-to-lana-del-reys-alleged-full-diss-track/news/",
+    "timestamp": "2026-12-28T16:26:47+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "The post Ethel Cain Responds To Lana Del Rey’s Alleged Full Diss Track appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2655744/ethel-cain-responds-to-lana-del-reys-alleged-full-diss-track/news/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Nine Days on Sampling Bob Dylan and “Absolutely (Story of a Girl)” & Matt Hansen on the Deluxe Edition of Orchid",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/nine-days-story-of-a-girl-matt-hansen-podcast/",
+    "timestamp": "2026-12-28T16:12:43+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "Backstage at Bourbon & Beyond, the artists talk day jobs, deluxe albums, and the perils of writing songs you'll have to sing forever. Nine Days on Sampling Bob Dylan and “Absolutely (Story of a Girl)” & Matt Hansen on the Deluxe Edition of Orchid Kyle Meredith",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/nine-days-story-of-a-girl-matt-hansen-podcast/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Blacktoothed Release “Dead Ends Meet” Ahead Of Upcoming Album Feral Bloom - Respect My Region",
+    "src": "Respect My Region",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kVW5SSlFvaWNzMGdEcVE4Xzk4WG9yMnZTR1cwTnM0UjlBd3BlQUplTlpXcjlLeFF2VFpRMzhYa0RaXzVJNlhFQ0F6V3h6Y05ubzR1bUt1MmNQVlhncFIyVEdCVWJQcDBNQzJIMWQyRTNDV2JRNk9xbA?oc=5",
+    "timestamp": "2026-12-28T14:40:00+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "Blacktoothed Release “Dead Ends Meet” Ahead Of Upcoming Album Feral Bloom Respect My Region",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Respect My Region",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kVW5SSlFvaWNzMGdEcVE4Xzk4WG9yMnZTR1cwTnM0UjlBd3BlQUplTlpXcjlLeFF2VFpRMzhYa0RaXzVJNlhFQ0F6V3h6Y05ubzR1bUt1MmNQVlhncFIyVEdCVWJQcDBNQzJIMWQyRTNDV2JRNk9xbA?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Orange Sector interview: beyond 'Farben' - SIDE-LINE",
+    "src": "SIDE-LINE",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kaFFYRHRIcXdEcDRGSHQxTTZrTUM5RnBzTEJ2ZWplYWV3cnlfQzNQRDNsN2w4bkVremlSVkVnWm1jdDNzR3VYdUgtNk1tUlNEYy1jSzVuYnRwRDR2Qjln?oc=5",
+    "timestamp": "2026-12-28T14:20:54+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "Orange Sector interview: beyond 'Farben' SIDE-LINE",
+    "category": "general",
+    "sources": [
+      {
+        "name": "SIDE-LINE",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kaFFYRHRIcXdEcDRGSHQxTTZrTUM5RnBzTEJ2ZWplYWV3cnlfQzNQRDNsN2w4bkVremlSVkVnWm1jdDNzR3VYdUgtNk1tUlNEYy1jSzVuYnRwRDR2Qjln?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "THE BOYZ's Eric to Release First Solo EP Jan. 21, 10 Years After Debut - 매일경제",
+    "src": "매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMeWtCdF9QTlJJS0t1VXphOWRtTDhPbXlMbHh6ZHBWX2s4M0x6YmtrbjhTc1ctbGhJZ21MYWMzcW56eU9Xb29FcmZCX2lXYVNN?oc=5",
+    "timestamp": "2026-12-28T07:38:16+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "THE BOYZ's Eric to Release First Solo EP Jan. 21, 10 Years After Debut 매일경제",
+    "category": "general",
+    "sources": [
+      {
+        "name": "매일경제",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMeWtCdF9QTlJJS0t1VXphOWRtTDhPbXlMbHh6ZHBWX2s4M0x6YmtrbjhTc1ctbGhJZ21MYWMzcW56eU9Xb29FcmZCX2lXYVNN?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "LIPSTICKERZ to Release New Single \"Gravity\" on Music Platforms - 스타뉴스",
+    "src": "스타뉴스",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HZmRBb2lGcVNvRUZ2UFNoSmtxYVBMaDVrOGg2RVRqZmZJMXFTbzY0MVh4OUpOU3V3enpkUzVBeXVPS0dJRUJyUkF3RnF2ekN1WHdqQTJYbzM5MWpXdk05UzB1MjFfckd1SFNocFFPN1hoUWRDWEEyNA?oc=5",
+    "timestamp": "2026-12-28T07:20:28+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "LIPSTICKERZ to Release New Single \"Gravity\" on Music Platforms 스타뉴스",
+    "category": "general",
+    "sources": [
+      {
+        "name": "스타뉴스",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HZmRBb2lGcVNvRUZ2UFNoSmtxYVBMaDVrOGg2RVRqZmZJMXFTbzY0MVh4OUpOU3V3enpkUzVBeXVPS0dJRUJyUkF3RnF2ekN1WHdqQTJYbzM5MWpXdk05UzB1MjFfckd1SFNocFFPN1hoUWRDWEEyNA?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Chinese music student plays classical music for Chickens: Do Mozart and Beethoven really help hens lay more eggs? - Education Times",
+    "src": "Education Times",
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTld4a3A4X05PdmN4NEZ0MnowODd2NWcycEVUa3ZKY2ItdXJEcENwVkZLRlhwVzRUYjBNY1NKSm1GNl9sTU1KWlFIWDZod1dIX25CanRTTHJNT0lQTV8zY0FNdFBsMGtkeGNRcFpOVDVoblA1THVDTGU0ZGRLT0lXRGpWNWxFNm5EX1Qxb3pNOW9VOE9FTGtEeTNXSE1sRXlkd05aNy1vbFpZS3plcTlObnVXX2hiS1Vvd1NTNFVXUnlJOXhaRVZRWUt4a2p5TXZhcU83NUJybEEyQXp1YkZ3VEo2a29ELTFGTVZGOGdrbDVvS2ZGSk9WTUplaVlBd0hXb09ZMHdSR3HSAY4CQVVfeXFMTU84bTM0dW5QTld5Vm1BTVFqQklKOGo4T0lFWldSSldwLTJfd3c5S2I5TDRJbjg1OXBQTmc5Mjgta2c2dEZLTWdEcWpzMndZZkgxX3B6QnFROTdTWUpmN09Zamp1T1dCclBWSWxEbEZfSWFZZVdJUld2U2U5VW9nMXBLQ3VFNjJkYlhsUzNjLWkwQkhOa285XzljODNxekhEWUtTckxjbkRhWXltVUc0cl9rTjNaUkpZUnFFNEwwS0pIdFIzc2RHRk5rM1JTdlZ1Nkt6clVXODVGUkV6SE9sV1pNTWFxdUcyZHRRZDAwSTRRQnFqdjJJRm40NUJFTEZGdm9QWFpkNFB4REY0Z0hn?oc=5",
+    "timestamp": "2026-12-28T07:19:00+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "Chinese music student plays classical music for Chickens: Do Mozart and Beethoven really help hens lay more eggs? Education Times",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Education Times",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTld4a3A4X05PdmN4NEZ0MnowODd2NWcycEVUa3ZKY2ItdXJEcENwVkZLRlhwVzRUYjBNY1NKSm1GNl9sTU1KWlFIWDZod1dIX25CanRTTHJNT0lQTV8zY0FNdFBsMGtkeGNRcFpOVDVoblA1THVDTGU0ZGRLT0lXRGpWNWxFNm5EX1Qxb3pNOW9VOE9FTGtEeTNXSE1sRXlkd05aNy1vbFpZS3plcTlObnVXX2hiS1Vvd1NTNFVXUnlJOXhaRVZRWUt4a2p5TXZhcU83NUJybEEyQXp1YkZ3VEo2a29ELTFGTVZGOGdrbDVvS2ZGSk9WTUplaVlBd0hXb09ZMHdSR3HSAY4CQVVfeXFMTU84bTM0dW5QTld5Vm1BTVFqQklKOGo4T0lFWldSSldwLTJfd3c5S2I5TDRJbjg1OXBQTmc5Mjgta2c2dEZLTWdEcWpzMndZZkgxX3B6QnFROTdTWUpmN09Zamp1T1dCclBWSWxEbEZfSWFZZVdJUld2U2U5VW9nMXBLQ3VFNjJkYlhsUzNjLWkwQkhOa285XzljODNxekhEWUtTckxjbkRhWXltVUc0cl9rTjNaUkpZUnFFNEwwS0pIdFIzc2RHRk5rM1JTdlZ1Nkt6clVXODVGUkV6SE9sV1pNTWFxdUcyZHRRZDAwSTRRQnFqdjJJRm40NUJFTEZGdm9QWFpkNFB4REY0Z0hn?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Todos os concertos marcados para 2027 em Portugal - Expresso",
+    "src": "Expresso",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbnh0TldaWHE3S3RYWkRBbExCTjk5LWlIQ1FObjhlU3c0Y25CN3RyTWlNV05DR19fSC15RW9hTWxoak8yeXIwV2MwWkhXakgwajUzVGlnUmc2Z2dveEZlNlFabWIyZWQwVkhHd3Bib0ZLSF9IdS1aVFUxMjF5V1NjV1VWemhWc3g0b1BGSW9Zak53YWJmVXlVQm14amRTbkQ5ZGNLWQ?oc=5",
+    "timestamp": "2026-12-28T18:51:00+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "Todos os concertos marcados para 2027 em Portugal Expresso",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Expresso",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbnh0TldaWHE3S3RYWkRBbExCTjk5LWlIQ1FObjhlU3c0Y25CN3RyTWlNV05DR19fSC15RW9hTWxoak8yeXIwV2MwWkhXakgwajUzVGlnUmc2Z2dveEZlNlFabWIyZWQwVkhHd3Bib0ZLSF9IdS1aVFUxMjF5V1NjV1VWemhWc3g0b1BGSW9Zak53YWJmVXlVQm14amRTbkQ5ZGNLWQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Lisbon Beer Department: Marvila celebra os Reis em mais uma edição do Ouro, Incenso e Birra",
+    "src": "Arte Sonora",
+    "url": "https://artesonora.pt/lisbon-beer-department-marvila-celebra-os-reis-em-mais-uma-edicao-do-ouro-incenso-e-birra/",
+    "timestamp": "2026-12-28T17:31:30+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "%featured_image% Mães Solteiras, Bad Tomato, TRASGO, Manga Cava e husbands. estão entre os destaques de uma programação do Lisbon Beer Department que reúne 11 concertos e 6 DJ sets em quatro cervejeiras artesanais de Marvila.",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Arte Sonora",
+        "url": "https://artesonora.pt/lisbon-beer-department-marvila-celebra-os-reis-em-mais-uma-edicao-do-ouro-incenso-e-birra/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
   },
   {
     "title": "Framed answer today – here’s the solution for December 27",
@@ -3893,6 +4917,77 @@
     "section": "pt"
   },
   {
+    "title": "The 10 best punk albums of 2026 - Paste Magazine",
+    "src": "Paste Magazine",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNT3BRdXJuNkpFSGRIM01WOUVZMUdWNUtabm1BSzhMbHRlT2VBVmh6OE4zYXYwWWhwWW9ETWU3WTZYMWhFcjdGTTM3UlhqT2N5cWZUdkhWQ3k0ZDAwMV9ZcUJmc0JlMkJ1ekpDbko3QXR6cjJ4S3VRSjMzX2dnaW5GTXN5Nkc4Zw?oc=5",
+    "timestamp": "2026-12-27T17:45:00+00:00",
+    "isoDate": "2026-12-27",
+    "date": "27 Dez",
+    "d": "The 10 best punk albums of 2026 Paste Magazine",
+    "category": "core",
+    "sources": [
+      {
+        "name": "Paste Magazine",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNT3BRdXJuNkpFSGRIM01WOUVZMUdWNUtabm1BSzhMbHRlT2VBVmh6OE4zYXYwWWhwWW9ETWU3WTZYMWhFcjdGTTM3UlhqT2N5cWZUdkhWQ3k0ZDAwMV9ZcUJmc0JlMkJ1ekpDbko3QXR6cjJ4S3VRSjMzX2dnaW5GTXN5Nkc4Zw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "b": "DΛRKNΣSS",
+    "t": "just a new vision (2026 special remaster)",
+    "g": "electro",
+    "fmt": "Album",
+    "lbl": "MusicBrainz",
+    "date": "27 Dez",
+    "isoDate": "2026-12-27",
+    "url": "https://musicbrainz.org/release-group/211d7cf0-39ec-4fbb-80a4-66adc85676bd",
+    "d": "electronic, downtempo, instrumental, experimental, anime",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/211d7cf0-39ec-4fbb-80a4-66adc85676bd"
+      }
+    ],
+    "mbid": "211d7cf0-39ec-4fbb-80a4-66adc85676bd",
+    "star": false,
+    "kind": "release",
+    "section": "recent"
+  },
+  {
+    "title": "Por 2,50 euros pode ir de barco do Algarve à festa de fim de ano em Ayamonte. O problema é o regresso - Postal do Algarve",
+    "src": "Postal do Algarve",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUk45VC1ZTXBjWkJhUUF0VU1kWGFELVNIdS1jS0JhWUVtdF90c0xiQXUxd0QxejR6SndBWThVYXdXMEYtNG9XYnYyM0I3dW1qZzdyaTczQ0dKajNtOGVxMmQzNzJ1MV9LTHRxOU8xUElsQTFoMzVNRVNvUzdwamx0UnNBMDRBMW8?oc=5",
+    "timestamp": "2026-12-27T17:50:37+00:00",
+    "isoDate": "2026-12-27",
+    "date": "27 Dez",
+    "d": "Por 2,50 euros pode ir de barco do Algarve à festa de fim de ano em Ayamonte. O problema é o regresso Postal do Algarve",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Postal do Algarve",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUk45VC1ZTXBjWkJhUUF0VU1kWGFELVNIdS1jS0JhWUVtdF90c0xiQXUxd0QxejR6SndBWThVYXdXMEYtNG9XYnYyM0I3dW1qZzdyaTczQ0dKajNtOGVxMmQzNzJ1MV9LTHRxOU8xUElsQTFoMzVNRVNvUzdwamx0UnNBMDRBMW8?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
     "title": "Bestial Mouths interview: 'Dead Lines' and resistance - SIDE-LINE",
     "src": "SIDE-LINE",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaFplbjBvUE9HNkQzS182OU1kZTVsdlk2VGVBajBTUkZ4SEl5UXpPMU9sd2Z2YkV5Y2UwemRWTHVUV19EWUhLMmpTQlFYQ0RfcU5GVG5URE1VN0gybjlOem41RERmXzJtb3lnQTh4U1NRMW15ZXBPb1kwTVo2TnF5NUtTZFRwb3VXYXctWno2cjBNNm5FTW9hZUN1d05tUQ?oc=5",
@@ -5419,7 +6514,7 @@
     "isoDate": "2026-12-26",
     "date": "26 Dez",
     "d": "Album Review: WALLS OF JERICHO No One Can Save You From Yourself Metal Injection",
-    "category": "metal",
+    "category": "core",
     "sources": [
       {
         "name": "Metal Injection",
@@ -5431,10 +6526,10 @@
     "sourceCount": 1,
     "isBreaking": false,
     "isPT": false,
-    "isCore": false,
+    "isCore": true,
     "star": false,
     "kind": "news",
-    "section": "news"
+    "section": "core"
   },
   {
     "title": "KERRY KING Unveils His Solo Band, Streams Debut Single \"Idle Hands\" - Metal Injection",
@@ -5854,26 +6949,6 @@
       {
         "name": "Alterportal",
         "url": "https://alterportal.net/2026_albums/191181-ifa-closure-2026.html"
-      }
-    ],
-    "alterportal": true,
-    "kind": "release",
-    "section": "alter"
-  },
-  {
-    "b": "Ewiniar",
-    "t": "Fractured Harmony",
-    "g": "heavy",
-    "fmt": "Album",
-    "lbl": "Alterportal",
-    "date": "26 Dez",
-    "isoDate": "2026-12-26",
-    "url": "https://alterportal.net/2026_albums/191180-ewiniar-fractured-harmony-2026.html",
-    "d": "Стиль:",
-    "sources": [
-      {
-        "name": "Alterportal",
-        "url": "https://alterportal.net/2026_albums/191180-ewiniar-fractured-harmony-2026.html"
       }
     ],
     "alterportal": true,
@@ -6901,6 +7976,81 @@
     "section": "buzz"
   },
   {
+    "title": "The Warped Band Brings Punk Rock Nostalgia to the Black Hills on New Year's Eve - The Rapid City Post",
+    "src": "The Rapid City Post",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOXBhblROMENQZWlNNWp4VkZ4TjNtUHp4M3NLamhXTGc0QjlfM1BxMTNyT0ZXa0xXTXJVWWV1NjJ5djQySjNaVFgxS2ppRmx2MGluU1Z4X1A0UUNrcENZS1B3Z0VOenFxdm5Mc0VBSjhCN0dRSmZ1c2tOSW9pTkotTGJMcEFuLVUzZEpCclR3Xy1BTXJyMVFZQ1FXWmJUZ0s4VDVYeDdjdw?oc=5",
+    "timestamp": "2026-12-26T19:20:42+00:00",
+    "isoDate": "2026-12-26",
+    "date": "26 Dez",
+    "d": "The Warped Band Brings Punk Rock Nostalgia to the Black Hills on New Year's Eve The Rapid City Post",
+    "category": "core",
+    "sources": [
+      {
+        "name": "The Rapid City Post",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOXBhblROMENQZWlNNWp4VkZ4TjNtUHp4M3NLamhXTGc0QjlfM1BxMTNyT0ZXa0xXTXJVWWV1NjJ5djQySjNaVFgxS2ppRmx2MGluU1Z4X1A0UUNrcENZS1B3Z0VOenFxdm5Mc0VBSjhCN0dRSmZ1c2tOSW9pTkotTGJMcEFuLVUzZEpCclR3Xy1BTXJyMVFZQ1FXWmJUZ0s4VDVYeDdjdw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Ben Affleck and Jennifer Lopez Reportedly Still Hooking Up - Yahoo",
+    "src": "Yahoo",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ180UTJwR3ZmeHRYTDY5Zlg0M1ozVmV3NFFNQ2RaRE5VTl9CRHBvckhXczhVR2drX2p3M05VLUJXREtFbDRLWXp6Z1Bqd3BRSGs1aVAxVGxKRUVQN0V0TGVad25LQTBHVU10eU5YSzlvX21VdU9kSlNjOWRDV3RRWlZKbWcta2kzS2hsWGk5UWdzRGhKamZiZGhZcEVMNERuS2pTc0NFbDlESGM?oc=5",
+    "timestamp": "2026-12-26T15:29:00+00:00",
+    "isoDate": "2026-12-26",
+    "date": "26 Dez",
+    "d": "Ben Affleck and Jennifer Lopez Reportedly Still Hooking Up Yahoo",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ180UTJwR3ZmeHRYTDY5Zlg0M1ozVmV3NFFNQ2RaRE5VTl9CRHBvckhXczhVR2drX2p3M05VLUJXREtFbDRLWXp6Z1Bqd3BRSGs1aVAxVGxKRUVQN0V0TGVad25LQTBHVU10eU5YSzlvX21VdU9kSlNjOWRDV3RRWlZKbWcta2kzS2hsWGk5UWdzRGhKamZiZGhZcEVMNERuS2pTc0NFbDlESGM?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "10 Highest-Grossing Christian Music Tours of 2026 - JubileeCast",
+    "src": "JubileeCast",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTDBQUDBOenFEblBGS0NRZmdybXRtR1lrNUNKYzdKcmY3Qk9KYy1CNzM2ZWtJcEtya1dVclI2ZTNneG9OWlo1Z0ZVNEVmOWRVTDZJMUFEcWJFazV1LTYtNUl4dzBuMFZDTFJmbmVIT2RCU2E0VFFocXRfbzJETldHVi1ZY2xrT0o3ZTlVU1E5UWpPb1FaTnpMYlplTUhFbVc3MTJ3Mjl2bkQ?oc=5",
+    "timestamp": "2026-12-26T07:14:00+00:00",
+    "isoDate": "2026-12-26",
+    "date": "26 Dez",
+    "d": "10 Highest-Grossing Christian Music Tours of 2026 JubileeCast",
+    "category": "general",
+    "sources": [
+      {
+        "name": "JubileeCast",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTDBQUDBOenFEblBGS0NRZmdybXRtR1lrNUNKYzdKcmY3Qk9KYy1CNzM2ZWtJcEtya1dVclI2ZTNneG9OWlo1Z0ZVNEVmOWRVTDZJMUFEcWJFazV1LTYtNUl4dzBuMFZDTFJmbmVIT2RCU2E0VFFocXRfbzJETldHVi1ZY2xrT0o3ZTlVU1E5UWpPb1FaTnpMYlplTUhFbVc3MTJ3Mjl2bkQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
     "title": "Ticketek Parent TEG Reportedly Begins Business Restructure - TicketNews",
     "src": "TicketNews",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZUpFX1ZfOERRVDd5MWVmMVpOLXVEMGh2RFZnWklFUzBuSFZQazFURHgwNU15Rkx0aGVxSTBSdGxGeU1lYzZCcWszM2ladm1NdmlkR2JqYU1ocFdJSmxXWUdybC1JVTh1azVJU1dqcENzbm1oVEFVcTF6TzBPZnIxYzVTamdwYVhGSGFPOEVhOWFGZkZlVk4yem1n?oc=5",
@@ -6963,7 +8113,7 @@
       }
     ],
     "mbid": "15e99d81-0b1c-4559-81dc-fa010a78e993",
-    "star": true,
+    "star": false,
     "kind": "release",
     "section": "recent"
   },
@@ -9771,6 +10921,52 @@
     "section": "news"
   },
   {
+    "b": "The Trojan Horse",
+    "t": "Ladies and Gentlemen, Please Forget my Existence For the Next Twelve Minutes and Five Seconds",
+    "g": "core",
+    "fmt": "Album",
+    "lbl": "MusicBrainz",
+    "date": "25 Dez",
+    "isoDate": "2026-12-25",
+    "url": "https://musicbrainz.org/release-group/55179470-d568-461d-84a7-ebcd3086c593",
+    "d": "post-hardcore, mathcore",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/55179470-d568-461d-84a7-ebcd3086c593"
+      }
+    ],
+    "mbid": "55179470-d568-461d-84a7-ebcd3086c593",
+    "star": false,
+    "kind": "release",
+    "section": "recent"
+  },
+  {
+    "title": "BLACKPINK’s Jisoo announces first full-length solo album ‘blur’ to release on April 2, 2027 - Pinkvilla",
+    "src": "Pinkvilla",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMXBLUmpJd21FbFBwTzZzaEZMYVhpZHpucko3TWlUMTk5MUVtUmNQNUJUYlpzZUVpS203d09iNWpyTWxncGlkSkwtUGpwU2licnBCcEc0WEYwYWloM2RuV2VicTIxdXpNTk15SWc0WEJ0MW53UEZULW5jdFNUMzVSWWd2ZE1mZTUxUW1QTENuX0ZGVmVtNkhMWHhLLWRRWmI3VjJ5QzRiR3VuYkRGb1VTSEdSVV9DREhrdWhGTTFtTGJUMTFCaDlCSUtmcFBNbk8w0gHWAUFVX3lxTFBUaHBGd0lZY3dLTGhFci1HY1pnelR5T2FCSldHOEZGYXJycVlJbF9qN0FoaE9zdWZySnZ2VVoyUk0wd0VCeE9FM3JuenBVYTVKVjNpUXRsREFNdXNLNWpoejB5cF9qOFVXZDBldXZYNlhJS0FYZ1g5RjZvMHhxYjI2dUo4bHhZUEtYZWViSnMtZVRfbzA5ZTZ3TW9ITVhKX1JLWEM0cXpMclhyYkVBQWh3d2JleDE5XzA5XzRsV0xfYUZDSENUbDlNeXd2c3hnYkhKenRVY1E?oc=5",
+    "timestamp": "2026-12-25T12:27:25+00:00",
+    "isoDate": "2026-12-25",
+    "date": "25 Dez",
+    "d": "BLACKPINK’s Jisoo announces first full-length solo album ‘blur’ to release on April 2, 2027 Pinkvilla",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Pinkvilla",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMXBLUmpJd21FbFBwTzZzaEZMYVhpZHpucko3TWlUMTk5MUVtUmNQNUJUYlpzZUVpS203d09iNWpyTWxncGlkSkwtUGpwU2licnBCcEc0WEYwYWloM2RuV2VicTIxdXpNTk15SWc0WEJ0MW53UEZULW5jdFNUMzVSWWd2ZE1mZTUxUW1QTENuX0ZGVmVtNkhMWHhLLWRRWmI3VjJ5QzRiR3VuYkRGb1VTSEdSVV9DREhrdWhGTTFtTGJUMTFCaDlCSUtmcFBNbk8w0gHWAUFVX3lxTFBUaHBGd0lZY3dLTGhFci1HY1pnelR5T2FCSldHOEZGYXJycVlJbF9qN0FoaE9zdWZySnZ2VVoyUk0wd0VCeE9FM3JuenBVYTVKVjNpUXRsREFNdXNLNWpoejB5cF9qOFVXZDBldXZYNlhJS0FYZ1g5RjZvMHhxYjI2dUo4bHhZUEtYZWViSnMtZVRfbzA5ZTZ3TW9ITVhKX1JLWEM0cXpMclhyYkVBQWh3d2JleDE5XzA5XzRsV0xfYUZDSENUbDlNeXd2c3hnYkhKenRVY1E?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
     "title": "20 Concerts That Ended in Tragedy — From Ariana Grande’s Manchester Arena Show to Travis Scott’s Astroworld and Steve Aoki’s Madrid Halloween Set - NewsBreak: Local News & Alerts",
     "src": "NewsBreak: Local News & Alerts",
     "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOT1g0QVVON002X051X04ya0prWU11SENiOXhsS29XUUJSZXNzR2FwVjNzSS1MTmpQWVlDcGlLbWJaRE1CcHNCSEluYmk0RVVXZEhlaWUzNVlPMmFaR0pUazhIRWFiR3dGdjdGQWM1M2g4X3pIdnRfTGF1QzJxeGxRejlRbkprVXVJZFZUN0xXTHA2WlBLR2xvTVVXdE1XQUJNTjQweHdSenFJNmtZYnVSMGhsMllqYVZydTUxWXNsNkJJR0NyUkxEOVVXbzgwVlJndG54dnY0QmQtQWdYTFJmNDYyWGxjVlJaSkhrTVJTR0o2TXBJVG9pdTU2eUxreUVfUGNLdHM3ejhHUU9fVS1ySGZEUVczVUFxZEJBQ2xWZjQ1WGsyOHBGb3BB?oc=5",
@@ -9874,7 +11070,7 @@
     "title": "Japanese Alt-Rock Visual Kei band XANVALA releases new album “CRITICAL” - Metal Planet Music",
     "src": "Metal Planet Music",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb2UzclRXSWxYUGxZVWZHRlVqV3dPLUkxVmRKMkxZZUVVVTV1aVRMX250OXJoWnY3c2FTSFJuenNGYlJoR1IxT3k2WDNFS2VlOGxyNEVvSkhJZmVzU1lPdEJIYUZpbjlaR2M3TDY4T3ZwZVFoNDdFZEpWRkdnRzVDbll2N1Q0TVRhRDlDdnZPR3l5V0dmblB5bnFiUHFFbnUxSWN2ZG5MYzZDM00?oc=5",
-    "timestamp": "2026-12-24T03:40:05+00:00",
+    "timestamp": "2026-12-24T13:22:23+00:00",
     "isoDate": "2026-12-24",
     "date": "24 Dez",
     "d": "Japanese Alt-Rock Visual Kei band XANVALA releases new album “CRITICAL” Metal Planet Music",
@@ -13404,31 +14600,6 @@
       {
         "name": "TicketNews",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSTcwazI2U2thX2t6bk91U3Bld0NzOGNnZWhFWHJJSmxyY2N3aHZYOFpWSW1BRHA1dHpGb0xJY2pUczNPbWh1VlpkVjZtM292eVpSOTlGdDhsZ2pnQXJSQ3AtODFkUkdXOGNfcVc4ZE5JWW5BRS1lMEkxM0hRNmNtUWNIdWtEa29ibm9EbXQzV2hYbFJlYlJBNVZCRjVjY1VrXzU4?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": false,
-    "isPT": false,
-    "isCore": true,
-    "star": false,
-    "kind": "news",
-    "section": "core"
-  },
-  {
-    "title": "The 10 best punk albums of 2026 - Paste Magazine",
-    "src": "Paste Magazine",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNT3BRdXJuNkpFSGRIM01WOUVZMUdWNUtabm1BSzhMbHRlT2VBVmh6OE4zYXYwWWhwWW9ETWU3WTZYMWhFcjdGTTM3UlhqT2N5cWZUdkhWQ3k0ZDAwMV9ZcUJmc0JlMkJ1ekpDbko3QXR6cjJ4S3VRSjMzX2dnaW5GTXN5Nkc4Zw?oc=5",
-    "timestamp": "2026-12-23T15:03:04+00:00",
-    "isoDate": "2026-12-23",
-    "date": "23 Dez",
-    "d": "The 10 best punk albums of 2026 Paste Magazine",
-    "category": "core",
-    "sources": [
-      {
-        "name": "Paste Magazine",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNT3BRdXJuNkpFSGRIM01WOUVZMUdWNUtabm1BSzhMbHRlT2VBVmh6OE4zYXYwWWhwWW9ETWU3WTZYMWhFcjdGTTM3UlhqT2N5cWZUdkhWQ3k0ZDAwMV9ZcUJmc0JlMkJ1ekpDbko3QXR6cjJ4S3VRSjMzX2dnaW5GTXN5Nkc4Zw?oc=5"
       }
     ],
     "status": "official",
@@ -22882,6 +24053,31 @@
     "section": "core"
   },
   {
+    "title": "'He Was Unique' - Sick of It All's Pete Koller Reflects on Loss of Late Brother + Frontman Lou - NewsBreak: Local News & Alerts",
+    "src": "NewsBreak: Local News & Alerts",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUEQ2d0VUNWdEWXBvNk02VUdpWkc1WlRvUGpqOGVQZmotdU9Xd3lvR2VZRFotWXdwblFCbHktRUdnTlF6UjQ2bmNSRHhTbmFsNi1OSjRQZTNEa1hMUXhjVFRtTHVPVjVHQzBuU1BrREs2T01pak9Sai1BcERqRU5GSk5makpHUTNWTThwS0tIUnFGcVk0eWQxQUxpOHVhRlRQMUVvQ1ppZXdmVnpUaFNSa3JmOEU1VzN0NjlxOUcwRkM5VTF2eDNZY0JCOWh6WUtrNkN3VXdSY0JtSnlhR2c?oc=5",
+    "timestamp": "2026-12-22T03:28:12+00:00",
+    "isoDate": "2026-12-22",
+    "date": "22 Dez",
+    "d": "'He Was Unique' - Sick of It All's Pete Koller Reflects on Loss of Late Brother + Frontman Lou NewsBreak: Local News & Alerts",
+    "category": "core",
+    "sources": [
+      {
+        "name": "NewsBreak: Local News & Alerts",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUEQ2d0VUNWdEWXBvNk02VUdpWkc1WlRvUGpqOGVQZmotdU9Xd3lvR2VZRFotWXdwblFCbHktRUdnTlF6UjQ2bmNSRHhTbmFsNi1OSjRQZTNEa1hMUXhjVFRtTHVPVjVHQzBuU1BrREs2T01pak9Sai1BcERqRU5GSk5makpHUTNWTThwS0tIUnFGcVk0eWQxQUxpOHVhRlRQMUVvQ1ppZXdmVnpUaFNSa3JmOEU1VzN0NjlxOUcwRkM5VTF2eDNZY0JCOWh6WUtrNkN3VXdSY0JtSnlhR2c?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
+  },
+  {
     "title": "Dino Moves: seguindo seu coração e sua música por Portugal - The Portugal News",
     "src": "The Portugal News",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbmduSk84ekhTT052U1cyalZLdE40Q0RzYVdxbDFGNm5sNXRuTGlHRUFTT2ZidjZROGoxNjduOUVPdVBzcDYteXhwMjJscVBPcDdYMW01ZkRDOWM2R1Z1dHRVV3ZnQmxodmNfeE8xVmNEd2psTm1QUC1xSC1fSjhELTVkS2M4NFBCS2d6T3pWQkpIanlHRmlKUGRZMjJJS1NOalRUWWRoMmRBQTIwdDZmemhuQ3JNM0tkUDhfQg?oc=5",
@@ -24686,31 +25882,6 @@
       {
         "name": "The Music Universe",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaXN3R1J1emtqbG5tdjE4b0lYNVBOcXkwNmJzT0U2clJJSUFpdGlIOEhQQkhFQnYzT1VUMFlOSGx4NXdua2ZDZ3VDU2tLSlUxdmowSzJSM3lKOFZnM2xDTjlaTWRGYzlZY3NHWEktbHp5cEVTNkJkOF9DdVUyRGR5TUZzeHlzd0Yy?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": false,
-    "isPT": false,
-    "isCore": false,
-    "star": false,
-    "kind": "news",
-    "section": "buzz"
-  },
-  {
-    "title": "Looking Ahead: A Release Calendar of Upcoming Albums in 2027 - Billboard",
-    "src": "Billboard",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWTltcnJqRWpzLTJIdUNrYXJQWEtLTkg3NVBGQl9qbEZybllOWnNBTHF5UUx6MTBoMG4wOWN1aDk4Z0l0c3pFVnM3MEJQeDVqWHp4eThYaF9WR0lCbFlnMUczblJoS2l0bnlEdFhza0QyeG52bWVvWHZLX195X2g1eVNnR3hRLXZ5UjExRk9NUQ?oc=5",
-    "timestamp": "2026-12-21T17:21:03+00:00",
-    "isoDate": "2026-12-21",
-    "date": "21 Dez",
-    "d": "Looking Ahead: A Release Calendar of Upcoming Albums in 2027 Billboard",
-    "category": "general",
-    "sources": [
-      {
-        "name": "Billboard",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWTltcnJqRWpzLTJIdUNrYXJQWEtLTkg3NVBGQl9qbEZybllOWnNBTHF5UUx6MTBoMG4wOWN1aDk4Z0l0c3pFVnM3MEJQeDVqWHp4eThYaF9WR0lCbFlnMUczblJoS2l0bnlEdFhza0QyeG52bWVvWHZLX195X2g1eVNnR3hRLXZ5UjExRk9NUQ?oc=5"
       }
     ],
     "status": "official",
@@ -28556,7 +29727,7 @@
       }
     ],
     "mbid": "702f9748-2b52-4bb7-afb8-2889612b724f",
-    "star": true,
+    "star": false,
     "kind": "release",
     "section": "recent"
   },
@@ -43671,7 +44842,7 @@
       }
     ],
     "mbid": "85ccedf4-7ae1-4138-972c-720f8807dd27",
-    "star": true,
+    "star": false,
     "kind": "release",
     "section": "recent"
   },
