@@ -387,10 +387,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -412,10 +412,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -437,10 +437,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -562,10 +562,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -587,10 +587,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -612,10 +612,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -637,10 +637,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -662,10 +662,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -691,10 +691,10 @@
     "status": "rumor",
     "confidence": "medium",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -716,10 +716,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -877,7 +877,7 @@
     "title": "Paula Teles apresenta “Mátria” no Coliseu Club a 27 de março - Glam Magazine",
     "src": "Glam Magazine",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNODhfdngzREhuRnFVVW9WTDhqOE1mVXl5NFN0N2IzOHNvUXF5eVlRbnB1VGdhQUh6SUlRVVZhWHRMRUQwX29pZkJDRHZVT0pxRWxka1Q0UTFqdG0yY3R5anJaTFo4YWdIRFo0M2JxTDc0cDJTNGw2OS1VbTlDbHhPajZLalBwMVF1dk9NLQ?oc=5",
-    "timestamp": "2026-12-29T12:31:26+00:00",
+    "timestamp": "2026-12-29T12:55:27+00:00",
     "isoDate": "2026-12-29",
     "date": "29 Dez",
     "d": "Paula Teles apresenta “Mátria” no Coliseu Club a 27 de março Glam Magazine",
@@ -941,10 +941,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -966,10 +966,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -991,10 +991,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -1437,7 +1437,7 @@
     "title": "Era uma das musas da televisão portuguesa dos anos 90. E nada fazia prever que hoje tivesse esta profissão - TVI",
     "src": "TVI",
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQc1N3VVRmMXVaaTFBOXA3eW83el9sSHRHNEtvQVdnajBOTnpBblVfbm9iQmU1S2ZFbWI5RERzNkRrQmpleWF5ZnpuME5iX3FBdGowSFBuc0Q5c1huc001Z0hrX0c1NjVMaTM5RnotZllSSW80SEhaWElwb0p2LXhkZExpOWpBWWpaR1N1VDlCanA5NHRYUkJ4SnRscjlzUmtNV3k0dFp6NEVnQTMtTVVRbFFfWmxKalJRYl85T0YwbXI5VlREbjYxeXk3bUQxR3lieEVmNFpSY0NwcDViUTFJajBiZVAxdUxVM1dWbWRyVWh4QQ?oc=5",
-    "timestamp": "2026-12-29T16:41:15+00:00",
+    "timestamp": "2026-12-29T14:55:01+00:00",
     "isoDate": "2026-12-29",
     "date": "29 Dez",
     "d": "Era uma das musas da televisão portuguesa dos anos 90. E nada fazia prever que hoje tivesse esta profissão TVI",
@@ -1446,6 +1446,556 @@
       {
         "name": "TVI",
         "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQc1N3VVRmMXVaaTFBOXA3eW83el9sSHRHNEtvQVdnajBOTnpBblVfbm9iQmU1S2ZFbWI5RERzNkRrQmpleWF5ZnpuME5iX3FBdGowSFBuc0Q5c1huc001Z0hrX0c1NjVMaTM5RnotZllSSW80SEhaWElwb0p2LXhkZExpOWpBWWpaR1N1VDlCanA5NHRYUkJ4SnRscjlzUmtNV3k0dFp6NEVnQTMtTVVRbFFfWmxKalJRYl85T0YwbXI5VlREbjYxeXk3bUQxR3lieEVmNFpSY0NwcDViUTFJajBiZVAxdUxVM1dWbWRyVWh4QQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Jim Root Reflects On Slipknot’s Lineup Changes & NDAs: “This Is Not An Easy Profession”",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/29/news/jim-root-reflects-on-slipknots-lineup-changes-ndas-this-is-not-an-easy-profession/",
+    "timestamp": "2026-12-29T19:07:15+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "\"We've had to move forward in ways that none of us were sure would work.\" The post Jim Root Reflects On Slipknot’s Lineup Changes & NDAs: “This Is Not An Easy Profession” appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/29/news/jim-root-reflects-on-slipknots-lineup-changes-ndas-this-is-not-an-easy-profession/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "The 5 Best Hair Metal One-Hit Wonders - Grunge",
+    "src": "Grunge",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xazhZTnRMaER6dXZSSHlOTVFZTWdvMWg0cFduOVBBb3FLQlNZYTF6d3VFdEpfVG5wM0x0eFNCX1NoUl8wR1REc0xCTkJRdEFhMmRiaVJ2ZzV6eW91cDM2Rk1TWVVBS0NxVkdzcHZsNUU?oc=5",
+    "timestamp": "2026-12-29T19:07:00+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "The 5 Best Hair Metal One-Hit Wonders Grunge",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Grunge",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xazhZTnRMaER6dXZSSHlOTVFZTWdvMWg0cFduOVBBb3FLQlNZYTF6d3VFdEpfVG5wM0x0eFNCX1NoUl8wR1REc0xCTkJRdEFhMmRiaVJ2ZzV6eW91cDM2Rk1TWVVBS0NxVkdzcHZsNUU?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Fu Manchu Share Tease Of New Material As Work Begins On Their Fourteenth Studio Album",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/29/news/fu-manchu-share-tease-of-new-material-as-work-begins-on-their-fourteenth-studio-album/",
+    "timestamp": "2026-12-29T18:37:51+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "Fresh from the practice room. The post Fu Manchu Share Tease Of New Material As Work Begins On Their Fourteenth Studio Album appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/29/news/fu-manchu-share-tease-of-new-material-as-work-begins-on-their-fourteenth-studio-album/"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "medium",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Team Sleep’s CrookOne Is Seeking Financial Aid Following Recent Heart Attack & Surgery",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/29/news/team-sleeps-crookone-is-seeking-financial-aid-following-recent-heart-attack-surgery/",
+    "timestamp": "2026-12-29T18:27:18+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "He is currently facing a six-month recovery period. The post Team Sleep’s CrookOne Is Seeking Financial Aid Following Recent Heart Attack & Surgery appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/29/news/team-sleeps-crookone-is-seeking-financial-aid-following-recent-heart-attack-surgery/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Till Lindemann’s Latest Single “Ohne Sex” Gets New Remix From RAIZHELL",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/29/news/till-lindemanns-latest-single-ohne-sex-gets-new-remix-from-raizhell/",
+    "timestamp": "2026-12-29T18:14:22+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "Part of an upcoming physical EP release for that track. The post Till Lindemann’s Latest Single “Ohne Sex” Gets New Remix From RAIZHELL appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/29/news/till-lindemanns-latest-single-ohne-sex-gets-new-remix-from-raizhell/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Memoriam’s Karl Willetts Says Metallica’s James Hetfield Can “F*ck Himself” For ‘Criticizing’ Artists Who Mix Politics With Their Live Shows",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/29/news/memoriams-karl-willetts-says-metallicas-james-hetfield-can-fck-himself-for-criticizing-artists-who-mix-politics-with-their-live-shows/",
+    "timestamp": "2026-12-29T17:59:48+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "Willetts has responded to Hetfield's infamous October onstage commentary. The post Memoriam’s Karl Willetts Says Metallica’s James Hetfield Can “F*ck Himself” For ‘Criticizing’ Artists Who Mix Politics With Their Live Shows appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/29/news/memoriams-karl-willetts-says-metallicas-james-hetfield-can-fck-himself-for-criticizing-artists-who-mix-politics-with-their-live-shows/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Watch Kelly Osbourne And Corey Taylor On Never Mind The Buzzcocks",
+    "src": "Loudwire",
+    "url": "https://loudwire.com/kelly-osbourne-corey-taylor-british-game/",
+    "timestamp": "2026-12-29T17:51:06+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "Kelly Osbourne and Slipknot's Corey Taylor both appear in the latest episode of a long-running British game show. Continue reading…",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://loudwire.com/kelly-osbourne-corey-taylor-british-game/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Loathe Shout Out Meshuggah, Steely Dan, The Fall of Troy + More In ‘What’s In My Bag’",
+    "src": "Metal Injection",
+    "url": "https://metalinjection.net/news/loathe-shout-out-meshuggah-steely-dan-the-fall-of-troy-more-in-whats-in-my-bag",
+    "timestamp": "2026-12-29T17:50:44+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "British nu-metalcore band Loathe were recent guests on Amoeba Music's What's In My Bag? series, where they venture through the store picking up some of their favorite records. For a […] The post Loathe Shout Out Meshuggah, Steely Dan, The Fall of Troy + More In ‘What’s In My Bag’ appeared first on Metal Injection .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://metalinjection.net/news/loathe-shout-out-meshuggah-steely-dan-the-fall-of-troy-more-in-whats-in-my-bag"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "P.O.D.'s SONNY SANDOVAL On Upcoming Album: 'As We Continue To Drop More Singles, You'll See More Of The Dynamic And The Melody And The Groove'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/p-o-d-s-sonny-sandoval-on-upcoming-album-as-we-continue-to-drop-more-singles-youll-see-more-of-the-dynamic-and-the-melody-and-the-groove",
+    "timestamp": "2026-12-29T17:50:30+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "P.O.D. frontman Sonny Sandoval says fans have only heard one facet of the San Diego band's upcoming twelfth studio album through its punishing recent singles \"Outbreak\" and \"Vampires & Parasites\", promising that future releases will showcase more of the group's dynamic, melodic and groove-driven sid...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/p-o-d-s-sonny-sandoval-on-upcoming-album-as-we-continue-to-drop-more-singles-youll-see-more-of-the-dynamic-and-the-melody-and-the-groove"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Watch: Loathe Take Part In Amoeba Music’s ‘What’s In My Bag?’",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/29/news/watch-loathe-take-part-in-amoeba-musics-whats-in-my-bag/",
+    "timestamp": "2026-12-29T17:24:34+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "Taking home everything from extreme metal to classic rock and funk. The post Watch: Loathe Take Part In Amoeba Music’s ‘What’s In My Bag?’ appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/29/news/watch-loathe-take-part-in-amoeba-musics-whats-in-my-bag/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "BURNING WITCHES Announce New Singer KIM JENNETT",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/burning-witches-announce-new-singer-kim-jennett",
+    "timestamp": "2026-12-29T17:11:06+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "Multi-national traditional/power metal band BURNING WITCHES has announced British vocalist Kim Jennett as its new permanent lead singer. On Tuesday, December 29, BURNING WITCHES unveiled the news via social media alongside a video featuring snippets from Jennett's audition, writing: \"Dear WITCHES fa...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/burning-witches-announce-new-singer-kim-jennett"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Metal Injection's Top 10 Vinyl Releases of 2026",
+    "src": "Metal Injection",
+    "url": "https://metalinjection.net/exclusive-2/metal-injections-top-10-vinyl-releases-of-2026",
+    "timestamp": "2026-12-29T17:04:58+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "A lot of great records hit wax this year. Here are our ten favorites. The post Metal Injection's Top 10 Vinyl Releases of 2026 appeared first on Metal Injection .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://metalinjection.net/exclusive-2/metal-injections-top-10-vinyl-releases-of-2026"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Italian Prog Metal Band Red Code Explore Self-Destruction In Dystopian “Toxic Karma” Video - That Eric Alper",
+    "src": "That Eric Alper",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVHhZd3hHa2pKTHhIWnJsbWh3UUNDMjc5VFF4N0ZHSE9lczRQb05TaEx0Q29sNnFxSl9IZW5Oazc3aURsQUdtNk1yTy1ZOW1zRUxoQXVadTlWZ2Y5V2ItaVhnSUxSakFzZm9Za1Z4emZ5T0FtQTZycFhaSXBuZ2haMTF1Y1d1bmtuRTcxQ09RY0ZBdlhiODBWc191aXoxeTQtelR2TDhSUXRTRm5NSmlfWTFWX0ZxckdyUWFrcXp6WXB5OUlLaUREZm9n?oc=5",
+    "timestamp": "2026-12-29T13:24:18+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "Italian Prog Metal Band Red Code Explore Self-Destruction In Dystopian “Toxic Karma” Video That Eric Alper",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "That Eric Alper",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVHhZd3hHa2pKTHhIWnJsbWh3UUNDMjc5VFF4N0ZHSE9lczRQb05TaEx0Q29sNnFxSl9IZW5Oazc3aURsQUdtNk1yTy1ZOW1zRUxoQXVadTlWZ2Y5V2ItaVhnSUxSakFzZm9Za1Z4emZ5T0FtQTZycFhaSXBuZ2haMTF1Y1d1bmtuRTcxQ09RY0ZBdlhiODBWc191aXoxeTQtelR2TDhSUXRTRm5NSmlfWTFWX0ZxckdyUWFrcXp6WXB5OUlLaUREZm9n?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "“I wore a big, stupid spiked necklace and acted like I was Sid Vicious – but I was only 15 years old”: Forget BabyMetal and Hanabie – SiM are Japanese metal’s cat-loving secret weapon - Louder",
+    "src": "Louder",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV25pai15Z2RyYXYzbTN4MmJ2aW1xWUFodTYyb2hMNG5QMHk5UHFlVUU4bmk2aHRfcjhTanRCY1BRU1EwakFUa0FoVmZ1dm1oNFVrYi0wcC1DX2lueDNDUVRfQlJKNTdZazdETW92eTEtNVRhMXdoM0tmNmttYkYtNVNSUXM?oc=5",
+    "timestamp": "2026-12-29T10:00:00+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "“I wore a big, stupid spiked necklace and acted like I was Sid Vicious – but I was only 15 years old”: Forget BabyMetal and Hanabie – SiM are Japanese metal’s cat-loving secret weapon Louder",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Louder",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV25pai15Z2RyYXYzbTN4MmJ2aW1xWUFodTYyb2hMNG5QMHk5UHFlVUU4bmk2aHRfcjhTanRCY1BRU1EwakFUa0FoVmZ1dm1oNFVrYi0wcC1DX2lueDNDUVRfQlJKNTdZazdETW92eTEtNVRhMXdoM0tmNmttYkYtNVNSUXM?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Anthony Davis is reportedly being traded to Warriors for Draymond Green in blockbuster deal - On3",
+    "src": "On3",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaVdUN3NJNWhRSHN2bzVta1dJd2QtbTVQNS1xQ1ZYVkhTRjJ3LWJ2OExwbXM5d3lSQ2VJSjFkTjJBT0w3Q0Z3Rzd5OWZOek9FQlp1dkNBUzZlQ1RlU2tNbFo4dEZ5aG11aTA4djRBV0c5bjcyVHpMc0x0NGg2QVFkN294THZacDBPQmo3eWFsN3h6S05XX1pETnF4WGpkRG1ua0cyVTZlX0t3dFdpUk5fVl83QU1veC02R0N3VlF6RC1JVDFyVDhR?oc=5",
+    "timestamp": "2026-12-29T18:43:34+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "Anthony Davis is reportedly being traded to Warriors for Draymond Green in blockbuster deal On3",
+    "category": "general",
+    "sources": [
+      {
+        "name": "On3",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaVdUN3NJNWhRSHN2bzVta1dJd2QtbTVQNS1xQ1ZYVkhTRjJ3LWJ2OExwbXM5d3lSQ2VJSjFkTjJBT0w3Q0Z3Rzd5OWZOek9FQlp1dkNBUzZlQ1RlU2tNbFo4dEZ5aG11aTA4djRBV0c5bjcyVHpMc0x0NGg2QVFkN294THZacDBPQmo3eWFsN3h6S05XX1pETnF4WGpkRG1ua0cyVTZlX0t3dFdpUk5fVl83QU1veC02R0N3VlF6RC1JVDFyVDhR?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Watch SZA and Travis Scott Drag Race Through a New “Low” Video",
+    "src": "Pitchfork",
+    "url": "https://pitchfork.com/story/watch-sza-drag-race-through-a-new-low-video/",
+    "timestamp": "2026-12-29T18:08:57+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Pitchfork",
+        "url": "https://pitchfork.com/story/watch-sza-drag-race-through-a-new-low-video/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Notre Dame is reportedly coming hard after Kenny Minchey, who also has an injury - Yahoo Sports",
+    "src": "Yahoo Sports",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSGlJbk9PTVVka3czUENYTXc0UU02MGUwU1RySXU4ODZ2Wk1XS1NnYVNvQnVJeHI4Z3ZIQnVqanI5VnZZejNQU0FTdm50d1NLSHB5ZTlMT2JJTW5lX25TY0prV3JmNHJ2ajhLTk03dEhhS2Z0U2x3b3FHbE1YY2IxbnRjMmhFN3J1X2VqUXROODNHSHZZakhEcF9tc3l2dHNl?oc=5",
+    "timestamp": "2026-12-29T18:00:11+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "Notre Dame is reportedly coming hard after Kenny Minchey, who also has an injury Yahoo Sports",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSGlJbk9PTVVka3czUENYTXc0UU02MGUwU1RySXU4ODZ2Wk1XS1NnYVNvQnVJeHI4Z3ZIQnVqanI5VnZZejNQU0FTdm50d1NLSHB5ZTlMT2JJTW5lX25TY0prV3JmNHJ2ajhLTk03dEhhS2Z0U2x3b3FHbE1YY2IxbnRjMmhFN3J1X2VqUXROODNHSHZZakhEcF9tc3l2dHNl?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Telepathy release new live music video for ‘Oath’ - Distorted Sound Magazine -",
+    "src": "Distorted Sound Magazine -",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMTYxZ0FUQjcyVWtxRXFZS0NYM19xUjhET2hrc2cxeHRkQ1dYelJoTHoxUlJISjVkQW91cm94dm9faDF2X1JRYUxFMU5rak9pWlg0UVVGT3JlZEUyUVlpTFVlLS1KUG1VSE85ZG1Hb3Y2c2J1OHc2aUlwVEktZGpGR0ZQQjg?oc=5",
+    "timestamp": "2026-12-29T17:07:06+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "Telepathy release new live music video for ‘Oath’ Distorted Sound Magazine -",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Distorted Sound Magazine -",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMTYxZ0FUQjcyVWtxRXFZS0NYM19xUjhET2hrc2cxeHRkQ1dYelJoTHoxUlJISjVkQW91cm94dm9faDF2X1JRYUxFMU5rak9pWlg0UVVGT3JlZEUyUVlpTFVlLS1KUG1VSE85ZG1Hb3Y2c2J1OHc2aUlwVEktZGpGR0ZQQjg?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Spider-Man: Brand New Day Extended Cut Drops on Netflix",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/spider-man-brand-new-day-extended-cut-netflix/",
+    "timestamp": "2026-12-29T17:05:16+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "It is streaming exclusively through a staggered global licensing deal with Sony. Spider-Man: Brand New Day Extended Cut Drops on Netflix Eddie Fu",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/spider-man-brand-new-day-extended-cut-netflix/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Simon Cowell Signs Disney+ Deal for New Music Show - Daily Beirut",
+    "src": "Daily Beirut",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU0dLSzlmTGdvVENrU1IzVjEtSGdhX0wyWWplRGRTVW5XUU1VWDluUkd6ZkN3N08wVy1HUTlaY09QZE90VFYzRVVXQl82OThjYTEzWmVUYjFKQXE2dENiN0Exd2JtcV9xemE3M0RQWGlVdFVDbWlXYlc2eC1nN3cxdGdkUG43LXlxMS1QTUNHY0x2YlFQTlpMQkJTTQ?oc=5",
+    "timestamp": "2026-12-29T15:56:30+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "Simon Cowell Signs Disney+ Deal for New Music Show Daily Beirut",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Daily Beirut",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU0dLSzlmTGdvVENrU1IzVjEtSGdhX0wyWWplRGRTVW5XUU1VWDluUkd6ZkN3N08wVy1HUTlaY09QZE90VFYzRVVXQl82OThjYTEzWmVUYjFKQXE2dENiN0Exd2JtcV9xemE3M0RQWGlVdFVDbWlXYlc2eC1nN3cxdGdkUG43LXlxMS1QTUNHY0x2YlFQTlpMQkJTTQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Forty’s Souls Interview – RGM Introducing - RGM : Reyt Good Magazine",
+    "src": "RGM : Reyt Good Magazine",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QR0tQLW1TQkFXazUtZERKc20zdnNlVkp3YTAzdG9qN3Y0RXFfNndRQ1Exb2FPZzNzZVY4cUNlZHJpZi16ejJfQWtKTEpwZWdIb1NQUkxMRnB0RjlqWWZla0ZweVRPMWdXV2ZydF9qVnZkS3o5N3c?oc=5",
+    "timestamp": "2026-12-29T13:13:45+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "Forty’s Souls Interview – RGM Introducing RGM : Reyt Good Magazine",
+    "category": "general",
+    "sources": [
+      {
+        "name": "RGM : Reyt Good Magazine",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QR0tQLW1TQkFXazUtZERKc20zdnNlVkp3YTAzdG9qN3Y0RXFfNndRQ1Exb2FPZzNzZVY4cUNlZHJpZi16ejJfQWtKTEpwZWdIb1NQUkxMRnB0RjlqWWZla0ZweVRPMWdXV2ZydF9qVnZkS3o5N3c?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "António Pinho Vargas apresenta recital a solo no Teatro Mascarenhas Gregório em Silves - diariOnline Região Sul",
+    "src": "diariOnline Região Sul",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT0VQMGV2SE5TNWtHVnhFeEtUQmM4NEdMdTlXakZvTFo2Q0hxNXVKLV9GMGxoMm1VbkRFNjFkVklVRjI4M1Bad3hsQ0xKVnZqYTU3NzJoTzhBOXUzWElhQmxBT1BhcjhhUjczeGhEWU9KWUlRaW45UjJxRVdoUEJHWWdEUjljakE4LXNETjhMMzM3dzBzWS1fWlhuS3ZXOFlZLVFOZENfZlhyQnc2dDF5VDdiS1dtQ0JKYnY1NGJydE1RY1l5RVpXRUlIdGJHQQ?oc=5",
+    "timestamp": "2026-12-29T18:02:00+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "António Pinho Vargas apresenta recital a solo no Teatro Mascarenhas Gregório em Silves diariOnline Região Sul",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "diariOnline Região Sul",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT0VQMGV2SE5TNWtHVnhFeEtUQmM4NEdMdTlXakZvTFo2Q0hxNXVKLV9GMGxoMm1VbkRFNjFkVklVRjI4M1Bad3hsQ0xKVnZqYTU3NzJoTzhBOXUzWElhQmxBT1BhcjhhUjczeGhEWU9KWUlRaW45UjJxRVdoUEJHWWdEUjljakE4LXNETjhMMzM3dzBzWS1fWlhuS3ZXOFlZLVFOZENfZlhyQnc2dDF5VDdiS1dtQ0JKYnY1NGJydE1RY1l5RVpXRUlIdGJHQQ?oc=5"
       }
     ],
     "status": "official",
@@ -3217,13 +3767,13 @@
     "section": "news"
   },
   {
-    "title": "God Forbid & All That Remains Members Speak On Liberalism & Conservatism In Metal",
+    "title": "God Forbid & All That Remains Members Speak On Liberalism & Conservatism In Metal (Updated)",
     "src": "ThePRP",
     "url": "https://www.theprp.com/2026/12/28/news/god-forbid-all-that-remains-members-speak-on-liberalism-conservatism-in-metal/",
     "timestamp": "2026-12-28T18:21:18+00:00",
     "isoDate": "2026-12-28",
     "date": "28 Dez",
-    "d": "Sparked by Zakk Wylde's recent shred-laden take on the U.S. national anthem. The post God Forbid & All That Remains Members Speak On Liberalism & Conservatism In Metal appeared first on Theprp.com .",
+    "d": "Sparked by Zakk Wylde's recent shred-laden take on the U.S. national anthem. The post God Forbid & All That Remains Members Speak On Liberalism & Conservatism In Metal (Updated) appeared first on Theprp.com .",
     "category": "metal",
     "sources": [
       {
@@ -5100,6 +5650,56 @@
     "star": false,
     "kind": "news",
     "section": "buzz"
+  },
+  {
+    "title": "Ethel Cain Posts Tumblr Screed About Rumored Lana Del Rey Song - Vulture",
+    "src": "Vulture",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91LXk4QVd0aW1VZlJYQmRKZWJZeE5Ici1RaEo2VVVteGpuVjR5V2VYaHVON2ZwQ0lyVWFveXM4bDFYV215bkZHcVVxMktqLXN4S0RlcVNfTFVNdl9sUm9QY3Nqd05TSjg2WnVBNWgyVGtFaXczOFAybjVR?oc=5",
+    "timestamp": "2026-12-28T17:25:05+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "Ethel Cain Posts Tumblr Screed About Rumored Lana Del Rey Song Vulture",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Vulture",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91LXk4QVd0aW1VZlJYQmRKZWJZeE5Ici1RaEo2VVVteGpuVjR5V2VYaHVON2ZwQ0lyVWFveXM4bDFYV215bkZHcVVxMktqLXN4S0RlcVNfTFVNdl9sUm9QY3Nqd05TSjg2WnVBNWgyVGtFaXczOFAybjVR?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "O trabalho das Marionetas de Alcobaça e a sua presença na cultura portuguesa - TIL Magazine",
+    "src": "TIL Magazine",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YdFlCcHB2bGtJTXZjbHF5VTl6V1hrVklNMmxpZWI3RTRPZ1U1Z3J3VDdvYTNsV3JZRVVXTlQ2LXFSSDBaQ2NKTkpidk1KUHQzazZxNVl0S3FXUE1ia1VWbkU2ZlBDZ3lLZHdYR0owQ0NsRTU4MEltX29ibw?oc=5",
+    "timestamp": "2026-12-28T14:37:58+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "O trabalho das Marionetas de Alcobaça e a sua presença na cultura portuguesa TIL Magazine",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "TIL Magazine",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YdFlCcHB2bGtJTXZjbHF5VTl6V1hrVklNMmxpZWI3RTRPZ1U1Z3J3VDdvYTNsV3JZRVVXTlQ2LXFSSDBaQ2NKTkpidk1KUHQzazZxNVl0S3FXUE1ia1VWbkU2ZlBDZ3lLZHdYR0owQ0NsRTU4MEltX29ibw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
   },
   {
     "title": "RIVERS OF NIHIL Announces Headlining Shows Around CATTLE DECAPITATION Tour - Metal Injection",
@@ -7373,6 +7973,31 @@
     "section": "pt"
   },
   {
+    "title": "Disney May Restrict Bluetooth Speakers on Rides After Viral Videos Raise Concerns - AOL.ca",
+    "src": "AOL.ca",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOODZ5bFROVVQ2V1Z1WWQ3Nmo2c2FIT2VxaXprVWZPNk1vOXJJWUtQZ25MY285ZXZKV2tkTTE2M29iY0IxRmJheVc4YWxXenREZHJtRml0eW8wVjJtdEtCbmRBSkxQb0Uxa1E1cExoRm9DRUpQZHFCWnVJd0g0MWo3M01yU1pxRzg2?oc=5",
+    "timestamp": "2026-12-27T21:11:24+00:00",
+    "isoDate": "2026-12-27",
+    "date": "27 Dez",
+    "d": "Disney May Restrict Bluetooth Speakers on Rides After Viral Videos Raise Concerns AOL.ca",
+    "category": "general",
+    "sources": [
+      {
+        "name": "AOL.ca",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOODZ5bFROVVQ2V1Z1WWQ3Nmo2c2FIT2VxaXprVWZPNk1vOXJJWUtQZ25MY285ZXZKV2tkTTE2M29iY0IxRmJheVc4YWxXenREZHJtRml0eW8wVjJtdEtCbmRBSkxQb0Uxa1E1cExoRm9DRUpQZHFCWnVJd0g0MWo3M01yU1pxRzg2?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
     "title": "Fugazi Put Your Full Winter Rotation in One Shoe - Highsnobiety",
     "src": "Highsnobiety",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYnFIcTk0anIxZWl4b3RheVJFTzRTYXNyT3RvWmY3ZkRDLVVWcUVuME5URV9EbUFPRHBSalJtVjJLdkdleUpMLWNaMW40TmhkNXN1SGZ2YWpUTTZFdU02a1N1amNSVWRmRmV3TVFSaXlkY3pFczdmTGQ5cW1MMzRKcTQ2TEg?oc=5",
@@ -7820,7 +8445,7 @@
     "title": "Watch Zakk Wylde Shred the National Anthem at NFL Rams Vs Seahawks Game",
     "src": "Metal Injection",
     "url": "https://metalinjection.net/news/watch-zakk-wylde-shred-national-anthem-at-nfl-rams-vs-seahawks-game",
-    "timestamp": "2026-12-26T14:39:04+00:00",
+    "timestamp": "2026-12-26T20:48:08+00:00",
     "isoDate": "2026-12-26",
     "date": "26 Dez",
     "d": "Fans have opinions on how he did. The post Watch Zakk Wylde Shred the National Anthem at NFL Rams Vs Seahawks Game appeared first on Metal Injection .",
@@ -7829,6 +8454,10 @@
       {
         "name": "Metal Injection",
         "url": "https://metalinjection.net/news/watch-zakk-wylde-shred-national-anthem-at-nfl-rams-vs-seahawks-game"
+      },
+      {
+        "name": "Metal Injection",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRTYyT1pTTDQ4X1dvMkdHZGRtM3JrQmxiSE9ka09oVVQ4cUNVZUp3eDh4RGFDZGswWFRETVdUeHNjRkJFV3BiMmpsM1BXVVpLWU1NZXc5WDlsYjcxdHdETTRUNFlKa2hDNGJCZGpjdnhyVkFRcW9lc3NpUjh4bVgyQ1RJRUFZMUNzZEJ3cUdVaFd1YjE5MXVzRnRmN1A0bW1o?oc=5"
       }
     ],
     "status": "official",
@@ -8642,14 +9271,14 @@
     "section": "news"
   },
   {
-    "title": "Watch Zakk Wylde Shred National Anthem at NFL Rams Vs Seahawks Game - Metal Injection",
+    "title": "Watch Zakk Wylde Shred the National Anthem at NFL Rams Vs Seahawks Game - Metal Injection",
     "src": "Metal Injection",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRTYyT1pTTDQ4X1dvMkdHZGRtM3JrQmxiSE9ka09oVVQ4cUNVZUp3eDh4RGFDZGswWFRETVdUeHNjRkJFV3BiMmpsM1BXVVpLWU1NZXc5WDlsYjcxdHdETTRUNFlKa2hDNGJCZGpjdnhyVkFRcW9lc3NpUjh4bVgyQ1RJRUFZMUNzZEJ3cUdVaFd1YjE5MXVzRnRmN1A0bW1o?oc=5",
-    "timestamp": "2026-12-26T15:16:59+00:00",
+    "timestamp": "2026-12-26T20:48:08+00:00",
     "isoDate": "2026-12-26",
     "date": "26 Dez",
-    "d": "Watch Zakk Wylde Shred National Anthem at NFL Rams Vs Seahawks Game Metal Injection",
-    "category": "metal",
+    "d": "Watch Zakk Wylde Shred the National Anthem at NFL Rams Vs Seahawks Game Metal Injection",
+    "category": "core",
     "sources": [
       {
         "name": "Metal Injection",
@@ -8659,12 +9288,12 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
-    "isCore": false,
-    "star": true,
+    "isCore": true,
+    "star": false,
     "kind": "news",
-    "section": "news"
+    "section": "core"
   },
   {
     "title": "Everything We Know About Lana Del Rey’s Tenth Album - Rolling Stone",
@@ -13147,15 +13776,19 @@
       {
         "name": "NewsBreak: Local News & Alerts",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNDhBcmRUbmlOcXotalJxQ19jU002X2lFZk80dExsWjNmQTBEVHJlb2hZMDBJdThsNEFzajJvRy1pWmFuQ2hadGo0Y0hYVzZNSWZTZlkyUTBsSWpGRVhodU9FajJJRzh1VUhxckdhSVl3UHltbHZCdVE3R1QxSkJJbWllZTRYamlMczhHa0gwaEVOSktGS1p0RzRkUzdHcDBpU3NYXzRIanpjTU5oTWVaMjRLZDdrMG1wMk0zZVlta0NCUQ?oc=5"
+      },
+      {
+        "name": "VICE",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPejctbE9sRDBVRmQ1Rk9kQm1xTnFfSTZyUXAzMGVWWWdhUEFMbVduT3BiZjdGdVJMSUpyblM5aDI1aDFodUZVUE83cnREQ215M1llRkJYazY5ZGQwTlZaR3hNWU9ENGtWTlNQTDB6Nm5oUVZmWEdMbXB5SDZTYl95cmZkaG1YNW1VMGJXeDl6TngtZW5pYUk4b2RPeFgyTnN4NjJDV1JQcw?oc=5"
       }
     ],
     "status": "official",
     "confidence": "confirmed",
-    "sourceCount": 1,
+    "sourceCount": 2,
     "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": false,
+    "star": true,
     "kind": "news",
     "section": "news"
   },
