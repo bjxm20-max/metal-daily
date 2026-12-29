@@ -462,10 +462,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -741,10 +741,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -1016,10 +1016,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -1041,10 +1041,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -1062,6 +1062,401 @@
     "releaseKey": "pitchfork|human assholes",
     "kind": "review",
     "section": "rev"
+  },
+  {
+    "b": "Sebittu",
+    "t": "Zeroth Chaos",
+    "g": "black",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "29 Dez",
+    "isoDate": "2026-12-29",
+    "url": "https://alterportal.net/2026_albums/191191-sebittu-zeroth-chaos-2026.html",
+    "d": "Melodic Black Metal",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/191191-sebittu-zeroth-chaos-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "title": "The Punk Menswear Brand Justin Theroux Can’t Get Enough Of - InsideHook",
+    "src": "InsideHook",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40bXFzUmUxUkVDbnc3bjQxaC1ZbERMdEg3UEN0a0d5MGxZUTM5X1QyenVoRFp1VFZyZFdYQ2FMWnhNNGZOOEVtbEExdFpPem9uaUlYSmtDeVVsYWR6RGVleklFcU96dGc?oc=5",
+    "timestamp": "2026-12-29T16:51:47+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "The Punk Menswear Brand Justin Theroux Can’t Get Enough Of InsideHook",
+    "category": "core",
+    "sources": [
+      {
+        "name": "InsideHook",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40bXFzUmUxUkVDbnc3bjQxaC1ZbERMdEg3UEN0a0d5MGxZUTM5X1QyenVoRFp1VFZyZFdYQ2FMWnhNNGZOOEVtbEExdFpPem9uaUlYSmtDeVVsYWR6RGVleklFcU96dGc?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Death Metal Pioneer CHRIS REIFERT Of DEATH And AUTOPSY To Release Autobiography In 2027: 'I Have A Head Full Of Crazy Stories'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/death-metal-pioneer-chris-reifert-of-death-and-autopsy-to-release-autobiography-in-2027-i-have-a-head-full-of-crazy-stories",
+    "timestamp": "2026-12-29T16:35:52+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "Bazillion Points Books has announced the upcoming release of death metal pioneer Chris Reifert's autobiography. Preorders for the as-yet-untitled memoir will ship in April 2027 ahead of a worldwide release in summer 2027. Billed by the independent music publisher as an \"unusual death metal memoir\",...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/death-metal-pioneer-chris-reifert-of-death-and-autopsy-to-release-autobiography-in-2027-i-have-a-head-full-of-crazy-stories"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Interview: Naked Raygun on ‘Live at Riot Fest’ - New Noise Magazine",
+    "src": "New Noise Magazine",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa2tDMWJ0cG4xMG1jbm9ZU2JLNGpnLVN5a0E0VDk1R1VHMTJhZ1FIek8tUV9qeU9Gc0J1bXByc0JlWG1aQTl0aDJ3azNUbkoweGJSWTIySHplS0Y5bk8tMTVUMHpIbk4yMGNvYUtKN3NnWG80cFRuXzlLR3RtUll5ajVCOW1Rd3pCTGJRZQ?oc=5",
+    "timestamp": "2026-12-29T15:51:23+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "Interview: Naked Raygun on ‘Live at Riot Fest’ New Noise Magazine",
+    "category": "core",
+    "sources": [
+      {
+        "name": "New Noise Magazine",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa2tDMWJ0cG4xMG1jbm9ZU2JLNGpnLVN5a0E0VDk1R1VHMTJhZ1FIek8tUV9qeU9Gc0J1bXByc0JlWG1aQTl0aDJ3azNUbkoweGJSWTIySHplS0Y5bk8tMTVUMHpIbk4yMGNvYUtKN3NnWG80cFRuXzlLR3RtUll5ajVCOW1Rd3pCTGJRZQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Metallica Opens Life Burns Faster Residency at Las Vegas Sphere, First Metal Act to Play Venue - Boston's ROCK 92.9",
+    "src": "Boston's ROCK 92.9",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWUVGdjJ3OHJRaFM1bkl1VVc0Nkw0RVQzdC1IeVJZZG5meU9jTHFlcnFkZG01NC02UE1waXBqT2NBSDVXRUpfTk1ldVdjTHJrcVMtVC1RTC1Ja19HdnpkNURtSlhGbkdDZzBxN0tucXBUS2F2Vk1MbDdib3pmeG02RUhXUDZZRjRmdFdGcEpRb2dmNjlaLWdvQXBnQ3dQSDJlaFVWQ0hrNFVJMmdHYzMtb0wtR0lzVUhFRHhzcmphTFRUQUJXeFdhRk9R?oc=5",
+    "timestamp": "2026-12-29T15:48:37+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "Metallica Opens Life Burns Faster Residency at Las Vegas Sphere, First Metal Act to Play Venue Boston's ROCK 92.9",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Boston's ROCK 92.9",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWUVGdjJ3OHJRaFM1bkl1VVc0Nkw0RVQzdC1IeVJZZG5meU9jTHFlcnFkZG01NC02UE1waXBqT2NBSDVXRUpfTk1ldVdjTHJrcVMtVC1RTC1Ja19HdnpkNURtSlhGbkdDZzBxN0tucXBUS2F2Vk1MbDdib3pmeG02RUhXUDZZRjRmdFdGcEpRb2dmNjlaLWdvQXBnQ3dQSDJlaFVWQ0hrNFVJMmdHYzMtb0wtR0lzVUhFRHhzcmphTFRUQUJXeFdhRk9R?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Poppy on \"End of You\" Grammy Nomination: \"It Feels Like a Significant Moment For the Genre\"",
+    "src": "Metal Injection",
+    "url": "https://metalinjection.net/news/poppy-on-end-of-you-grammy-nomination-it-feels-like-a-significant-moment-for-the-genre",
+    "timestamp": "2026-12-29T15:28:17+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "Even if you're the type to bemoan the Grammys, you probably saw a couple of weeks ago that they released the full nomination list for the upcoming 69th edition of […] The post Poppy on \"End of You\" Grammy Nomination: \"It Feels Like a Significant Moment For the Genre\" appeared first on Metal Injection .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://metalinjection.net/news/poppy-on-end-of-you-grammy-nomination-it-feels-like-a-significant-moment-for-the-genre"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "THE BERZERKER's LUKE KENNY On Band's Comeback, Future Music And U.S. Touring Prospects",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/the-berzerkers-luke-kenny-on-bands-comeback-future-music-and-u-s-touring-prospects",
+    "timestamp": "2026-12-29T15:09:10+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "Australian industrial death metal and speedcore pioneers THE BERZERKER returned to the stage in 2026 after nearly two decades away, and founder Luke Kenny has now opened up about what sparked the unexpected reunion — as well as where the band goes from here. In a rare, nearly hour-long interview pub...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/the-berzerkers-luke-kenny-on-bands-comeback-future-music-and-u-s-touring-prospects"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Disney Teases New Carousel of Progress Voiced By Bryan Cranston",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/disney-new-carousel-of-progress-bryan-cranston/",
+    "timestamp": "2026-12-29T16:39:11+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "The updated attraction will open in spring 2027. Disney Teases New Carousel of Progress Voiced By Bryan Cranston Alex Young",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/disney-new-carousel-of-progress-bryan-cranston/"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "medium",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "King Crimson Unveil New Mix of “The Court of the Crimson King” Combining 1969 Studio and 2018 Live Versions",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/king-crimson-the-court-of-the-crimson-king-2026-mix/",
+    "timestamp": "2026-12-29T16:38:22+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "The mix comes courtesy of the ongoing \"Stormy Mondays\" series curated by Alex \"Stormy\" Mundy. King Crimson Unveil New Mix of “The Court of the Crimson King” Combining 1969 Studio and 2018 Live Versions Langdon Hickman",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/king-crimson-the-court-of-the-crimson-king-2026-mix/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Billie Lourd remembers Carrie Fisher 10 years after her death: “There is no time limit on grief”",
+    "src": "NME",
+    "url": "https://www.nme.com/news/film/billie-lourd-remembers-carrie-fisher-10-years-after-death-no-time-limit-on-grief-3980014",
+    "timestamp": "2026-12-29T16:37:22+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "The actor reflected on how the loss of her mother has shaped her relationship with her own children The post Billie Lourd remembers Carrie Fisher 10 years after her death: “There is no time limit on grief” appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/film/billie-lourd-remembers-carrie-fisher-10-years-after-death-no-time-limit-on-grief-3980014"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "MTV Rewind Fan Site Now Holds Over 120,000 Videos Across 120 Channels [Updated]",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/mtv-rewind-music-video-archive/",
+    "timestamp": "2026-12-29T15:55:50+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "The archive includes content from Yo! MTV Raps and Headbangers Ball. MTV Rewind Fan Site Now Holds Over 120,000 Videos Across 120 Channels [Updated] Eddie Fu",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/mtv-rewind-music-video-archive/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "The 200 Most Anticipated Albums Of 2027",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2542264/the-200-most-anticipated-albums-of-2027/lists/year-in-review/2026-in-review/",
+    "timestamp": "2026-12-29T15:51:30+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "The post The 200 Most Anticipated Albums Of 2027 appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2542264/the-200-most-anticipated-albums-of-2027/lists/year-in-review/2026-in-review/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Future’s ex-girlfriend accuses rapper of rape and domestic violence in lawsuit",
+    "src": "NME",
+    "url": "https://www.nme.com/news/music/futures-ex-girlfriend-accuses-rapper-of-rape-and-domestic-violence-in-lawsuit-3980010",
+    "timestamp": "2026-12-29T15:33:26+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "Brittni Mealy, who shares a son with the rapper, is seeking damages and a jury trial The post Future’s ex-girlfriend accuses rapper of rape and domestic violence in lawsuit appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/music/futures-ex-girlfriend-accuses-rapper-of-rape-and-domestic-violence-in-lawsuit-3980010"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Sounds – interview: X Ambassadors: Sam Harris on the joy of making music and the pain of letting it go - RTL Today",
+    "src": "RTL Today",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX1ZfQlcxRmVKckJpam85NzJHb212NFRqZEY1d2Z0eG1lckhMUGlHTk1qcWIta2JKb0RkQzlJUXpXN3R0SjNiWkdiZzBaT2VvNDRueHZYV0NxSXRRelFEZUVZTmRFcEJ3dkZlNmZkb1BwZ2txZE5YN2o5RjZuNWhrNXBPWUZLR0QtWmFHVFZhcThYQk5aMjh1YWdWdUI5YWN1QTNXclFkXzFZNFM2aUp6N2xwbEJkSTBFWGJIWFhOeWd3dw?oc=5",
+    "timestamp": "2026-12-29T13:10:12+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "Sounds – interview: X Ambassadors: Sam Harris on the joy of making music and the pain of letting it go RTL Today",
+    "category": "general",
+    "sources": [
+      {
+        "name": "RTL Today",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX1ZfQlcxRmVKckJpam85NzJHb212NFRqZEY1d2Z0eG1lckhMUGlHTk1qcWIta2JKb0RkQzlJUXpXN3R0SjNiWkdiZzBaT2VvNDRueHZYV0NxSXRRelFEZUVZTmRFcEJ3dkZlNmZkb1BwZ2txZE5YN2o5RjZuNWhrNXBPWUZLR0QtWmFHVFZhcThYQk5aMjh1YWdWdUI5YWN1QTNXclFkXzFZNFM2aUp6N2xwbEJkSTBFWGJIWFhOeWd3dw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Seven killed in Manipur ambush reportedly conducting surveillance mission: Police - ANI News",
+    "src": "ANI News",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdl82U25BeHA4Um90Y1o3RVQ0dVM5NXZCSEx2UU5UQXM1RU5FZjY5NmYwQzFVQWJDWE5TWm9zdnROYkpOazhkdnlPLXdic0xGaTd4S1c2M2RlalpGMFFlNzkxUVg1QUVmU1lDMTk5MHJxcjctUWwyb1M1VWJSVzRNc0NLdHd3NDB3SjR6SEoySGgyVktHM2k4a1BRLThZbVdycEZzZGROOFZGMnJfZmRiWXUzYkM3Vy1lQkRaTUEzd2JCZkhYRDM2XzRUYjRZOUpBZ1NMdzktMjcybGtNRVE?oc=5",
+    "timestamp": "2026-12-29T03:44:00+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "Seven killed in Manipur ambush reportedly conducting surveillance mission: Police ANI News",
+    "category": "general",
+    "sources": [
+      {
+        "name": "ANI News",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdl82U25BeHA4Um90Y1o3RVQ0dVM5NXZCSEx2UU5UQXM1RU5FZjY5NmYwQzFVQWJDWE5TWm9zdnROYkpOazhkdnlPLXdic0xGaTd4S1c2M2RlalpGMFFlNzkxUVg1QUVmU1lDMTk5MHJxcjctUWwyb1M1VWJSVzRNc0NLdHd3NDB3SjR6SEoySGgyVktHM2k4a1BRLThZbVdycEZzZGROOFZGMnJfZmRiWXUzYkM3Vy1lQkRaTUEzd2JCZkhYRDM2XzRUYjRZOUpBZ1NMdzktMjcybGtNRVE?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Era uma das musas da televisão portuguesa dos anos 90. E nada fazia prever que hoje tivesse esta profissão - TVI",
+    "src": "TVI",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQc1N3VVRmMXVaaTFBOXA3eW83el9sSHRHNEtvQVdnajBOTnpBblVfbm9iQmU1S2ZFbWI5RERzNkRrQmpleWF5ZnpuME5iX3FBdGowSFBuc0Q5c1huc001Z0hrX0c1NjVMaTM5RnotZllSSW80SEhaWElwb0p2LXhkZExpOWpBWWpaR1N1VDlCanA5NHRYUkJ4SnRscjlzUmtNV3k0dFp6NEVnQTMtTVVRbFFfWmxKalJRYl85T0YwbXI5VlREbjYxeXk3bUQxR3lieEVmNFpSY0NwcDViUTFJajBiZVAxdUxVM1dWbWRyVWh4QQ?oc=5",
+    "timestamp": "2026-12-29T16:41:15+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "Era uma das musas da televisão portuguesa dos anos 90. E nada fazia prever que hoje tivesse esta profissão TVI",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "TVI",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQc1N3VVRmMXVaaTFBOXA3eW83el9sSHRHNEtvQVdnajBOTnpBblVfbm9iQmU1S2ZFbWI5RERzNkRrQmpleWF5ZnpuME5iX3FBdGowSFBuc0Q5c1huc001Z0hrX0c1NjVMaTM5RnotZllSSW80SEhaWElwb0p2LXhkZExpOWpBWWpaR1N1VDlCanA5NHRYUkJ4SnRscjlzUmtNV3k0dFp6NEVnQTMtTVVRbFFfWmxKalJRYl85T0YwbXI5VlREbjYxeXk3bUQxR3lieEVmNFpSY0NwcDViUTFJajBiZVAxdUxVM1dWbWRyVWh4QQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
   },
   {
     "title": "CORROSION OF CONFORMITY's PEPPER KEENAN On Late Drummer REED MULLIN's Legacy: 'He's With Us All The Time; He Was The O.G.'",
@@ -3600,7 +3995,7 @@
     "title": "Todos os concertos marcados para 2027 em Portugal - Expresso",
     "src": "Expresso",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbnh0TldaWHE3S3RYWkRBbExCTjk5LWlIQ1FObjhlU3c0Y25CN3RyTWlNV05DR19fSC15RW9hTWxoak8yeXIwV2MwWkhXakgwajUzVGlnUmc2Z2dveEZlNlFabWIyZWQwVkhHd3Bib0ZLSF9IdS1aVFUxMjF5V1NjV1VWemhWc3g0b1BGSW9Zak53YWJmVXlVQm14amRTbkQ5ZGNLWQ?oc=5",
-    "timestamp": "2026-12-28T18:51:00+00:00",
+    "timestamp": "2026-12-28T08:00:00+00:00",
     "isoDate": "2026-12-28",
     "date": "28 Dez",
     "d": "Todos os concertos marcados para 2027 em Portugal Expresso",
@@ -3614,10 +4009,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -4682,6 +5077,31 @@
     "section": "pt"
   },
   {
+    "title": "BTS Agency BigHit Music Warns Of Legal Action Against Fans Stalking Band Members During World Tour - Outlook India",
+    "src": "Outlook India",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdTFfUHVEcS0tN2hDemRHUmVnRFFKX1RkLWo4NFYtUUZPeUVxSno5Nmo4WWxrZDNQT0ZQNXNFT29ySGxxa2tlQUlQVC0tSFNocFVBNE0tWG9TVHRiQnZkc28zaXVKLWptaUg3RkNrbmdrM2FPdDYwdkR0VGxYdTFIS0hocU54RzJ4dVZ5SXJXd09lSGc4X3M3cFhWOVdGUWJfZVh0S19mS0t4S3E0b0h5U0xqNE8tVTBITUpTU05iRGZqUFFvWFl4TmpXWS1nUU9GaUVOVUtpanhuei10UFM2V3l3a0RNcl9K0gH2AUFVX3lxTE1Vc18yTm5IczFMT0YtbWFpekNZVEdZU251QVR0S19ibUJ4cUhYV05hejJjV0hueEpiOXB1S1l0VWtKNFozdUlGVGwtNFJHWktEUVdKSHdTUk9JRUFiTTlnb3VqQmt5TlhQekw3TkJTaFcxT2VNMTFFN3FmbG4xRGpXbGZZMjlrRzFjbzR6eDFHdmFvRFA5eW44aVRjS3NfRTFQR0tfVWozcW5POExObnJYUDZYZVFUclllcjE0eWNGMkNqSEJPTGZSbFFYVnctWFk0ZE5iaE1pbERyNDI0eS14bFliR0pVb0d3RVpfaDA0WFJVUUotUQ?oc=5",
+    "timestamp": "2026-12-28T10:13:11+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "BTS Agency BigHit Music Warns Of Legal Action Against Fans Stalking Band Members During World Tour Outlook India",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Outlook India",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdTFfUHVEcS0tN2hDemRHUmVnRFFKX1RkLWo4NFYtUUZPeUVxSno5Nmo4WWxrZDNQT0ZQNXNFT29ySGxxa2tlQUlQVC0tSFNocFVBNE0tWG9TVHRiQnZkc28zaXVKLWptaUg3RkNrbmdrM2FPdDYwdkR0VGxYdTFIS0hocU54RzJ4dVZ5SXJXd09lSGc4X3M3cFhWOVdGUWJfZVh0S19mS0t4S3E0b0h5U0xqNE8tVTBITUpTU05iRGZqUFFvWFl4TmpXWS1nUU9GaUVOVUtpanhuei10UFM2V3l3a0RNcl9K0gH2AUFVX3lxTE1Vc18yTm5IczFMT0YtbWFpekNZVEdZU251QVR0S19ibUJ4cUhYV05hejJjV0hueEpiOXB1S1l0VWtKNFozdUlGVGwtNFJHWktEUVdKSHdTUk9JRUFiTTlnb3VqQmt5TlhQekw3TkJTaFcxT2VNMTFFN3FmbG4xRGpXbGZZMjlrRzFjbzR6eDFHdmFvRFA5eW44aVRjS3NfRTFQR0tfVWozcW5POExObnJYUDZYZVFUclllcjE0eWNGMkNqSEJPTGZSbFFYVnctWFk0ZE5iaE1pbERyNDI0eS14bFliR0pVb0d3RVpfaDA0WFJVUUotUQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
     "title": "RIVERS OF NIHIL Announces Headlining Shows Around CATTLE DECAPITATION Tour - Metal Injection",
     "src": "Metal Injection",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYXBHZGpUd0dEWkNQSEQ1cGJYVmxMemlCU1BPMzFTQ0VzX3lxU0dlcEd3YkU1MndrdU1ESzhHZldwWFh4aWlvUGFwN0tVNHRCSTJVM3BzaUU4aVZCQ09pMHUxY0VyYjFSdGNwd1ZDMEFaeVRNWlRuMWhfc05UUzNyTEZiZGJJMUE4M2dsdXJOYnRKVm5fWVByMEhZWlVEeXVYbFM1cFR4VUhRTUVSNlZnSlBn?oc=5",
@@ -5424,10 +5844,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -11828,19 +12248,15 @@
       {
         "name": "MAGG",
         "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPYVR5dmVZX2t2UTFCb3FZekRMd2hkNjFRenFieWxZajdwUF9CZGlQS0hLd0pTaUhFY29LdlFRXy14TFR4Wng3dXZodmI2WWJGSkN4eUhtX0JuNkZLako1a3ZySXE0Ul9neDdfOG9FVkRzTTVZel91UjM0WjNkbmw4SUQzanQ5RUVXV1NOZFVpRWtxek5BUFk2Z2h5ckZ4Q1RqMGNjLWJVWGFzY0JhQTdCRjlTamtlZDFERnFkZzdPa0s1YVlQSHJ3YlE1dTJXUXR5bVExeFllZ2FxdVFJeTRWZVVSM2tER2NmYlFPWWhMdjRxNXBGS1Fz?oc=5"
-      },
-      {
-        "name": "SAPO Lifestyle",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVU1qTGpMaE1kbS1IbHMxMjFQQkc3UHFkY1ViVlQ3RzZBM3JDZ0JSNkNFRHY0WGpxbHhyNThaeXhtT0lsTy1ETTZXem9NYnNELVNnOW9jRURlZEtsODN1Q3lMU1VFV0tmci1nNDZ6VDZrVk16MjNKY21ubWRDRlBheENwWkJEZjJ0Rk9jSERiVDVsZnkwYm0yVkJVX0txeW93aE9FN2htRFdhMHBDVUtjVHFSOHRDWkVGeHg2amNLeVRNRkZYZEVVRTRvUVA1d0N4LVJnUllJTUlOOFlkUlNBa3RPVGFwLXNJT0tiNkxXUlJtZzlycmRQR29aVQ?oc=5"
       }
     ],
     "status": "official",
     "confidence": "confirmed",
-    "sourceCount": 2,
+    "sourceCount": 1,
     "isBreaking": false,
     "isPT": true,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
