@@ -1,45 +1,5 @@
 [
   {
-    "b": "Wilt",
-    "t": "When No One's Watching",
-    "g": "heavy",
-    "fmt": "Album",
-    "lbl": "Alterportal",
-    "date": "31 Dez",
-    "isoDate": "2026-12-31",
-    "url": "https://alterportal.net/2026_albums/191198-wilt-when-no-ones-watching-2026.html",
-    "d": "Стиль:",
-    "sources": [
-      {
-        "name": "Alterportal",
-        "url": "https://alterportal.net/2026_albums/191198-wilt-when-no-ones-watching-2026.html"
-      }
-    ],
-    "alterportal": true,
-    "kind": "release",
-    "section": "alter"
-  },
-  {
-    "b": "Fault Of The People",
-    "t": "Apparition",
-    "g": "heavy",
-    "fmt": "Single",
-    "lbl": "Alterportal",
-    "date": "31 Dez",
-    "isoDate": "2026-12-31",
-    "url": "https://alterportal.net/core/191197-fault-of-the-people-apparition-single-2026.html",
-    "d": "Стиль:",
-    "sources": [
-      {
-        "name": "Alterportal",
-        "url": "https://alterportal.net/core/191197-fault-of-the-people-apparition-single-2026.html"
-      }
-    ],
-    "alterportal": true,
-    "kind": "release",
-    "section": "alter"
-  },
-  {
     "b": "Maiden Voyage",
     "t": "Future's Past",
     "g": "folk",
@@ -236,26 +196,6 @@
     "section": "news"
   },
   {
-    "b": "Signal Hollow",
-    "t": "Same Way (feat. Ivy Marie)",
-    "g": "rock",
-    "fmt": "Single",
-    "lbl": "Alterportal",
-    "date": "31 Dez",
-    "isoDate": "2026-12-31",
-    "url": "https://alterportal.net/alternative/191201-signal-hollow-same-way-feat-ivy-marie-single-2026.html",
-    "d": "Alternative Rock / Female Vocal",
-    "sources": [
-      {
-        "name": "Alterportal",
-        "url": "https://alterportal.net/alternative/191201-signal-hollow-same-way-feat-ivy-marie-single-2026.html"
-      }
-    ],
-    "alterportal": true,
-    "kind": "release",
-    "section": "alter"
-  },
-  {
     "title": "POLYPHIA Dismisses 'Math Rock' Label And Weighs In On Generative A.I. Music: 'Real Artistry Is Going To Push Itself To The Forefront Again'",
     "src": "Blabbermouth",
     "url": "https://blabbermouth.net/news/polyphia-dismisses-math-rock-label-and-weighs-in-on-generative-a-i-music-real-artistry-is-going-to-push-itself-to-the-forefront-again",
@@ -298,10 +238,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -323,10 +263,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -348,10 +288,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -373,10 +313,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -398,10 +338,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -423,10 +363,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -623,10 +563,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -648,10 +588,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -1509,7 +1449,7 @@
     "title": "Bono Ties Activism and Music to Faith in TODAY Interview - BroadwayWorld",
     "src": "BroadwayWorld",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNjlYUVY3SWFVMFZVaFdaVkJTdDJZRXdjNGxLbFVLYlJQMDlLWHRLdTRpejE1ZENCNUNRX2NkOVZUWEItQTI0eEk4eklxdE90Zndjdkh0dHlvU0UzWGZqZ2ktTGwzbzc4UDNiTm5mb3g5cTh4RXVOZ1VRUGpQYmhFbFN6VmZ1VC0wekZFTjZTbGxkUEFJMmZGX2hLZU1wMDYxcGRlbWJwckNqN1NLa3c?oc=5",
-    "timestamp": "2026-12-31T15:22:55+00:00",
+    "timestamp": "2026-12-31T15:42:58+00:00",
     "isoDate": "2026-12-31",
     "date": "31 Dez",
     "d": "Bono Ties Activism and Music to Faith in TODAY Interview BroadwayWorld",
@@ -1518,11 +1458,15 @@
       {
         "name": "BroadwayWorld",
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNjlYUVY3SWFVMFZVaFdaVkJTdDJZRXdjNGxLbFVLYlJQMDlLWHRLdTRpejE1ZENCNUNRX2NkOVZUWEItQTI0eEk4eklxdE90Zndjdkh0dHlvU0UzWGZqZ2ktTGwzbzc4UDNiTm5mb3g5cTh4RXVOZ1VRUGpQYmhFbFN6VmZ1VC0wekZFTjZTbGxkUEFJMmZGX2hLZU1wMDYxcGRlbWJwckNqN1NLa3c?oc=5"
+      },
+      {
+        "name": "NewsBreak: Local News & Alerts",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYUd5azh3V2R4ZUozc1ZDVmFyNVM2ZnF0amFGX05JNjhocmo0MGVyTG5ZM0NKMTRRZjRVN1dXSmRvQjgxeDVBdE5EbGJaenU5NlVhV0oxNWNlWkxNZFFjMTNVakVFVllYM2ZyMWdaeUhzMS1oQzFmUGZRb2Y3NnFxQ2o2UkUxTG8yRXVTWE44dmJUckMzdVhZQURtenFLaGlEaVhRaWhVanpmYXUtbkdHQVctWm93ejI5eTNTMA?oc=5"
       }
     ],
     "status": "official",
     "confidence": "confirmed",
-    "sourceCount": 1,
+    "sourceCount": 2,
     "isBreaking": true,
     "isPT": false,
     "isCore": false,
@@ -1698,10 +1642,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -1723,10 +1667,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -2293,11 +2237,15 @@
       {
         "name": "Consequence",
         "url": "https://consequence.net/2026/12/lana-del-rey-stove-youve-got-a-friend-new-albums-april-16/"
+      },
+      {
+        "name": "Consequence of Sound",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY2d2cTd4eDlLR2g1TTVydnlSOWFxWDZ5dXcxUjdTbFBZbWdGVUstSlYyOUFWX2Uzb1YyVFBiNWRzV0tsQ1VscHd4QWlxWkdncVFzcDlJekhQU2FCeWVvR2V5ZEdHRU5vV0lDRzFVUTBoNktLNUoxb3lDSnpjdGVYemJzamVoSVIzZE1BQ0lGNHNhS0pn?oc=5"
       }
     ],
     "status": "official",
     "confidence": "confirmed",
-    "sourceCount": 1,
+    "sourceCount": 2,
     "isBreaking": true,
     "isPT": false,
     "isCore": false,
@@ -2631,6 +2579,506 @@
     "section": "pt"
   },
   {
+    "title": "Album Review : BAD COMPANY – ‘LIVE IN LONDON’ (Primary Wave Music) - Metal Planet Music",
+    "src": "Metal Planet Music",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSnB2TElTMmJ4N1UtVHdad3lqYlp3b3FId0hrT0JhRy11b045cnY0MVJRVXJRcVRzWkV5VTJSN0tIdklZUmdBdUhTamQtcUVYbFNWcXlSTUFLVDU4QmltMGlnUGdmT3FsNGJpWnEyRTlCcnhBQUFIM19pWkVrSE9XZFhIS0cxZU03LVdrMzdldEg3QmJpODBHLTFJbng?oc=5",
+    "timestamp": "2026-12-31T12:22:54+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "Album Review : BAD COMPANY – ‘LIVE IN LONDON’ (Primary Wave Music) Metal Planet Music",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Planet Music",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSnB2TElTMmJ4N1UtVHdad3lqYlp3b3FId0hrT0JhRy11b045cnY0MVJRVXJRcVRzWkV5VTJSN0tIdklZUmdBdUhTamQtcUVYbFNWcXlSTUFLVDU4QmltMGlnUGdmT3FsNGJpWnEyRTlCcnhBQUFIM19pWkVrSE9XZFhIS0cxZU03LVdrMzdldEg3QmJpODBHLTFJbng?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "THE WHO Signs With VERTIGO RECORDS And Begins Work On New Studio Album Slated For 2027",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/the-who-signs-with-vertigo-records-and-begins-work-on-new-studio-album-slated-for-2027",
+    "timestamp": "2026-12-31T20:44:57+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "Legendary British rockers THE WHO have signed a new recording deal with Vertigo Records and begun work on their 13th studio album — their first full-length collection of new material since 2019's \"WHO\" — with delivery slated for late spring 2027. Guitarist and primary songwriter Pete Townshend broke...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/the-who-signs-with-vertigo-records-and-begins-work-on-new-studio-album-slated-for-2027"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Incubus Are Back To Teasing Their Previously Delayed Ninth Album",
+    "src": "ThePRP",
+    "url": "https://www.theprp.com/2026/12/31/news/incubus-are-back-to-teasing-their-previously-delayed-ninth-album/",
+    "timestamp": "2026-12-31T20:36:32+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "Something has been in the water since early 2025. The post Incubus Are Back To Teasing Their Previously Delayed Ninth Album appeared first on Theprp.com .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "ThePRP",
+        "url": "https://www.theprp.com/2026/12/31/news/incubus-are-back-to-teasing-their-previously-delayed-ninth-album/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "HEAVY: Metal Breakdown. Why Every Band Sounds The Same - HEAVY Magazine",
+    "src": "HEAVY Magazine",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeE5xc2IzcURVYnZKVGkzbWtlbmZrTHM0MFZCN1RJYlYzOTRaaXFYRTEwOEFaZWpRVUprT3REUmZJanEwZzAzVE55M29vQVQwQXRnX0p2Tml6aW9keG9oNDk3M19aT1BWWnJKZ2ZiWVBJNGwxMEEyVGhqZjVOLWM5NmxiTQ?oc=5",
+    "timestamp": "2026-12-31T20:30:31+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "HEAVY: Metal Breakdown. Why Every Band Sounds The Same HEAVY Magazine",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "HEAVY Magazine",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeE5xc2IzcURVYnZKVGkzbWtlbmZrTHM0MFZCN1RJYlYzOTRaaXFYRTEwOEFaZWpRVUprT3REUmZJanEwZzAzVE55M29vQVQwQXRnX0p2Tml6aW9keG9oNDk3M19aT1BWWnJKZ2ZiWVBJNGwxMEEyVGhqZjVOLWM5NmxiTQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "See Pro-Shot Video Of ALICE COOPER Performing 'No More Mr. Nice Guy' At EDDIE TRUNK's 40th-Anniversary Party",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/see-pro-shot-video-of-alice-cooper-performing-no-more-mr-nice-guy-at-eddie-trunks-40th-anniversary-party",
+    "timestamp": "2026-12-31T20:19:50+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "Veteran rock radio and television personality Eddie Trunk has shared professionally filmed video of Alice Cooper performing \"No More Mr. Nice Guy\" at Trunk's 40th-anniversary party on December 11, 2023 at the House Of Blues inside Mandalay Bay in Las Vegas, Nevada. Uploaded to Trunk's YouTube channe...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/see-pro-shot-video-of-alice-cooper-performing-no-more-mr-nice-guy-at-eddie-trunks-40th-anniversary-party"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Headbanging for the Holidays: Boston’s Hardcore Community Gives Back at For the Children 2026 - The Harvard Crimson",
+    "src": "The Harvard Crimson",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUURITDd1MnhBMGNaNkRjcFFIcUZvUjFsNVlOWFItamZQQWxWcl81SE9CWk1OQi1ONExCVmZNVGFzOUV2ZlpfbUNGU24xZF91V2dQbjkyb3lBN2NQdFp2b1BlZ3hwRmpRbDdVRVNFYlNab2dSTXR2Q0YwWGhvVkduWkpB?oc=5",
+    "timestamp": "2026-12-31T19:57:43+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "Headbanging for the Holidays: Boston’s Hardcore Community Gives Back at For the Children 2026 The Harvard Crimson",
+    "category": "core",
+    "sources": [
+      {
+        "name": "The Harvard Crimson",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUURITDd1MnhBMGNaNkRjcFFIcUZvUjFsNVlOWFItamZQQWxWcl81SE9CWk1OQi1ONExCVmZNVGFzOUV2ZlpfbUNGU24xZF91V2dQbjkyb3lBN2NQdFp2b1BlZ3hwRmpRbDdVRVNFYlNab2dSTXR2Q0YwWGhvVkduWkpB?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "SKILLET's JOHN COOPER Names His Top Christian Metal Influences And Defends STRYPER: 'They Deserve So Much More Credit Than They Get'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/skillets-john-cooper-names-his-top-christian-metal-influences-and-defends-stryper-they-deserve-so-much-more-credit-than-they-get",
+    "timestamp": "2026-12-31T19:54:15+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "SKILLET frontman John Cooper has named the foundational Christian hard rock and heavy metal albums that shaped his musical upbringing while mounting an impassioned defense of 1980s pioneers STRYPER, urging younger rock fans to look past the band's yellow-and-black hair-metal aesthetic and recognize...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/skillets-john-cooper-names-his-top-christian-metal-influences-and-defends-stryper-they-deserve-so-much-more-credit-than-they-get"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Elvis Presley Is Reportedly Returning to Las Vegas 50 Years After His Death, and a Strange Trademark May Explain How - VICE",
+    "src": "VICE",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYUtMSnluOFkxZnFWUHg5Z2tFRUt0Z2lKbU5Mcm1VVmFueTJTYzF5WERJc1FVVTB6OUlGcUhSTGJHaEQ1LUNFUGJJdzVib1N5RkdDZFJaRGRpak1YUk5WcUZ5Q3BvOHJXRTd2eHpYcU5LZWt5QjhWaVRlZkxROUlqM29yMVF0Z0J2QWxBRFBlWlZKUkZzTjRzX3RDSTZVU1h5dmJ4bVZ1eHVfTU9JcmszWThKV2tkU1BvcjdPVjNxN2pncEt1TlVGSURhSVVXMndoU1ZIbG84SW9mUkFsZVFBcHBn?oc=5",
+    "timestamp": "2026-12-31T21:17:38+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "Elvis Presley Is Reportedly Returning to Las Vegas 50 Years After His Death, and a Strange Trademark May Explain How VICE",
+    "category": "general",
+    "sources": [
+      {
+        "name": "VICE",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYUtMSnluOFkxZnFWUHg5Z2tFRUt0Z2lKbU5Mcm1VVmFueTJTYzF5WERJc1FVVTB6OUlGcUhSTGJHaEQ1LUNFUGJJdzVib1N5RkdDZFJaRGRpak1YUk5WcUZ5Q3BvOHJXRTd2eHpYcU5LZWt5QjhWaVRlZkxROUlqM29yMVF0Z0J2QWxBRFBlWlZKUkZzTjRzX3RDSTZVU1h5dmJ4bVZ1eHVfTU9JcmszWThKV2tkU1BvcjdPVjNxN2pncEt1TlVGSURhSVVXMndoU1ZIbG84SW9mUkFsZVFBcHBn?oc=5"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "low",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Clutch Heat Up with New Tour and Track, \"Beware the Fever\" - Music Connection Magazine",
+    "src": "Music Connection Magazine",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOem1GMnh0X1NTR0pvNHZiSHdES2lVSlFCMk1yVVVYS3AzbmJKUER5VVJtMTEtOXdSekJSaWFrWThLT3h5dlByWjYyUDl0MWJpcm85cFh3WklpcVJBSnN0eWRjelNMZFl4M0hBOTI5a1lnVFEtR2hYUlVVOXd0azg4SjliTUtnVzM3NDU0ZFZyYTdBUQ?oc=5",
+    "timestamp": "2026-12-31T20:07:50+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "Clutch Heat Up with New Tour and Track, \"Beware the Fever\" Music Connection Magazine",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Music Connection Magazine",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOem1GMnh0X1NTR0pvNHZiSHdES2lVSlFCMk1yVVVYS3AzbmJKUER5VVJtMTEtOXdSekJSaWFrWThLT3h5dlByWjYyUDl0MWJpcm85cFh3WklpcVJBSnN0eWRjelNMZFl4M0hBOTI5a1lnVFEtR2hYUlVVOXd0azg4SjliTUtnVzM3NDU0ZFZyYTdBUQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Lana Del Rey Finally Announces Sister Albums ‘Stove’ and ‘You’ve Got a Friend’ - Rolling Stone",
+    "src": "Rolling Stone",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY2VZQ0lyZHdaWmZ4T2xneW5nUXQ0NzNrNWNMNGVpSWtKX1p0cUN3M2dOTndESm9lZzZVQjJjc3BKTzVES0lUTmE1ejBxYkltRHFZSFhBZmJvQUJrdF9jc0ROeF9PRFdjYWx0TFFWWmdKTzNGSktKdGp1MTZRTEpLYWZJZnFHdlFTVmRjdkxtbGRRa05RTkxFTFNhTHZaWDNpYkJHLTB3WXI5N3RwVF9Z?oc=5",
+    "timestamp": "2026-12-31T19:49:58+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "Lana Del Rey Finally Announces Sister Albums ‘Stove’ and ‘You’ve Got a Friend’ Rolling Stone",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Rolling Stone",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY2VZQ0lyZHdaWmZ4T2xneW5nUXQ0NzNrNWNMNGVpSWtKX1p0cUN3M2dOTndESm9lZzZVQjJjc3BKTzVES0lUTmE1ejBxYkltRHFZSFhBZmJvQUJrdF9jc0ROeF9PRFdjYWx0TFFWWmdKTzNGSktKdGp1MTZRTEpLYWZJZnFHdlFTVmRjdkxtbGRRa05RTkxFTFNhTHZaWDNpYkJHLTB3WXI5N3RwVF9Z?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Close Out 2026 With Otto Benson’s Soothing New Album Pocket Loops",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2575707/close-out-2026-with-otto-bensons-soothing-new-album-pocket-loops/music/",
+    "timestamp": "2026-12-31T19:44:00+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "The post Close Out 2026 With Otto Benson’s Soothing New Album <em>Pocket Loops</em> appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2575707/close-out-2026-with-otto-bensons-soothing-new-album-pocket-loops/music/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Watch SZA Bug Out in Aerobics Class in New “Scorsese Baby Daddy” Video",
+    "src": "Pitchfork",
+    "url": "https://pitchfork.com/story/watch-sza-bug-out-in-aerobics-class-in-new-scorsese-baby-daddy-video/",
+    "timestamp": "2026-12-31T19:37:03+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Pitchfork",
+        "url": "https://pitchfork.com/story/watch-sza-bug-out-in-aerobics-class-in-new-scorsese-baby-daddy-video/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Neil Young Announces Potential “Canada United” Tour - mxdwn Music",
+    "src": "mxdwn Music",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLURsV2xuVktLY0Qwa2Y1UWJWT0VfZFdNN0ZoWTU0ZTFndS1EbUFnNmNCa1FOVGhsMHRvdDhva3RxaTIwNkdDSXlmaHh6bFM2MnI3N2lWRzdkR3RLU09xdEIxR0hpemFmOXZDUDUwQ3lpalE1SHFCSmY1S2RZUGVBWWE0NnRwM2VvMGg1NHBkWHROSXZu0gGaAUFVX3lxTE1YaGZNcUhxaUVManJOb25fTTUwSTR4MnZ4eUhOb0c5SEEyVExNQzdzbHVyUjZQcHJmWU9CWGp5WGg1ZkdvdXNrY1hMSnh6YVZTVHl5dkZzbUlpWGlDVnY5cjFCM0tmRGFVcXVrR0hDZ1k3RGFndDdOSWxWem9FZ21rS2dHc1FiWVJNTVVBT08tRXA1TW56RjhuRHc?oc=5",
+    "timestamp": "2026-12-31T18:58:15+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "Neil Young Announces Potential “Canada United” Tour mxdwn Music",
+    "category": "general",
+    "sources": [
+      {
+        "name": "mxdwn Music",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLURsV2xuVktLY0Qwa2Y1UWJWT0VfZFdNN0ZoWTU0ZTFndS1EbUFnNmNCa1FOVGhsMHRvdDhva3RxaTIwNkdDSXlmaHh6bFM2MnI3N2lWRzdkR3RLU09xdEIxR0hpemFmOXZDUDUwQ3lpalE1SHFCSmY1S2RZUGVBWWE0NnRwM2VvMGg1NHBkWHROSXZu0gGaAUFVX3lxTE1YaGZNcUhxaUVManJOb25fTTUwSTR4MnZ4eUhOb0c5SEEyVExNQzdzbHVyUjZQcHJmWU9CWGp5WGg1ZkdvdXNrY1hMSnh6YVZTVHl5dkZzbUlpWGlDVnY5cjFCM0tmRGFVcXVrR0hDZ1k3RGFndDdOSWxWem9FZ21rS2dHc1FiWVJNTVVBT08tRXA1TW56RjhuRHc?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Rock Music Menu’s New Year’s resolutions for rockers - Delco Times",
+    "src": "Delco Times",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTF91OGc1TXJLcjhfaEtFWldLZ2M1MFYxT3hFeVF2Yk45TTc2QldaU2pXTzJ3RFZLQldkV1RuTHBsRGY4TEd0VzN5M29BZmZHN0VBb1IyQVhYSUc2Z0JhejFlMVRHcklUb0NqYnBKYUlOb2JTTnZHRUs3RTJJQVlvMWwyVVktVXhPa2N0SjdsUmw5bW8?oc=5",
+    "timestamp": "2026-12-31T15:14:43+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "Rock Music Menu’s New Year’s resolutions for rockers Delco Times",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Delco Times",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTF91OGc1TXJLcjhfaEtFWldLZ2M1MFYxT3hFeVF2Yk45TTc2QldaU2pXTzJ3RFZLQldkV1RuTHBsRGY4TEd0VzN5M29BZmZHN0VBb1IyQVhYSUc2Z0JhejFlMVRHcklUb0NqYnBKYUlOb2JTTnZHRUs3RTJJQVlvMWwyVVktVXhPa2N0SjdsUmw5bW8?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Ghibran interview: On his first concert, devotional music and his spiritual journey - The Hindu",
+    "src": "The Hindu",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUzgtbDV3c2pfTkJCcEYzcHdNSC1oNUlaQTY1Y1FfdnRuOTNJNHNwb2M5MS0yT00tVzVhV0Y3TVlvWm1EZC1VVVowZ204aE1COXdLOVNCTGJXLTdpOEgxMzBmVU52RU1hN2lMY1FidWx2d2NhQnFlWjdTYU1XdHp5NlBqZXVvczF4dzB2RkFWRU42dzFwbmI0TzB0Rlp2U1prZmFreTQ3Y29qc09oZlJOMWxuTU9ZMFVPeGlCQUpBcjU0TlRPVVdMclhXd3VCaUtMVEZIM0tpcm9HNDhMVmV0YjRMVk1meF84N1VaV29YRHDSAfcBQVVfeXFMUEVzYU5EV25ONVNzX0ZmenQwZzg4Y0R3Q1dBc1lHRjJhWXpmX1VKU2hWekQ5bDUyb3pidnZhUGRHOS1ESzNBZ0hBUDBvTU5fNXJPMXFOWGVadko0UmZlLTRqOFpXQ1Z1dFBxNDg0N3gwSUt5Y0ptR0lvSG9ZbW84aFVyRlo2UmNjdk9CNlJfN0p0aTdGTzc5SDd2TUNsT0Ztc3U2c05JbXp0SFJyX1NJN29YMHNQTm5rV2ctSEFCMmtITDhBR1UxZ0xVbG50SjE4OUc5cnpoZFg1dmZNRGlVMWRPM2lMV01oZ1lQVGxsZGpZb3U3ejN6TQ?oc=5",
+    "timestamp": "2026-12-31T01:45:00+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "Ghibran interview: On his first concert, devotional music and his spiritual journey The Hindu",
+    "category": "general",
+    "sources": [
+      {
+        "name": "The Hindu",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUzgtbDV3c2pfTkJCcEYzcHdNSC1oNUlaQTY1Y1FfdnRuOTNJNHNwb2M5MS0yT00tVzVhV0Y3TVlvWm1EZC1VVVowZ204aE1COXdLOVNCTGJXLTdpOEgxMzBmVU52RU1hN2lMY1FidWx2d2NhQnFlWjdTYU1XdHp5NlBqZXVvczF4dzB2RkFWRU42dzFwbmI0TzB0Rlp2U1prZmFreTQ3Y29qc09oZlJOMWxuTU9ZMFVPeGlCQUpBcjU0TlRPVVdMclhXd3VCaUtMVEZIM0tpcm9HNDhMVmV0YjRMVk1meF84N1VaV29YRHDSAfcBQVVfeXFMUEVzYU5EV25ONVNzX0ZmenQwZzg4Y0R3Q1dBc1lHRjJhWXpmX1VKU2hWekQ5bDUyb3pidnZhUGRHOS1ESzNBZ0hBUDBvTU5fNXJPMXFOWGVadko0UmZlLTRqOFpXQ1Z1dFBxNDg0N3gwSUt5Y0ptR0lvSG9ZbW84aFVyRlo2UmNjdk9CNlJfN0p0aTdGTzc5SDd2TUNsT0Ztc3U2c05JbXp0SFJyX1NJN29YMHNQTm5rV2ctSEFCMmtITDhBR1UxZ0xVbG50SjE4OUc5cnpoZFg1dmZNRGlVMWRPM2lMV01oZ1lQVGxsZGpZb3U3ejN6TQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Fogo de artifício, música e espetáculos com drones! Portugal está pronto para receber 2027 - Correio da Manhã",
+    "src": "Correio da Manhã",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNODdmUjNxTlhkdU1nMEU1eWxhdTJoSG1rbXpWRGhoVWw0dXpKUFVCa2FCNXhzZTF0ZlZEV3ZzUXJGb1RWZ3VQaHlNWXpJQzFIS0JtTmpFODU0REhSbzgwOVFoaHFRZGRydkJaLS1xenFfak1tQVdKM0VhWVNRNktVRDFiU1p2V19VYngzUEJxNjB5QmdrUDBzVXp4dFdkUDh6cmVqT2R4NklwMnNwdmFCaUpjQmVKQk9NRFhzZS04ZzdJNHIwX1NQb1Bn0gHEAUFVX3lxTE5pS1FHenlfbTk3SmlJaF85TGFKcnB6d3BndXNsdTdGZVBSdnFEbnlDNjNsLUtXdXJOcW84T09hTHRyVWNJanNEVE5pS2kxMzYyQmFLengtRjB2N0hsSDBxQk0tUDJfdDJfdVkzSXpBbU1XekR3eGpwZk9rOW0wZEtmamJoVHRGZ1dlbjJQV1NHOUNSSTZjSm94ZDNyQndoajkxRlFOZC1CbDVZU1kwd0c1NUcxRzdiU1AtdjVKc0xSRi1kd1o?oc=5",
+    "timestamp": "2026-12-31T19:07:00+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "Fogo de artifício, música e espetáculos com drones! Portugal está pronto para receber 2027 Correio da Manhã",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Correio da Manhã",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNODdmUjNxTlhkdU1nMEU1eWxhdTJoSG1rbXpWRGhoVWw0dXpKUFVCa2FCNXhzZTF0ZlZEV3ZzUXJGb1RWZ3VQaHlNWXpJQzFIS0JtTmpFODU0REhSbzgwOVFoaHFRZGRydkJaLS1xenFfak1tQVdKM0VhWVNRNktVRDFiU1p2V19VYngzUEJxNjB5QmdrUDBzVXp4dFdkUDh6cmVqT2R4NklwMnNwdmFCaUpjQmVKQk9NRFhzZS04ZzdJNHIwX1NQb1Bn0gHEAUFVX3lxTE5pS1FHenlfbTk3SmlJaF85TGFKcnB6d3BndXNsdTdGZVBSdnFEbnlDNjNsLUtXdXJOcW84T09hTHRyVWNJanNEVE5pS2kxMzYyQmFLengtRjB2N0hsSDBxQk0tUDJfdDJfdVkzSXpBbU1XekR3eGpwZk9rOW0wZEtmamJoVHRGZ1dlbjJQV1NHOUNSSTZjSm94ZDNyQndoajkxRlFOZC1CbDVZU1kwd0c1NUcxRzdiU1AtdjVKc0xSRi1kd1o?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Muita música e fogo de artifício: foi assim que o Japão entrou em 2027 - CNN Portugal",
+    "src": "CNN Portugal",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSEcyUkJMUy1aOUN1MVFEMWh2Tmc2bDlEMS15bTg0TU4tQk1oT1NCcU5PTDlRSGE1U1FHWXI5NzM4RG9ieVAwWTB6QUpjMWljWjNYdU8wWktwcmN5cWYtb1hWXzQ2LVdEU3g3U19xazMtRFVqb19DZXVKZVhZSjhqNU1rQzU3Zkl0M0dJZWNBUzZ6M3YxZXR5dTRVNHUxVjBUbXpVQ3drQmJvWDRpMDFLdE1RRV9MOUNxVW13aXFaSTVESkdxa0NZ?oc=5",
+    "timestamp": "2026-12-31T17:22:00+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "Muita música e fogo de artifício: foi assim que o Japão entrou em 2027 CNN Portugal",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "CNN Portugal",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSEcyUkJMUy1aOUN1MVFEMWh2Tmc2bDlEMS15bTg0TU4tQk1oT1NCcU5PTDlRSGE1U1FHWXI5NzM4RG9ieVAwWTB6QUpjMWljWjNYdU8wWktwcmN5cWYtb1hWXzQ2LVdEU3g3U19xazMtRFVqb19DZXVKZVhZSjhqNU1rQzU3Zkl0M0dJZWNBUzZ6M3YxZXR5dTRVNHUxVjBUbXpVQ3drQmJvWDRpMDFLdE1RRV9MOUNxVW13aXFaSTVESkdxa0NZ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "b": "Dysgnostic",
+    "t": "End Whispers [Things You Might Have Missed 2026]",
+    "src": "Angry Metal Guy",
+    "date": "31 Dez",
+    "isoDate": "2026-12-31",
+    "timestamp": "2026-12-31T14:40:46+00:00",
+    "url": "https://www.angrymetalguy.com/dysgnostic-end-whispers-things-you-might-have-missed-2026/",
+    "d": "\" Dysgnostic already feel like they've come a long way with the release of End Whispers , despite this being only their sophomore. In a meaningful sense, they actually have. The band formed nearly 20 years ago under the banner of Defilementory , playing a more",
+    "score": "",
+    "cat": "metal",
+    "releaseKey": "dysgnostic|end whispers things you might have missed 2026",
+    "kind": "review",
+    "section": "rev"
+  },
+  {
+    "b": "Wilt",
+    "t": "When No One's Watching",
+    "g": "heavy",
+    "fmt": "Album",
+    "lbl": "Alterportal",
+    "date": "30 Dez",
+    "isoDate": "2026-12-30",
+    "url": "https://alterportal.net/2026_albums/191198-wilt-when-no-ones-watching-2026.html",
+    "d": "Стиль:",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/2026_albums/191198-wilt-when-no-ones-watching-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "b": "Fault Of The People",
+    "t": "Apparition",
+    "g": "heavy",
+    "fmt": "Single",
+    "lbl": "Alterportal",
+    "date": "30 Dez",
+    "isoDate": "2026-12-30",
+    "url": "https://alterportal.net/core/191197-fault-of-the-people-apparition-single-2026.html",
+    "d": "Стиль:",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/core/191197-fault-of-the-people-apparition-single-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
+    "b": "Signal Hollow",
+    "t": "Same Way (feat. Ivy Marie)",
+    "g": "rock",
+    "fmt": "Single",
+    "lbl": "Alterportal",
+    "date": "30 Dez",
+    "isoDate": "2026-12-30",
+    "url": "https://alterportal.net/alternative/191201-signal-hollow-same-way-feat-ivy-marie-single-2026.html",
+    "d": "Alternative Rock / Female Vocal",
+    "sources": [
+      {
+        "name": "Alterportal",
+        "url": "https://alterportal.net/alternative/191201-signal-hollow-same-way-feat-ivy-marie-single-2026.html"
+      }
+    ],
+    "alterportal": true,
+    "kind": "release",
+    "section": "alter"
+  },
+  {
     "title": "Immolation Added To 2026 ‘Milwaukee Metal Fest’",
     "src": "ThePRP",
     "url": "https://www.theprp.com/2026/12/29/news/immolation-added-to-2026-milwaukee-metal-fest/",
@@ -2843,15 +3291,19 @@
       {
         "name": "Revolver",
         "url": "https://revolvermag.com/blogs/magazine/fan-poll-top-5-breakout-artists-of-2026"
+      },
+      {
+        "name": "Revolver Magazine",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcl95RWpLUzVuTDdTeTJvczVfWS1GUkRMbnhreUtEUnBna25HVV8xbXJuOThjYkRXbThaRlRPZFFIX1ZFc01ZQTdvVFVSNUI4S2NGdERYbVNZdkFZZ2w1M1N2WDRWS1FoQlNVSmtiSEJYaGJKVGZqcG5Xemc4ZmpBaFloMlk?oc=5"
       }
     ],
     "status": "official",
     "confidence": "confirmed",
-    "sourceCount": 1,
+    "sourceCount": 2,
     "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": false,
+    "star": true,
     "kind": "news",
     "section": "news"
   },
@@ -3825,31 +4277,6 @@
     "section": "rev"
   },
   {
-    "title": "Album Review : BAD COMPANY – ‘LIVE IN LONDON’ (Primary Wave Music) - Metal Planet Music",
-    "src": "Metal Planet Music",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSnB2TElTMmJ4N1UtVHdad3lqYlp3b3FId0hrT0JhRy11b045cnY0MVJRVXJRcVRzWkV5VTJSN0tIdklZUmdBdUhTamQtcUVYbFNWcXlSTUFLVDU4QmltMGlnUGdmT3FsNGJpWnEyRTlCcnhBQUFIM19pWkVrSE9XZFhIS0cxZU03LVdrMzdldEg3QmJpODBHLTFJbng?oc=5",
-    "timestamp": "2026-12-30T03:09:56+00:00",
-    "isoDate": "2026-12-30",
-    "date": "30 Dez",
-    "d": "Album Review : BAD COMPANY – ‘LIVE IN LONDON’ (Primary Wave Music) Metal Planet Music",
-    "category": "metal",
-    "sources": [
-      {
-        "name": "Metal Planet Music",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSnB2TElTMmJ4N1UtVHdad3lqYlp3b3FId0hrT0JhRy11b045cnY0MVJRVXJRcVRzWkV5VTJSN0tIdklZUmdBdUhTamQtcUVYbFNWcXlSTUFLVDU4QmltMGlnUGdmT3FsNGJpWnEyRTlCcnhBQUFIM19pWkVrSE9XZFhIS0cxZU03LVdrMzdldEg3QmJpODBHLTFJbng?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": false,
-    "isPT": false,
-    "isCore": false,
-    "star": false,
-    "kind": "news",
-    "section": "news"
-  },
-  {
     "title": "Jim Root Addresses Slipknot's Silence Surrounding Past Members",
     "src": "Loudwire",
     "url": "https://loudwire.com/jim-root-slipknot-silence-split-past-members/",
@@ -4657,7 +5084,7 @@
     "title": "One of Metal’s Biggest Bands Says Its Albums Are Basically Ads for T-Shirts and Streaming Can’t Even Cover Their Car Payments - VICE",
     "src": "VICE",
     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdFVBMV9pQmpwN1ktaFVZdlItNHhfQWdsOGhDSXc5TEE3b0FsenA1YXJIcDFHcDFhZ3l6V0dCazVZcHhRT2ZCTHJuNlNvME51cmQxZVNHdXAxSDVvMlhSZkVqZ0M5T2xXQlRIdno1d1YydVZLQUc4MUF6ckFVMVFpdElIV213MU1sWElyY2gwdWYzdWU1eGpuMzVBY0xHTUNNelY5NjV0Wks3VTVZUjZoWXU1cWxFRzRSSHNwa3dPQ1Z3aEFfdlktM0cyVGptNUZCa2dXejVmSGp0ME5fVTkzbEQ2aC1QbWdGaHNpNw?oc=5",
-    "timestamp": "2026-12-30T17:59:46+00:00",
+    "timestamp": "2026-12-30T17:05:55+00:00",
     "isoDate": "2026-12-30",
     "date": "30 Dez",
     "d": "One of Metal’s Biggest Bands Says Its Albums Are Basically Ads for T-Shirts and Streaming Can’t Even Cover Their Car Payments VICE",
@@ -4666,19 +5093,15 @@
       {
         "name": "VICE",
         "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdFVBMV9pQmpwN1ktaFVZdlItNHhfQWdsOGhDSXc5TEE3b0FsenA1YXJIcDFHcDFhZ3l6V0dCazVZcHhRT2ZCTHJuNlNvME51cmQxZVNHdXAxSDVvMlhSZkVqZ0M5T2xXQlRIdno1d1YydVZLQUc4MUF6ckFVMVFpdElIV213MU1sWElyY2gwdWYzdWU1eGpuMzVBY0xHTUNNelY5NjV0Wks3VTVZUjZoWXU1cWxFRzRSSHNwa3dPQ1Z3aEFfdlktM0cyVGptNUZCa2dXejVmSGp0ME5fVTkzbEQ2aC1QbWdGaHNpNw?oc=5"
-      },
-      {
-        "name": "NewsBreak: Local News & Alerts",
-        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOWXRNTm5RT0Z2bGFzT1VzTXg2WGV2UWZ2WFh3emtSczlYc1lqbWlTaWQtQ1dpbklMNnhaNnRVTUdTZ2NpY2xfT0hVN2lvVnctY0l1RmU4a2pWcDZ6bkV6cnlHMmJ4ejRUQ3hCeUhITm9fRGtxS0I2RGFwc1Y3NnF6RUdnWnFGWUNab0VhRDQ3LXNBWXVINFB6QXpQRmFmbFJrdnAyOHJRaVFKdU9IZ1R6cHVrZ25zNzBTZFJLY1BSaHZwR0F0NXlDT3duRHB4Rk1RMkxyOXN3VmFDUERPazhEZDNRV3ZEem4wRkpNcnZtWThYOEtBNmcwa2Juc25iT0RkTXVMVHRnY0M?oc=5"
       }
     ],
     "status": "official",
     "confidence": "confirmed",
-    "sourceCount": 2,
+    "sourceCount": 1,
     "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -6180,31 +6603,6 @@
     "section": "pt"
   },
   {
-    "title": "Album Review: MINISTRY HOPIUMFORTHEMASSES - Metal Injection",
-    "src": "Metal Injection",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQenp0LUxLbjI4OVlyWkY3UFpwTkQ4RXN1UDVxbmJOMlF4MDJnMHRvaktaSXJKQkpKMDJvQXJTT3VjY3lCOEQ4Vmdic2l0NDRFWXg4UE1hUl9FclJhMjVXY1RaTjZqZFFJSWwyQVN1eFA4d2lDV013TEpUUU1jdzdVbQ?oc=5",
-    "timestamp": "2026-12-30T14:43:53+00:00",
-    "isoDate": "2026-12-30",
-    "date": "30 Dez",
-    "d": "Album Review: MINISTRY HOPIUMFORTHEMASSES Metal Injection",
-    "category": "metal",
-    "sources": [
-      {
-        "name": "Metal Injection",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQenp0LUxLbjI4OVlyWkY3UFpwTkQ4RXN1UDVxbmJOMlF4MDJnMHRvaktaSXJKQkpKMDJvQXJTT3VjY3lCOEQ4Vmdic2l0NDRFWXg4UE1hUl9FclJhMjVXY1RaTjZqZFFJSWwyQVN1eFA4d2lDV013TEpUUU1jdzdVbQ?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": false,
-    "isPT": false,
-    "isCore": false,
-    "star": false,
-    "kind": "news",
-    "section": "news"
-  },
-  {
     "title": "Drummer Joey Jordison Drops Off MINISTRY's Live Lineup For Coming Tour - Metal Injection",
     "src": "Metal Injection",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRkM3RGVJZThxaERNQ3ZUNVRINFg5NDk1ZS1EbDMtRlI3VjJDS1ZXNURuQXV6TEJxbnRFdkNkLWFUa1hsbFNtWGo2aWNWeEhTdC1UWXAtY3ZVT2N5c2FQcnk3X19wTVFNTm14Um95XzVHV3ByVjJsMVJmZnJVU1FuUmJjcnBnTy1XeWJyazMteE9UeERoZE1OQTVsMEJUcDZpRGtv?oc=5",
@@ -6755,6 +7153,31 @@
     "section": "buzz"
   },
   {
+    "title": "Fan poll: Top 5 breakout artists of 2026 - Revolver Magazine",
+    "src": "Revolver Magazine",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcl95RWpLUzVuTDdTeTJvczVfWS1GUkRMbnhreUtEUnBna25HVV8xbXJuOThjYkRXbThaRlRPZFFIX1ZFc01ZQTdvVFVSNUI4S2NGdERYbVNZdkFZZ2w1M1N2WDRWS1FoQlNVSmtiSEJYaGJKVGZqcG5Xemc4ZmpBaFloMlk?oc=5",
+    "timestamp": "2026-12-30T13:00:05+00:00",
+    "isoDate": "2026-12-30",
+    "date": "30 Dez",
+    "d": "Fan poll: Top 5 breakout artists of 2026 Revolver Magazine",
+    "category": "core",
+    "sources": [
+      {
+        "name": "Revolver Magazine",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcl95RWpLUzVuTDdTeTJvczVfWS1GUkRMbnhreUtEUnBna25HVV8xbXJuOThjYkRXbThaRlRPZFFIX1ZFc01ZQTdvVFVSNUI4S2NGdERYbVNZdkFZZ2w1M1N2WDRWS1FoQlNVSmtiSEJYaGJKVGZqcG5Xemc4ZmpBaFloMlk?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
+  },
+  {
     "title": "Suki Ewers, Mazzy Star Founding Member and Instrumentalist, Has Died",
     "src": "Consequence",
     "url": "https://consequence.net/2026/12/suki-ewers-mazzy-star-dead/",
@@ -6867,10 +7290,6 @@
       {
         "name": "Loudwire",
         "url": "https://loudwire.com/rock-metal-albums-turning-50-2027/"
-      },
-      {
-        "name": "Loudwire",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wRnVvd3dKR3NUQkdid1MzUDZxZkkxVUVBM2JHcXFiSUY3cU9TRlhkdHNkMFJDTTdwVFQyaHNwYk9fU1JLcHVLNWZHbGZXQzBSZUZ0d0gyaTB0RHlhRS14SVRxSXhTZw?oc=5"
       }
     ],
     "status": "official",
@@ -10297,6 +10716,56 @@
     "star": false,
     "kind": "news",
     "section": "pt"
+  },
+  {
+    "title": "Os concertos em Lisboa que vai querer ver esta semana - Time Out Lisboa",
+    "src": "Time Out Lisboa",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbXZvejZnWkdidFBFSUtlVVpTTXlCMGFyMEIwU1FtTG9WazBaajdRcWxKTEsyMVBzSlgwZE16ZEJBcGtOdFJnUy0taDdHV0ZjV1E2cnd5bVdha01DYnBCN0pwenFTQ0hZRjI2ZF9oOVYzN0hKQzB0UGM4R25rNFdjRGh1WVJWZHlJWS0w?oc=5",
+    "timestamp": "2026-12-29T08:00:00+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "Os concertos em Lisboa que vai querer ver esta semana Time Out Lisboa",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Time Out Lisboa",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbXZvejZnWkdidFBFSUtlVVpTTXlCMGFyMEIwU1FtTG9WazBaajdRcWxKTEsyMVBzSlgwZE16ZEJBcGtOdFJnUy0taDdHV0ZjV1E2cnd5bVdha01DYnBCN0pwenFTQ0hZRjI2ZF9oOVYzN0hKQzB0UGM4R25rNFdjRGh1WVJWZHlJWS0w?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "For The Children 2026 - The Harvard Crimson",
+    "src": "The Harvard Crimson",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtUTZZb0dEOWphSld6SG9iRWx1Y0puZEYxcUFoYkJ4eHpSdTc4XzNaOEZ4YzNtS2UtSV95bDhMcW8tMWszM1BIMGpZY3dJQnA5NV82N2RMSnNlOU9DNnY3aGpoUHpscVRxdzNvdEhnV2phSEo5eVltWlVQdzk?oc=5",
+    "timestamp": "2026-12-29T22:22:23+00:00",
+    "isoDate": "2026-12-29",
+    "date": "29 Dez",
+    "d": "For The Children 2026 The Harvard Crimson",
+    "category": "core",
+    "sources": [
+      {
+        "name": "The Harvard Crimson",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtUTZZb0dEOWphSld6SG9iRWx1Y0puZEYxcUFoYkJ4eHpSdTc4XzNaOEZ4YzNtS2UtSV95bDhMcW8tMWszM1BIMGpZY3dJQnA5NV82N2RMSnNlOU9DNnY3aGpoUHpscVRxdzNvdEhnV2phSEo5eVltWlVQdzk?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
   },
   {
     "title": "CORROSION OF CONFORMITY's PEPPER KEENAN On Late Drummer REED MULLIN's Legacy: 'He's With Us All The Time; He Was The O.G.'",
@@ -17346,6 +17815,31 @@
       {
         "name": "TAPinto",
         "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQTWw1QlBEcGF5Ym5icjBNa2lQQ1A2eHNjcE5Xc1d2Z2JtMDZvRDZvOUtlMUtVeFhLakFXeDB1YktBX2IwempIbEF1TEEyWHRDNGk1bmN5ZjRfTVNFLXI5QXBJUWVqM05sMUFVQi1PUTJVNW9Zdk80SzNVbDlRREJNc0o0SlBuUTFDRnY2Vzl6Z0c5ajU0a2NsUXRxNm1iZGhUcklPWTgxQ3BiMlJ4OFpVRGhZQmFERW5LS3VqUmtUX09ldjY4TzA0NUV3ZXJzN1ZJbnJzdzRfcVJnamNpX0FSMkc5cEtLN0VILXl1QW80RUxRczlTeEZKNlZYT3A2OVNTMUpHaUtSaw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Album Review: MINISTRY HOPIUMFORTHEMASSES - Metal Injection",
+    "src": "Metal Injection",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQenp0LUxLbjI4OVlyWkY3UFpwTkQ4RXN1UDVxbmJOMlF4MDJnMHRvaktaSXJKQkpKMDJvQXJTT3VjY3lCOEQ4Vmdic2l0NDRFWXg4UE1hUl9FclJhMjVXY1RaTjZqZFFJSWwyQVN1eFA4d2lDV013TEpUUU1jdzdVbQ?oc=5",
+    "timestamp": "2026-12-26T11:54:38+00:00",
+    "isoDate": "2026-12-26",
+    "date": "26 Dez",
+    "d": "Album Review: MINISTRY HOPIUMFORTHEMASSES Metal Injection",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQenp0LUxLbjI4OVlyWkY3UFpwTkQ4RXN1UDVxbmJOMlF4MDJnMHRvaktaSXJKQkpKMDJvQXJTT3VjY3lCOEQ4Vmdic2l0NDRFWXg4UE1hUl9FclJhMjVXY1RaTjZqZFFJSWwyQVN1eFA4d2lDV013TEpUUU1jdzdVbQ?oc=5"
       }
     ],
     "status": "official",
@@ -106335,31 +106829,6 @@
       {
         "name": "Observador",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWkZONjkzOEVlWjV6dGJ1OUswdjl3MlFIc19IckxMQTZ6TDc1VGxwa09SR0Zsd0M5M1dwaGZFRlJhV3NwcXhTNEt0bG1vd1dyVzlYTGtBUEpPTkJ6NG5kTzFIU1JTSnpKakpJY0xsbjF6YVZVbUdfanlEeXUxajl0VWJYc3gwLWFYdUd3QVYzSlo5ekpYZHQwS3JKV1h6TjI5RXNHbnVsRTNGcnhWRUZR?oc=5"
-      }
-    ],
-    "status": "official",
-    "confidence": "confirmed",
-    "sourceCount": 1,
-    "isBreaking": false,
-    "isPT": true,
-    "isCore": false,
-    "star": false,
-    "kind": "news",
-    "section": "pt"
-  },
-  {
-    "title": "Os concertos em Lisboa que vai querer ver esta semana - Time Out Lisboa",
-    "src": "Time Out Lisboa",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbXZvejZnWkdidFBFSUtlVVpTTXlCMGFyMEIwU1FtTG9WazBaajdRcWxKTEsyMVBzSlgwZE16ZEJBcGtOdFJnUy0taDdHV0ZjV1E2cnd5bVdha01DYnBCN0pwenFTQ0hZRjI2ZF9oOVYzN0hKQzB0UGM4R25rNFdjRGh1WVJWZHlJWS0w?oc=5",
-    "timestamp": "2026-12-07T00:00:00+00:00",
-    "isoDate": "2026-12-07",
-    "date": "7 Dez",
-    "d": "Os concertos em Lisboa que vai querer ver esta semana Time Out Lisboa",
-    "category": "pt",
-    "sources": [
-      {
-        "name": "Time Out Lisboa",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbXZvejZnWkdidFBFSUtlVVpTTXlCMGFyMEIwU1FtTG9WazBaajdRcWxKTEsyMVBzSlgwZE16ZEJBcGtOdFJnUy0taDdHV0ZjV1E2cnd5bVdha01DYnBCN0pwenFTQ0hZRjI2ZF9oOVYzN0hKQzB0UGM4R25rNFdjRGh1WVJWZHlJWS0w?oc=5"
       }
     ],
     "status": "official",
