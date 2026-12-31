@@ -203,10 +203,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -259,7 +259,7 @@
     "title": "POLYPHIA Dismisses 'Math Rock' Label And Weighs In On Generative A.I. Music: 'Real Artistry Is Going To Push Itself To The Forefront Again'",
     "src": "Blabbermouth",
     "url": "https://blabbermouth.net/news/polyphia-dismisses-math-rock-label-and-weighs-in-on-generative-a-i-music-real-artistry-is-going-to-push-itself-to-the-forefront-again",
-    "timestamp": "2026-12-31T14:09:00+00:00",
+    "timestamp": "2026-12-31T14:09:02+00:00",
     "isoDate": "2026-12-31",
     "date": "31 Dez",
     "d": "Texas-based instrumental rock innovators POLYPHIA have pushed back against the lingering \"math rock\" tag often attached to their music while offering a candid assessment of generative artificial intelligence — arguing that a rising tide of A.I.-created \"slop\" will ultimately push genuine human artis...",
@@ -523,10 +523,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -548,10 +548,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "news"
   },
@@ -1073,10 +1073,785 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "‘Star Trek’ icon William Shatner, 95, is bringing his metal band to San Antonio - San Antonio Express-News",
+    "src": "San Antonio Express-News",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV092WUI4S3FPZ00yWlRHN0pHX3FqTjMtTXNHc1VhWloxdlhCblBTLUVOSWpZMTBkODNfSDBUekk0RzBHNmRFOHhHYjlJZFhvVk9IWko4SGtLMFkwSnllWWt1QjR1V05uVUE0cFZfWEdkUm1uTklycGtVUmVuZ1RjN21tSmZqaUhJcDF4Yk5ockxnLUpuTFNRdW9OamlPbzdwQTUtcXdfMA?oc=5",
+    "timestamp": "2026-12-31T16:04:58+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "‘Star Trek’ icon William Shatner, 95, is bringing his metal band to San Antonio San Antonio Express-News",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "San Antonio Express-News",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV092WUI4S3FPZ00yWlRHN0pHX3FqTjMtTXNHc1VhWloxdlhCblBTLUVOSWpZMTBkODNfSDBUekk0RzBHNmRFOHhHYjlJZFhvVk9IWko4SGtLMFkwSnllWWt1QjR1V05uVUE0cFZfWEdkUm1uTklycGtVUmVuZ1RjN21tSmZqaUhJcDF4Yk5ockxnLUpuTFNRdW9OamlPbzdwQTUtcXdfMA?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "BLACK SABBATH's TONY IOMMI Reflects On 'From The Dark', Emotional 'Back To The Beginning' Film, MBE Honor And Teases 'A Lot More Things Happening' In 2027",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/black-sabbaths-tony-iommi-reflects-on-from-the-dark-emotional-back-to-the-beginning-film-mbe-honor-and-teases-a-lot-more-things-happening-in-2027",
+    "timestamp": "2026-12-31T16:01:59+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "BLACK SABBATH guitar icon Tony Iommi has shared his annual year-end video message looking back on an eventful 2026 — celebrating the release of his long-awaited solo album \"From The Dark\", reflecting on the bittersweet arrival of the \"Back To The Beginning\" concert film, recounting the moment he mis...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/black-sabbaths-tony-iommi-reflects-on-from-the-dark-emotional-back-to-the-beginning-film-mbe-honor-and-teases-a-lot-more-things-happening-in-2027"
+      }
+    ],
+    "status": "rumor",
+    "confidence": "medium",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "MERCEDES LANDER On KITTIE's Unplanned Comeback: 'We're A Bigger Band Than We Were In The Year 2000'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/mercedes-lander-on-kitties-unplanned-comeback-were-a-bigger-band-than-we-were-in-the-year-2000",
+    "timestamp": "2026-12-31T15:35:14+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "KITTIE drummer Mercedes Lander has reflected on the surreal whirlwind of breaking into heavy metal as a teenager, absorbing early industry backlash alongside her bandmates as an all-female group and experiencing an unexpected resurgence that she says has made the Canadian trailblazers bigger today t...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/mercedes-lander-on-kitties-unplanned-comeback-were-a-bigger-band-than-we-were-in-the-year-2000"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "The 10 Best Doom Metal Bands of All Time",
+    "src": "Metal Injection",
+    "url": "https://metalinjection.net/lists/10-best-doom-metal-bands-of-all-time",
+    "timestamp": "2026-12-31T15:28:47+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "From Chicago's earliest disciples of Black Sabbath to Sweden's operatic torchbearers, these bands built doom metal and kept it heavy for five decades The post The 10 Best Doom Metal Bands of All Time appeared first on Metal Injection .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://metalinjection.net/lists/10-best-doom-metal-bands-of-all-time"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Biggest Rock + Metal Albums Released Each Day in January History",
+    "src": "Loudwire",
+    "url": "https://loudwire.com/rock-metal-albums-january-history/",
+    "timestamp": "2026-12-31T15:07:00+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "January is chock full of huge albums by Led Zeppelin, Exodus, Def Leppard, Megadeth and others. Here is a breakdown of the best titles released each day of the month. Continue reading…",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://loudwire.com/rock-metal-albums-january-history/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Every Big Rock + Metal Album Released Each Day in January History - Loudwire",
+    "src": "Loudwire",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vNFJzSGQxa0FydlY1dnRwTGdNUF9YTUpOSHNUNzBDYmd0ZmRRUXFiYVp0Zk5QOC1zcWNKelJzR1Rhd1ZCdWx1WnZ3UjRjRnFQMEtoX0JmWEllQUdieTN3RFFndThzQQ?oc=5",
+    "timestamp": "2026-12-31T15:07:00+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "Every Big Rock + Metal Album Released Each Day in January History Loudwire",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vNFJzSGQxa0FydlY1dnRwTGdNUF9YTUpOSHNUNzBDYmd0ZmRRUXFiYVp0Zk5QOC1zcWNKelJzR1Rhd1ZCdWx1WnZ3UjRjRnFQMEtoX0JmWEllQUdieTN3RFFndThzQQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "The Best Metal Album of Each Year Since 1970",
+    "src": "Loudwire",
+    "url": "https://loudwire.com/best-metal-album-each-year-since-1970/",
+    "timestamp": "2026-12-31T15:00:24+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "Over 50 years of metal's best! Continue reading…",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://loudwire.com/best-metal-album-each-year-since-1970/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "EVERGREEN TERRACE's ANDREW CAREY Confirms Band Is Writing New Music, Talks Lyric Process And Future Touring Plans",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/evergreen-terraces-andrew-carey-confirms-band-is-writing-new-music-talks-lyric-process-and-future-touring-plans",
+    "timestamp": "2026-12-31T14:45:38+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "Jacksonville, Florida metalcore veterans EVERGREEN TERRACE are actively writing new material and looking to step up their touring schedule after spending more than a decade without a full-length studio album, frontman Andrew \"Drew\" Carey has confirmed. Speaking with Josh of Hard Love in an interview...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/evergreen-terraces-andrew-carey-confirms-band-is-writing-new-music-talks-lyric-process-and-future-touring-plans"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "How to Watch Smashing Pumpkins With Frank Iero on New Year's Eve",
+    "src": "Loudwire",
+    "url": "https://loudwire.com/watch-smashing-pumpkins-new-years-eve/",
+    "timestamp": "2026-12-31T14:18:08+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "The Smashing Pumpkins will be joined by My Chemical Romance's Frank Iero on New Year's Eve in Chicago and you can watch from the comfort of home. Continue reading…",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://loudwire.com/watch-smashing-pumpkins-new-years-eve/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "The 50 Best Metal Albums Of 2026 - Louder",
+    "src": "Louder",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFByNXhDRkZBejh3aWlfVWNfUkNmVGhzOVdNa29URGFSamRQeXU0XzJHVHY5VU9uN0hNMmg5aGpaWDktN3BFdmdGQ2VvYWJUQ2tHQmdBdXdBNjh3aXRfUDYwMS1rRGRCM2dqNlpHUUI2UDdTbjFOTFNOUQ?oc=5",
+    "timestamp": "2026-12-31T10:00:00+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "The 50 Best Metal Albums Of 2026 Louder",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Louder",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFByNXhDRkZBejh3aWlfVWNfUkNmVGhzOVdNa29URGFSamRQeXU0XzJHVHY5VU9uN0hNMmg5aGpaWDktN3BFdmdGQ2VvYWJUQ2tHQmdBdXdBNjh3aXRfUDYwMS1rRGRCM2dqNlpHUUI2UDdTbjFOTFNOUQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Nirvana’s Krist Novoselic speaks out against socialism: “They just don’t remember the Soviet Union”",
+    "src": "NME",
+    "url": "https://www.nme.com/news/music/nirvana-krist-novoselic-speaks-out-against-socialism-they-dont-remember-soviet-3980104",
+    "timestamp": "2026-12-31T16:39:18+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "The bassist recalled travelling through East Germany with the band days after the fall of the Berlin Wall The post Nirvana’s Krist Novoselic speaks out against socialism: “They just don’t remember the Soviet Union” appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/music/nirvana-krist-novoselic-speaks-out-against-socialism-they-dont-remember-soviet-3980104"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Iowa Wild Hockey Team to Celebrate Ozzy Osbourne Night 45 Years After Bat-Biting Incident",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/iowa-wild-hockey-team-ozzy-osbourne-night/",
+    "timestamp": "2026-12-31T16:35:36+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "The first 1,500 fans will be gifted with a bat-biting Ozzy bobblehead. Iowa Wild Hockey Team to Celebrate Ozzy Osbourne Night 45 Years After Bat-Biting Incident Langdon Hickman",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/iowa-wild-hockey-team-ozzy-osbourne-night/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Krist Novoselic Laments Socialism’s Rise in America: “It’s a Hipster Thing”",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/krist-novoselic-socialism/",
+    "timestamp": "2026-12-31T16:13:49+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "The former Nirvana bassist, who now leads the Cascade Party in Washington State, spoke about the perils of socialism during an appearance on KIRO Newsradio. Krist Novoselic Laments Socialism’s Rise in America: “It’s a Hipster Thing” Alex Young",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/krist-novoselic-socialism/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Interview: Legendary Musician William Goldstein Celebrates a Multifaceted Career with 'Kazimierz' - Awards Radar",
+    "src": "Awards Radar",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcDlnVDlJLW5hRFBJN3ZXLWJRYWxBaXBwdG85YURfQ2xvSGZtYXNNOGEyTEQyQ04wWk5IOVZkbktsWHVGT1ZlYlNXUlBWLUpHVk1KVFV4QTJZaWNFNDJJS05GbGczMmtJRUlBZG5VYXBUbkw1OUlNQlJZMFh3NHdkXzg3TnY5S09TNDFSS3EyOUtwRFlUZ1JyV2Znd3QzUkJZeXdnSldmRmlkcFRSRUMySzlFSENBM2dWckZBRDg5MjZZSzFDQWQ3ejJR?oc=5",
+    "timestamp": "2026-12-31T15:45:28+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "Interview: Legendary Musician William Goldstein Celebrates a Multifaceted Career with 'Kazimierz' Awards Radar",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Awards Radar",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcDlnVDlJLW5hRFBJN3ZXLWJRYWxBaXBwdG85YURfQ2xvSGZtYXNNOGEyTEQyQ04wWk5IOVZkbktsWHVGT1ZlYlNXUlBWLUpHVk1KVFV4QTJZaWNFNDJJS05GbGczMmtJRUlBZG5VYXBUbkw1OUlNQlJZMFh3NHdkXzg3TnY5S09TNDFSS3EyOUtwRFlUZ1JyV2Znd3QzUkJZeXdnSldmRmlkcFRSRUMySzlFSENBM2dWckZBRDg5MjZZSzFDQWQ3ejJR?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Atlanta Rapper Lil Tony Arrested on Murder Charge",
+    "src": "Pitchfork",
+    "url": "https://pitchfork.com/story/atlanta-rapper-lil-tony-arrested-on-murder-charge/",
+    "timestamp": "2026-12-31T15:44:06+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Pitchfork",
+        "url": "https://pitchfork.com/story/atlanta-rapper-lil-tony-arrested-on-murder-charge/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Nirvana’s Krist Novoselic Knocks Socialism: “It’s A Hipster Thing”",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2681289/nirvanas-krist-novoselic-knocks-socialism-its-a-hipster-thing/news/",
+    "timestamp": "2026-12-31T15:35:13+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "The post Nirvana’s Krist Novoselic Knocks Socialism: “It’s A Hipster Thing” appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2681289/nirvanas-krist-novoselic-knocks-socialism-its-a-hipster-thing/news/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Neil Young eyes return to touring in 2027 with ‘Canada United Tour’",
+    "src": "NME",
+    "url": "https://www.nme.com/news/music/neil-young-eyes-return-to-touring-in-2027-with-canada-united-tour-3980100",
+    "timestamp": "2026-12-31T15:26:48+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "The singer-songwriter cancelled his entire UK and European tour earlier this year to take a break from the road The post Neil Young eyes return to touring in 2027 with ‘Canada United Tour’ appeared first on NME .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://www.nme.com/news/music/neil-young-eyes-return-to-touring-in-2027-with-canada-united-tour-3980100"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Bono Ties Activism and Music to Faith in TODAY Interview - BroadwayWorld",
+    "src": "BroadwayWorld",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNjlYUVY3SWFVMFZVaFdaVkJTdDJZRXdjNGxLbFVLYlJQMDlLWHRLdTRpejE1ZENCNUNRX2NkOVZUWEItQTI0eEk4eklxdE90Zndjdkh0dHlvU0UzWGZqZ2ktTGwzbzc4UDNiTm5mb3g5cTh4RXVOZ1VRUGpQYmhFbFN6VmZ1VC0wekZFTjZTbGxkUEFJMmZGX2hLZU1wMDYxcGRlbWJwckNqN1NLa3c?oc=5",
+    "timestamp": "2026-12-31T15:22:55+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "Bono Ties Activism and Music to Faith in TODAY Interview BroadwayWorld",
+    "category": "general",
+    "sources": [
+      {
+        "name": "BroadwayWorld",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNjlYUVY3SWFVMFZVaFdaVkJTdDJZRXdjNGxLbFVLYlJQMDlLWHRLdTRpejE1ZENCNUNRX2NkOVZUWEItQTI0eEk4eklxdE90Zndjdkh0dHlvU0UzWGZqZ2ktTGwzbzc4UDNiTm5mb3g5cTh4RXVOZ1VRUGpQYmhFbFN6VmZ1VC0wekZFTjZTbGxkUEFJMmZGX2hLZU1wMDYxcGRlbWJwckNqN1NLa3c?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Hilary Duff celebrates triumphant comeback year sharing tour success with family - Music-News.com",
+    "src": "Music-News.com",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSEdfb1RrWDR1RElvalBJYXJCbXhBYmFHZl9XdDFaVlRBOFBtY0hsSUYtZzFIMUJlUERtUXBsaUxFUDZxZzRpOElKYUlxclQtd2NHVjQ3dS1XWXhGZUVoYkdJQllzQlc4eXRkeUR5N0F6WGpwQ1E4aFpyM2x6V084VUVseV9BWnpPV0pFLUV4NmZOd2Mxd2NPaC1KblE1bnBBbUtmUTFPaWVidXRBbTZveC11d25VZ2VWSUxqdTlsUQ?oc=5",
+    "timestamp": "2026-12-31T15:11:09+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "Hilary Duff celebrates triumphant comeback year sharing tour success with family Music-News.com",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Music-News.com",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSEdfb1RrWDR1RElvalBJYXJCbXhBYmFHZl9XdDFaVlRBOFBtY0hsSUYtZzFIMUJlUERtUXBsaUxFUDZxZzRpOElKYUlxclQtd2NHVjQ3dS1XWXhGZUVoYkdJQllzQlc4eXRkeUR5N0F6WGpwQ1E4aFpyM2x6V084VUVseV9BWnpPV0pFLUV4NmZOd2Mxd2NPaC1KblE1bnBBbUtmUTFPaWVidXRBbTZveC11d25VZ2VWSUxqdTlsUQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Journey’s Neal Schon and Jonathan Cain Reconciled Through Their Wives and ChatGPT",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/journey-neal-schon-jonathan-cain-reconciled-through-wives-chatgpt/",
+    "timestamp": "2026-12-31T15:01:12+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "The two longtime bandmates had previously been embroiled in an ugly legal battle. Journey’s Neal Schon and Jonathan Cain Reconciled Through Their Wives and ChatGPT Spencer Kaufman",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/journey-neal-schon-jonathan-cain-reconciled-through-wives-chatgpt/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Cameron Winter on Next Solo Album: “I Need to Finish It First”",
+    "src": "Consequence",
+    "url": "https://consequence.net/2026/12/cameron-winter-new-solo-album-update/",
+    "timestamp": "2026-12-31T14:51:24+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "Winter also said his next album likely won't contain any of the new music played on Live at Carnegie Hall. Cameron Winter on Next Solo Album: “I Need to Finish It First” Alex Young",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Consequence",
+        "url": "https://consequence.net/2026/12/cameron-winter-new-solo-album-update/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Grouper’s Liz Harris Closes Out 2026 With Surprise Album Of Engine Noise",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2681234/groupers-liz-harris-closes-out-2026-with-surprise-album-of-engine-noise/music/",
+    "timestamp": "2026-12-31T14:43:08+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "The post Grouper’s Liz Harris Closes Out 2026 With Surprise Album Of Engine Noise appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2681234/groupers-liz-harris-closes-out-2026-with-surprise-album-of-engine-noise/music/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Ellicott City 11-year-old brings ‘Sound of Music’ tour home to the Hippodrome - Baltimore Sun",
+    "src": "Baltimore Sun",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNME1sbnVDX3lSWHg1SXhzSlFrN3Z0cktDTW1uS1F5dW1FUFRZNnFJSDd5SnpJaV9ZRGVPSVNaX191R3o1M0JCRWY4N2o5WXQtdDR6RDB1Ti1FcDZQZ2VxVHNKUmdMLUQ0UFhTbTRfbGlTR092eTRwZFF6bU1pU0IxZHRBSW81Tm8?oc=5",
+    "timestamp": "2026-12-31T14:34:59+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "Ellicott City 11-year-old brings ‘Sound of Music’ tour home to the Hippodrome Baltimore Sun",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Baltimore Sun",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNME1sbnVDX3lSWHg1SXhzSlFrN3Z0cktDTW1uS1F5dW1FUFRZNnFJSDd5SnpJaV9ZRGVPSVNaX191R3o1M0JCRWY4N2o5WXQtdDR6RDB1Ti1FcDZQZ2VxVHNKUmdMLUQ0UFhTbTRfbGlTR092eTRwZFF6bU1pU0IxZHRBSW81Tm8?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Ninajirachi Cancels Rest Of US Tour Due To Visa Issues",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2680968/ninajirachi-cancels-rest-of-us-tour-due-to-visa-issues/news/",
+    "timestamp": "2026-12-31T14:12:25+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "The post Ninajirachi Cancels Rest Of US Tour Due To Visa Issues appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2680968/ninajirachi-cancels-rest-of-us-tour-due-to-visa-issues/news/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Lancaster artist sets album release party - Antelope Valley Press",
+    "src": "Antelope Valley Press",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeDdMRkUtbzZVRV9uVmdOZDk5ZzZIYTNiUFN4alVHc3dEZjNCdWgyUFE2My1oNDdhTU0wMkFOSV9Yd0FaTENXeWNqOEN5d2VFeFY0Zkx5YVBRUEpuWlV0elByZmUyR2FndXRQUFBNUmNQcDJPaHZ1MExSamlhZ3FQazhqNGFET0lKeFFXTnBzeEd6R3Fia0tKOWZ2aDAwVThJSUxpUFdjWWxiMXcxZlF5U1lkTjNFd2dWMXpXbw?oc=5",
+    "timestamp": "2026-12-31T12:00:00+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "Lancaster artist sets album release party Antelope Valley Press",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Antelope Valley Press",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeDdMRkUtbzZVRV9uVmdOZDk5ZzZIYTNiUFN4alVHc3dEZjNCdWgyUFE2My1oNDdhTU0wMkFOSV9Yd0FaTENXeWNqOEN5d2VFeFY0Zkx5YVBRUEpuWlV0elByZmUyR2FndXRQUFBNUmNQcDJPaHZ1MExSamlhZ3FQazhqNGFET0lKeFFXTnBzeEd6R3Fia0tKOWZ2aDAwVThJSUxpUFdjWWxiMXcxZlF5U1lkTjNFd2dWMXpXbw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "BTS Closes 2026 Run of ‘Arirang’ World Tour With 4.8 Million Fans Across 77 Sellouts - Variety",
+    "src": "Variety",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM0pfMll4UGI0SENCaVJIc1o1TUQ5V3dvdDh0SENEcmNDY3pCeksxYmFZYkZpeDh1QnRkdWVjdlpfU3VsUC04b3k5aUVGaWpvNmw4YlFnRjhfR3pfUlpEVXA4Vld3UzZ0VWF3eFkyTjM2SGNVUzFremxhaW5KYjR5VHR3NGR0ejh1bmg0WlhhTFBjYjFZYkRKZE13?oc=5",
+    "timestamp": "2026-12-31T11:31:00+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "BTS Closes 2026 Run of ‘Arirang’ World Tour With 4.8 Million Fans Across 77 Sellouts Variety",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Variety",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM0pfMll4UGI0SENCaVJIc1o1TUQ5V3dvdDh0SENEcmNDY3pCeksxYmFZYkZpeDh1QnRkdWVjdlpfU3VsUC04b3k5aUVGaWpvNmw4YlFnRjhfR3pfUlpEVXA4Vld3UzZ0VWF3eFkyTjM2SGNVUzFremxhaW5KYjR5VHR3NGR0ejh1bmg0WlhhTFBjYjFZYkRKZE13?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "IU to Return to Network Music Shows for First Time in Six Years Since Last Studio Album - 씨네플레이",
+    "src": "씨네플레이",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GZlZyN2djRzJSOW1ScVdMdVZRNmoyUldPbnZxOHZQRmhyQkZ4aFhINlJubExaMmZtWWxSNFdKdUpLcGRVX25oUzlzTWhyMVk3ZFlwbEJ6a2toVlE?oc=5",
+    "timestamp": "2026-12-31T00:50:20+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "IU to Return to Network Music Shows for First Time in Six Years Since Last Studio Album 씨네플레이",
+    "category": "general",
+    "sources": [
+      {
+        "name": "씨네플레이",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GZlZyN2djRzJSOW1ScVdMdVZRNmoyUldPbnZxOHZQRmhyQkZ4aFhINlJubExaMmZtWWxSNFdKdUpLcGRVX25oUzlzTWhyMVk3ZFlwbEJ6a2toVlE?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "O regresso dos Ornatos Violeta e a cartada sonora de Portugal para 2027 - pravdapt.com",
+    "src": "pravdapt.com",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03aWVURk43S1h2OXZQWDJlRWZqVDdqSVZMMDUyVmY5U1c0OEktdlF2N1R5aWVmbmRQRjFrT2NFMWI0R21saHFISFMzS0FaVkUzbmIyYWRJUThIY19yUjFoeElfSHdZUUpqTDVlQXZBZ1VQRnNpOWJEODNINWpWUQ?oc=5",
+    "timestamp": "2026-12-31T16:36:00+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "O regresso dos Ornatos Violeta e a cartada sonora de Portugal para 2027 pravdapt.com",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "pravdapt.com",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03aWVURk43S1h2OXZQWDJlRWZqVDdqSVZMMDUyVmY5U1c0OEktdlF2N1R5aWVmbmRQRjFrT2NFMWI0R21saHFISFMzS0FaVkUzbmIyYWRJUThIY19yUjFoeElfSHdZUUpqTDVlQXZBZ1VQRnNpOWJEODNINWpWUQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
     "isBreaking": true,
     "isPT": true,
     "isCore": false,
     "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "João Pedro e Os Almendras celebram 42 Anos de Ku de Judas “Ao vivo no Rock Rendez Vous” com concerto especial",
+    "src": "Arte Sonora",
+    "url": "https://artesonora.pt/joao-pedro-e-os-almendras-celebram-42-anos-de-ku-de-judas-ao-vivo-no-rock-rendez-vous-com-concerto-especial/",
+    "timestamp": "2026-12-31T16:23:29+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "%featured_image% João Pedro e Os Almendras assinalam, a 24 de janeiro de 2027, os 42 anos de um dos momentos marcantes da história dos Ku de Judas, com um concerto especial no RCA Club, em Lisboa. A iniciativa promete uma viagem às origens do punk nacional, numa matiné que recupera a memória e o legado de uma das banda",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Arte Sonora",
+        "url": "https://artesonora.pt/joao-pedro-e-os-almendras-celebram-42-anos-de-ku-de-judas-ao-vivo-no-rock-rendez-vous-com-concerto-especial/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "De Rod Stewart à marmelada: o que os portugueses quiseram saber no Google em 2026 - PCGuia",
+    "src": "PCGuia",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUXM1RG9GbG9ONjAxdFpRWXZCY3BxeUxJYldIYVlHMDFlaXUwYS1jQ1BWQUJiUlNuMXRrMTRhQmdlMnZRaE1reGM5MW9EMmZTY3NWQ181a3ZqR0dOZEE2NjljQU5IZ2hMN2J5UWN1WnJRMnZlbUt2YzQ3bDJYMUdwRGJLTjI0Vmd2djIxb3M4RlRoWk9TUUJ4Nm00Rzhqa2l5d0RMLUxnLVNyTnhlb1M4UA?oc=5",
+    "timestamp": "2026-12-31T15:33:59+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "De Rod Stewart à marmelada: o que os portugueses quiseram saber no Google em 2026 PCGuia",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "PCGuia",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUXM1RG9GbG9ONjAxdFpRWXZCY3BxeUxJYldIYVlHMDFlaXUwYS1jQ1BWQUJiUlNuMXRrMTRhQmdlMnZRaE1reGM5MW9EMmZTY3NWQ181a3ZqR0dOZEE2NjljQU5IZ2hMN2J5UWN1WnJRMnZlbUt2YzQ3bDJYMUdwRGJLTjI0Vmd2djIxb3M4RlRoWk9TUUJ4Nm00Rzhqa2l5d0RMLUxnLVNyTnhlb1M4UA?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "A melhor música que ouvimos em 2026: a playlist de Lia Pereira - Expresso",
+    "src": "Expresso",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU2tmZUNLeWNGNjF2M216ejlZN3V1b2hiM3lERnAydmJCcTdVWm1aQkNjVld2WWl6MVhwaDdvRFdyQ1NwdmNjZHRTUFRDeTlsUV9lWFM0a2pscksyNlRiVmhuX0hmWFpoaVdySDBSZjAwZmY1N05MZC1XMUNudTdXY2c0cnFOeEpJLW9zLTRIOWdGT1pDY29OYjNONDZmaVVySWM5WWtIYmlCenhPd2RVZU9LNFhiQnJ1?oc=5",
+    "timestamp": "2026-12-31T08:00:00+00:00",
+    "isoDate": "2026-12-31",
+    "date": "31 Dez",
+    "d": "A melhor música que ouvimos em 2026: a playlist de Lia Pereira Expresso",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Expresso",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU2tmZUNLeWNGNjF2M216ejlZN3V1b2hiM3lERnAydmJCcTdVWm1aQkNjVld2WWl6MVhwaDdvRFdyQ1NwdmNjZHRTUFRDeTlsUV9lWFM0a2pscksyNlRiVmhuX0hmWFpoaVdySDBSZjAwZmY1N05MZC1XMUNudTdXY2c0cnFOeEpJLW9zLTRIOWdGT1pDY29OYjNONDZmaVVySWM5WWtIYmlCenhPd2RVZU9LNFhiQnJ1?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": true,
+    "isCore": false,
+    "star": false,
     "kind": "news",
     "section": "pt"
   },
@@ -3237,19 +4012,15 @@
       {
         "name": "Consequence",
         "url": "https://consequence.net/2026/12/neil-young-plots-canada-united-tour/"
-      },
-      {
-        "name": "Consequence of Sound",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51TGZ5UDYtOVFVV3hIaUx4a0p0Tkd5UUUyY2RpWlNpdTVGZ2lTQVpia2JoaHJ5WlRWTU9ZbVR3RW13UmVZMFFvbTcxUldHS0xvS0k3NVVNdXl3VF9LbkxwU2Z6alVGUkhrMG9fZm0tdUFlNngyelgw?oc=5"
       }
     ],
     "status": "official",
     "confidence": "confirmed",
-    "sourceCount": 2,
+    "sourceCount": 1,
     "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -4976,6 +5747,81 @@
     "section": "pt"
   },
   {
+    "title": "Straight Edge Hardcore Archives - Ghost Cult Magazine",
+    "src": "Ghost Cult Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SdWVzY2RTRi1hTTR0T3VjU2hzUFpPQWNjdE1IRVlKR2pyenJnLU44aHdiaVp6RTJ1X3ZhUTk3ZHpVRlhKTFBEU3hVQkpUb1Z2blBtaFI4dS01N1k5Zlp0LXdR?oc=5",
+    "timestamp": "2026-12-30T03:54:29+00:00",
+    "isoDate": "2026-12-30",
+    "date": "30 Dez",
+    "d": "Straight Edge Hardcore Archives Ghost Cult Magazine",
+    "category": "core",
+    "sources": [
+      {
+        "name": "Ghost Cult Magazine",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SdWVzY2RTRi1hTTR0T3VjU2hzUFpPQWNjdE1IRVlKR2pyenJnLU44aHdiaVp6RTJ1X3ZhUTk3ZHpVRlhKTFBEU3hVQkpUb1Z2blBtaFI4dS01N1k5Zlp0LXdR?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": true,
+    "star": false,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "David Bowie’s son Duncan Jones shares interview showing what his father was really like in private - NME",
+    "src": "NME",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcnZaUG5QcWVYSHM3TjdBVmdHQ1JXR3hIMVVsLWwxZTZnbzB6TnBVRTJ4bEtDb1ZNZUpUQi1OZFVQdEVISGIwbU9SNEtYYTFISEhSUTFOc3dlTERYYTRXb2Ryamx4TXFBeGVGNlN3WndPRGpQbDgtOVdPVkJZNnlqWmtMME80T2dONXpEWFQ4RnRUU0t6aWZsemxwTVNEVWJ5ZmVEdlNR?oc=5",
+    "timestamp": "2026-12-30T18:28:46+00:00",
+    "isoDate": "2026-12-30",
+    "date": "30 Dez",
+    "d": "David Bowie’s son Duncan Jones shares interview showing what his father was really like in private NME",
+    "category": "general",
+    "sources": [
+      {
+        "name": "NME",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcnZaUG5QcWVYSHM3TjdBVmdHQ1JXR3hIMVVsLWwxZTZnbzB6TnBVRTJ4bEtDb1ZNZUpUQi1OZFVQdEVISGIwbU9SNEtYYTFISEhSUTFOc3dlTERYYTRXb2Ryamx4TXFBeGVGNlN3WndPRGpQbDgtOVdPVkJZNnlqWmtMME80T2dONXpEWFQ4RnRUU0t6aWZsemxwTVNEVWJ5ZmVEdlNR?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Morgan Wallen Hints At New Music In Tour Tribute Video: \"Finally Addressing The Elephant In The Room\" - Holler Country",
+    "src": "Holler Country",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd29uZGZac1g1RUN5dXROeDNzUkNMUXYzaE4xX3o2eUhtd1BZMzVNX3VLQkNXMU56bFBjczJrR3ZJLU5QaWVMQ1FRYUtVZ0pmX1pudDM0THllYlFvekFCSXJtQ1E2dHJJT3VpLWFYM1Yya1R5RnVPSnMzVDF3QVpiOE1ibDZKck1rZWRHTUdlc0kxd2VHa2s2YmE5eWY3OExfb1NnZmtES3RyM0ZHUWNQTm5ieWI2enZXb1NkLXFiRC0?oc=5",
+    "timestamp": "2026-12-30T04:30:00+00:00",
+    "isoDate": "2026-12-30",
+    "date": "30 Dez",
+    "d": "Morgan Wallen Hints At New Music In Tour Tribute Video: \"Finally Addressing The Elephant In The Room\" Holler Country",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Holler Country",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd29uZGZac1g1RUN5dXROeDNzUkNMUXYzaE4xX3o2eUhtd1BZMzVNX3VLQkNXMU56bFBjczJrR3ZJLU5QaWVMQ1FRYUtVZ0pmX1pudDM0THllYlFvekFCSXJtQ1E2dHJJT3VpLWFYM1Yya1R5RnVPSnMzVDF3QVpiOE1ibDZKck1rZWRHTUdlc0kxd2VHa2s2YmE5eWY3OExfb1NnZmtES3RyM0ZHUWNQTm5ieWI2enZXb1NkLXFiRC0?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
     "title": "Suki Ewers, Mazzy Star Founding Member and Instrumentalist, Has Died",
     "src": "Consequence",
     "url": "https://consequence.net/2026/12/suki-ewers-mazzy-star-dead/",
@@ -6107,6 +6953,10 @@
       {
         "name": "Stereogum",
         "url": "https://stereogum.com/2542264/the-200-most-anticipated-albums-of-2027/lists/year-in-review/2026-in-review/"
+      },
+      {
+        "name": "Stereogum",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNlJhN3NEanN4TmNfVnBlaEVtMktiV2UyZGUtalhIUHlkNm5tdDJRNU1VVkJvazhVUzZkdW5MbTBFTGstVzcxbWplUEJNaXVGOVJVR3VGdmlpOTQ1MGxvZHI2bUZsc0ExbldReEg0Tm0ydUQwRE1HR3g4OEJhcWJ1U0x2c1VQdlBmRUZWWnY5OW9EaDBfR2xMa1VDbmhhbmZvOXU4U01wWng?oc=5"
       }
     ],
     "status": "official",
@@ -11830,17 +12680,17 @@
     "section": "buzz"
   },
   {
-    "title": "Stand Atlantic break down 'GODBREATH,' boundary pushes, band dynamics and bucket-list items [Interview] - Earmilk",
-    "src": "Earmilk",
+    "title": "Stand Atlantic break down 'GODBREATH,' boundary pushes, band dynamics and bucket-list items [Interview] - EARMILK",
+    "src": "EARMILK",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4ZTFsbGFKN2RqcUVJSGV1b2h3R3htSkRHSXlqWjNfVThmVDQxWFZiTjVCVm5jQTJoeTF6T3h3Yk9lN1VOSHNSRnp6THctTGZSaFB1dXlNMnFQZVNHZzJGTGpQbHpmQUFuUEc3OWFidnRMbm9y?oc=5",
     "timestamp": "2026-12-28T19:25:58+00:00",
     "isoDate": "2026-12-28",
     "date": "28 Dez",
-    "d": "Stand Atlantic break down 'GODBREATH,' boundary pushes, band dynamics and bucket-list items [Interview] Earmilk",
+    "d": "Stand Atlantic break down 'GODBREATH,' boundary pushes, band dynamics and bucket-list items [Interview] EARMILK",
     "category": "general",
     "sources": [
       {
-        "name": "Earmilk",
+        "name": "EARMILK",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4ZTFsbGFKN2RqcUVJSGV1b2h3R3htSkRHSXlqWjNfVThmVDQxWFZiTjVCVm5jQTJoeTF6T3h3Yk9lN1VOSHNSRnp6THctTGZSaFB1dXlNMnFQZVNHZzJGTGpQbHpmQUFuUEc3OWFidnRMbm9y?oc=5"
       }
     ],
@@ -13074,6 +13924,31 @@
     "star": false,
     "kind": "news",
     "section": "core"
+  },
+  {
+    "title": "‘It was more than a job,’ says tour manager for Jimmy Buffett’s Coral Reefer Band - JNS",
+    "src": "JNS",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSlY2bTV2RkZQYzBjTHoxX21jRUM1a09lbGpleU5icGN6cEZFakVyejF6XzI1OXJpaUhabzZ6NnZqTXNvLTdlUlIzTGhJdFBRcmdyc2RfTXV2TnpoZl81cUJTZkNibnkzVUNJQW5DdXVqUEU5RnJLbk5xOTUwNkFMSUQ0VUhpSVpXLTREeENILVdIeUZMRkpSLV8xMDRRUQ?oc=5",
+    "timestamp": "2026-12-28T18:19:39+00:00",
+    "isoDate": "2026-12-28",
+    "date": "28 Dez",
+    "d": "‘It was more than a job,’ says tour manager for Jimmy Buffett’s Coral Reefer Band JNS",
+    "category": "general",
+    "sources": [
+      {
+        "name": "JNS",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSlY2bTV2RkZQYzBjTHoxX21jRUM1a09lbGpleU5icGN6cEZFakVyejF6XzI1OXJpaUhabzZ6NnZqTXNvLTdlUlIzTGhJdFBRcmdyc2RfTXV2TnpoZl81cUJTZkNibnkzVUNJQW5DdXVqUEU5RnJLbk5xOTUwNkFMSUQ0VUhpSVpXLTREeENILVdIeUZMRkpSLV8xMDRRUQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": false,
+    "isPT": false,
+    "isCore": false,
+    "star": false,
+    "kind": "news",
+    "section": "buzz"
   },
   {
     "title": "RIVERS OF NIHIL Announces Headlining Shows Around CATTLE DECAPITATION Tour - Metal Injection",
