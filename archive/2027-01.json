@@ -404,10 +404,10 @@
     "status": "official",
     "confidence": "confirmed",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": true,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "core"
   },
@@ -979,10 +979,10 @@
     "status": "rumor",
     "confidence": "low",
     "sourceCount": 1,
-    "isBreaking": true,
+    "isBreaking": false,
     "isPT": false,
     "isCore": false,
-    "star": true,
+    "star": false,
     "kind": "news",
     "section": "buzz"
   },
@@ -1408,6 +1408,540 @@
     "isPT": true,
     "isCore": false,
     "star": false,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "b": "Starlito",
+    "t": "JUPITER's GRAVITY",
+    "g": "hiphop",
+    "fmt": "Album",
+    "lbl": "MusicBrainz",
+    "date": "1 Jan",
+    "isoDate": "2027-01-01",
+    "url": "https://musicbrainz.org/release-group/284ba38f-3989-4870-8f18-35e0b732c1a5",
+    "d": "hip hop, dirty south",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/284ba38f-3989-4870-8f18-35e0b732c1a5"
+      }
+    ],
+    "mbid": "284ba38f-3989-4870-8f18-35e0b732c1a5",
+    "star": false,
+    "kind": "release",
+    "section": "main"
+  },
+  {
+    "b": "Collin Snow",
+    "t": "Old Souvenir",
+    "g": "indie",
+    "fmt": "Album",
+    "lbl": "MusicBrainz",
+    "date": "1 Jan",
+    "isoDate": "2027-01-01",
+    "url": "https://musicbrainz.org/release-group/63677175-591d-438a-89c2-03b092c9bd87",
+    "d": "indie rock, jangle pop",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/63677175-591d-438a-89c2-03b092c9bd87"
+      }
+    ],
+    "mbid": "63677175-591d-438a-89c2-03b092c9bd87",
+    "star": false,
+    "kind": "release",
+    "section": "main"
+  },
+  {
+    "b": "The Brobecks",
+    "t": "How to Exploit Sadness and Death for Profit",
+    "g": "indie",
+    "fmt": "EP",
+    "lbl": "MusicBrainz",
+    "date": "1 Jan",
+    "isoDate": "2027-01-01",
+    "url": "https://musicbrainz.org/release-group/3d304dc2-c6ad-4649-b997-539c43a5585b",
+    "d": "indie rock, indietronica",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/3d304dc2-c6ad-4649-b997-539c43a5585b"
+      }
+    ],
+    "mbid": "3d304dc2-c6ad-4649-b997-539c43a5585b",
+    "star": false,
+    "kind": "release",
+    "section": "main"
+  },
+  {
+    "b": "Matt Holubowski",
+    "t": "Inside the Merry Loop",
+    "g": "folk",
+    "fmt": "Album",
+    "lbl": "MusicBrainz",
+    "date": "1 Jan",
+    "isoDate": "2027-01-01",
+    "url": "https://musicbrainz.org/release-group/4ab5184f-6da7-4144-adcd-4a494fee41d1",
+    "d": "singer-songwriter, americana, indie folk",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/4ab5184f-6da7-4144-adcd-4a494fee41d1"
+      }
+    ],
+    "mbid": "4ab5184f-6da7-4144-adcd-4a494fee41d1",
+    "star": false,
+    "kind": "release",
+    "section": "main"
+  },
+  {
+    "b": "THOT SQUAD",
+    "t": "UNGOVERNABLE",
+    "g": "hiphop",
+    "fmt": "Album",
+    "lbl": "MusicBrainz",
+    "date": "1 Jan",
+    "isoDate": "2027-01-01",
+    "url": "https://musicbrainz.org/release-group/456892b9-a346-48f7-85b2-7dfb18ba5c2e",
+    "d": "pop rap, ratchet music",
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/release-group/456892b9-a346-48f7-85b2-7dfb18ba5c2e"
+      }
+    ],
+    "mbid": "456892b9-a346-48f7-85b2-7dfb18ba5c2e",
+    "star": false,
+    "kind": "release",
+    "section": "main"
+  },
+  {
+    "title": "OVERKILL's BOBBY 'BLITZ' ELLSWORTH Confirms Guitarist DEREK TAILER's Exit, Offers Updates On D.D. VERNI's Status And Upcoming 21st Album",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/overkills-bobby-blitz-ellsworth-confirms-guitarist-derek-tailers-exit-offers-updates-on-d-d-vernis-status-and-upcoming-21st-album",
+    "timestamp": "2027-01-01T16:43:53+00:00",
+    "isoDate": "2027-01-01",
+    "date": "1 Jan",
+    "d": "OVERKILL frontman Bobby \"Blitz\" Ellsworth has confirmed that longtime rhythm guitarist Derek Tailer is no longer a member of the veteran New Jersey thrash metal band — revealing that the group intends to finish its career as a four-piece — while also providing candid updates on co-founding bassist D...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/overkills-bobby-blitz-ellsworth-confirms-guitarist-derek-tailers-exit-offers-updates-on-d-d-vernis-status-and-upcoming-21st-album"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Watch Metallica's Pro-Shot \"Master of Puppets\" Video From Their Las Vegas Sphere Residency",
+    "src": "Metal Injection",
+    "url": "https://metalinjection.net/news/watch-metallicas-pro-shot-master-of-puppets-video-from-their-las-vegas-sphere-residency",
+    "timestamp": "2027-01-01T16:14:08+00:00",
+    "isoDate": "2027-01-01",
+    "date": "1 Jan",
+    "d": "It's that deep cut you really like. The post Watch Metallica's Pro-Shot \"Master of Puppets\" Video From Their Las Vegas Sphere Residency appeared first on Metal Injection .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://metalinjection.net/news/watch-metallicas-pro-shot-master-of-puppets-video-from-their-las-vegas-sphere-residency"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Watch The Smashing Pumpkins Play 'Dick Clark's New Year's Rockin' Eve' With My Chemical Romance's Frank Iero",
+    "src": "Metal Injection",
+    "url": "https://metalinjection.net/news/watch-the-smashing-pumpkins-play-dick-clarks-new-years-rockin-eve-with-my-chemical-romances-frank-iero",
+    "timestamp": "2027-01-01T15:54:20+00:00",
+    "isoDate": "2027-01-01",
+    "date": "1 Jan",
+    "d": "Jet black new year. The post Watch The Smashing Pumpkins Play 'Dick Clark's New Year's Rockin' Eve' With My Chemical Romance's Frank Iero appeared first on Metal Injection .",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Metal Injection",
+        "url": "https://metalinjection.net/news/watch-the-smashing-pumpkins-play-dick-clarks-new-years-rockin-eve-with-my-chemical-romances-frank-iero"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "University Of Huddersfield Professor JAN HERBST Awarded €2 Million Grant For Five-Year Heavy Metal Industry Study 'METALABOUR'",
+    "src": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/university-of-huddersfield-professor-jan-herbst-awarded-e2-million-grant-for-five-year-heavy-metal-industry-study-metalabour",
+    "timestamp": "2027-01-01T14:47:10+00:00",
+    "isoDate": "2027-01-01",
+    "date": "1 Jan",
+    "d": "University Of Huddersfield professor Jan Herbst has been awarded a €2 million (approximately £1.66 million or $2.1 million) Consolidator Grant from the European Research Council (ERC) to lead a landmark five-year study examining how people earn a living — and protect their mental health — working ac...",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Blabbermouth",
+        "url": "https://blabbermouth.net/news/university-of-huddersfield-professor-jan-herbst-awarded-e2-million-grant-for-five-year-heavy-metal-industry-study-metalabour"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "NE NOISE MAKERS ’27 – 50 BANDS AND ARTISTS WORTH YOUR ATTENTION THIS YEAR - https://northernexposuremagazine.co.uk/",
+    "src": "https://northernexposuremagazine.co.uk/",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS3hJejRrU3pEbktMNldHZkRuR215eUZzZUQ3UXlUQ3k2OEgxSzJJUEpVcHl3ZkJUOVh1WDB1NV9YMDNjeEN4MHF6N1RhdEQ1cTJqc3R2Nnd5TjhIaE1wSk9MeUh2SzlDQ3V5VUZYdXBlUlA5azByclNEZ1NqN1V5ekVRdEFvZw?oc=5",
+    "timestamp": "2027-01-01T14:37:30+00:00",
+    "isoDate": "2027-01-01",
+    "date": "1 Jan",
+    "d": "NE NOISE MAKERS ’27 – 50 BANDS AND ARTISTS WORTH YOUR ATTENTION THIS YEAR https://northernexposuremagazine.co.uk/",
+    "category": "core",
+    "sources": [
+      {
+        "name": "https://northernexposuremagazine.co.uk/",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS3hJejRrU3pEbktMNldHZkRuR215eUZzZUQ3UXlUQ3k2OEgxSzJJUEpVcHl3ZkJUOVh1WDB1NV9YMDNjeEN4MHF6N1RhdEQ1cTJqc3R2Nnd5TjhIaE1wSk9MeUh2SzlDQ3V5VUZYdXBlUlA5azByclNEZ1NqN1V5ekVRdEFvZw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": true,
+    "star": true,
+    "kind": "news",
+    "section": "core"
+  },
+  {
+    "title": "Rock Stars Celebrating Birthdays in January",
+    "src": "Loudwire",
+    "url": "https://loudwire.com/rock-star-birthdays-january/",
+    "timestamp": "2027-01-01T13:00:04+00:00",
+    "isoDate": "2027-01-01",
+    "date": "1 Jan",
+    "d": "See how old your favorite rock and metal stars are turning this year. Continue reading…",
+    "category": "metal",
+    "sources": [
+      {
+        "name": "Loudwire",
+        "url": "https://loudwire.com/rock-star-birthdays-january/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "news"
+  },
+  {
+    "title": "Smashing Pumpkins Play New Year’s Rockin’ Eve With My Chemical Romance’s Frank Iero",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2687668/smashing-pumpkins-play-new-years-rockin-eve-with-my-chemical-romances-frank-iero/news/",
+    "timestamp": "2027-01-01T16:05:05+00:00",
+    "isoDate": "2027-01-01",
+    "date": "1 Jan",
+    "d": "The post Smashing Pumpkins Play <em>New Year’s Rockin’ Eve</em> With My Chemical Romance’s Frank Iero appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2687668/smashing-pumpkins-play-new-years-rockin-eve-with-my-chemical-romances-frank-iero/news/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Pete Townshend says The Who will release first album in seven years in 2027 - London Evening Standard",
+    "src": "London Evening Standard",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObG1EZXJmaV9uT2UwU2g3UXNxQmVGaThoZnA0X1VqMlVaVjhybkRwY0o1VjAySzNnOVlQcW11cVRLN0h0UTdmSXNLUzZ2aGd1bExRU09lOEhsaGNLd3hrck9sQXREMnFVQ0RFd3Y3RW1Ddzg3YU1wV01STGZfS3FHUXh3WHBFTzZDVDVSUDJFNHhkXzRyN1RqM1pKeHhHZHVKZDVCd0ZMQTZaM0x4?oc=5",
+    "timestamp": "2027-01-01T15:31:51+00:00",
+    "isoDate": "2027-01-01",
+    "date": "1 Jan",
+    "d": "Pete Townshend says The Who will release first album in seven years in 2027 London Evening Standard",
+    "category": "general",
+    "sources": [
+      {
+        "name": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObG1EZXJmaV9uT2UwU2g3UXNxQmVGaThoZnA0X1VqMlVaVjhybkRwY0o1VjAySzNnOVlQcW11cVRLN0h0UTdmSXNLUzZ2aGd1bExRU09lOEhsaGNLd3hrck9sQXREMnFVQ0RFd3Y3RW1Ddzg3YU1wV01STGZfS3FHUXh3WHBFTzZDVDVSUDJFNHhkXzRyN1RqM1pKeHhHZHVKZDVCd0ZMQTZaM0x4?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "The Who Are Making A New Album",
+    "src": "Stereogum",
+    "url": "https://stereogum.com/2687436/the-who-are-making-a-new-album/news/",
+    "timestamp": "2027-01-01T15:29:27+00:00",
+    "isoDate": "2027-01-01",
+    "date": "1 Jan",
+    "d": "The post The Who Are Making A New Album appeared first on Stereogum .",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/2687436/the-who-are-making-a-new-album/news/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Lana Del Rey’s new album Stove finally has a release date, and a second album, You’ve Got a Friend, comes with it - Flicker Magazine",
+    "src": "Flicker Magazine",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNjYybHdZTjdCU1MwUC1aSC1QczJFRFpGc0tZeVYzQTQzbU04djdBeHctekJBV1ZqZE1QYk1qSEplQjFKc1ZnWWFKMk9FZ1g3RWU1N1BEd0kxT0hpcnF4dzdvN3FCME5NNERhQmVfRmZiRER6a3FOYlZ5VThwcVoxU2pERXM5cF9jNWNoOFNYcFpEcmhDMUIzT2djSkIwdw?oc=5",
+    "timestamp": "2027-01-01T15:12:42+00:00",
+    "isoDate": "2027-01-01",
+    "date": "1 Jan",
+    "d": "Lana Del Rey’s new album Stove finally has a release date, and a second album, You’ve Got a Friend, comes with it Flicker Magazine",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Flicker Magazine",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNjYybHdZTjdCU1MwUC1aSC1QczJFRFpGc0tZeVYzQTQzbU04djdBeHctekJBV1ZqZE1QYk1qSEplQjFKc1ZnWWFKMk9FZ1g3RWU1N1BEd0kxT0hpcnF4dzdvN3FCME5NNERhQmVfRmZiRER6a3FOYlZ5VThwcVoxU2pERXM5cF9jNWNoOFNYcFpEcmhDMUIzT2djSkIwdw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Alicia Keys to Host 2027 Grammys",
+    "src": "Pitchfork",
+    "url": "https://pitchfork.com/story/alicia-keys-to-host-2027-grammys/",
+    "timestamp": "2027-01-01T15:12:34+00:00",
+    "isoDate": "2027-01-01",
+    "date": "1 Jan",
+    "d": "",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Pitchfork",
+        "url": "https://pitchfork.com/story/alicia-keys-to-host-2027-grammys/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Rosalía Donates Her LUX Tour Ballet Shoes for Charity & More Uplifting Moments in Latin Music - Billboard",
+    "src": "Billboard",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS0VUVHJKSEU4eWo5YnJxaUpPTC02b3BGUWJrSnQteXdvNUN0OGZvcVNhbVBOTkJwTHVJeHdoeGlQOW8tNmt1VWRwemRKQUtYb3c3YkJjTFRaZ0ZUUE5nRlRHaEVndUxWV2dyV20zRklxV045SXJXeWxGbWZ4MU53VnNSNWEwSEJTeTNTc2FUVEdSMGNud2p6bmFsSS10SUxpMDQxUVN3TVR5bUFic2c?oc=5",
+    "timestamp": "2027-01-01T15:00:54+00:00",
+    "isoDate": "2027-01-01",
+    "date": "1 Jan",
+    "d": "Rosalía Donates Her LUX Tour Ballet Shoes for Charity & More Uplifting Moments in Latin Music Billboard",
+    "category": "general",
+    "sources": [
+      {
+        "name": "Billboard",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS0VUVHJKSEU4eWo5YnJxaUpPTC02b3BGUWJrSnQteXdvNUN0OGZvcVNhbVBOTkJwTHVJeHdoeGlQOW8tNmt1VWRwemRKQUtYb3c3YkJjTFRaZ0ZUUE5nRlRHaEVndUxWV2dyV20zRklxV045SXJXeWxGbWZ4MU53VnNSNWEwSEJTeTNTc2FUVEdSMGNud2p6bmFsSS10SUxpMDQxUVN3TVR5bUFic2c?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "ZBUKU Investigation: Cannabis and Cocaine Discovered - KarloBag.eu",
+    "src": "KarloBag.eu",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQXJlQmZlcWl6MEJZUXVBMk16WmQzOFZGdWlCUHFfMXAxNFpmYkRsVDUxQlI1VHlJYnJnTmFLMFV5bnJ1UG0ydWc5eC1tbm9HQzNQbWJkY1BfTTQwUkFabXZTUGhKUXRXWXN0eS1yU3QxaEd1MmdNSDczbGhiNk1LYWh1cXhvakZtYlVpSHhiaGZvSmdFenVPZ0xJbzQ4V2gxallvSXZ0RE9iTFhKTFlIci1QMXJmUE0?oc=5",
+    "timestamp": "2027-01-01T14:54:48+00:00",
+    "isoDate": "2027-01-01",
+    "date": "1 Jan",
+    "d": "ZBUKU Investigation: Cannabis and Cocaine Discovered KarloBag.eu",
+    "category": "general",
+    "sources": [
+      {
+        "name": "KarloBag.eu",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQXJlQmZlcWl6MEJZUXVBMk16WmQzOFZGdWlCUHFfMXAxNFpmYkRsVDUxQlI1VHlJYnJnTmFLMFV5bnJ1UG0ydWc5eC1tbm9HQzNQbWJkY1BfTTQwUkFabXZTUGhKUXRXWXN0eS1yU3QxaEd1MmdNSDczbGhiNk1LYWh1cXhvakZtYlVpSHhiaGZvSmdFenVPZ0xJbzQ4V2gxallvSXZ0RE9iTFhKTFlIci1QMXJmUE0?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": false,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "buzz"
+  },
+  {
+    "title": "Judite Sousa e mais 15 figuras públicas portuguesas que morreram em 2026 - Maria.pt",
+    "src": "Maria.pt",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOC1BeFlGN1hPWFM2YjRPUnZfbHRjVUZjYUtXYk54R0dzV1VNWFM2M1M4VWlJSnkyVlcwcUI1UUY3WWRCaUloVUxfajhGLTJiTFhXdGpDdFB4V0ZnUmZKdEh0VV9KZnZZX3ZHdkFiTDhnMXAwUDNGaE01ektSSjZEUmpLRmY4dDJfWHBMWnhRODZqZ1RLRTdrWUJycmFMQkhfQzhwcWN6SzRoclZE?oc=5",
+    "timestamp": "2027-01-01T17:04:13+00:00",
+    "isoDate": "2027-01-01",
+    "date": "1 Jan",
+    "d": "Judite Sousa e mais 15 figuras públicas portuguesas que morreram em 2026 Maria.pt",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Maria.pt",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOC1BeFlGN1hPWFM2YjRPUnZfbHRjVUZjYUtXYk54R0dzV1VNWFM2M1M4VWlJSnkyVlcwcUI1UUY3WWRCaUloVUxfajhGLTJiTFhXdGpDdFB4V0ZnUmZKdEh0VV9KZnZZX3ZHdkFiTDhnMXAwUDNGaE01ektSSjZEUmpLRmY4dDJfWHBMWnhRODZqZ1RLRTdrWUJycmFMQkhfQzhwcWN6SzRoclZE?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Fernando Ribeiro: “Uma banda sem ideias acaba por desaparecer” - Campeão das Províncias",
+    "src": "Campeão das Províncias",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRGRUVThZd1R4M2dPbjExM0VUT1FkclhqZmhtaWt0ZXhfZjJOVnZEUjh5M1VkS2kzLWp6WHl6OVYtcmo0QzdvbVNkT1Z1MVRqdDRKQzZrZ1RPZGhhRGdwM2dtcEV4c0dIZzUwNTZ4TkNrZ25TeUV6VmdRaHBvZnVBNU1wT3NMMHkwMEtFOGwzZklrZWJHWVZBSTNuU2o1SUNQMVJLNFY0UQ?oc=5",
+    "timestamp": "2027-01-01T16:05:22+00:00",
+    "isoDate": "2027-01-01",
+    "date": "1 Jan",
+    "d": "Fernando Ribeiro: “Uma banda sem ideias acaba por desaparecer” Campeão das Províncias",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Campeão das Províncias",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRGRUVThZd1R4M2dPbjExM0VUT1FkclhqZmhtaWt0ZXhfZjJOVnZEUjh5M1VkS2kzLWp6WHl6OVYtcmo0QzdvbVNkT1Z1MVRqdDRKQzZrZ1RPZGhhRGdwM2dtcEV4c0dIZzUwNTZ4TkNrZ25TeUV6VmdRaHBvZnVBNU1wT3NMMHkwMEtFOGwzZklrZWJHWVZBSTNuU2o1SUNQMVJLNFY0UQ?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "Lana Del Rey anuncia dois novos álbuns “Stove” e “You’ve Got a Friend”",
+    "src": "Arte Sonora",
+    "url": "https://artesonora.pt/lana-del-rey-anuncia-dois-novos-albuns-stove-e-youve-got-a-friend/",
+    "timestamp": "2027-01-01T15:44:31+00:00",
+    "isoDate": "2027-01-01",
+    "date": "1 Jan",
+    "d": "%featured_image% \"Stove\" e \"You’ve Got a Friend\" chegam no mesmo dia e assinalam o regresso discográfico da cantora norte-americana Lana del Rey, quatro anos depois de \"Did You Know That There’s a Tunnel Under Ocean Blvd\".",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "Arte Sonora",
+        "url": "https://artesonora.pt/lana-del-rey-anuncia-dois-novos-albuns-stove-e-youve-got-a-friend/"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
+    "kind": "news",
+    "section": "pt"
+  },
+  {
+    "title": "De norte a sul, Portugal entrou em 2027 ao som da música, da dança e do fogo de artifício - TVI",
+    "src": "TVI",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOT3BPejRUODdiT2tyaFFScGoyT0RLOWl6dlgyZXJhQXJFRFM3Q2QwcHpua0pBUTBUVlRGaGY0UGpoRTBPZzVNdWJic1pKWUFaRGhjOTdqUW40RDJPZTdSaHJCUXFCbG1tTC1wdlYyamZNOUZaMEVWalFscUJqUDF2d1BjUmdfTGFBclp5b3JNclByb0sycWNia0xLUVcybG1CMlVkb2ljNUJnZWZic1Z0bG5MWG1WeF9aUzhNMmNiYWs5NDNEeG1lN3JreThWVEpkaU1ZV0lZTk9MOExvOTJF?oc=5",
+    "timestamp": "2027-01-01T15:34:13+00:00",
+    "isoDate": "2027-01-01",
+    "date": "1 Jan",
+    "d": "De norte a sul, Portugal entrou em 2027 ao som da música, da dança e do fogo de artifício TVI",
+    "category": "pt",
+    "sources": [
+      {
+        "name": "TVI",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOT3BPejRUODdiT2tyaFFScGoyT0RLOWl6dlgyZXJhQXJFRFM3Q2QwcHpua0pBUTBUVlRGaGY0UGpoRTBPZzVNdWJic1pKWUFaRGhjOTdqUW40RDJPZTdSaHJCUXFCbG1tTC1wdlYyamZNOUZaMEVWalFscUJqUDF2d1BjUmdfTGFBclp5b3JNclByb0sycWNia0xLUVcybG1CMlVkb2ljNUJnZWZic1Z0bG5MWG1WeF9aUzhNMmNiYWs5NDNEeG1lN3JreThWVEpkaU1ZV0lZTk9MOExvOTJF?oc=5"
+      },
+      {
+        "name": "TVI",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeFNiVnNOXzQtOUsxQXFQTGg2d1JrN3RaWlFqcVAxM1k2VTJpNk1pTWRHMWY5QU1GcHRFMVFjZFZLX1FZRW9Ha19qdDViY0NTaEh5WU9FdG45bGtPcWVxbGpYVERnSnhMeWRjYVNhQVB4TnI5UFRGUllzQXVrM005T1VWRHlFUENvX1FzYzZxeVl2OE5hcFpEY3ozY2xjUEZYcE5sU0pKMXN3QmFVQXgzZUxId3BJbWthVDVDZ3hlY19Tbk9KZTBvREZ5Rm83MTZyNGQ1N2tteExCb3ZzOVh4Nw?oc=5"
+      }
+    ],
+    "status": "official",
+    "confidence": "confirmed",
+    "sourceCount": 1,
+    "isBreaking": true,
+    "isPT": true,
+    "isCore": false,
+    "star": true,
     "kind": "news",
     "section": "pt"
   }
